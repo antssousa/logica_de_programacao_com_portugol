@@ -56,7 +56,18 @@ Texto.
 ### Desafio
 
 **7.** g
+
+### Problemas no estilo olimpíada
+
 **8.** h
+
+- **Entrada:** um inteiro.
+- **Saída:** um inteiro.
+- **Restrições:** 0 a 10.
+
+| Exemplo | Entrada | Saída |
+| --- | --- | --- |
+| 1 | `1` | `1` |
 
 ## Resumo do capítulo
 
@@ -119,7 +130,7 @@ class TestModeloDeCapitulo(unittest.TestCase):
         self.assertTrue(any("fora da ordem" in e for e in verificar_texto(texto)))
 
     def test_poucos_exercicios(self):
-        texto = CAPITULO_MINIMO.replace("**8.** h\n\n## Resumo", "\n## Resumo")
+        texto = CAPITULO_MINIMO.replace("**8.** h\n\n- **Entrada", "- **Entrada")
         self.assertIn("são 7 exercícios (mínimo 8)", verificar_texto(texto))
 
     def test_falta_nivel_desafio(self):
@@ -129,6 +140,20 @@ class TestModeloDeCapitulo(unittest.TestCase):
     def test_exercicio_sem_gabarito(self):
         texto = CAPITULO_MINIMO.rstrip().rsplit("\n", 1)[0] + "\n"
         self.assertIn("exercícios sem resposta no gabarito: [8]", verificar_texto(texto))
+
+    def test_falta_nivel_olimpiada(self):
+        texto = CAPITULO_MINIMO.replace("### Problemas no estilo olimpíada", "### Mais")
+        self.assertIn("falta o nível de exercícios 'Problemas no estilo olimpíada'",
+                      verificar_texto(texto))
+
+    def test_olimpiada_sem_restricoes(self):
+        texto = CAPITULO_MINIMO.replace("- **Restrições:** 0 a 10.\n", "")
+        self.assertIn("problemas de olimpíada sem o campo 'Restrições:'",
+                      verificar_texto(texto))
+
+    def test_olimpiada_sem_exemplos(self):
+        texto = CAPITULO_MINIMO.replace("| Exemplo |", "| Caso |")
+        self.assertIn("problemas de olimpíada sem tabela de exemplos", verificar_texto(texto))
 
     def test_objetivos_demais(self):
         texto = CAPITULO_MINIMO.replace("3. Três.", "3. Três.\n4. A.\n5. B.\n6. C.")

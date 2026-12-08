@@ -11,7 +11,9 @@ O que é conferido:
   * as seções do modelo obrigatório (objetivos, situação-problema, teste de
     mesa, erros comuns, para pensar, exercícios, resumo e gabarito), nessa ordem;
   * de 3 a 5 objetivos de aprendizagem;
-  * exercícios nos três níveis (fixação, aplicação, desafio), no mínimo 8;
+  * exercícios nos três níveis (fixação, aplicação, desafio) e problemas no
+    estilo olimpíada (entrada, saída, restrições e tabela de exemplos), no
+    mínimo 8 no total;
   * pelo menos uma tabela de teste de mesa;
   * blocos ```portugol com a estrutura programa { funcao inicio() { ... } },
     chaves e aspas balanceadas e sem sintaxe de outras linguagens;
@@ -33,7 +35,7 @@ SECOES = [
     ("Gabarito comentado", r"^## Gabarito"),
 ]
 
-NIVEIS = ["Fixação", "Aplicação", "Desafio"]
+NIVEIS = ["Fixação", "Aplicação", "Desafio", "Problemas no estilo olimpíada"]
 MIN_EXERCICIOS = 8
 
 # Sintaxe que não existe no Portugol Studio (VisuAlg, C, Java, JavaScript).
@@ -151,7 +153,24 @@ def verificar(caminho):
         elif lang == "portugol":
             erros.extend(verificar_portugol(codigo, linha))
 
+    olimpiada = secao_nivel(exercicios, "Problemas no estilo olimpíada")
+    if olimpiada:
+        for campo in ("Entrada:", "Saída:", "Restrições:"):
+            if campo not in olimpiada:
+                erros.append(f"problemas de olimpíada sem o campo '{campo}'")
+        if not re.search(r"^\|\s*Exemplo\s*\|", olimpiada, re.M):
+            erros.append("problemas de olimpíada sem tabela de exemplos")
+
     return erros
+
+
+def secao_nivel(texto, nivel):
+    m = re.search(rf"^### {nivel}", texto, re.M)
+    if not m:
+        return ""
+    resto = texto[m.end():]
+    fim = re.search(r"^##", resto, re.M)
+    return resto[: fim.start()] if fim else resto
 
 
 def main(args):

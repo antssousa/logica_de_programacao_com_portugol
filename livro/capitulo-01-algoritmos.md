@@ -406,6 +406,54 @@ fim
 
 **10.** O Caio diz que "algoritmo e programa são a mesma coisa". Escreva um parágrafo de 4 a 6 linhas concordando ou discordando dele, usando os termos **algoritmo**, **linguagem de programação**, **sintaxe** e **semântica**.
 
+### Problemas no estilo olimpíada
+
+Nas olimpíadas de programação (como a OBI, Olimpíada Brasileira de Informática), cada problema vem num formato fixo: uma história, a descrição exata da **entrada**, da **saída**, as **restrições** (os limites dos valores) e exemplos que o seu algoritmo precisa reproduzir **exatamente**. Repare que esse formato é o esquema entrada, processamento e saída da seção 1.3. Por enquanto, resolva em **pseudocódigo** e confira cada exemplo com um teste de mesa. Você vai voltar a estes problemas quando souber programar.
+
+**11.** **Álbum de figurinhas**
+
+A Bia coleciona figurinhas da Copa. Ela já tem algumas figurinhas soltas e vai comprar alguns pacotes. Cada pacote vem com exatamente 5 figurinhas. Quantas figurinhas ela terá no total?
+
+- **Entrada:** dois números inteiros, *F* e *P*: a quantidade de figurinhas que a Bia já tem e a quantidade de pacotes que vai comprar.
+- **Saída:** um único número inteiro, o total de figurinhas depois da compra.
+- **Restrições:** 0 ≤ *F* ≤ 1000 e 0 ≤ *P* ≤ 100.
+
+| Exemplo | Entrada | Saída |
+| --- | --- | --- |
+| 1 | `12 3` | `27` |
+| 2 | `0 0` | `0` |
+| 3 | `100 20` | `200` |
+
+**12.** **Tabela do interclasse**
+
+No interclasse de futsal, cada vitória vale 3 pontos, cada empate vale 1 ponto e cada derrota vale 0 ponto. Dado o desempenho da turma 1A, calcule quantos pontos ela fez.
+
+- **Entrada:** três números inteiros, *V*, *E* e *D*: vitórias, empates e derrotas.
+- **Saída:** um único número inteiro, o total de pontos.
+- **Restrições:** 0 ≤ *V*, *E*, *D* ≤ 20.
+
+| Exemplo | Entrada | Saída |
+| --- | --- | --- |
+| 1 | `5 2 1` | `17` |
+| 2 | `0 4 4` | `4` |
+| 3 | `0 0 0` | `0` |
+
+**13.** **Nota com peso**
+
+A professora Helena decidiu que a segunda prova vale mais: a nota final é calculada com **peso 2** para a primeira prova e **peso 3** para a segunda, ou seja, (2 × *P1* + 3 × *P2*) dividido por 5. Calcule a nota final de um aluno.
+
+- **Entrada:** dois números reais, *P1* e *P2*, as notas das duas provas.
+- **Saída:** um único número real, a nota final.
+- **Restrições:** 0 ≤ *P1*, *P2* ≤ 10.
+
+| Exemplo | Entrada | Saída |
+| --- | --- | --- |
+| 1 | `5.0 10.0` | `8.0` |
+| 2 | `10.0 0.0` | `4.0` |
+| 3 | `7.0 7.0` | `7.0` |
+
+> **Dica:** antes de enviar uma solução numa olimpíada, rode **todos** os exemplos. Se um só falhar, a solução está errada. O teste de mesa é o jeito de fazer isso no papel.
+
 ---
 
 ## Resumo do capítulo
@@ -419,6 +467,7 @@ fim
 - O **teste de mesa** executa o algoritmo no papel, passo a passo, e encontra erros antes de existir um programa.
 - Uma **linguagem de programação** tem vocabulário (comandos), sintaxe (regras de escrita) e semântica (significado). Neste livro, você vai usar **Portugol** e depois **JavaScript**.
 - **A lógica vem antes da linguagem:** o mesmo algoritmo pode ser escrito em qualquer linguagem.
+- Problemas de **olimpíada** descrevem com exatidão a entrada, a saída, as restrições e os exemplos. Um algoritmo só está certo se acertar **todos** os exemplos.
 
 ---
 
@@ -543,3 +592,55 @@ flowchart TD
 Conferência: com 2 fases, a saída é 2; com 3 fases, é 13. Comentário: o `se ... entao ... fimse` aqui é só pseudocódigo. A forma exata no Portugol Studio aparece no capítulo 6.
 
 **10.** Resposta esperada: discordar. Um **algoritmo** é a sequência de passos que resolve o problema, e pode ser escrito em português, em pseudocódigo ou em fluxograma. Um **programa** é esse algoritmo escrito em uma **linguagem de programação**, seguindo a **sintaxe** dela, para que o computador consiga executá-lo. O mesmo algoritmo pode virar programas diferentes em Portugol ou em JavaScript. E um programa pode estar com a sintaxe certa e a **semântica** errada, quando o algoritmo por trás dele está errado (como a média de 17.67 do Caio).
+
+**11.**
+
+```text
+algoritmo Figurinhas
+inicio
+    leia F
+    leia P
+    total <- F + 5 * P
+    escreva total
+fim
+```
+
+Teste de mesa do exemplo 1:
+
+| Passo | Instrução | F | P | total | Saída |
+| --- | --- | --- | --- | --- | --- |
+| 1 | `leia F` | 12 | | | |
+| 2 | `leia P` | 12 | 3 | | |
+| 3 | `total <- F + 5 * P` | 12 | 3 | 27 | |
+| 4 | `escreva total` | 12 | 3 | 27 | 27 |
+
+Comentário: os exemplos 2 e 3 dão 0 e 200. O exemplo 2 testa o caso de **limite** (nada a somar), um tipo de exemplo que as olimpíadas adoram. Não esqueça que a multiplicação é feita antes da soma.
+
+**12.**
+
+```text
+algoritmo Interclasse
+inicio
+    leia V
+    leia E
+    leia D
+    pontos <- 3 * V + E
+    escreva pontos
+fim
+```
+
+Conferência: 3 × 5 + 2 = 17; 3 × 0 + 4 = 4; 0. Comentário: o valor de *D* é lido mas não entra na conta, porque derrota vale 0. Isso é **abstração** (seção 1.2): o dado existe na entrada, mas não importa para o resultado. Mesmo assim ele precisa ser lido, porque faz parte da entrada descrita no problema.
+
+**13.**
+
+```text
+algoritmo NotaComPeso
+inicio
+    leia P1
+    leia P2
+    final <- (2 * P1 + 3 * P2) / 5
+    escreva final
+fim
+```
+
+Conferência: (10 + 30) / 5 = 8.0; (20 + 0) / 5 = 4.0; (14 + 21) / 5 = 7.0. Comentário: sem os parênteses, o algoritmo dividiria só o `3 * P2` por 5. É o mesmo erro do Caio no teste de mesa deste capítulo.
