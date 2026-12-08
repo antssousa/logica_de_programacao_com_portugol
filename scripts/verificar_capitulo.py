@@ -1,0 +1,176 @@
+#!/usr/bin/env python3
+"""Confere se um capítulo do livro segue o modelo obrigatório.
+
+Uso:
+    python3 scripts/verificar_capitulo.py livro/capitulo-01-algoritmos.md [...]
+
+Sem argumentos, confere todos os arquivos livro/capitulo-*.md.
+Sai com código 1 se algum capítulo tiver problema.
+
+O que é conferido:
+  * as seções do modelo obrigatório (objetivos, situação-problema, teste de
+    mesa, erros comuns, para pensar, exercícios, resumo e gabarito), nessa ordem;
+  * de 3 a 5 objetivos de aprendizagem;
+  * exercícios nos três níveis (fixação, aplicação, desafio), no mínimo 8;
+  * pelo menos uma tabela de teste de mesa;
+  * blocos ```portugol com a estrutura programa { funcao inicio() { ... } },
+    chaves e aspas balanceadas e sem sintaxe de outras linguagens;
+  * blocos de código com a linguagem indicada.
+"""
+
+import re
+import sys
+from pathlib import Path
+
+SECOES = [
+    ("Objetivos de aprendizagem", r"^## Objetivos de aprendizagem"),
+    ("Situação-problema", r"^## Situação-problema"),
+    ("Teste de mesa", r"^## Teste de mesa"),
+    ("Erros comuns", r"^## Erros comuns"),
+    ("Para pensar", r"^## Para pensar"),
+    ("Exercícios", r"^## Exercícios"),
+    ("Resumo do capítulo", r"^## Resumo"),
+    ("Gabarito comentado", r"^## Gabarito"),
+]
+
+NIVEIS = ["Fixação", "Aplicação", "Desafio"]
+MIN_EXERCICIOS = 8
+
+# Sintaxe que não existe no Portugol Studio (VisuAlg, C, Java, JavaScript).
+PROIBIDOS_PORTUGOL = [
+    (r"<-", "atribuição com <- (use =)"),
+    (r"\bfimse\b|\bfimenquanto\b|\bfimpara\b|\bentao\b", "palavra do VisuAlg"),
+    (r"&&|\|\|", "operador lógico de C/Java (use e, ou)"),
+    (r"\bvar\b|\blet\b", "declaração de JavaScript (var/let)"),
+    (r"\bconsole\.log\b|\bprintf\b|\bSystem\.out\b", "comando de saída de outra linguagem"),
+    (r"\bsenão\b|\bfunção\b|\binício\b|\blógico\b", "palavra-chave com acento"),
+]
+
+
+def blocos_de_codigo(texto):
+    """Devolve (linguagem, conteúdo, linha) para cada bloco cercado por ```."""
+    blocos = []
+    linhas = texto.splitlines()
+    i = 0
+    while i < len(linhas):
+        m = re.match(r"^```(\S*)\s*$", linhas[i])
+        if m:
+            lang, inicio = m.group(1), i + 1
+            i += 1
+            corpo = []
+            while i < len(linhas) and not linhas[i].startswith("```"):
+                corpo.append(linhas[i])
+                i += 1
+            blocos.append((lang, "\n".join(corpo), inicio))
+        i += 1
+    return blocos
+
+
+def sem_textos_e_comentarios(codigo):
+    codigo = re.sub(r"/\*.*?\*/", "", codigo, flags=re.S)
+    codigo = re.sub(r'"(?:\\.|[^"\\])*"', '""', codigo)
+    codigo = re.sub(r"'(?:\\.|[^'\\])'", "''", codigo)
+    return re.sub(r"//[^\n]*", "", codigo)
+
+
+def verificar_portugol(codigo, linha):
+    erros = []
+    if codigo.count('"') % 2:
+        erros.append(f"linha {linha}: aspas desbalanceadas no bloco portugol")
+    limpo = sem_textos_e_comentarios(codigo)
+    if limpo.count("{") != limpo.count("}"):
+        erros.append(f"linha {linha}: chaves desbalanceadas no bloco portugol")
+    if limpo.count("(") != limpo.count(")"):
+        erros.append(f"linha {linha}: parênteses desbalanceados no bloco portugol")
+    programa_completo = re.search(r"^\s*programa\s*(\{|$)", limpo, re.M)
+    if programa_completo and not re.search(r"funcao\s+inicio\s*\(\s*\)", limpo):
+        erros.append(f"linha {linha}: programa sem funcao inicio()")
+    for padrao, msg in PROIBIDOS_PORTUGOL:
+        if re.search(padrao, limpo):
+            erros.append(f"linha {linha}: {msg} em bloco portugol")
+    for usado in re.findall(r"\b(\w+)\s*\.\s*\w+\s*\(", limpo):
+        if not re.search(rf"inclua\s+biblioteca\s+\w+\s*-->\s*{usado}\b", limpo):
+            erros.append(f"linha {linha}: biblioteca '{usado}' usada sem 'inclua biblioteca'")
+    return erros
+
+
+def secao(texto, titulo_regex):
+    """Texto de uma seção ## até a próxima seção ##."""
+    m = re.search(titulo_regex, texto, re.M)
+    if not m:
+        return ""
+    resto = texto[m.end():]
+    fim = re.search(r"^## ", resto, re.M)
+    return resto[: fim.start()] if fim else resto
+
+
+def verificar(caminho):
+    texto = Path(caminho).read_text(encoding="utf-8")
+    erros = []
+
+    if not re.match(r"# Capítulo \d+ – ", texto):
+        erros.append("o arquivo deve começar com '# Capítulo N – Título'")
+
+    posicoes = []
+    for nome, regex in SECOES:
+        m = re.search(regex, texto, re.M)
+        if not m:
+            erros.append(f"falta a seção '{nome}'")
+        else:
+            posicoes.append((m.start(), nome))
+    ordem = [n for _, n in sorted(posicoes)]
+    esperada = [n for n, _ in SECOES if n in ordem]
+    if ordem != esperada:
+        erros.append(f"seções fora da ordem do modelo: {ordem}")
+
+    objetivos = re.findall(r"^\d+\.\s", secao(texto, SECOES[0][1]), re.M)
+    if not 3 <= len(objetivos) <= 5:
+        erros.append(f"são {len(objetivos)} objetivos de aprendizagem (o modelo pede 3 a 5)")
+
+    exercicios = secao(texto, r"^## Exercícios")
+    for nivel in NIVEIS:
+        if not re.search(rf"^### {nivel}", exercicios, re.M):
+            erros.append(f"falta o nível de exercícios '{nivel}'")
+    numeros = [int(n) for n in re.findall(r"^\*\*(\d+)\.\*\*", exercicios, re.M)]
+    if len(numeros) < MIN_EXERCICIOS:
+        erros.append(f"são {len(numeros)} exercícios (mínimo {MIN_EXERCICIOS})")
+    if numeros != list(range(1, len(numeros) + 1)):
+        erros.append(f"numeração dos exercícios fora de sequência: {numeros}")
+
+    gabarito = secao(texto, r"^## Gabarito")
+    sem_resposta = [n for n in numeros if not re.search(rf"^\*\*{n}\.\*\*", gabarito, re.M)]
+    if sem_resposta:
+        erros.append(f"exercícios sem resposta no gabarito: {sem_resposta}")
+
+    if not re.search(r"^\|\s*Passo\s*\|", secao(texto, r"^## Teste de mesa"), re.M):
+        erros.append("a seção 'Teste de mesa' não tem tabela com coluna 'Passo'")
+
+    for lang, codigo, linha in blocos_de_codigo(texto):
+        if not lang:
+            erros.append(f"linha {linha}: bloco de código sem linguagem indicada")
+        elif lang == "portugol":
+            erros.extend(verificar_portugol(codigo, linha))
+
+    return erros
+
+
+def main(args):
+    arquivos = args or sorted(str(p) for p in Path("livro").glob("capitulo-*.md"))
+    if not arquivos:
+        print("Nenhum capítulo encontrado.")
+        return 1
+    falhou = False
+    for arq in arquivos:
+        erros = verificar(arq)
+        if erros:
+            falhou = True
+            print(f"FALHOU  {arq}")
+            for e in erros:
+                print(f"  - {e}")
+        else:
+            print(f"OK      {arq}")
+    return 1 if falhou else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main(sys.argv[1:]))
