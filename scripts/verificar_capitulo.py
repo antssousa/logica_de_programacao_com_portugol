@@ -7,14 +7,16 @@ Uso:
 Sem argumentos, confere todos os arquivos livro/capitulo-*.md.
 Sai com código 1 se algum capítulo tiver problema.
 
-O que é conferido:
-  * as seções do modelo obrigatório (objetivos, situação-problema, teste de
-    mesa, erros comuns, para pensar, exercícios, resumo e gabarito), nessa ordem;
+O que é conferido (modelo de 11 itens do sumário):
+  * as seções do modelo, nesta ordem: objetivos, situação-problema, testes de
+    mesa, erros comuns, para pensar, exercícios sugeridos, problemas estilo
+    olimpíada, resumo e gabarito;
   * de 3 a 5 objetivos de aprendizagem;
-  * exercícios nos três níveis (fixação, aplicação, desafio) e problemas no
-    estilo olimpíada (entrada, saída, restrições e tabela de exemplos), no
-    mínimo 8 no total;
-  * pelo menos uma tabela de teste de mesa;
+  * pelo menos 2 tabelas de teste de mesa (coluna 'Passo');
+  * pelo menos 12 exercícios, nos três níveis (fixação, aplicação, desafio),
+    todos com resposta no gabarito;
+  * 2 ou 3 problemas estilo olimpíada, cada um com tarefa, entrada, saída,
+    restrições e tabela de exemplos, e com solução e teste de mesa no gabarito;
   * blocos ```portugol com a estrutura programa { funcao inicio() { ... } },
     chaves e aspas balanceadas e sem sintaxe de outras linguagens;
   * blocos de código com a linguagem indicada.
@@ -27,16 +29,20 @@ from pathlib import Path
 SECOES = [
     ("Objetivos de aprendizagem", r"^## Objetivos de aprendizagem"),
     ("Situação-problema", r"^## Situação-problema"),
-    ("Teste de mesa", r"^## Teste de mesa"),
+    ("Testes de mesa", r"^## Testes? de mesa"),
     ("Erros comuns", r"^## Erros comuns"),
     ("Para pensar", r"^## Para pensar"),
-    ("Exercícios", r"^## Exercícios"),
+    ("Exercícios sugeridos", r"^## Exercícios"),
+    ("Problemas estilo olimpíada", r"^## Problemas (no )?estilo olimpíada"),
     ("Resumo do capítulo", r"^## Resumo"),
     ("Gabarito comentado", r"^## Gabarito"),
 ]
 
-NIVEIS = ["Fixação", "Aplicação", "Desafio", "Problemas no estilo olimpíada"]
-MIN_EXERCICIOS = 8
+NIVEIS = ["Fixação", "Aplicação", "Desafio"]
+MIN_EXERCICIOS = 12
+MIN_TESTES_DE_MESA = 2
+PROBLEMAS_OLIMPIADA = (2, 3)
+CAMPOS_OLIMPIADA = ("Tarefa:", "Entrada:", "Saída:", "Restrições:")
 
 # Sintaxe que não existe no Portugol Studio (VisuAlg, C, Java, JavaScript).
 PROIBIDOS_PORTUGOL = [
@@ -144,8 +150,10 @@ def verificar(caminho):
     if sem_resposta:
         erros.append(f"exercícios sem resposta no gabarito: {sem_resposta}")
 
-    if not re.search(r"^\|\s*Passo\s*\|", secao(texto, r"^## Teste de mesa"), re.M):
-        erros.append("a seção 'Teste de mesa' não tem tabela com coluna 'Passo'")
+    tabelas = re.findall(r"^\|\s*Passo\s*\|", secao(texto, r"^## Testes? de mesa"), re.M)
+    if len(tabelas) < MIN_TESTES_DE_MESA:
+        erros.append(f"a seção 'Testes de mesa' tem {len(tabelas)} tabela(s) com coluna 'Passo' "
+                     f"(mínimo {MIN_TESTES_DE_MESA})")
 
     for lang, codigo, linha in blocos_de_codigo(texto):
         if not lang:
@@ -153,24 +161,32 @@ def verificar(caminho):
         elif lang == "portugol":
             erros.extend(verificar_portugol(codigo, linha))
 
-    olimpiada = secao_nivel(exercicios, "Problemas no estilo olimpíada")
-    if olimpiada:
-        for campo in ("Entrada:", "Saída:", "Restrições:"):
-            if campo not in olimpiada:
-                erros.append(f"problemas de olimpíada sem o campo '{campo}'")
-        if not re.search(r"^\|\s*Exemplo\s*\|", olimpiada, re.M):
-            erros.append("problemas de olimpíada sem tabela de exemplos")
+    erros.extend(verificar_olimpiada(secao(texto, SECOES[6][1]), gabarito))
 
     return erros
 
 
-def secao_nivel(texto, nivel):
-    m = re.search(rf"^### {nivel}", texto, re.M)
-    if not m:
-        return ""
-    resto = texto[m.end():]
-    fim = re.search(r"^##", resto, re.M)
-    return resto[: fim.start()] if fim else resto
+def verificar_olimpiada(texto, gabarito):
+    erros = []
+    partes = re.split(r"(?m)^### Problema (\d+)", texto)
+    problemas = list(zip(partes[1::2], partes[2::2]))
+    minimo, maximo = PROBLEMAS_OLIMPIADA
+    if not minimo <= len(problemas) <= maximo:
+        erros.append(f"são {len(problemas)} problemas estilo olimpíada "
+                     f"(o modelo pede {minimo} ou {maximo})")
+    for numero, corpo in problemas:
+        for campo in CAMPOS_OLIMPIADA:
+            if campo not in corpo:
+                erros.append(f"problema {numero} de olimpíada sem o campo '{campo}'")
+        if not re.search(r"^\|\s*Exemplo\s*\|", corpo, re.M):
+            erros.append(f"problema {numero} de olimpíada sem tabela de exemplos")
+        m = re.search(rf"^\*\*Problema {numero}\.\*\*(.*?)(?=^\*\*Problema \d+\.\*\*|\Z)",
+                      gabarito, re.M | re.S)
+        if not m:
+            erros.append(f"problema {numero} de olimpíada sem solução no gabarito")
+        elif not re.search(r"^\|\s*Passo\s*\|", m.group(1), re.M):
+            erros.append(f"problema {numero} de olimpíada sem teste de mesa no gabarito")
+    return erros
 
 
 def main(args):

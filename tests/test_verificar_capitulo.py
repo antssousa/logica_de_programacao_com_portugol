@@ -13,54 +13,9 @@ sys.path.insert(0, str(RAIZ / "scripts"))
 
 import verificar_capitulo as vc  # noqa: E402
 
-CAPITULO_MINIMO = """# Capítulo 9 – Exemplo
+PROBLEMA = """### Problema {n} – Exemplo
 
-## Objetivos de aprendizagem
-
-1. Um.
-2. Dois.
-3. Três.
-
-## Situação-problema
-
-Texto.
-
-## Teste de mesa
-
-| Passo | x |
-| --- | --- |
-| 1 | 2 |
-
-## Erros comuns
-
-Texto.
-
-## Para pensar
-
-Texto.
-
-## Exercícios
-
-### Fixação
-
-**1.** a
-**2.** b
-**3.** c
-
-### Aplicação
-
-**4.** d
-**5.** e
-**6.** f
-
-### Desafio
-
-**7.** g
-
-### Problemas no estilo olimpíada
-
-**8.** h
-
+- **Tarefa:** algo.
 - **Entrada:** um inteiro.
 - **Saída:** um inteiro.
 - **Restrições:** 0 a 10.
@@ -69,21 +24,34 @@ Texto.
 | --- | --- | --- |
 | 1 | `1` | `1` |
 
-## Resumo do capítulo
-
-- Texto.
-
-## Gabarito comentado
-
-**1.** a
-**2.** b
-**3.** c
-**4.** d
-**5.** e
-**6.** f
-**7.** g
-**8.** h
 """
+
+SOLUCAO = """**Problema {n}.** Resposta.
+
+| Passo | x |
+| --- | --- |
+| 1 | 1 |
+
+"""
+
+TABELA = "| Passo | x |\n| --- | --- |\n| 1 | 2 |\n\n"
+
+CAPITULO_MINIMO = (
+    "# Capítulo 9 – Exemplo\n\n"
+    "## Objetivos de aprendizagem\n\n1. Um.\n2. Dois.\n3. Três.\n\n"
+    "## Situação-problema\n\nTexto.\n\n"
+    "## Testes de mesa\n\n" + TABELA + TABELA +
+    "## Erros comuns\n\nTexto.\n\n"
+    "## Para pensar\n\nTexto.\n\n"
+    "## Exercícios sugeridos\n\n"
+    "### Fixação\n\n" + "".join(f"**{i}.** e\n" for i in range(1, 5)) +
+    "\n### Aplicação\n\n" + "".join(f"**{i}.** e\n" for i in range(5, 9)) +
+    "\n### Desafio\n\n" + "".join(f"**{i}.** e\n" for i in range(9, 13)) +
+    "\n## Problemas estilo olimpíada\n\n" + PROBLEMA.format(n=1) + PROBLEMA.format(n=2) +
+    "## Resumo do capítulo\n\n- Texto.\n\n"
+    "## Gabarito comentado\n\n" + "".join(f"**{i}.** r\n" for i in range(1, 13)) +
+    "\n" + SOLUCAO.format(n=1) + SOLUCAO.format(n=2)
+)
 
 PROGRAMA_OK = """```portugol
 programa
@@ -130,38 +98,59 @@ class TestModeloDeCapitulo(unittest.TestCase):
         self.assertTrue(any("fora da ordem" in e for e in verificar_texto(texto)))
 
     def test_poucos_exercicios(self):
-        texto = CAPITULO_MINIMO.replace("**8.** h\n\n- **Entrada", "- **Entrada")
-        self.assertIn("são 7 exercícios (mínimo 8)", verificar_texto(texto))
+        texto = CAPITULO_MINIMO.replace("**12.** e\n", "")
+        self.assertIn("são 11 exercícios (mínimo 12)", verificar_texto(texto))
 
     def test_falta_nivel_desafio(self):
         texto = CAPITULO_MINIMO.replace("### Desafio", "### Extra")
         self.assertIn("falta o nível de exercícios 'Desafio'", verificar_texto(texto))
 
     def test_exercicio_sem_gabarito(self):
-        texto = CAPITULO_MINIMO.rstrip().rsplit("\n", 1)[0] + "\n"
-        self.assertIn("exercícios sem resposta no gabarito: [8]", verificar_texto(texto))
+        texto = CAPITULO_MINIMO.replace("**12.** r\n", "")
+        self.assertIn("exercícios sem resposta no gabarito: [12]", verificar_texto(texto))
 
-    def test_falta_nivel_olimpiada(self):
-        texto = CAPITULO_MINIMO.replace("### Problemas no estilo olimpíada", "### Mais")
-        self.assertIn("falta o nível de exercícios 'Problemas no estilo olimpíada'",
-                      verificar_texto(texto))
+    def test_falta_secao_olimpiada(self):
+        texto = CAPITULO_MINIMO.replace("## Problemas estilo olimpíada", "## Outros")
+        self.assertIn("falta a seção 'Problemas estilo olimpíada'", verificar_texto(texto))
+
+    def test_um_problema_so(self):
+        texto = CAPITULO_MINIMO.replace(PROBLEMA.format(n=2), "")
+        self.assertTrue(any("são 1 problemas" in e for e in verificar_texto(texto)))
+
+    def test_problemas_demais(self):
+        extra = PROBLEMA.format(n=3) + PROBLEMA.format(n=4)
+        texto = CAPITULO_MINIMO.replace("## Resumo", extra + "## Resumo")
+        self.assertTrue(any("são 4 problemas" in e for e in verificar_texto(texto)))
 
     def test_olimpiada_sem_restricoes(self):
-        texto = CAPITULO_MINIMO.replace("- **Restrições:** 0 a 10.\n", "")
-        self.assertIn("problemas de olimpíada sem o campo 'Restrições:'",
+        texto = CAPITULO_MINIMO.replace("- **Restrições:** 0 a 10.\n", "", 1)
+        self.assertIn("problema 1 de olimpíada sem o campo 'Restrições:'",
                       verificar_texto(texto))
 
+    def test_olimpiada_sem_tarefa(self):
+        texto = CAPITULO_MINIMO.replace("- **Tarefa:** algo.\n", "")
+        self.assertIn("problema 2 de olimpíada sem o campo 'Tarefa:'", verificar_texto(texto))
+
     def test_olimpiada_sem_exemplos(self):
-        texto = CAPITULO_MINIMO.replace("| Exemplo |", "| Caso |")
-        self.assertIn("problemas de olimpíada sem tabela de exemplos", verificar_texto(texto))
+        texto = CAPITULO_MINIMO.replace("| Exemplo |", "| Caso |", 1)
+        self.assertIn("problema 1 de olimpíada sem tabela de exemplos", verificar_texto(texto))
+
+    def test_olimpiada_sem_solucao(self):
+        texto = CAPITULO_MINIMO.replace(SOLUCAO.format(n=2), "")
+        self.assertIn("problema 2 de olimpíada sem solução no gabarito", verificar_texto(texto))
+
+    def test_olimpiada_solucao_sem_teste_de_mesa(self):
+        texto = CAPITULO_MINIMO.replace(SOLUCAO.format(n=1), "**Problema 1.** Resposta.\n\n")
+        self.assertIn("problema 1 de olimpíada sem teste de mesa no gabarito",
+                      verificar_texto(texto))
 
     def test_objetivos_demais(self):
         texto = CAPITULO_MINIMO.replace("3. Três.", "3. Três.\n4. A.\n5. B.\n6. C.")
         self.assertTrue(any("6 objetivos" in e for e in verificar_texto(texto)))
 
-    def test_teste_de_mesa_sem_tabela(self):
-        texto = CAPITULO_MINIMO.replace("| Passo | x |", "| Linha | x |")
-        self.assertTrue(any("Teste de mesa" in e for e in verificar_texto(texto)))
+    def test_um_teste_de_mesa_so(self):
+        texto = CAPITULO_MINIMO.replace(TABELA + TABELA, TABELA)
+        self.assertTrue(any("tem 1 tabela(s)" in e for e in verificar_texto(texto)))
 
 
 class TestBlocosPortugol(unittest.TestCase):

@@ -213,7 +213,27 @@ Se a média for 8.0, o dedo vai do losango para a seta **Sim**. Se for 5.5, vai 
 
 ---
 
-## 1.6 Do algoritmo ao programa
+## 1.6 Teste de mesa sem computador: seguindo um fluxograma
+
+Como saber se um algoritmo está certo antes de transformá-lo em programa? Fazendo um **teste de mesa**: você finge ser o computador e executa cada passo com lápis e papel, anotando o valor de cada nome em uma tabela.
+
+Com um fluxograma, o teste de mesa fica assim:
+
+1. Escolha valores de entrada que você consegue conferir de cabeça (por exemplo, notas cuja média você já sabe).
+2. Monte uma tabela com uma coluna para o passo, uma para o símbolo do fluxograma, uma para cada nome usado (`nota1`, `soma`, `media`...) e uma para o que aparece na tela.
+3. Coloque o dedo no **Início** e siga as setas. A cada símbolo, escreva uma nova linha na tabela.
+4. Num **retângulo**, calcule o valor e anote na coluna do nome que recebe o resultado.
+5. Num **losango**, responda à pergunta com os valores que estão na tabela naquele momento e siga a seta **Sim** ou **Não**.
+6. Num **paralelogramo de saída**, copie para a coluna "Saída na tela" o que seria mostrado.
+7. Ao chegar ao **Fim**, compare a saída com o resultado que você esperava.
+
+> **Atenção:** um nome guarda sempre o **último** valor que recebeu. Quando um passo usa `soma`, use o valor que está na linha mais recente da tabela, não um valor antigo.
+
+Mais adiante, na seção **Testes de mesa**, você vai ver esse roteiro aplicado aos fluxogramas dos Exemplos 3 e 4.
+
+---
+
+## 1.7 Do algoritmo ao programa
 
 O computador não entende português, nem pseudocódigo, nem fluxograma. Lá dentro, tudo vira **0 e 1** (a chamada **linguagem de máquina**). Escrever diretamente em 0 e 1 seria impossível para nós, então criamos as **linguagens de programação**: conjuntos de palavras e regras que uma pessoa consegue ler e que um programa tradutor consegue converter para a linguagem de máquina.
 
@@ -228,7 +248,7 @@ Uma linguagem de programação tem, como o português:
 Neste livro você vai usar duas linguagens:
 
 - **Portugol**, com comandos em português, no **Portugol Studio** (capítulos 2 a 15). É uma linguagem feita para quem está aprendendo.
-- **JavaScript**, uma das linguagens mais usadas no mundo, presente em praticamente todo site (capítulos 16 a 18).
+- **JavaScript**, uma das linguagens mais usadas no mundo, presente em praticamente todo site (capítulos 16 a 20).
 
 Só para matar a curiosidade, veja como fica o início do algoritmo da média no Portugol Studio. Você vai aprender cada palavra deste código nos próximos capítulos, então não se preocupe em entendê-lo agora.
 
@@ -246,6 +266,18 @@ programa
 }
 ```
 
+**Explicação linha a linha:**
+
+| Linha | O que faz |
+| --- | --- |
+| `programa` e a primeira `{` | Abrem o programa. Tudo que o Portugol Studio vai executar fica dentro dessas chaves. |
+| `funcao inicio()` e a segunda `{` | Marcam o ponto de partida: o computador começa a executar daqui. |
+| `// Por enquanto...` | Um **comentário**: texto para quem lê o código. O computador ignora. |
+| `real nota1 = 6.5, nota2 = 8.0, nota3 = 9.5` | Cria três "gavetas" chamadas `nota1`, `nota2` e `nota3`, que guardam números com vírgula (`real`), e coloca as notas nelas. Faz o papel da **entrada**. |
+| `real media = (nota1 + nota2 + nota3) / 3` | Soma as três notas, divide por 3 e guarda o resultado em `media`. É o **processamento**. Os parênteses fazem a soma acontecer antes da divisão. |
+| `escreva("A média da Bia é ", media, "\n")` | Mostra o texto, depois o valor de `media`, e pula uma linha (`\n`). É a **saída**. |
+| `}` e `}` | Fecham, na ordem, a função `inicio` e o programa. |
+
 Ao executar, o Portugol Studio mostra no console:
 
 ```text
@@ -258,24 +290,54 @@ Compare com o pseudocódigo do Exemplo 2: a ideia é a mesma, só mudou a forma 
 
 ---
 
-## Teste de mesa
+## Testes de mesa
 
-Como saber se um algoritmo está certo antes de transformá-lo em programa? Fazendo um **teste de mesa**: você finge ser o computador e executa cada passo com lápis e papel, anotando o valor de cada nome em uma tabela.
+### Teste 1 – Fluxograma da média (Exemplo 3)
 
-Vamos testar o pseudocódigo do **Exemplo 2** com as notas da Bia: **6.5, 8.0 e 9.5**.
+Notas da Bia: **6.5, 8.0 e 9.5**. Resultado esperado: 8.0.
 
-| Passo | Instrução | nota1 | nota2 | nota3 | soma | media | Saída na tela |
+| Passo | Símbolo do fluxograma | nota1 | nota2 | nota3 | soma | media | Saída na tela |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | `leia nota1` | 6.5 | | | | | |
-| 2 | `leia nota2` | 6.5 | 8.0 | | | | |
-| 3 | `leia nota3` | 6.5 | 8.0 | 9.5 | | | |
-| 4 | `soma <- nota1 + nota2 + nota3` | 6.5 | 8.0 | 9.5 | 24.0 | | |
-| 5 | `media <- soma / 3` | 6.5 | 8.0 | 9.5 | 24.0 | 8.0 | |
-| 6 | `escreva media` | 6.5 | 8.0 | 9.5 | 24.0 | 8.0 | 8.0 |
+| 1 | Início | | | | | | |
+| 2 | Ler nota1, nota2, nota3 | 6.5 | 8.0 | 9.5 | | | |
+| 3 | `soma <- nota1 + nota2 + nota3` | 6.5 | 8.0 | 9.5 | 24.0 | | |
+| 4 | `media <- soma / 3` | 6.5 | 8.0 | 9.5 | 24.0 | 8.0 | |
+| 5 | Mostrar media | 6.5 | 8.0 | 9.5 | 24.0 | 8.0 | 8.0 |
+| 6 | Fim | | | | | | |
 
-Resultado: **8.0**, que é a média correta de 6.5, 8.0 e 9.5. O algoritmo passou no teste.
+A saída foi **8.0**, igual ao esperado. O algoritmo passou no teste. O pseudocódigo do Exemplo 2 daria a mesma tabela, porque é o mesmo algoritmo escrito de outro jeito.
 
-Agora o mesmo teste com uma versão **errada**, escrita pelo Caio:
+### Teste 2 – Fluxograma "aprovado ou não" (Exemplo 4)
+
+Num fluxograma com decisão, vale testar **um valor para cada caminho**. Vamos executar duas vezes: com média 8.0 (deve sair pela seta **Sim**) e com média 5.5 (deve sair pela seta **Não**).
+
+**Execução com media = 8.0:**
+
+| Passo | Símbolo do fluxograma | media | media >= 7? | Saída na tela |
+| --- | --- | --- | --- | --- |
+| 1 | Início | | | |
+| 2 | Ler media | 8.0 | | |
+| 3 | Losango `media >= 7?` | 8.0 | Sim | |
+| 4 | Mostrar 'Aprovada' | 8.0 | | Aprovada |
+| 5 | Fim | | | |
+
+**Execução com media = 5.5:**
+
+| Passo | Símbolo do fluxograma | media | media >= 7? | Saída na tela |
+| --- | --- | --- | --- | --- |
+| 1 | Início | | | |
+| 2 | Ler media | 5.5 | | |
+| 3 | Losango `media >= 7?` | 5.5 | Não | |
+| 4 | Mostrar 'Em recuperação' | 5.5 | | Em recuperação |
+| 5 | Fim | | | |
+
+Repare que cada execução passou por **cinco** símbolos, e não por todos os seis: o paralelogramo do outro caminho ficou de fora. É assim que uma decisão funciona.
+
+> **Dica:** além de um valor para cada caminho, teste o **valor de fronteira**, aquele que fica exatamente no limite da pergunta. Aqui, é a média 7.0. Ela deve dar "Aprovada", porque a pergunta é `media >= 7` (maior **ou igual**). O exercício 4 pede esse teste.
+
+### Teste 3 – O algoritmo do Caio
+
+O Caio escreveu esta versão do algoritmo da média:
 
 ```text
 algoritmo MediaDoCaio
@@ -353,7 +415,7 @@ Anote a sua resposta antes de continuar. Depois faça o teste de mesa e confira.
 
 ---
 
-## Exercícios
+## Exercícios sugeridos
 
 ### Fixação
 
@@ -379,19 +441,23 @@ c) Descobrir quantos gols um time fez no campeonato, sabendo os gols de cada jog
 | c) Retângulo | ( ) Início ou fim |
 | d) Losango | ( ) Receber ou mostrar um dado |
 
+**4.** Faça o teste de mesa do fluxograma do **Exemplo 4** com média **7.0**. Por qual seta o dedo sai do losango? O que aparece na tela? Explique por que esse valor é importante de testar.
+
 ### Aplicação
 
-**4.** Escreva, em descrição narrativa, um algoritmo para **comprar um salgado na cantina**, desde chegar na fila até sair com o salgado. Use pelo menos 6 passos e suponha que você tem dinheiro suficiente.
+**5.** Escreva, em descrição narrativa, um algoritmo para **comprar um salgado na cantina**, desde chegar na fila até sair com o salgado. Use pelo menos 6 passos e suponha que você tem dinheiro suficiente.
 
-**5.** Aplique as quatro etapas do pensamento computacional (decomposição, padrões, abstração e algoritmo) ao problema: **"organizar a escalação de um time de futsal para o interclasse"**. Responda em uma tabela como a da seção 1.2.
+**6.** Aplique as quatro etapas do pensamento computacional (decomposição, padrões, abstração e algoritmo) ao problema: **"organizar a escalação de um time de futsal para o interclasse"**. Responda em uma tabela como a da seção 1.2.
 
-**6.** Escreva em **pseudocódigo** um algoritmo que recebe o preço de um lanche e a quantia que o cliente entregou, calcula o troco e o mostra. Depois faça o **teste de mesa** com preço 7.50 e quantia entregue 10.00.
+**7.** Escreva em **pseudocódigo** um algoritmo que recebe o preço de um lanche e a quantia que o cliente entregou, calcula o troco e o mostra. Depois faça o **teste de mesa** com preço 7.50 e quantia entregue 10.00.
 
-**7.** Desenhe o **fluxograma** do algoritmo do exercício 6. Você pode desenhar no caderno, usar uma ferramenta on-line de fluxogramas ou escrever no formato Mermaid usado neste capítulo.
+**8.** Desenhe o **fluxograma** do algoritmo do exercício 7. Você pode desenhar no caderno, usar uma ferramenta on-line de fluxogramas ou escrever no formato Mermaid usado neste capítulo.
+
+**9.** No interclasse de futsal, cada vitória vale 3 pontos, cada empate vale 1 ponto e cada derrota vale 0 ponto. Escreva em pseudocódigo um algoritmo que recebe as vitórias, os empates e as derrotas da turma 1A e mostra o total de pontos. Faça o teste de mesa com 5 vitórias, 2 empates e 1 derrota.
 
 ### Desafio
 
-**8.** O pseudocódigo abaixo deveria calcular a média de **duas** provas e mostrar o resultado, mas tem **dois** erros. Encontre-os usando um teste de mesa com as notas 6.0 e 8.0, e reescreva o algoritmo corrigido.
+**10.** O pseudocódigo abaixo deveria calcular a média de **duas** provas e mostrar o resultado, mas tem **dois** erros. Encontre-os usando um teste de mesa com as notas 6.0 e 8.0, e reescreva o algoritmo corrigido.
 
 ```text
 algoritmo MediaDuasProvas
@@ -402,20 +468,63 @@ inicio
 fim
 ```
 
-**9.** Um jogo de celular dá uma **estrela** para cada fase concluída e um **bônus de 10 estrelas** quando o jogador termina as 3 fases de um mundo. Escreva um algoritmo em pseudocódigo que recebe quantas fases o jogador concluiu em um mundo (de 0 a 3) e mostra o total de estrelas. Desenhe também o fluxograma. (Dica: você vai precisar de um losango.)
+**11.** Um jogo de celular dá uma **estrela** para cada fase concluída e um **bônus de 10 estrelas** quando o jogador termina as 3 fases de um mundo. Escreva um algoritmo em pseudocódigo que recebe quantas fases o jogador concluiu em um mundo (de 0 a 3) e mostra o total de estrelas. Desenhe também o fluxograma. (Dica: você vai precisar de um losango.)
 
-**10.** O Caio diz que "algoritmo e programa são a mesma coisa". Escreva um parágrafo de 4 a 6 linhas concordando ou discordando dele, usando os termos **algoritmo**, **linguagem de programação**, **sintaxe** e **semântica**.
+**12.** O Caio diz que "algoritmo e programa são a mesma coisa". Escreva um parágrafo de 4 a 6 linhas concordando ou discordando dele, usando os termos **algoritmo**, **linguagem de programação**, **sintaxe** e **semântica**.
 
-### Problemas no estilo olimpíada
+**13.** A professora Helena decidiu que a segunda prova vale mais: a nota final usa **peso 2** para a primeira prova e **peso 3** para a segunda, ou seja, (2 × P1 + 3 × P2) dividido por 5. Escreva o pseudocódigo e o fluxograma desse cálculo e faça o teste de mesa com P1 = 5.0 e P2 = 10.0. Depois responda: o que aconteceria se você esquecesse os parênteses?
 
-Nas olimpíadas de programação (como a OBI, Olimpíada Brasileira de Informática), cada problema vem num formato fixo: uma história, a descrição exata da **entrada**, da **saída**, as **restrições** (os limites dos valores) e exemplos que o seu algoritmo precisa reproduzir **exatamente**. Repare que esse formato é o esquema entrada, processamento e saída da seção 1.3. Por enquanto, resolva em **pseudocódigo** e confira cada exemplo com um teste de mesa. Você vai voltar a estes problemas quando souber programar.
+---
 
-**11.** **Álbum de figurinhas**
+## Problemas estilo olimpíada
 
-A Bia coleciona figurinhas da Copa. Ela já tem algumas figurinhas soltas e vai comprar alguns pacotes. Cada pacote vem com exatamente 5 figurinhas. Quantas figurinhas ela terá no total?
+Nas olimpíadas de programação, como a OBI (Olimpíada Brasileira de Informática), cada problema vem num formato fixo: uma história, a **tarefa**, a descrição exata da **entrada** e da **saída**, as **restrições** (os limites) e exemplos que a sua resposta precisa reproduzir **exatamente**. Repare que é o esquema entrada, processamento e saída da seção 1.3.
 
-- **Entrada:** dois números inteiros, *F* e *P*: a quantidade de figurinhas que a Bia já tem e a quantidade de pacotes que vai comprar.
-- **Saída:** um único número inteiro, o total de figurinhas depois da compra.
+Como você ainda não programa, os dois primeiros problemas são **desafios de lógica**, como os da modalidade Iniciação da OBI: resolva no papel. O terceiro já pode ser resolvido em pseudocódigo. Em todos, confira os exemplos com um teste de mesa.
+
+### Problema 1 – Travessia do rio
+
+O Caio foi passar as férias no sítio do avô e precisa levar um **cachorro**, uma **galinha** e um **saco de milho** para a outra margem do rio. O barco é pequeno: cabe o Caio e **mais um** item por viagem, e só o Caio sabe remar. O problema é que, se o Caio não estiver por perto, o cachorro ataca a galinha, e a galinha come o milho. Cachorro e milho podem ficar juntos sem problema.
+
+- **Tarefa:** escrever a sequência de travessias que leva os três itens para a outra margem, sem que nenhum par perigoso fique sozinho em uma margem, usando o **menor número possível** de travessias.
+- **Entrada:** não há; a situação é sempre a descrita acima.
+- **Saída:** uma travessia por linha, no formato `leva X` (Caio atravessa com o item X) ou `volta sozinho` / `traz X` (Caio volta para a margem de origem, sozinho ou com o item X).
+- **Restrições:** no barco cabem o Caio e no máximo 1 item; o barco não atravessa sem o Caio; em nenhum momento cachorro e galinha, ou galinha e milho, podem ficar numa margem sem o Caio.
+
+| Exemplo | Situação | Saída |
+| --- | --- | --- |
+| 1 | Só o cachorro | `leva cachorro` |
+| 2 | Só a galinha e o milho | `leva galinha`<br>`volta sozinho`<br>`leva milho` |
+
+> **Dica:** qual item é o "problemático", que não pode ficar sozinho com nenhum dos outros dois? Comece por ele. E lembre que o barco também pode **trazer** um item de volta.
+
+### Problema 2 – A fila da cantina
+
+Na hora do intervalo, cinco colegas da turma 1A ficaram em fila na cantina: **Ana, Bia, Caio, Davi e Eva**. A professora Helena não viu a ordem, mas ouviu estas pistas, todas verdadeiras:
+
+1. O Caio é o último da fila.
+2. O Davi está **logo à frente** da Bia (não há ninguém entre os dois).
+3. A Ana não é a primeira e não está ao lado do Caio.
+4. A Eva está em algum lugar à frente do Davi.
+
+- **Tarefa:** descobrir a ordem da fila.
+- **Entrada:** as pistas acima.
+- **Saída:** os cinco nomes, do primeiro ao último da fila, separados por um espaço.
+- **Restrições:** cada posição tem exatamente um aluno; todas as pistas são verdadeiras; existe uma única ordem possível.
+
+| Exemplo | Entrada | Saída |
+| --- | --- | --- |
+| 1 | Alunos: Ana, Bia, Caio. Pistas: "O Caio está logo atrás da Ana"; "A Bia não é a última". | `Bia Ana Caio` |
+
+> **Dica:** comece pela pista que fixa uma posição sem dúvida. Depois, use as outras para **eliminar** possibilidades, como num sudoku.
+
+### Problema 3 – Álbum de figurinhas
+
+A Bia coleciona figurinhas da Copa. Ela já tem algumas figurinhas soltas e vai comprar alguns pacotes. Cada pacote vem com exatamente 5 figurinhas.
+
+- **Tarefa:** escrever um algoritmo em pseudocódigo que calcula quantas figurinhas a Bia terá depois da compra.
+- **Entrada:** dois números inteiros, *F* e *P*, nessa ordem: as figurinhas que a Bia já tem e os pacotes que vai comprar.
+- **Saída:** um único número inteiro, o total de figurinhas.
 - **Restrições:** 0 ≤ *F* ≤ 1000 e 0 ≤ *P* ≤ 100.
 
 | Exemplo | Entrada | Saída |
@@ -424,35 +533,7 @@ A Bia coleciona figurinhas da Copa. Ela já tem algumas figurinhas soltas e vai 
 | 2 | `0 0` | `0` |
 | 3 | `100 20` | `200` |
 
-**12.** **Tabela do interclasse**
-
-No interclasse de futsal, cada vitória vale 3 pontos, cada empate vale 1 ponto e cada derrota vale 0 ponto. Dado o desempenho da turma 1A, calcule quantos pontos ela fez.
-
-- **Entrada:** três números inteiros, *V*, *E* e *D*: vitórias, empates e derrotas.
-- **Saída:** um único número inteiro, o total de pontos.
-- **Restrições:** 0 ≤ *V*, *E*, *D* ≤ 20.
-
-| Exemplo | Entrada | Saída |
-| --- | --- | --- |
-| 1 | `5 2 1` | `17` |
-| 2 | `0 4 4` | `4` |
-| 3 | `0 0 0` | `0` |
-
-**13.** **Nota com peso**
-
-A professora Helena decidiu que a segunda prova vale mais: a nota final é calculada com **peso 2** para a primeira prova e **peso 3** para a segunda, ou seja, (2 × *P1* + 3 × *P2*) dividido por 5. Calcule a nota final de um aluno.
-
-- **Entrada:** dois números reais, *P1* e *P2*, as notas das duas provas.
-- **Saída:** um único número real, a nota final.
-- **Restrições:** 0 ≤ *P1*, *P2* ≤ 10.
-
-| Exemplo | Entrada | Saída |
-| --- | --- | --- |
-| 1 | `5.0 10.0` | `8.0` |
-| 2 | `10.0 0.0` | `4.0` |
-| 3 | `7.0 7.0` | `7.0` |
-
-> **Dica:** antes de enviar uma solução numa olimpíada, rode **todos** os exemplos. Se um só falhar, a solução está errada. O teste de mesa é o jeito de fazer isso no papel.
+> **Dica:** antes de enviar uma solução numa olimpíada, confira **todos** os exemplos. Se um só falhar, a solução está errada.
 
 ---
 
@@ -467,7 +548,8 @@ A professora Helena decidiu que a segunda prova vale mais: a nota final é calcu
 - O **teste de mesa** executa o algoritmo no papel, passo a passo, e encontra erros antes de existir um programa.
 - Uma **linguagem de programação** tem vocabulário (comandos), sintaxe (regras de escrita) e semântica (significado). Neste livro, você vai usar **Portugol** e depois **JavaScript**.
 - **A lógica vem antes da linguagem:** o mesmo algoritmo pode ser escrito em qualquer linguagem.
-- Problemas de **olimpíada** descrevem com exatidão a entrada, a saída, as restrições e os exemplos. Um algoritmo só está certo se acertar **todos** os exemplos.
+- No teste de mesa de um fluxograma com decisão, teste **um valor para cada caminho** e o **valor de fronteira**.
+- Problemas de **olimpíada** descrevem com exatidão a tarefa, a entrada, a saída, as restrições e os exemplos. Uma solução só está certa se acertar **todos** os exemplos.
 
 ---
 
@@ -497,7 +579,19 @@ Quem respondeu "8 e 2" usou o valor antigo de `a` (5) no passo 4. Mas no passo 3
 
 **3.** a) Início ou fim. b) Receber ou mostrar um dado. c) Calcular ou guardar um valor. d) Fazer uma pergunta de sim ou não.
 
-**4.** Resposta possível:
+**4.** O dedo sai pela seta **Sim**, porque 7.0 é maior **ou igual** a 7. A tela mostra **Aprovada**.
+
+| Passo | Símbolo do fluxograma | media | media >= 7? | Saída na tela |
+| --- | --- | --- | --- | --- |
+| 1 | Início | | | |
+| 2 | Ler media | 7.0 | | |
+| 3 | Losango `media >= 7?` | 7.0 | Sim | |
+| 4 | Mostrar 'Aprovada' | 7.0 | | Aprovada |
+| 5 | Fim | | | |
+
+Comentário: 7.0 é o **valor de fronteira**. Se o fluxograma tivesse `media > 7` por engano, a Bia com 7.0 iria para a recuperação. Esse tipo de erro só aparece quando se testa exatamente o limite.
+
+**5.** Resposta possível:
 1. Entrar no fim da fila.
 2. Esperar até ser a sua vez.
 3. Escolher o salgado no cardápio.
@@ -510,7 +604,7 @@ Quem respondeu "8 e 2" usou o valor antigo de `a` (5) no passo 4. Mas no passo 3
 
 Comentário: confira se nenhum passo depende de algo que ainda não aconteceu (por exemplo, pagar antes de saber o preço).
 
-**5.** Resposta possível:
+**6.** Resposta possível:
 
 | Etapa | Escalação do time de futsal |
 | --- | --- |
@@ -519,7 +613,7 @@ Comentário: confira se nenhum passo depende de algo que ainda não aconteceu (p
 | Abstração | Não importam o nome do tênis nem a cor da camisa; importam disponibilidade e posição. |
 | Algoritmo | 1. Listar quem está disponível. 2. Escolher 1 goleiro. 3. Escolher 4 jogadores de linha. 4. Os demais ficam como reservas. 5. Divulgar a escalação. |
 
-**6.**
+**7.**
 
 ```text
 algoritmo Troco
@@ -540,7 +634,7 @@ fim
 
 Comentário: um erro comum é escrever `preco - valorPago`, que dá −2.50. O teste de mesa mostra o problema na hora.
 
-**7.**
+**8.**
 
 ```mermaid
 flowchart TD
@@ -550,7 +644,30 @@ flowchart TD
     D --> E([Fim])
 ```
 
-**8.** Os dois erros: (1) a média é calculada **antes** de ler `p2`, então `p2` ainda está vazio no cálculo; (2) o algoritmo **nunca mostra** a média (falta a saída). No teste de mesa, ao chegar em `media <- (p1 + p2) / 2`, a coluna `p2` está em branco. Versão corrigida:
+**9.**
+
+```text
+algoritmo PontosInterclasse
+inicio
+    leia vitorias
+    leia empates
+    leia derrotas
+    pontos <- 3 * vitorias + empates
+    escreva pontos
+fim
+```
+
+| Passo | Instrução | vitorias | empates | derrotas | pontos | Saída |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | `leia vitorias` | 5 | | | | |
+| 2 | `leia empates` | 5 | 2 | | | |
+| 3 | `leia derrotas` | 5 | 2 | 1 | | |
+| 4 | `pontos <- 3 * vitorias + empates` | 5 | 2 | 1 | 17 | |
+| 5 | `escreva pontos` | 5 | 2 | 1 | 17 | 17 |
+
+Comentário: `derrotas` é lido mas não entra na conta, porque derrota vale 0. Isso é **abstração** (seção 1.2): o dado existe, mas não muda o resultado.
+
+**10.** Os dois erros: (1) a média é calculada **antes** de ler `p2`, então `p2` ainda está vazio no cálculo; (2) o algoritmo **nunca mostra** a média (falta a saída). No teste de mesa, ao chegar em `media <- (p1 + p2) / 2`, a coluna `p2` está em branco. Versão corrigida:
 
 ```text
 algoritmo MediaDuasProvas
@@ -564,7 +681,7 @@ fim
 
 Com 6.0 e 8.0, a saída é 7.0.
 
-**9.** Resposta possível:
+**11.** Resposta possível:
 
 ```text
 algoritmo Estrelas
@@ -591,9 +708,82 @@ flowchart TD
 
 Conferência: com 2 fases, a saída é 2; com 3 fases, é 13. Comentário: o `se ... entao ... fimse` aqui é só pseudocódigo. A forma exata no Portugol Studio aparece no capítulo 6.
 
-**10.** Resposta esperada: discordar. Um **algoritmo** é a sequência de passos que resolve o problema, e pode ser escrito em português, em pseudocódigo ou em fluxograma. Um **programa** é esse algoritmo escrito em uma **linguagem de programação**, seguindo a **sintaxe** dela, para que o computador consiga executá-lo. O mesmo algoritmo pode virar programas diferentes em Portugol ou em JavaScript. E um programa pode estar com a sintaxe certa e a **semântica** errada, quando o algoritmo por trás dele está errado (como a média de 17.67 do Caio).
+**12.** Resposta esperada: discordar. Um **algoritmo** é a sequência de passos que resolve o problema, e pode ser escrito em português, em pseudocódigo ou em fluxograma. Um **programa** é esse algoritmo escrito em uma **linguagem de programação**, seguindo a **sintaxe** dela, para que o computador consiga executá-lo. O mesmo algoritmo pode virar programas diferentes em Portugol ou em JavaScript. E um programa pode estar com a sintaxe certa e a **semântica** errada, quando o algoritmo por trás dele está errado (como a média de 17.67 do Caio).
 
-**11.**
+**13.**
+
+```text
+algoritmo NotaComPeso
+inicio
+    leia p1
+    leia p2
+    final <- (2 * p1 + 3 * p2) / 5
+    escreva final
+fim
+```
+
+```mermaid
+flowchart TD
+    A([Início]) --> B[/Ler p1, p2/]
+    B --> C["final <- (2 * p1 + 3 * p2) / 5"]
+    C --> D[/Mostrar final/]
+    D --> E([Fim])
+```
+
+| Passo | Instrução | p1 | p2 | final | Saída |
+| --- | --- | --- | --- | --- | --- |
+| 1 | `leia p1` | 5.0 | | | |
+| 2 | `leia p2` | 5.0 | 10.0 | | |
+| 3 | `final <- (2 * p1 + 3 * p2) / 5` | 5.0 | 10.0 | 8.0 | |
+| 4 | `escreva final` | 5.0 | 10.0 | 8.0 | 8.0 |
+
+Sem os parênteses, o algoritmo calcularia `2 * p1 + (3 * p2 / 5)` = 10 + 6 = 16.0, uma nota impossível. É o mesmo erro do Caio no Teste 3.
+
+### Problemas estilo olimpíada
+
+**Problema 1.** São necessárias **7 travessias**:
+
+```text
+leva galinha
+volta sozinho
+leva cachorro
+traz galinha
+leva milho
+volta sozinho
+leva galinha
+```
+
+Teste de mesa (C = cachorro, G = galinha, M = milho):
+
+| Passo | Travessia | Margem de origem | Margem de destino | Algum par perigoso sozinho? |
+| --- | --- | --- | --- | --- |
+| 0 | (situação inicial) | Caio, C, G, M | | Não |
+| 1 | `leva galinha` | C, M | Caio, G | Não (cachorro e milho podem ficar juntos) |
+| 2 | `volta sozinho` | Caio, C, M | G | Não |
+| 3 | `leva cachorro` | M | Caio, C, G | Não (o Caio está com eles) |
+| 4 | `traz galinha` | Caio, G, M | C | Não (o Caio está com eles) |
+| 5 | `leva milho` | G | Caio, C, M | Não |
+| 6 | `volta sozinho` | Caio, G | C, M | Não |
+| 7 | `leva galinha` | | Caio, C, G, M | Não |
+
+Comentário: a galinha é o item problemático, porque não pode ficar sozinha com nenhum dos outros. Por isso ela vai primeiro e volta no passo 4. Por que não dá com menos? São pelo menos 3 idas com item e 2 voltas entre elas, ou seja, 5 travessias. Mas a primeira ida tem que levar a galinha (qualquer outra escolha deixa um par perigoso sozinho), e a segunda ida, com o cachorro ou com o milho, deixa esse item com a galinha na margem de destino assim que o Caio voltar. Por isso o Caio precisa **trazer** a galinha de volta, o que soma mais 2 travessias: 7 ao todo. A ideia de "desfazer um passo para conseguir avançar" volta em vários problemas de olimpíada.
+
+**Problema 2.** A ordem é **`Eva Ana Davi Bia Caio`**.
+
+Teste de mesa (posição 1 = primeiro da fila):
+
+| Passo | Pista usada | O que se conclui | Posições ainda livres |
+| --- | --- | --- | --- |
+| 1 | Pista 1 | Caio está na posição 5. | 1, 2, 3, 4 |
+| 2 | Pista 3 | Ana não está na 1 nem na 4 (ao lado do Caio). Ana está na 2 ou na 3. | 1, 2, 3, 4 |
+| 3 | Pista 4 | Eva está à frente do Davi, então o Davi não é o primeiro. Pela pista 2, Davi e Bia ocupam 2-3 ou 3-4. | 1, 2, 3, 4 |
+| 4 | Pistas 2 e 3 | Se Davi e Bia ficassem em 2-3, sobrariam 1 e 4 para Ana e Eva, mas Ana não pode ficar em nenhuma das duas. Então Davi está na 3 e Bia na 4. | 1, 2 |
+| 5 | Pista 3 | Ana não é a primeira, então Ana está na 2. | 1 |
+| 6 | (sobrou) | Eva está na 1. Confere com a pista 4: Eva (1) está à frente de Davi (3). | nenhuma |
+
+Exemplo 1 do enunciado: com Ana logo à frente do Caio, as opções são Ana-Caio nas posições 1-2 (Bia seria a última, o que é proibido) ou 2-3 (Bia na 1). Saída: `Bia Ana Caio`.
+
+**Problema 3.**
 
 ```text
 algoritmo Figurinhas
@@ -614,33 +804,4 @@ Teste de mesa do exemplo 1:
 | 3 | `total <- F + 5 * P` | 12 | 3 | 27 | |
 | 4 | `escreva total` | 12 | 3 | 27 | 27 |
 
-Comentário: os exemplos 2 e 3 dão 0 e 200. O exemplo 2 testa o caso de **limite** (nada a somar), um tipo de exemplo que as olimpíadas adoram. Não esqueça que a multiplicação é feita antes da soma.
-
-**12.**
-
-```text
-algoritmo Interclasse
-inicio
-    leia V
-    leia E
-    leia D
-    pontos <- 3 * V + E
-    escreva pontos
-fim
-```
-
-Conferência: 3 × 5 + 2 = 17; 3 × 0 + 4 = 4; 0. Comentário: o valor de *D* é lido mas não entra na conta, porque derrota vale 0. Isso é **abstração** (seção 1.2): o dado existe na entrada, mas não importa para o resultado. Mesmo assim ele precisa ser lido, porque faz parte da entrada descrita no problema.
-
-**13.**
-
-```text
-algoritmo NotaComPeso
-inicio
-    leia P1
-    leia P2
-    final <- (2 * P1 + 3 * P2) / 5
-    escreva final
-fim
-```
-
-Conferência: (10 + 30) / 5 = 8.0; (20 + 0) / 5 = 4.0; (14 + 21) / 5 = 7.0. Comentário: sem os parênteses, o algoritmo dividiria só o `3 * P2` por 5. É o mesmo erro do Caio no teste de mesa deste capítulo.
+Os exemplos 2 e 3 dão 0 e 200. O exemplo 2 testa o caso de **limite** (nada a somar), um tipo de exemplo que as olimpíadas adoram. Repare que a multiplicação é feita antes da soma, como na matemática. Quando você aprender `leia` no capítulo 5, vai transformar este pseudocódigo num programa que pode ser enviado a um juiz de olimpíada.
