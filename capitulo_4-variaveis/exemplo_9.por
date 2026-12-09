@@ -8,7 +8,7 @@ programa
 		real salario
 		cadeia nome
 		caracter letra
-		logico programa
+		logico aprovado
 		inteiro quantidadeProduto
 		inteiro numeroDeAlunos
 	}

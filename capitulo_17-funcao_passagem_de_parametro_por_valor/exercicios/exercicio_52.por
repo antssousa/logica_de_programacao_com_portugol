@@ -66,6 +66,10 @@ programa
 					exibeValorTotal(valorTotal)
 				pare
 	
+				caso 5:
+					escreva("\nSaindo do sistema.")
+				pare
+	
 				caso contrario:
 					escreva("\nPrazo inválido!")
 			}

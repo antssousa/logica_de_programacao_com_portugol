@@ -15,7 +15,7 @@ programa
 				leia(notasAlunos[linha][coluna])
 				totalNotaAluno = totalNotaAluno + notasAlunos[linha][coluna]
 			}
-			notasAlunos[linha][7] = totalNotaAluno / 6
+			notasAlunos[linha][6] = totalNotaAluno / 6
 		}
 
 		para (linha = 0; linha < 3; linha++) {

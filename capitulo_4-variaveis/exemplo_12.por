@@ -4,6 +4,7 @@ programa
 	
 	funcao inicio()
 	{
+		inteiro idadePaciente
 		idadePaciente = 40
 	}
 }

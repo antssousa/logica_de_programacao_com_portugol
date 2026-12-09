@@ -45,9 +45,9 @@ programa
 				leia(poltrona)
 			} enquanto (poltrona != 1 e poltrona != 2)
 
-			se (assentos[fileira][poltrona-1] == 0) {
+			se (assentos[fileira - 1][poltrona - 1] == 0) {
 				escreva("Poltrona vendida com sucesso")
-				assentos[fileira][poltrona-1] = 1
+				assentos[fileira - 1][poltrona - 1] = 1
 			} senao {
 				escreva("Essa poltrona já está ocupada, selecione outra fileira e/ou poltrona.")
 			}

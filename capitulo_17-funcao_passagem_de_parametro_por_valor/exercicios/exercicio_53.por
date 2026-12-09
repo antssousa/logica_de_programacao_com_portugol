@@ -40,7 +40,7 @@ programa
 				gratificacao = calculaGratificacao(salario, 40.0)
 			} senao se (mes == 12) {
 				gratificacao = calculaGratificacao(salario, 60.0)
-			} senao {
+			} senao se (mes != 0) {
 				escreva("\nMês inválido!!")
 			}
 			
