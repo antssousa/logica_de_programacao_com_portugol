@@ -17,7 +17,7 @@ O que é conferido (modelo de 11 itens do sumário):
     todos com resposta no gabarito;
   * 2 ou 3 problemas estilo olimpíada, cada um com tarefa, entrada, saída,
     restrições e tabela de exemplos, e com solução e teste de mesa no gabarito;
-  * blocos ```portugol com a estrutura programa { funcao inicio() { ... } },
+  * blocos ```portugol (menos os marcados ```portugol erro) com a estrutura programa { funcao inicio() { ... } },
     chaves e aspas balanceadas e sem sintaxe de outras linguagens;
   * blocos de código com a linguagem indicada.
 """
@@ -56,20 +56,24 @@ PROIBIDOS_PORTUGOL = [
 
 
 def blocos_de_codigo(texto):
-    """Devolve (linguagem, conteúdo, linha) para cada bloco cercado por ```."""
+    """Devolve (linguagem, conteúdo, linha, marcas) para cada bloco cercado por ```.
+
+    As marcas são as palavras depois da linguagem. Um bloco ```portugol erro
+    mostra um código errado de propósito e não passa pela conferência de sintaxe.
+    """
     blocos = []
     linhas = texto.splitlines()
     i = 0
     while i < len(linhas):
-        m = re.match(r"^```(\S*)\s*$", linhas[i])
+        m = re.match(r"^```(\S*)(.*)$", linhas[i])
         if m:
-            lang, inicio = m.group(1), i + 1
+            lang, marcas, inicio = m.group(1), m.group(2).split(), i + 1
             i += 1
             corpo = []
             while i < len(linhas) and not linhas[i].startswith("```"):
                 corpo.append(linhas[i])
                 i += 1
-            blocos.append((lang, "\n".join(corpo), inicio))
+            blocos.append((lang, "\n".join(corpo), inicio, marcas))
         i += 1
     return blocos
 
@@ -155,10 +159,10 @@ def verificar(caminho):
         erros.append(f"a seção 'Testes de mesa' tem {len(tabelas)} tabela(s) com coluna 'Passo' "
                      f"(mínimo {MIN_TESTES_DE_MESA})")
 
-    for lang, codigo, linha in blocos_de_codigo(texto):
+    for lang, codigo, linha, marcas in blocos_de_codigo(texto):
         if not lang:
             erros.append(f"linha {linha}: bloco de código sem linguagem indicada")
-        elif lang == "portugol":
+        elif lang == "portugol" and "erro" not in marcas:
             erros.extend(verificar_portugol(codigo, linha))
 
     erros.extend(verificar_olimpiada(secao(texto, SECOES[6][1]), gabarito))

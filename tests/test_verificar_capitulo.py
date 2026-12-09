@@ -155,7 +155,7 @@ class TestModeloDeCapitulo(unittest.TestCase):
 
 class TestBlocosPortugol(unittest.TestCase):
     def erros(self, bloco):
-        (lang, codigo, linha), = vc.blocos_de_codigo(bloco)
+        (lang, codigo, linha, marcas), = vc.blocos_de_codigo(bloco)
         return vc.verificar_portugol(codigo, linha)
 
     def test_programa_correto(self):
@@ -185,6 +185,12 @@ class TestBlocosPortugol(unittest.TestCase):
     def test_programa_sem_inicio(self):
         bloco = PROGRAMA_OK.replace("funcao inicio()", "funcao comecar()")
         self.assertIn("programa sem funcao inicio()", " ".join(self.erros(bloco)))
+
+    def test_bloco_marcado_como_erro_nao_e_conferido(self):
+        errado = PROGRAMA_OK.replace("\t}\n}", "\t}").replace("```portugol", "```portugol erro")
+        self.assertEqual(verificar_texto(CAPITULO_MINIMO + "\n" + errado), [])
+        sem_marca = PROGRAMA_OK.replace("\t}\n}", "\t}")
+        self.assertTrue(any("chaves" in e for e in verificar_texto(CAPITULO_MINIMO + "\n" + sem_marca)))
 
     def test_bloco_sem_linguagem(self):
         texto = CAPITULO_MINIMO + "\n```\nalgo\n```\n"
