@@ -212,7 +212,7 @@ O valor precisa combinar com o tipo da gaveta:
 | --- | --- | --- |
 | `inteiro idade = 15` | Sim | Número inteiro em gaveta `inteiro`. |
 | `real nota = 8` | Sim | Um inteiro cabe numa gaveta `real`; ela passa a guardar `8.0`. |
-| `inteiro idade = 15.5` | Não | Um número com parte decimal não cabe numa gaveta `inteiro`. O Portugol Studio avisa que os tipos não combinam. |
+| `inteiro idade = 15.5` | Não como você espera | Um número com parte decimal não cabe inteiro numa gaveta `inteiro`. O Portugol Studio mostra um **aviso** ("o valor será truncado") e guarda só `15`: a parte decimal é **cortada**, sem arredondar. |
 | `cadeia turma = 1A` | Não | Faltam as aspas: `"1A"`. |
 | `caracter turno = "M"` | Não | Aspas duplas formam uma `cadeia`; para `caracter` use `'M'`. |
 | `logico pagou = "verdadeiro"` | Não | Com aspas é texto. O valor lógico é `verdadeiro`, sem aspas. |
@@ -484,31 +484,35 @@ O programa do Caio da situação-problema tinha três erros. Eles e mais alguns:
 Mesmo com o nome certo, `nomeDaAluna = "Beatriz"` sozinho é erro: a gaveta não foi criada.
 **Como corrigir:** declare antes, com o tipo: `cadeia nomeDaAluna = "Beatriz"`.
 
-**3. Vírgula no lugar do ponto decimal.**
+**3. Usar uma variável que ainda não recebeu valor.**
+`inteiro total` seguido de `escreva(total)`. O Portugol Studio não executa e avisa: "A variável \"total\" não foi inicializada".
+**Como corrigir:** dê um valor à variável (na declaração ou numa atribuição) antes de usá-la.
+
+**4. Vírgula no lugar do ponto decimal.**
 `nota1 = 6,5`. Para o Portugol Studio, a vírgula separa coisas: ele entende "6" e depois um "5" sobrando.
 **Como corrigir:** `nota1 = 6.5`.
 
-**4. Colocar aspas no nome da variável.**
+**5. Colocar aspas no nome da variável.**
 `escreva("nome")` mostra a palavra `nome`, e não `Beatriz`.
 **Como corrigir:** variável vai **sem** aspas: `escreva(nome)`. Texto fixo vai **com** aspas.
 
-**5. Tipo errado para o valor.**
-`inteiro altura = 1.65`, `caracter turma = "1A"`, `cadeia idade = 15`.
+**6. Tipo errado para o valor.**
+`inteiro altura = 1.65`, `caracter turma = "1A"`, `cadeia idade = 15`. O primeiro é o mais traiçoeiro: o programa roda, só com um aviso, e a altura vira `1`.
 **Como corrigir:** altura tem vírgula, então é `real`; `"1A"` tem dois caracteres, então é `cadeia`; idade é número, então é `inteiro` (e sem aspas).
 
-**6. Esquecer os espaços entre os itens do escreva.**
+**7. Esquecer os espaços entre os itens do escreva.**
 `escreva("Idade:", idade, "anos")` mostra `Idade:15anos`.
 **Como corrigir:** coloque os espaços dentro das aspas: `escreva("Idade: ", idade, " anos")`.
 
-**7. Trocar dois valores sem auxiliar.**
+**8. Trocar dois valores sem auxiliar.**
 É o erro do Teste 2: `a = b` seguido de `b = a` deixa as duas variáveis com o mesmo valor.
 **Como corrigir:** use uma terceira variável: `aux = a`, `a = b`, `b = aux`.
 
-**8. Tentar mudar uma constante.**
+**9. Tentar mudar uma constante.**
 `MEDIA_MINIMA = 6.0` mais abaixo no código dá erro.
 **Como corrigir:** se o valor precisa mudar durante o programa, ele é uma variável, e não uma constante. Se ele mudou só porque a regra da escola mudou, altere o valor **na declaração** da constante.
 
-**9. Escrever acento em nome de variável.**
+**10. Escrever acento em nome de variável.**
 `real média`.
 **Como corrigir:** `real media`. Acento só dentro das aspas.
 
@@ -699,7 +703,7 @@ No passo 4, `x` já vale 2 (recebeu o valor de `y` no passo 2), então `z` receb
 
 **2.** Válidos: a) `notaFinal`, e) `nota_2` e g) `totalDeGols`. Inválidos: b) começa com número, use `nota2`; c) tem espaço, use `notaFinal`; d) tem acento, use `media`; f) `real` é palavra da linguagem, use `valorReal`; h) tem `ç` e hífen, use `precoLanche`.
 
-**3.** a) `15.0` é real; use `inteiro idade = 15`. b) faltam aspas: `cadeia turma = "1A"`. c) vírgula decimal: `real altura = 1.72`. d) aspas duplas: `caracter conceito = 'B'`. e) com aspas vira texto: `logico aprovado = falso`.
+**3.** a) `15.0` é um valor real: o Portugol Studio mostra um aviso de que o valor será truncado. Aqui o resultado até seria 15, mas o certo é escrever o valor no tipo da variável: `inteiro idade = 15`. b) faltam aspas: `cadeia turma = "1A"`. c) vírgula decimal: `real altura = 1.72`. d) aspas duplas: `caracter conceito = 'B'`. e) com aspas vira texto: `logico aprovado = falso`.
 
 **4.** `escreva(turma)` mostra o **conteúdo** da variável: `1A`. `escreva("turma")` mostra o **texto** `turma`, porque está entre aspas.
 

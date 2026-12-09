@@ -384,7 +384,7 @@ O usuário digita `8,5`.
 **Como corrigir:** avise na própria pergunta: `escreva("Nota (use ponto, ex.: 8.5): ")`.
 
 **6. Calcular antes de ler.**
-`media = (n1 + n2 + n3) / 3` escrito **antes** dos `leia`. A conta é feita com gavetas ainda vazias.
+`media = (n1 + n2 + n3) / 3` escrito **antes** dos `leia`. A conta usaria gavetas ainda vazias. O Portugol Studio percebe e nem executa: "A variável \"n1\" não foi inicializada".
 **Como corrigir:** siga a ordem entrada, processamento, saída. O processamento só pode usar valores que já entraram.
 
 **7. Mensagens no formato de olimpíada.**
@@ -462,7 +462,7 @@ a) `inteiro`, `42` b) `inteiro`, `4.2` c) `real`, `42` d) `cadeia`, `42` e) `car
 
 **11.** Faça um programa que leia o salário mensal de uma pessoa e quantas horas ela trabalha por dia, e mostre quanto ela ganha por hora, considerando um mês de 22 dias úteis. Faça o teste de mesa com salário 1760.00 e 8 horas por dia.
 
-**12.** O programa abaixo deveria ler dois números inteiros e mostrar a soma e a média deles, mas tem **três** problemas: um que impede o programa de rodar e dois que fazem ele mostrar o resultado errado (ou mostrá-lo de um jeito confuso). Encontre e corrija.
+**12.** O programa abaixo deveria ler dois números inteiros e mostrar a soma e a média deles, mas tem **três** problemas: dois impedem o programa de rodar e um faz a média sair errada. Encontre e corrija.
 
 ```portugol erro
 programa
@@ -754,7 +754,7 @@ No passo 3, os parênteses fazem `8 * 22 = 176` primeiro; depois, `1760.0 / 176 
 **12.** Os três problemas:
 
 1. `leia("b")` não roda: o `leia` precisa de uma variável, e `"b"` é um texto. Correção: `leia(b)`.
-2. `soma = a + b` está **antes** das leituras: soma gavetas que ainda não receberam valor. Correção: mover a linha para depois dos `leia`.
+2. `soma = a + b` está **antes** das leituras: soma gavetas que ainda não receberam valor. O Portugol Studio não executa e avisa que as variáveis `a` e `b` não foram inicializadas. Correção: mover a linha para depois dos `leia`.
 3. `media = soma / 2` é uma divisão entre inteiros: com 7 e 8, a média sairia `7.0` em vez de `7.5`. Correção: `media = soma / 2.0`.
 
 ```portugol

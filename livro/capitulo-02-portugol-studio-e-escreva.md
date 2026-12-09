@@ -615,7 +615,7 @@ programa
 
 **13.** Desenhe uma **casa** com caracteres no console, usando só `escreva` e `\n`. A casa precisa ter telhado, paredes e uma porta.
 
-> **Dica:** para o telhado você vai querer a barra invertida `\`. Como ela começa os códigos especiais, para mostrar **uma** barra invertida na tela é preciso escrever **duas** dentro das aspas: `escreva("\\")` mostra `\`.
+> **Dica:** para o telhado você vai querer a barra invertida `\`. Como ela começa os códigos especiais, para mostrar **uma** barra invertida na tela é preciso escrever **duas** dentro das aspas: `escreva("\\")` mostra `\`. Se a barra invertida for o último caractere da linha, coloque o `\n` como outro item: `escreva("/\\", "\n")`.
 
 ---
 
@@ -862,9 +862,9 @@ programa
 {
 	funcao inicio()
 	{
-		escreva("     /\\\n")
-		escreva("    /  \\\n")
-		escreva("   /    \\\n")
+		escreva("     /\\", "\n")
+		escreva("    /  \\", "\n")
+		escreva("   /    \\", "\n")
 		escreva("  +------+\n")
 		escreva("  | +--+ |\n")
 		escreva("  | |  | |\n")
@@ -885,7 +885,7 @@ Saída:
   +-+--+-+
 ```
 
-Comentário: repare na linha `escreva("     /\\\n")`. Os dois primeiros caracteres depois da `/` são `\\`, que mostram **uma** barra invertida; em seguida vem `\n`, a quebra de linha. Quem escreve `"/\n"` pensando em mostrar `/\` perde a barra invertida, porque o `\n` vira quebra de linha, e o telhado fica torto. Confira o desenho com um teste de mesa, linha por linha.
+Comentário: para mostrar **uma** barra invertida, escreve-se **duas** dentro das aspas (`\\`). Repare que a quebra de linha foi para um item separado do `escreva` (`"     /\\", "\n"`). Isso não é enfeite: no Portugol Studio, uma `\\` encostada num `\n` dentro da mesma cadeia (`"/\\\n"`) é mal interpretada, e o console mostra os caracteres `\n` em vez de pular de linha. Separar os dois itens com vírgula resolve. Confira o desenho com um teste de mesa, linha por linha.
 
 ### Problemas estilo olimpíada
 
