@@ -1,21 +1,13 @@
-//Exemplo 62: Declaração de variáveis para armazenar 10 idades
+/*
+ * Exemplo 62 — Dez variáveis para dez notas
+ * Para guardar as notas de 10 alunos sem vetor, a Bia precisaria de dez
+ * variáveis diferentes. Imagine fazer isso para a turma inteira.
+ */
 programa
 {
-	
 	funcao inicio()
 	{
-		inteiro idade1, idade2, idade3, idade4, idade5
-		inteiro idade6, idade7, idade8, idade9, idade10
+		inteiro nota1, nota2, nota3, nota4, nota5
+		inteiro nota6, nota7, nota8, nota9, nota10
 	}
 }
-/* $$$ Portugol Studio $$$ 
- * 
- * Esta seção do arquivo guarda informações do Portugol Studio.
- * Você pode apagá-la se estiver utilizando outro editor.
- * 
- * @POSICAO-CURSOR = 199; 
- * @PONTOS-DE-PARADA = ;
- * @SIMBOLOS-INSPECIONADOS = ;
- * @FILTRO-ARVORE-TIPOS-DE-DADO = inteiro, real, logico, cadeia, caracter, vazio;
- * @FILTRO-ARVORE-TIPOS-DE-SIMBOLO = variavel, vetor, matriz, funcao;
- */

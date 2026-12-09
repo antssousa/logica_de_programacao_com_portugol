@@ -1,33 +1,26 @@
+/*
+ * Exercício 36 — Quantas balas tem o pote?
+ * Na festa da turma, o pote tem 82 balas. O jogador tem 5 tentativas;
+ * a cada palpite o programa diz se há mais ou menos balas. Quando ele
+ * acerta, o jogo termina.
+ */
 programa
 {
-	
 	funcao inicio()
 	{
-		inteiro quantidadeBolinhas, chances
+		inteiro palpite, chances
 
-		para (chances = 5; chances >= 0; chances--) {
-			escreva("Advinhe o número de bolinhas de gude que estão no pote de vidro: ")
-			leia(quantidadeBolinhas)
-
-			se (quantidadeBolinhas == 82) {
+		para (chances = 5; chances >= 1; chances--) {
+			escreva("Quantas balas tem o pote? (", chances, " tentativa(s) restante(s)): ")
+			leia(palpite)
+			se (palpite == 82) {
 				escreva("Parabéns, você acertou!\n")
 				chances = 0
-			} senao se (quantidadeBolinhas < 82) {
-				escreva("Você errou! Existem mais bolinhas do que você digitou!\n")
+			} senao se (palpite < 82) {
+				escreva("Errou! Há mais balas do que você disse.\n")
 			} senao {
-				escreva("Você errou! Existem menos bolinhas do que você digitou!\n")
+				escreva("Errou! Há menos balas do que você disse.\n")
 			}
 		}
 	}
 }
-/* $$$ Portugol Studio $$$ 
- * 
- * Esta seção do arquivo guarda informações do Portugol Studio.
- * Você pode apagá-la se estiver utilizando outro editor.
- * 
- * @POSICAO-CURSOR = 529; 
- * @PONTOS-DE-PARADA = ;
- * @SIMBOLOS-INSPECIONADOS = ;
- * @FILTRO-ARVORE-TIPOS-DE-DADO = inteiro, real, logico, cadeia, caracter, vazio;
- * @FILTRO-ARVORE-TIPOS-DE-SIMBOLO = variavel, vetor, matriz, funcao;
- */

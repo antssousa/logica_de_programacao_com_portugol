@@ -1,31 +1,24 @@
-//Exemplo 79: Exemplo de variável global
+/*
+ * Exemplo 79 — Variável global
+ * Para que a notaAjustada seja vista em todo o programa, ela é
+ * declarada fora das funções. Assim, inicio() altera o valor e a função
+ * imprimirNotaAjustada() consegue mostrá-lo.
+ */
 programa
 {
-	inteiro novaIdadeLocal
-	
+	inteiro notaAjustada
+
 	funcao inicio()
 	{
-		inteiro idade = 18
+		inteiro nota = 6
 
-		se (idade == 18) {
-			novaIdadeLocal = 20
+		se (nota == 6) {
+			notaAjustada = 7
 		}
-
-		imprimirNovaIdade()
+		imprimirNotaAjustada()
 	}
 
-	funcao imprimirNovaIdade() {
-		escreva("Nova idade é: ", novaIdadeLocal)
+	funcao imprimirNotaAjustada() {
+		escreva("A nota ajustada é: ", notaAjustada)
 	}
 }
-/* $$$ Portugol Studio $$$ 
- * 
- * Esta seção do arquivo guarda informações do Portugol Studio.
- * Você pode apagá-la se estiver utilizando outro editor.
- * 
- * @POSICAO-CURSOR = 273; 
- * @PONTOS-DE-PARADA = ;
- * @SIMBOLOS-INSPECIONADOS = ;
- * @FILTRO-ARVORE-TIPOS-DE-DADO = inteiro, real, logico, cadeia, caracter, vazio;
- * @FILTRO-ARVORE-TIPOS-DE-SIMBOLO = variavel, vetor, matriz, funcao;
- */

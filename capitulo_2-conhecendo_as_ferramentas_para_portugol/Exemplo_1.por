@@ -1,20 +1,13 @@
-//Exemplo 1: algoritmo criado automaticamente pela ferramenta
+/*
+ * Exemplo 1 — O primeiro programa
+ * Ao criar um arquivo novo, o Portugol Studio já monta a estrutura
+ * básica de um programa. A Bia, aluna da Turma 1A, só acrescentou uma
+ * linha para cumprimentar quem for usar o computador.
+ */
 programa
 {
-	
 	funcao inicio()
 	{
-		escreva("Olá Mundo")
+		escreva("Olá, Turma 1A!")
 	}
 }
-/* $$$ Portugol Studio $$$ 
- * 
- * Esta seção do arquivo guarda informações do Portugol Studio.
- * Você pode apagá-la se estiver utilizando outro editor.
- * 
- * @POSICAO-CURSOR = 61; 
- * @PONTOS-DE-PARADA = ;
- * @SIMBOLOS-INSPECIONADOS = ;
- * @FILTRO-ARVORE-TIPOS-DE-DADO = inteiro, real, logico, cadeia, caracter, vazio;
- * @FILTRO-ARVORE-TIPOS-DE-SIMBOLO = variavel, vetor, matriz, funcao;
- */

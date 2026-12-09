@@ -1,33 +1,23 @@
-//Exemplo 67: Algoritmo para armazenar os modelos de carro Uno, HB20, Fit e Onix, e em seguida exibi-los na tela.
-//Saída alterada para não apresentar o 0°
+/*
+ * Exemplo 67 — Corrigindo a numeração
+ * Igual ao Exemplo 66, mas mostrando cont + 1 para que a contagem na
+ * tela comece em 1ª, sem mudar os índices do vetor.
+ */
 programa
 {
-	
 	funcao inicio()
 	{
-		cadeia carro[5]
-  
-		//estrutura de repetição para ler os modelos dos carros do teclado e armazenar o vetor
-		para (inteiro cont = 0; cont <= 4; cont++) {
-			escreva("Digite o modelo do ", cont, " ° carro: ")
-			leia(carro[cont])
-		}
+		cadeia disciplina[5]
 
-		escreva("\n\n")
-		//estrutura de repetição para escrever na tela os modelos dos carros armazenados no vetor
+		// laço para ler as disciplinas e guardar no vetor
 		para (inteiro cont = 0; cont <= 4; cont++) {
-			escreva("O ", cont + 1, " ° carro armazenado foi o ", carro[cont], ". \n")
+			escreva("Digite a ", cont + 1, "ª disciplina: ")
+			leia(disciplina[cont])
+		}
+		escreva("\n\n")
+		// laço para mostrar as disciplinas guardadas no vetor
+		para (inteiro cont = 0; cont <= 4; cont++) {
+			escreva("A ", cont + 1, "ª aula é de ", disciplina[cont], ". \n")
 		}
 	}
 }
-/* $$$ Portugol Studio $$$ 
- * 
- * Esta seção do arquivo guarda informações do Portugol Studio.
- * Você pode apagá-la se estiver utilizando outro editor.
- * 
- * @POSICAO-CURSOR = 214; 
- * @PONTOS-DE-PARADA = ;
- * @SIMBOLOS-INSPECIONADOS = ;
- * @FILTRO-ARVORE-TIPOS-DE-DADO = inteiro, real, logico, cadeia, caracter, vazio;
- * @FILTRO-ARVORE-TIPOS-DE-SIMBOLO = variavel, vetor, matriz, funcao;
- */

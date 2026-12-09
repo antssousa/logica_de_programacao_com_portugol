@@ -1,29 +1,19 @@
-//Exemplo 26: comando leia()
+/*
+ * Exemplo 26 — Compra na cantina
+ * O Caio quer saber quanto vai gastar com pães de queijo. O programa lê
+ * o preço de um pão de queijo e a quantidade e mostra o total.
+ */
 programa
 {
-	
 	funcao inicio()
 	{
-		real valorDaBarraDeChocolate
-		inteiro quantidadeDeBarraDeChocolate
+		real precoPaoDeQueijo
+		inteiro quantidade
 
-		escreva("Digite o valor da barra de chocolate: ")
-		leia(valorDaBarraDeChocolate)
-
-		escreva("Digite a quantidade de barras que deseja comprar: ")
-		leia(quantidadeDeBarraDeChocolate)
-
-		escreva("Você comprou ", quantidadeDeBarraDeChocolate, " barra(s) de chocolate e o total a ser pago é de R$ ", valorDaBarraDeChocolate * quantidadeDeBarraDeChocolate)
+		escreva("Digite o preço de um pão de queijo: ")
+		leia(precoPaoDeQueijo)
+		escreva("Digite quantos pães de queijo deseja comprar: ")
+		leia(quantidade)
+		escreva("Você comprou ", quantidade, " pão(ães) de queijo e o total a pagar é R$ ", precoPaoDeQueijo * quantidade)
 	}
 }
-/* $$$ Portugol Studio $$$ 
- * 
- * Esta seção do arquivo guarda informações do Portugol Studio.
- * Você pode apagá-la se estiver utilizando outro editor.
- * 
- * @POSICAO-CURSOR = 492; 
- * @PONTOS-DE-PARADA = ;
- * @SIMBOLOS-INSPECIONADOS = ;
- * @FILTRO-ARVORE-TIPOS-DE-DADO = inteiro, real, logico, cadeia, caracter, vazio;
- * @FILTRO-ARVORE-TIPOS-DE-SIMBOLO = variavel, vetor, matriz, funcao;
- */

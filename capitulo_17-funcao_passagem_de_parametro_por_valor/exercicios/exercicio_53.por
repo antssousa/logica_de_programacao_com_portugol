@@ -1,67 +1,43 @@
+/*
+ * Exercício 53 — Bolsa de monitoria
+ * O monitor de Lógica recebe uma bolsa base e um bônus que depende do
+ * mês: 30% de janeiro a maio, 40% de junho a novembro e 60% em
+ * dezembro (fechamento das notas). Crie uma função que recebe a bolsa e
+ * a porcentagem e retorna o bônus. Repita a simulação até o mês 0.
+ */
 programa
 {
-	funcao real calculaGratificacao(real salario, real gratificacao) {
-		retorne salario * (gratificacao / 100)
+	funcao real calculaBonus(real bolsa, real porcentagem) {
+		retorne bolsa * (porcentagem / 100)
 	}
-	
+
 	funcao inicio()
 	{
-		real salario, gratificacao
+		real bolsa, bonus
 		inteiro mes
 
-		gratificacao = 0.0
-
+		bonus = 0.0
 		faca {
-			escreva("\n--------------------|SIMULADOR DE GRATIFICAÇÃO|--------------------")
-			escreva("\n1 - Janeiro")
-			escreva("\n2 - Fevereiro")
-			escreva("\n3 - Março")
-			escreva("\n4 - Abril")
-			escreva("\n5 - Maio")
-			escreva("\n6 - Junho")
-			escreva("\n7 - Julho")
-			escreva("\n8 - Agosto")
-			escreva("\n9 - Setembro")
-			escreva("\n10 - Outubro")
-			escreva("\n11 - Novembro")
-			escreva("\n12 - Dezembro")
-			escreva("\n0 - Sair")
-	
-			escreva("\nDigite o salário base do funcionário: ")
-			leia(salario)
-	
-			escreva("Digite o mês que deseja simular o salário com a gratificação: ")
+			escreva("\n--------------------|SIMULADOR DA BOLSA|--------------------")
+			escreva("\nMeses: 1 a 12 (0 para sair)")
+			escreva("\nDigite o valor base da bolsa: ")
+			leia(bolsa)
+			escreva("Digite o mês da simulação: ")
 			leia(mes)
-	
-	
 			se (mes >= 1 e mes <= 5) {
-				gratificacao = calculaGratificacao(salario, 30.0)
+				bonus = calculaBonus(bolsa, 30.0)
 			} senao se (mes >= 6 e mes <= 11) {
-				gratificacao = calculaGratificacao(salario, 40.0)
+				bonus = calculaBonus(bolsa, 40.0)
 			} senao se (mes == 12) {
-				gratificacao = calculaGratificacao(salario, 60.0)
+				bonus = calculaBonus(bolsa, 60.0)
 			} senao se (mes != 0) {
-				escreva("\nMês inválido!!")
+				escreva("\nMês inválido!")
 			}
-			
-			se (mes != 0) {
-				escreva("\nA gratificação equivale a R$ ", gratificacao)
-				escreva("\nJá o salário mais a gratificação equivale a ", gratificacao + salario)
+			se (mes >= 1 e mes <= 12) {
+				escreva("\nO bônus é de R$ ", bonus)
+				escreva("\nA bolsa com o bônus fica em R$ ", bonus + bolsa)
 			}
-	
-			escreva("\n---------------------------------------------------------------------")
+			escreva("\n-----------------------------------------------------------")
 		} enquanto (mes != 0)
-		
 	}
 }
-/* $$$ Portugol Studio $$$ 
- * 
- * Esta seção do arquivo guarda informações do Portugol Studio.
- * Você pode apagá-la se estiver utilizando outro editor.
- * 
- * @POSICAO-CURSOR = 1313; 
- * @PONTOS-DE-PARADA = ;
- * @SIMBOLOS-INSPECIONADOS = ;
- * @FILTRO-ARVORE-TIPOS-DE-DADO = inteiro, real, logico, cadeia, caracter, vazio;
- * @FILTRO-ARVORE-TIPOS-DE-SIMBOLO = variavel, vetor, matriz, funcao;
- */

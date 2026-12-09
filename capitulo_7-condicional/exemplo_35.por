@@ -1,31 +1,21 @@
-//Exemplo 35: condicional composto
-// Sistema para indicar a sala do cinema de acordo com o filme selecionado
+/*
+ * Exemplo 35 — Escolhendo a oficina
+ * Na feira de ciências há duas oficinas. O aluno digita 1 ou 2 e o
+ * programa indica a sala.
+ */
 programa
 {
-	
 	funcao inicio()
 	{
-		inteiro filme
+		inteiro oficina
 
-		escreva("XPTO cinema\n")
-		escreva("Digite 1 para assistir ao filme Matrix e 2 para assistir ao filme Jogo da Imitação.")
-		leia(filme)
-
-		se (filme == 1) {
-			escreva("Sala A no final do corredor")
+		escreva("Feira de Ciências\n")
+		escreva("Digite 1 para a oficina de robótica ou 2 para a oficina de astronomia: ")
+		leia(oficina)
+		se (oficina == 1) {
+			escreva("Laboratório de informática, no 2º andar")
 		} senao {
-			escreva("Sala B ao lado do banheiro")
+			escreva("Sala 12, ao lado da biblioteca")
 		}
 	}
 }
-/* $$$ Portugol Studio $$$ 
- * 
- * Esta seção do arquivo guarda informações do Portugol Studio.
- * Você pode apagá-la se estiver utilizando outro editor.
- * 
- * @POSICAO-CURSOR = 416; 
- * @PONTOS-DE-PARADA = ;
- * @SIMBOLOS-INSPECIONADOS = ;
- * @FILTRO-ARVORE-TIPOS-DE-DADO = inteiro, real, logico, cadeia, caracter, vazio;
- * @FILTRO-ARVORE-TIPOS-DE-SIMBOLO = variavel, vetor, matriz, funcao;
- */

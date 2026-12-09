@@ -1,30 +1,32 @@
+/*
+ * Exercício 45 — Código secreto do clube de leitura
+ * O clube usa senhas de 6 vogais minúsculas. Leia cada caractere (se
+ * não for vogal, peça de novo) e depois troque as vogais pelo código
+ * do clube: a -> z, e -> 3, i -> l, o -> 0, u -> $. Mostre a senha
+ * original e a codificada.
+ */
 programa
 {
-	
 	funcao inicio()
 	{
 		caracter senha[6]
 		inteiro contador
-		cadeia senhaDigitada, senhaCriptografada
+		cadeia senhaDigitada, senhaCodificada
 
 		senhaDigitada = ""
-		senhaCriptografada = ""
-
+		senhaCodificada = ""
 		para (contador = 0; contador < 6; contador++) {
-			escreva("Digite um caracter: ")
+			escreva("Digite um caractere: ")
 			leia(senha[contador])
-
-			enquanto (senha[contador] != 'a' e senha[contador] != 'e' 
+			enquanto (senha[contador] != 'a' e senha[contador] != 'e'
 			e senha[contador] != 'i' e senha[contador] != 'o'
 			e senha[contador] != 'u') {
-				escreva("\nDigite um caracter que seja uma vogal em minúsculo!!")	
-				escreva("\nDigite um caracter: ")	
+				escreva("\nDigite uma vogal minúscula!")
+				escreva("\nDigite um caractere: ")
 				leia(senha[contador])
 			}
-
 			senhaDigitada = senhaDigitada + senha[contador]
 		}
-
 		para (contador = 0; contador < 6; contador++) {
 			se (senha[contador] == 'a') {
 				senha[contador] = 'z'
@@ -37,22 +39,9 @@ programa
 			} senao se (senha[contador] == 'u') {
 				senha[contador] = '$'
 			}
-
-			senhaCriptografada = senhaCriptografada + senha[contador]
+			senhaCodificada = senhaCodificada + senha[contador]
 		}
-
 		escreva("\nSenha digitada: ", senhaDigitada)
-		escreva("\nSenha criptografada: ", senhaCriptografada)
+		escreva("\nSenha codificada: ", senhaCodificada)
 	}
 }
-/* $$$ Portugol Studio $$$ 
- * 
- * Esta seção do arquivo guarda informações do Portugol Studio.
- * Você pode apagá-la se estiver utilizando outro editor.
- * 
- * @POSICAO-CURSOR = 1152; 
- * @PONTOS-DE-PARADA = ;
- * @SIMBOLOS-INSPECIONADOS = ;
- * @FILTRO-ARVORE-TIPOS-DE-DADO = inteiro, real, logico, cadeia, caracter, vazio;
- * @FILTRO-ARVORE-TIPOS-DE-SIMBOLO = variavel, vetor, matriz, funcao;
- */

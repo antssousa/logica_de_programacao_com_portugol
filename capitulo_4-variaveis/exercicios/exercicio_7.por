@@ -1,30 +1,23 @@
+/*
+ * Exercício 7 — Camiseta da turma
+ * A Turma 1A mandou fazer camisetas para a gincana. Guarde o modelo, o
+ * tamanho e o preço de uma camiseta e mostre essas informações na tela.
+ */
 programa
 {
-	
 	funcao inicio()
 	{
-		cadeia nomePecaRoupa
-		caracter tamanhoPecaRoupa
-		real precoPecaRoupa
+		cadeia modeloCamiseta
+		caracter tamanhoCamiseta
+		real precoCamiseta
 
-		nomePecaRoupa = "Camisa do Dragon Ball"
-		tamanhoPecaRoupa = 'M'
-		precoPecaRoupa = 59.99
+		modeloCamiseta = "Camiseta da gincana - Turma 1A"
+		tamanhoCamiseta = 'M'
+		precoCamiseta = 35.90
 
-		escreva("Informações sobre a peça de roupa\n")
-		escreva("Nome: ", nomePecaRoupa, "\n")
-		escreva("Tamanho: ", tamanhoPecaRoupa, "\n")
-		escreva("Preço: R$ ", precoPecaRoupa, "\n")
+		escreva("Informações sobre a camiseta\n")
+		escreva("Modelo: ", modeloCamiseta, "\n")
+		escreva("Tamanho: ", tamanhoCamiseta, "\n")
+		escreva("Preço: R$ ", precoCamiseta, "\n")
 	}
 }
-/* $$$ Portugol Studio $$$ 
- * 
- * Esta seção do arquivo guarda informações do Portugol Studio.
- * Você pode apagá-la se estiver utilizando outro editor.
- * 
- * @POSICAO-CURSOR = 363; 
- * @PONTOS-DE-PARADA = ;
- * @SIMBOLOS-INSPECIONADOS = ;
- * @FILTRO-ARVORE-TIPOS-DE-DADO = inteiro, real, logico, cadeia, caracter, vazio;
- * @FILTRO-ARVORE-TIPOS-DE-SIMBOLO = variavel, vetor, matriz, funcao;
- */

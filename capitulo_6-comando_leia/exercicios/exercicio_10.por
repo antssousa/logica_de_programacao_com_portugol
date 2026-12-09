@@ -1,6 +1,10 @@
+/*
+ * Exercício 10 — Ficha rápida
+ * Leia o nome, a idade e a altura de um aluno e mostre tudo em uma
+ * única frase.
+ */
 programa
 {
-	
 	funcao inicio()
 	{
 		cadeia nome
@@ -9,24 +13,10 @@ programa
 
 		escreva("Digite o seu nome: ")
 		leia(nome)
-
 		escreva("Digite a sua idade: ")
 		leia(idade)
-
 		escreva("Digite a sua altura: ")
 		leia(altura)
-
-		escreva("Seu nome é ", nome, ", tem ", idade, " anos e ", altura, " de altura.")
+		escreva("Seu nome é ", nome, ", você tem ", idade, " anos e ", altura, " m de altura.")
 	}
 }
-/* $$$ Portugol Studio $$$ 
- * 
- * Esta seção do arquivo guarda informações do Portugol Studio.
- * Você pode apagá-la se estiver utilizando outro editor.
- * 
- * @POSICAO-CURSOR = 311; 
- * @PONTOS-DE-PARADA = ;
- * @SIMBOLOS-INSPECIONADOS = ;
- * @FILTRO-ARVORE-TIPOS-DE-DADO = inteiro, real, logico, cadeia, caracter, vazio;
- * @FILTRO-ARVORE-TIPOS-DE-SIMBOLO = variavel, vetor, matriz, funcao;
- */

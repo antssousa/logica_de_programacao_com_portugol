@@ -1,36 +1,29 @@
+/*
+ * Exercício 24 — Palavras para a redação
+ * Para ajudar na aula de redação, leia uma vogal minúscula e mostre
+ * cinco palavras que começam com ela. Para outro caractere, mostre
+ * "Vogal inexistente.".
+ */
 programa
 {
-	
 	funcao inicio()
 	{
 		caracter vogal
-		
-		escreva("Digite um vogal em minúsculo: ")
-		leia(vogal)
 
+		escreva("Digite uma vogal minúscula: ")
+		leia(vogal)
 		se (vogal == 'a') {
-			escreva("Abacate, Abacaxi, Abajur, Abdômen, Abelha.")
+			escreva("Amizade, Aprender, Atenção, Ânimo, Argumento.")
 		} senao se (vogal == 'e') {
-			escreva("Empatia, Embuste, Exceção, Exceto, Efêmero.")
+			escreva("Escola, Esforço, Exemplo, Estudo, Empatia.")
 		} senao se (vogal == 'i') {
-			escreva("Imprescindível, Inerente, Intrínseco, Impressão, Intempérie.")
+			escreva("Ideia, Igualdade, Imaginação, Interesse, Início.")
 		} senao se (vogal == 'o') {
-			escreva("Ordem, Orgulhoso, Ontem, Ouvir, Olhar.")
+			escreva("Objetivo, Opinião, Organização, Orgulho, Ousadia.")
 		} senao se (vogal == 'u') {
-			escreva("Utopia, Urge, Usufruir, Usura, Um.")
+			escreva("União, Universo, Útil, Uniforme, Urgente.")
 		} senao {
 			escreva("Vogal inexistente.")
 		}
 	}
 }
-/* $$$ Portugol Studio $$$ 
- * 
- * Esta seção do arquivo guarda informações do Portugol Studio.
- * Você pode apagá-la se estiver utilizando outro editor.
- * 
- * @POSICAO-CURSOR = 592; 
- * @PONTOS-DE-PARADA = ;
- * @SIMBOLOS-INSPECIONADOS = ;
- * @FILTRO-ARVORE-TIPOS-DE-DADO = inteiro, real, logico, cadeia, caracter, vazio;
- * @FILTRO-ARVORE-TIPOS-DE-SIMBOLO = variavel, vetor, matriz, funcao;
- */

@@ -1,26 +1,19 @@
-//Exemplo 9: declaração de variáveis
+/*
+ * Exemplo 9 — Declarando variáveis
+ * Antes de guardar qualquer informação, o programa precisa declarar as
+ * variáveis, cada uma com seu tipo: inteiro, real, cadeia, caracter
+ * ou logico.
+ */
 programa
 {
-	
 	funcao inicio()
 	{
 		inteiro idade
-		real salario
+		real nota
 		cadeia nome
-		caracter letra
+		caracter turno
 		logico aprovado
-		inteiro quantidadeProduto
+		inteiro quantidadeFaltas
 		inteiro numeroDeAlunos
 	}
 }
-/* $$$ Portugol Studio $$$ 
- * 
- * Esta seção do arquivo guarda informações do Portugol Studio.
- * Você pode apagá-la se estiver utilizando outro editor.
- * 
- * @POSICAO-CURSOR = 207; 
- * @PONTOS-DE-PARADA = ;
- * @SIMBOLOS-INSPECIONADOS = ;
- * @FILTRO-ARVORE-TIPOS-DE-DADO = inteiro, real, logico, cadeia, caracter, vazio;
- * @FILTRO-ARVORE-TIPOS-DE-SIMBOLO = variavel, vetor, matriz, funcao;
- */

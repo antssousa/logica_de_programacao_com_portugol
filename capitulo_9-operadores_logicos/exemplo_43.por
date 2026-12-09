@@ -1,45 +1,35 @@
-//Exemplo 43
-//Verificando se uma pessoa está apta para prova para carteira de habilitação para motos
+/*
+ * Exemplo 43 — Quem pode ir à olimpíada? (se aninhados)
+ * Para representar a escola na olimpíada de matemática, o aluno precisa
+ * ter 14 anos ou mais, ter feito pelo menos 20 horas de treino e ter
+ * resolvido pelo menos 30 problemas da lista. Esta versão usa um se
+ * dentro do outro.
+ */
 programa
 {
-	
 	funcao inicio()
-	{ 
+	{
 		inteiro idade
-		real horasTeoricas, horasPraticas
+		real horasTreino, problemasResolvidos
 
-		escreva("Digite a idade do(a) candidato(a): ")
+		escreva("Digite a idade do(a) aluno(a): ")
 		leia(idade)
-
-		escreva("Digite a quantidade de horas teóricas assistida: ")
-		leia(horasTeoricas)
-
-		escreva("Digite a quantidade de horas práticas assistida: ")
-		leia(horasPraticas)
-
-		se (idade >= 18) {
-			se (horasTeoricas >= 45.0) {
-				se (horasPraticas >= 20.0) {
-					escreva("Apto(a)")
+		escreva("Digite as horas de treino feitas: ")
+		leia(horasTreino)
+		escreva("Digite quantos problemas da lista foram resolvidos: ")
+		leia(problemasResolvidos)
+		se (idade >= 14) {
+			se (horasTreino >= 20.0) {
+				se (problemasResolvidos >= 30.0) {
+					escreva("Pode representar a escola")
 				} senao {
-					escreva("Não apto(a)")
+					escreva("Ainda não pode representar a escola")
 				}
 			} senao {
-				escreva("Não apto(a)")
+				escreva("Ainda não pode representar a escola")
 			}
 		} senao {
-			escreva("Não apto(a)")
+			escreva("Ainda não pode representar a escola")
 		}
 	}
 }
-/* $$$ Portugol Studio $$$ 
- * 
- * Esta seção do arquivo guarda informações do Portugol Studio.
- * Você pode apagá-la se estiver utilizando outro editor.
- * 
- * @POSICAO-CURSOR = 140; 
- * @PONTOS-DE-PARADA = ;
- * @SIMBOLOS-INSPECIONADOS = ;
- * @FILTRO-ARVORE-TIPOS-DE-DADO = inteiro, real, logico, cadeia, caracter, vazio;
- * @FILTRO-ARVORE-TIPOS-DE-SIMBOLO = variavel, vetor, matriz, funcao;
- */

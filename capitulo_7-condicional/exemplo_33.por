@@ -1,30 +1,21 @@
-//Exemplo 33: condicional simples
-//Sistema para indicar qual documento deve ser solicitado de acordo com a nacionalidade
+/*
+ * Exemplo 33 — Comparando textos
+ * A secretaria pede documentos diferentes na matrícula: quem estudou o
+ * ano anterior nesta escola só confirma o RA; quem vem de outra escola
+ * traz o histórico escolar.
+ */
 programa
 {
-	
 	funcao inicio()
 	{
-		cadeia paisDeNascimento
+		cadeia escolaAnterior
 
-		escreva("Digite seu país de nascimento: ")
-		leia(paisDeNascimento)
-
-		se (paisDeNascimento == "Brasil") {
-			escreva("Solicitar número de CPF.")
+		escreva("Digite o nome da escola onde estudou no ano passado: ")
+		leia(escolaAnterior)
+		se (escolaAnterior == "Monteiro Lobato") {
+			escreva("Confirmar o número do RA.")
 		} senao {
-			escreva("Solicitar número do passaporte.")
+			escreva("Solicitar o histórico escolar.")
 		}
 	}
 }
-/* $$$ Portugol Studio $$$ 
- * 
- * Esta seção do arquivo guarda informações do Portugol Studio.
- * Você pode apagá-la se estiver utilizando outro editor.
- * 
- * @POSICAO-CURSOR = 390; 
- * @PONTOS-DE-PARADA = ;
- * @SIMBOLOS-INSPECIONADOS = ;
- * @FILTRO-ARVORE-TIPOS-DE-DADO = inteiro, real, logico, cadeia, caracter, vazio;
- * @FILTRO-ARVORE-TIPOS-DE-SIMBOLO = variavel, vetor, matriz, funcao;
- */

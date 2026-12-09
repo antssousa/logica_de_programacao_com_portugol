@@ -1,32 +1,23 @@
+/*
+ * Exercício 38 — Meta de 100 reais
+ * A turma quer juntar R$ 100,00 para a festa. Leia as contribuições
+ * (valores inteiros) até que a soma chegue a 100 e mostre quantas
+ * contribuições foram necessárias.
+ */
 programa
 {
-	
 	funcao inicio()
 	{
-		inteiro numero, soma, quantidadeNumeros
+		inteiro contribuicao, soma, quantidadeContribuicoes
 
 		soma = 0
-		quantidadeNumeros = 0
-
+		quantidadeContribuicoes = 0
 		enquanto (soma < 100) {
-			escreva("Digite um número inteiro: ")
-			leia(numero)
-
-			soma = soma + numero
-			quantidadeNumeros++
+			escreva("Digite o valor da contribuição: ")
+			leia(contribuicao)
+			soma = soma + contribuicao
+			quantidadeContribuicoes++
 		}
-
-		escreva("A quantidade necessária de números para chegar a 100: ", quantidadeNumeros)
+		escreva("Contribuições necessárias para chegar a 100: ", quantidadeContribuicoes)
 	}
 }
-/* $$$ Portugol Studio $$$ 
- * 
- * Esta seção do arquivo guarda informações do Portugol Studio.
- * Você pode apagá-la se estiver utilizando outro editor.
- * 
- * @POSICAO-CURSOR = 338; 
- * @PONTOS-DE-PARADA = ;
- * @SIMBOLOS-INSPECIONADOS = ;
- * @FILTRO-ARVORE-TIPOS-DE-DADO = inteiro, real, logico, cadeia, caracter, vazio;
- * @FILTRO-ARVORE-TIPOS-DE-SIMBOLO = variavel, vetor, matriz, funcao;
- */

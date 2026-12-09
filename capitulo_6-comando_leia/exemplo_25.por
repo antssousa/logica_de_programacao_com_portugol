@@ -1,25 +1,16 @@
-//Exemplo 25: atribuição por valor lido do teclado
+/*
+ * Exemplo 25 — Avisando o que digitar
+ * Versão melhorada do Exemplo 24: um escreva antes do leia diz ao
+ * usuário qual valor o programa espera.
+ */
 programa
 {
-	
 	funcao inicio()
 	{
 		inteiro qtdAlunos
 
-		escreva("Digite a quantidade de alunos: ")
+		escreva("Digite a quantidade de alunos presentes: ")
 		leia(qtdAlunos)
-
 		escreva("Quantidade de alunos presentes: ", qtdAlunos)
 	}
 }
-/* $$$ Portugol Studio $$$ 
- * 
- * Esta seção do arquivo guarda informações do Portugol Studio.
- * Você pode apagá-la se estiver utilizando outro editor.
- * 
- * @POSICAO-CURSOR = 152; 
- * @PONTOS-DE-PARADA = ;
- * @SIMBOLOS-INSPECIONADOS = ;
- * @FILTRO-ARVORE-TIPOS-DE-DADO = inteiro, real, logico, cadeia, caracter, vazio;
- * @FILTRO-ARVORE-TIPOS-DE-SIMBOLO = variavel, vetor, matriz, funcao;
- */

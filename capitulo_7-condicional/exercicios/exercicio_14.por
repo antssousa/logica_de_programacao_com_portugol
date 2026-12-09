@@ -1,26 +1,18 @@
+/*
+ * Exercício 14 — Velocidade em frente à escola
+ * Na rua da escola o limite é 30 km/h. Leia a velocidade de um carro e
+ * mostre "ACIMA DO LIMITE" se ela passar de 30.
+ */
 programa
 {
-	
 	funcao inicio()
 	{
 		real velocidade
 
 		escreva("Digite a velocidade do carro: ")
 		leia(velocidade)
-
-		se (velocidade > 80.0) {
-			escreva("MULTADO")
+		se (velocidade > 30.0) {
+			escreva("ACIMA DO LIMITE")
 		}
 	}
 }
-/* $$$ Portugol Studio $$$ 
- * 
- * Esta seção do arquivo guarda informações do Portugol Studio.
- * Você pode apagá-la se estiver utilizando outro editor.
- * 
- * @POSICAO-CURSOR = 56; 
- * @PONTOS-DE-PARADA = ;
- * @SIMBOLOS-INSPECIONADOS = ;
- * @FILTRO-ARVORE-TIPOS-DE-DADO = inteiro, real, logico, cadeia, caracter, vazio;
- * @FILTRO-ARVORE-TIPOS-DE-SIMBOLO = variavel, vetor, matriz, funcao;
- */

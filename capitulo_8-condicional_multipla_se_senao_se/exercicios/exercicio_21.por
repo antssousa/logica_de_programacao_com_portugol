@@ -1,6 +1,10 @@
+/*
+ * Exercício 21 — Dia da semana do horário
+ * No horário de aulas, os dias são numerados de 1 (domingo) a 7
+ * (sábado). Leia um número e mostre o nome do dia, ou "Opção inválida".
+ */
 programa
 {
-	
 	funcao inicio()
 	{
 		inteiro numero
@@ -8,9 +12,7 @@ programa
 
 		escreva("Digite um número de 1 a 7: ")
 		leia(numero)
-
 		dia = ""
-
 		se (numero == 1) {
 			dia = "Domingo"
 		} senao se (numero == 2) {
@@ -28,18 +30,6 @@ programa
 		} senao {
 			escreva("Opção inválida")
 		}
-
 		escreva(dia)
 	}
 }
-/* $$$ Portugol Studio $$$ 
- * 
- * Esta seção do arquivo guarda informações do Portugol Studio.
- * Você pode apagá-la se estiver utilizando outro editor.
- * 
- * @POSICAO-CURSOR = 136; 
- * @PONTOS-DE-PARADA = ;
- * @SIMBOLOS-INSPECIONADOS = ;
- * @FILTRO-ARVORE-TIPOS-DE-DADO = inteiro, real, logico, cadeia, caracter, vazio;
- * @FILTRO-ARVORE-TIPOS-DE-SIMBOLO = variavel, vetor, matriz, funcao;
- */

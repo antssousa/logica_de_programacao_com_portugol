@@ -1,27 +1,21 @@
+/*
+ * Exercício 8 — Parênteses mudam a ordem
+ * Para a excursão, cada um dos 100 alunos do 1º ano levará mais 5
+ * professores acompanhantes, e o lanche será servido 2 vezes. Calcule
+ * quantos lanches são necessários usando (alunos + professores) x vezes
+ * e mostre a conta completa.
+ */
 programa
 {
-	
 	funcao inicio()
 	{
-		inteiro num1, num2, num3, calculo
+		inteiro alunos, professores, vezes, lanches
 
-		num1 = 100
-		num2 = 5
-		num3 = 2
+		alunos = 100
+		professores = 5
+		vezes = 2
+		lanches = (alunos + professores) * vezes
 
-		calculo = (num1 + num2) * num3
-
-		escreva("(", num1, " + ", num2 ,") x ", num3, " = ", calculo)
+		escreva("(", alunos, " + ", professores, ") x ", vezes, " = ", lanches)
 	}
 }
-/* $$$ Portugol Studio $$$ 
- * 
- * Esta seção do arquivo guarda informações do Portugol Studio.
- * Você pode apagá-la se estiver utilizando outro editor.
- * 
- * @POSICAO-CURSOR = 200; 
- * @PONTOS-DE-PARADA = ;
- * @SIMBOLOS-INSPECIONADOS = ;
- * @FILTRO-ARVORE-TIPOS-DE-DADO = inteiro, real, logico, cadeia, caracter, vazio;
- * @FILTRO-ARVORE-TIPOS-DE-SIMBOLO = variavel, vetor, matriz, funcao;
- */

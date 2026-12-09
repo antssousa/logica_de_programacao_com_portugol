@@ -1,37 +1,25 @@
-//Exemplo 81: Exemplo de função com passagem de parâmetro por valor.
+/*
+ * Exemplo 81 — Parâmetros vindos do teclado
+ * A mesma função do Exemplo 80, mas o preço e a porcentagem são
+ * digitados pelo usuário e passados para a função.
+ */
 programa
 {
-	funcao real calcularPorcentagem(real numero, real porcentagem) {
-		real resultado
-
-		resultado = (numero * (porcentagem / 100))
-
-		retorne resultado
+	funcao real calcularDesconto(real preco, real porcentagem) {
+		real desconto
+		desconto = preco * (porcentagem / 100)
+		retorne desconto
 	}
-	
+
 	funcao inicio()
 	{
-		real porcentagemCalculada, numeroDesejado, porcentagem
+		real descontoCalculado, preco, porcentagem
 
-		escreva("Digite o número que deseja calcular a porcentagem: ")
-		leia(numeroDesejado)
-
-		escreva("Digite a porcentagem: ")
+		escreva("Digite o preço do produto: ")
+		leia(preco)
+		escreva("Digite a porcentagem de desconto: ")
 		leia(porcentagem)
-
-		porcentagemCalculada = calcularPorcentagem(numeroDesejado, porcentagem)
-
-		escreva("A porcentagem calculada foi: ", porcentagemCalculada)
+		descontoCalculado = calcularDesconto(preco, porcentagem)
+		escreva("O desconto calculado foi de R$ ", descontoCalculado)
 	}
 }
-/* $$$ Portugol Studio $$$ 
- * 
- * Esta seção do arquivo guarda informações do Portugol Studio.
- * Você pode apagá-la se estiver utilizando outro editor.
- * 
- * @POSICAO-CURSOR = 602; 
- * @PONTOS-DE-PARADA = ;
- * @SIMBOLOS-INSPECIONADOS = ;
- * @FILTRO-ARVORE-TIPOS-DE-DADO = inteiro, real, logico, cadeia, caracter, vazio;
- * @FILTRO-ARVORE-TIPOS-DE-SIMBOLO = variavel, vetor, matriz, funcao;
- */

@@ -1,34 +1,24 @@
-//Exemplo 40: condicional múltipla
-//Sistema de votação
+/*
+ * Exemplo 40 — Ingresso da festa junina (senao se)
+ * As mesmas regras do Exemplo 39 escritas com senao se. Compare como o
+ * código fica mais fácil de ler.
+ */
 programa
 {
-	
 	funcao inicio()
 	{
 		inteiro idade
 
-		escreva("Digite uma idade: ")
+		escreva("Digite a idade: ")
 		leia(idade)
-
-		se (idade < 16) {
-			escreva("Não pode votar")
+		se (idade < 6) {
+			escreva("Entrada gratuita")
 		} senao se (idade < 18) {
-			escreva("Não pode votar")
-		} senao se (idade < 70) {
-			escreva("Voto obrigatório")
+			escreva("Meia-entrada")
+		} senao se (idade < 60) {
+			escreva("Entrada inteira")
 		} senao {
-			escreva("Voto opcional")
+			escreva("Meia-entrada")
 		}
 	}
 }
-/* $$$ Portugol Studio $$$ 
- * 
- * Esta seção do arquivo guarda informações do Portugol Studio.
- * Você pode apagá-la se estiver utilizando outro editor.
- * 
- * @POSICAO-CURSOR = 360; 
- * @PONTOS-DE-PARADA = ;
- * @SIMBOLOS-INSPECIONADOS = ;
- * @FILTRO-ARVORE-TIPOS-DE-DADO = inteiro, real, logico, cadeia, caracter, vazio;
- * @FILTRO-ARVORE-TIPOS-DE-SIMBOLO = variavel, vetor, matriz, funcao;
- */

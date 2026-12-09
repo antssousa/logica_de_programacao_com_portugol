@@ -1,30 +1,20 @@
-//Exemplo 34: condicional composto
-//Sistema para indicar qual documento deve ser solicitado de acordo com a nacionalidade
+/*
+ * Exemplo 34 — Invertendo a condição
+ * O mesmo programa do Exemplo 33 escrito com o operador != (diferente).
+ * Os blocos trocam de lugar e o resultado é igual.
+ */
 programa
 {
-	
 	funcao inicio()
 	{
-		cadeia paisDeNascimento
+		cadeia escolaAnterior
 
-		escreva("Digite seu país de nascimento: ")
-		leia(paisDeNascimento)
-
-		se (paisDeNascimento != "Brasil") {
-			escreva("Solicitar número do passaporte.")
+		escreva("Digite o nome da escola onde estudou no ano passado: ")
+		leia(escolaAnterior)
+		se (escolaAnterior != "Monteiro Lobato") {
+			escreva("Solicitar o histórico escolar.")
 		} senao {
-			escreva("Solicitar número de CPF.")
+			escreva("Confirmar o número do RA.")
 		}
 	}
 }
-/* $$$ Portugol Studio $$$ 
- * 
- * Esta seção do arquivo guarda informações do Portugol Studio.
- * Você pode apagá-la se estiver utilizando outro editor.
- * 
- * @POSICAO-CURSOR = 386; 
- * @PONTOS-DE-PARADA = ;
- * @SIMBOLOS-INSPECIONADOS = ;
- * @FILTRO-ARVORE-TIPOS-DE-DADO = inteiro, real, logico, cadeia, caracter, vazio;
- * @FILTRO-ARVORE-TIPOS-DE-SIMBOLO = variavel, vetor, matriz, funcao;
- */

@@ -1,32 +1,23 @@
-//Exemplo 66: Algoritmo para armazenar os modelos de carro Uno, HB20, Fit e Onix, e em seguida exibi-los na tela.
+/*
+ * Exemplo 66 — Lendo e mostrando um vetor com para
+ * O programa lê as 5 disciplinas pelo teclado e depois mostra todas.
+ * Repare que a contagem começa no 0, o que deixa a saída estranha.
+ */
 programa
 {
-	
 	funcao inicio()
 	{
-		cadeia carro[5]
+		cadeia disciplina[5]
 
-		//estrutura de repetição para ler os modelos dos carros do teclado e armazenar o vetor
+		// laço para ler as disciplinas e guardar no vetor
 		para (inteiro cont = 0; cont <= 4; cont++) {
-			escreva("Digite o modelo do ", cont, " ° carro: ")
-			leia(carro[cont])
+			escreva("Digite a ", cont, "ª disciplina: ")
+			leia(disciplina[cont])
 		}
-
 		escreva("\n\n")
-		//estrutura de repetição para escrever na tela os modelos dos carros armazenados no vetor
+		// laço para mostrar as disciplinas guardadas no vetor
 		para (inteiro cont = 0; cont <= 4; cont++) {
-			escreva("O ", cont, " ° carro armazenado foi o ", carro[cont], ". \n")
+			escreva("A ", cont, "ª aula é de ", disciplina[cont], ". \n")
 		}
 	}
 }
-/* $$$ Portugol Studio $$$ 
- * 
- * Esta seção do arquivo guarda informações do Portugol Studio.
- * Você pode apagá-la se estiver utilizando outro editor.
- * 
- * @POSICAO-CURSOR = 570; 
- * @PONTOS-DE-PARADA = ;
- * @SIMBOLOS-INSPECIONADOS = ;
- * @FILTRO-ARVORE-TIPOS-DE-DADO = inteiro, real, logico, cadeia, caracter, vazio;
- * @FILTRO-ARVORE-TIPOS-DE-SIMBOLO = variavel, vetor, matriz, funcao;
- */

@@ -1,28 +1,20 @@
+/*
+ * Exercício 20 — Saldo da cantina
+ * O cartão da cantina pode ter saldo positivo ou estar zerado/negativo.
+ * Leia o saldo (inteiro, em reais) e diga se ainda há crédito.
+ */
 programa
 {
-	
 	funcao inicio()
 	{
-		inteiro numero
+		inteiro saldo
 
-		escreva("Digite um número: ")
-		leia(numero)
-
-		se (numero > 0) {
-			escreva("Número é positivo.")
+		escreva("Digite o saldo do cartão: ")
+		leia(saldo)
+		se (saldo > 0) {
+			escreva("Você ainda tem crédito.")
 		} senao {
-			escreva("Número é negativo.")
+			escreva("Sem crédito: o saldo está zerado ou negativo.")
 		}
 	}
 }
-/* $$$ Portugol Studio $$$ 
- * 
- * Esta seção do arquivo guarda informações do Portugol Studio.
- * Você pode apagá-la se estiver utilizando outro editor.
- * 
- * @POSICAO-CURSOR = 198; 
- * @PONTOS-DE-PARADA = ;
- * @SIMBOLOS-INSPECIONADOS = ;
- * @FILTRO-ARVORE-TIPOS-DE-DADO = inteiro, real, logico, cadeia, caracter, vazio;
- * @FILTRO-ARVORE-TIPOS-DE-SIMBOLO = variavel, vetor, matriz, funcao;
- */

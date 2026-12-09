@@ -1,32 +1,25 @@
-//Exemplo 21: exibição na tela de valor de uma variável
+/*
+ * Exemplo 21 — Divisão inteira e resto
+ * A professora Helena tem 10 alunos para dividir em grupos de 3. Com
+ * inteiros, a divisão / dá quantos grupos completos se formam e o
+ * operador % dá quantos alunos sobram.
+ */
 programa
 {
-	
 	funcao inicio()
 	{
-		inteiro numero1 = 10, numero2 = 3, adicao, sub, multi, quo, resto
+		inteiro alunos = 10, porGrupo = 3, adicao, subtracao, multiplicacao, grupos, sobram
 
-		adicao = numero1 + numero2
-		sub = numero1 - numero2
-		multi = numero1 * numero2
-		quo = numero1 / numero2
-		resto = numero1 % numero2
+		adicao = alunos + porGrupo
+		subtracao = alunos - porGrupo
+		multiplicacao = alunos * porGrupo
+		grupos = alunos / porGrupo
+		sobram = alunos % porGrupo
 
 		escreva("Adição: ", adicao, "\n")
-		escreva("Subtração: ", sub, "\n")
-		escreva("Multiplicação: ", multi, "\n")
-		escreva("Quociente da divisão: ", quo, "\n")
-		escreva("Resto da divisão: ", resto, "\n")
+		escreva("Subtração: ", subtracao, "\n")
+		escreva("Multiplicação: ", multiplicacao, "\n")
+		escreva("Grupos completos (quociente): ", grupos, "\n")
+		escreva("Alunos que sobram (resto): ", sobram, "\n")
 	}
 }
-/* $$$ Portugol Studio $$$ 
- * 
- * Esta seção do arquivo guarda informações do Portugol Studio.
- * Você pode apagá-la se estiver utilizando outro editor.
- * 
- * @POSICAO-CURSOR = 499; 
- * @PONTOS-DE-PARADA = ;
- * @SIMBOLOS-INSPECIONADOS = ;
- * @FILTRO-ARVORE-TIPOS-DE-DADO = inteiro, real, logico, cadeia, caracter, vazio;
- * @FILTRO-ARVORE-TIPOS-DE-SIMBOLO = variavel, vetor, matriz, funcao;
- */

@@ -1,34 +1,24 @@
-//Exemplo 46
-//Você vai à praia se o tempo estiver com sol ou você não tiver prova no final de semana.
+/*
+ * Exemplo 46 — Trocando e por ou
+ * O mesmo programa do Exemplo 45 com o operador ou: basta UMA das
+ * condições ser verdadeira. Compare os resultados para as mesmas
+ * entradas e veja por que esta versão está errada para essa regra.
+ */
 programa
 {
-	
 	funcao inicio()
 	{
 		cadeia previsaoTempo
-		caracter temProva
+		caracter quadraReservada
 
-		escreva("Digite a previsão do tempo para o final de semana (sol ou chuva): ")
+		escreva("Digite a previsão do tempo para amanhã (sol ou chuva): ")
 		leia(previsaoTempo)
-
-		escreva("Digite s ou n para indicar se terá prova no final de semana: ")
-		leia(temProva)
-
-		se (previsaoTempo == "sol" ou temProva == 'n') {
-			escreva("Obá, você vai à praia no final de semana.")
+		escreva("A quadra está reservada? Digite s ou n: ")
+		leia(quadraReservada)
+		se (previsaoTempo == "sol" ou quadraReservada == 'n') {
+			escreva("Oba, a aula será na quadra.")
 		} senao {
-			escreva("Infelizmente você não vai à praia no final de semana.")
+			escreva("A aula será no ginásio coberto.")
 		}
 	}
 }
-/* $$$ Portugol Studio $$$ 
- * 
- * Esta seção do arquivo guarda informações do Portugol Studio.
- * Você pode apagá-la se estiver utilizando outro editor.
- * 
- * @POSICAO-CURSOR = 412; 
- * @PONTOS-DE-PARADA = ;
- * @SIMBOLOS-INSPECIONADOS = ;
- * @FILTRO-ARVORE-TIPOS-DE-DADO = inteiro, real, logico, cadeia, caracter, vazio;
- * @FILTRO-ARVORE-TIPOS-DE-SIMBOLO = variavel, vetor, matriz, funcao;
- */

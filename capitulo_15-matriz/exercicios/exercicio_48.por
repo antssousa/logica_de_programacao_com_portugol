@@ -1,117 +1,92 @@
+/*
+ * Exercício 48 — Armários do corredor
+ * O corredor do 1º ano tem 18 armários, organizados em 9 linhas e 2
+ * colunas. Faça um menu que: 1) mostra os armários e quem está em cada
+ * um; 2) atribui um armário a um aluno pelo código de matrícula (7
+ * caracteres); 3) libera o armário de um código; 4) sai.
+ */
 programa
 {
 	inclua biblioteca Texto --> tx
+
 	funcao inicio()
 	{
-		cadeia vagas[9][2], placa
-		inteiro opcao, linhaDesejada, colunaDesejada, numeroCaracteresPlaca
-		logico vagaDesocupada
-
-		vagaDesocupada = falso
+		cadeia armarios[9][2], codigo
+		inteiro opcao, linhaDesejada, colunaDesejada, numeroCaracteres
+		logico armarioLiberado
 
 		faca {
 			escreva("\n--------------------|MENU|--------------------")
-			escreva("\n1 - Exibir vagas do estacionamento.")
-			escreva("\n2 - Cadastrar veículo em uma vaga.")
-			escreva("\n3 - Desocupar uma vaga.")
+			escreva("\n1 - Mostrar armários.")
+			escreva("\n2 - Atribuir armário a um aluno.")
+			escreva("\n3 - Liberar armário.")
 			escreva("\n4 - Sair.")
-			
 			escreva("\nDigite a opção desejada: ")
 			leia(opcao)
-
 			escolha (opcao) {
 				caso 1:
-					escreva("--------------------|VAGAS|----------------------")
+					escreva("--------------------|ARMÁRIOS|-------------------")
 					para (inteiro linha = 0; linha < 9; linha++) {
 						escreva("\n")
 						para (inteiro coluna = 0; coluna < 2; coluna++) {
-							escreva("Vaga: (", linha, coluna, ") = ", vagas[linha][coluna], "		")
+							escreva("Armário (", linha, coluna, ") = ", armarios[linha][coluna], "		")
 						}
 					}
 					escreva("\n------------------------------------------------")
 				pare
-
 				caso 2:
-					escreva("--------------------|CADASTRAR|----------------------")
-					escreva("\nDigite a linha da vaga desejada: ")
+					escreva("--------------------|ATRIBUIR|--------------------")
+					escreva("\nDigite a linha do armário: ")
 					leia(linhaDesejada)
-
 					enquanto (linhaDesejada > 8 ou linhaDesejada < 0) {
-						escreva("\nAs linhas começam no 0 e vão até 8!!")
-						escreva("\nDigite a linha da vaga desejada: ")
+						escreva("\nAs linhas vão de 0 a 8!")
+						escreva("\nDigite a linha do armário: ")
 						leia(linhaDesejada)
 					}
-					
-					escreva("Digite a coluna da vaga desejada: ")
+					escreva("Digite a coluna do armário: ")
 					leia(colunaDesejada)
-
 					enquanto (colunaDesejada < 0 ou colunaDesejada > 1) {
-						escreva("\nAs colunas começam no 0 e vão até 1!!")
-						escreva("\nDigite a coluna da vaga desejada: ")
+						escreva("\nAs colunas vão de 0 a 1!")
+						escreva("\nDigite a coluna do armário: ")
 						leia(colunaDesejada)
 					}
-
-					escreva("Digite a placa do veículo: ")
-					leia(placa)
-
-					numeroCaracteresPlaca = tx.numero_caracteres(placa)
-
-					enquanto (numeroCaracteresPlaca != 7) {
-						escreva("\nAs placas são formadas por 7 caracteres!!")
-						escreva("\nDigite a placa do veículo: ")
-						leia(placa)
-						numeroCaracteresPlaca = tx.numero_caracteres(placa)
+					escreva("Digite o código de matrícula do aluno: ")
+					leia(codigo)
+					numeroCaracteres = tx.numero_caracteres(codigo)
+					enquanto (numeroCaracteres != 7) {
+						escreva("\nO código de matrícula tem 7 caracteres!")
+						escreva("\nDigite o código de matrícula do aluno: ")
+						leia(codigo)
+						numeroCaracteres = tx.numero_caracteres(codigo)
 					}
-
-					placa = tx.caixa_alta(placa)
-
+					codigo = tx.caixa_alta(codigo)
+					armarios[linhaDesejada][colunaDesejada] = codigo
+					escreva("\nArmário atribuído com sucesso!")
+					escreva("\n---------------------------------------------------")
+				pare
+				caso 3:
+					escreva("--------------------|LIBERAR|---------------------")
+					escreva("\nDigite o código de matrícula do aluno: ")
+					leia(codigo)
+					codigo = tx.caixa_alta(codigo)
+					armarioLiberado = falso
 					para (inteiro linha = 0; linha < 9; linha++) {
 						para (inteiro coluna = 0; coluna < 2; coluna++) {
-							se (linha == linhaDesejada e coluna == colunaDesejada) {
-								vagas[linha][coluna] = placa
+							se (armarios[linha][coluna] == codigo) {
+								armarios[linha][coluna] = ""
+								armarioLiberado = verdadeiro
 							}
 						}
 					}
-					escreva("\nVaga cadastrada com sucesso!")
-					escreva("\n---------------------------------------------------")
-				pare
-
-				caso 3:
-					escreva("--------------------|DESOCUPAR|----------------------")
-					escreva("\nDigite a placa do veículo: ")
-					leia(placa)
-
-					para (inteiro linha = 0; linha < 9; linha++) {
-						para (inteiro coluna = 0; coluna < 2; coluna++) {
-							se (vagas[linha][coluna] == placa) {
-								vagas[linha][coluna] = ""
-								vagaDesocupada = verdadeiro
-							} 
-						}
-					}
-
-					se (vagaDesocupada == verdadeiro) {
-						escreva("\nVaga desocupada com sucesso!")
+					se (armarioLiberado) {
+						escreva("\nArmário liberado com sucesso!")
 					} senao {
-						escreva("\nPlaca inexistente.")
+						escreva("\nCódigo não encontrado.")
 					}
-					
 					escreva("\n---------------------------------------------------")
 				pare
 			}
 		} enquanto (opcao != 4)
-
-		escreva("\nTchau, tchau.")
-	} 
+		escreva("\nAté logo!")
+	}
 }
-/* $$$ Portugol Studio $$$ 
- * 
- * Esta seção do arquivo guarda informações do Portugol Studio.
- * Você pode apagá-la se estiver utilizando outro editor.
- * 
- * @POSICAO-CURSOR = 820; 
- * @PONTOS-DE-PARADA = ;
- * @SIMBOLOS-INSPECIONADOS = ;
- * @FILTRO-ARVORE-TIPOS-DE-DADO = inteiro, real, logico, cadeia, caracter, vazio;
- * @FILTRO-ARVORE-TIPOS-DE-SIMBOLO = variavel, vetor, matriz, funcao;
- */

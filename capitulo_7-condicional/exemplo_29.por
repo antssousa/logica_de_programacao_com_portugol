@@ -1,26 +1,17 @@
-//Exemplo 29: condicional simples para verificar se a pessoa tem altura mínima para entrar no brinquedo
+/*
+ * Exemplo 29 — Outra condição falsa
+ * Mesma regra com outro aluno: com 1.40 m ele não atinge o mínimo, e só
+ * a linha depois do se é exibida.
+ */
 programa
 {
-	
 	funcao inicio()
 	{
 		real altura = 1.40
 
-		se (altura > 1.60) {
-			escreva("Altura permitida")
+		se (altura > 1.50) {
+			escreva("Pode subir na parede de escalada")
 		}
-
-		escreva("\nContinuação do algoritmo")
+		escreva("\nContinuação do programa")
 	}
 }
-/* $$$ Portugol Studio $$$ 
- * 
- * Esta seção do arquivo guarda informações do Portugol Studio.
- * Você pode apagá-la se estiver utilizando outro editor.
- * 
- * @POSICAO-CURSOR = 183; 
- * @PONTOS-DE-PARADA = ;
- * @SIMBOLOS-INSPECIONADOS = ;
- * @FILTRO-ARVORE-TIPOS-DE-DADO = inteiro, real, logico, cadeia, caracter, vazio;
- * @FILTRO-ARVORE-TIPOS-DE-SIMBOLO = variavel, vetor, matriz, funcao;
- */

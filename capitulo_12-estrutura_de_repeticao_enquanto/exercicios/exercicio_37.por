@@ -1,33 +1,22 @@
+/*
+ * Exercício 37 — Pontos da gincana
+ * A Turma 1A participou de 5 provas da gincana. Usando enquanto, leia
+ * os pontos de cada prova e mostre o total.
+ */
 programa
 {
-	
 	funcao inicio()
 	{
-		inteiro contador, numero, soma
+		inteiro contador, pontos, soma
 
 		contador = 0
 		soma = 0
-		
 		enquanto (contador < 5) {
-			escreva("Digite um número inteiro: ")
-			leia(numero)
-			
-			soma = soma + numero
-
+			escreva("Pontos da prova ", contador + 1, ": ")
+			leia(pontos)
+			soma = soma + pontos
 			contador++
 		}
-
-		escreva("A soma de todos os números é ", soma)
+		escreva("Total de pontos da turma: ", soma)
 	}
 }
-/* $$$ Portugol Studio $$$ 
- * 
- * Esta seção do arquivo guarda informações do Portugol Studio.
- * Você pode apagá-la se estiver utilizando outro editor.
- * 
- * @POSICAO-CURSOR = 228; 
- * @PONTOS-DE-PARADA = ;
- * @SIMBOLOS-INSPECIONADOS = ;
- * @FILTRO-ARVORE-TIPOS-DE-DADO = inteiro, real, logico, cadeia, caracter, vazio;
- * @FILTRO-ARVORE-TIPOS-DE-SIMBOLO = variavel, vetor, matriz, funcao;
- */

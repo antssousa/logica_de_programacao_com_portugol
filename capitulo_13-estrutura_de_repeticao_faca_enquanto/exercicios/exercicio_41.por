@@ -1,34 +1,25 @@
+/*
+ * Exercício 41 — Meta de 100 reais, só valores positivos
+ * Melhore o Exercício 38: não aceite contribuição zero ou negativa
+ * (peça de novo com faca...enquanto). Mostre quantas contribuições
+ * foram necessárias para chegar a 100.
+ */
 programa
 {
-	
 	funcao inicio()
 	{
-		inteiro numero, soma, quantidadeNumeros
+		inteiro contribuicao, soma, quantidadeContribuicoes
 
 		soma = 0
-		quantidadeNumeros = 0
-
+		quantidadeContribuicoes = 0
 		enquanto (soma < 100) {
 			faca {
-				escreva("Digite um número inteiro positivo: ")
-				leia(numero)
-			} enquanto (numero <= 0)
-
-			soma = soma + numero
-			quantidadeNumeros++
+				escreva("Digite o valor da contribuição (maior que zero): ")
+				leia(contribuicao)
+			} enquanto (contribuicao <= 0)
+			soma = soma + contribuicao
+			quantidadeContribuicoes++
 		}
-
-		escreva("A quantidade necessária de números para chegar a 100: ", quantidadeNumeros)
+		escreva("Contribuições necessárias para chegar a 100: ", quantidadeContribuicoes)
 	}
 }
-/* $$$ Portugol Studio $$$ 
- * 
- * Esta seção do arquivo guarda informações do Portugol Studio.
- * Você pode apagá-la se estiver utilizando outro editor.
- * 
- * @POSICAO-CURSOR = 249; 
- * @PONTOS-DE-PARADA = ;
- * @SIMBOLOS-INSPECIONADOS = ;
- * @FILTRO-ARVORE-TIPOS-DE-DADO = inteiro, real, logico, cadeia, caracter, vazio;
- * @FILTRO-ARVORE-TIPOS-DE-SIMBOLO = variavel, vetor, matriz, funcao;
- */

@@ -1,44 +1,35 @@
-//Exemplo 68: Algoritmo para armazenar o salário e o número da camisa de um time principal de futebol. No final o algoritmo deve apresentar os salários que estão acima da média dos sálarios.
+/*
+ * Exemplo 68 — Acima da média
+ * O time de futsal da escola tem 11 inscritos. O programa guarda o
+ * número da camisa e quantos gols cada um fez no campeonato e, no fim,
+ * mostra quem marcou mais gols que a média do time.
+ */
 programa
 {
-	
 	funcao inicio()
 	{
-		real salario[11], totalSalario = 0.0, mediaSalario
+		real gols[11], totalGols = 0.0, mediaGols
 		inteiro numeroCamisa[11]
 
-		//estrutura de repetição para atribuir valores no vetor
+		// laço para guardar os valores nos vetores
 		para (inteiro cont = 0; cont < 11; cont++) {
-			escreva("Digite o salário do ", cont + 1, " ° jogador: ")
-			leia(salario[cont])
-			escreva("Digite a camisa que o ", cont + 1, " ° jogador usa em campo: ")
+			escreva("Digite quantos gols o ", cont + 1, "º jogador fez: ")
+			leia(gols[cont])
+			escreva("Digite o número da camisa do ", cont + 1, "º jogador: ")
 			leia(numeroCamisa[cont])
-			totalSalario = totalSalario + salario[cont]
+			totalGols = totalGols + gols[cont]
 		}
-
 		escreva("\n")
 		escreva("---------------")
-		mediaSalario = totalSalario / 11
-		escreva("Média dos salários: ", mediaSalario)
+		mediaGols = totalGols / 11
+		escreva("Média de gols do time: ", mediaGols)
 		escreva("---------------")
 		escreva("\n")
-
-		//estrutura de repetição para ler os salários no vetor e apresentar somente os maiores que a média
+		// laço para mostrar só quem ficou acima da média
 		para (inteiro cont = 0; cont < 11; cont++) {
-			se (salario[cont] > mediaSalario) {
-				escreva("\nSalário acima da média: ", salario[cont], " - Camisa: ", numeroCamisa[cont])
+			se (gols[cont] > mediaGols) {
+				escreva("\nAcima da média: ", gols[cont], " gols - Camisa: ", numeroCamisa[cont])
 			}
 		}
 	}
 }
-/* $$$ Portugol Studio $$$ 
- * 
- * Esta seção do arquivo guarda informações do Portugol Studio.
- * Você pode apagá-la se estiver utilizando outro editor.
- * 
- * @POSICAO-CURSOR = 1106; 
- * @PONTOS-DE-PARADA = ;
- * @SIMBOLOS-INSPECIONADOS = ;
- * @FILTRO-ARVORE-TIPOS-DE-DADO = inteiro, real, logico, cadeia, caracter, vazio;
- * @FILTRO-ARVORE-TIPOS-DE-SIMBOLO = variavel, vetor, matriz, funcao;
- */

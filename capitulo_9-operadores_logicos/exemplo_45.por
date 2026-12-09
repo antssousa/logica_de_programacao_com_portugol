@@ -1,34 +1,23 @@
-//Exemplo 45
-//Você vai à praia se o tempo estiver com sol e você não tiver prova no final de semana.
+/*
+ * Exemplo 45 — Aula de Educação Física na quadra (operador e)
+ * A aula acontece na quadra externa somente se fizer sol E a quadra
+ * não estiver reservada para outro evento.
+ */
 programa
 {
-	
 	funcao inicio()
 	{
 		cadeia previsaoTempo
-		caracter temProva
+		caracter quadraReservada
 
-		escreva("Digite a previsão do tempo para o final de semana (sol ou chuva): ")
+		escreva("Digite a previsão do tempo para amanhã (sol ou chuva): ")
 		leia(previsaoTempo)
-
-		escreva("Digite s ou n para indicar se terá prova no final de semana: ")
-		leia(temProva)
-
-		se (previsaoTempo == "sol" e temProva == 'n') {
-			escreva("Obá, você vai à praia no final de semana.")
+		escreva("A quadra está reservada? Digite s ou n: ")
+		leia(quadraReservada)
+		se (previsaoTempo == "sol" e quadraReservada == 'n') {
+			escreva("Oba, a aula será na quadra.")
 		} senao {
-			escreva("Infelizmente você não vai à praia no final de semana.")
+			escreva("A aula será no ginásio coberto.")
 		}
 	}
 }
-/* $$$ Portugol Studio $$$ 
- * 
- * Esta seção do arquivo guarda informações do Portugol Studio.
- * Você pode apagá-la se estiver utilizando outro editor.
- * 
- * @POSICAO-CURSOR = 378; 
- * @PONTOS-DE-PARADA = ;
- * @SIMBOLOS-INSPECIONADOS = ;
- * @FILTRO-ARVORE-TIPOS-DE-DADO = inteiro, real, logico, cadeia, caracter, vazio;
- * @FILTRO-ARVORE-TIPOS-DE-SIMBOLO = variavel, vetor, matriz, funcao;
- */

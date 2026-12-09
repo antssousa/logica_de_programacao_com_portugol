@@ -1,32 +1,22 @@
+/*
+ * Exercício 33 — Leitores da biblioteca
+ * Leia quantas páginas cada um de 10 alunos leu no mês e conte quantos
+ * leram mais de 50 páginas.
+ */
 programa
 {
-	
 	funcao inicio()
 	{
-		inteiro numero, contador, maioresQueCinquenta
+		inteiro paginas, aluno, maisDeCinquenta
 
-		maioresQueCinquenta = 0
-
-		para (contador = 1; contador <= 10; contador++) {
-			escreva("Digite um número inteiro: ")
-			leia(numero)
-
-			se (numero > 50) {
-				maioresQueCinquenta++
+		maisDeCinquenta = 0
+		para (aluno = 1; aluno <= 10; aluno++) {
+			escreva("Páginas lidas pelo aluno ", aluno, ": ")
+			leia(paginas)
+			se (paginas > 50) {
+				maisDeCinquenta++
 			}
 		}
-
-		escreva("Quantidade de número lidos maiores que 50: ", maioresQueCinquenta)
+		escreva("Alunos que leram mais de 50 páginas: ", maisDeCinquenta)
 	}
 }
-/* $$$ Portugol Studio $$$ 
- * 
- * Esta seção do arquivo guarda informações do Portugol Studio.
- * Você pode apagá-la se estiver utilizando outro editor.
- * 
- * @POSICAO-CURSOR = 280; 
- * @PONTOS-DE-PARADA = ;
- * @SIMBOLOS-INSPECIONADOS = ;
- * @FILTRO-ARVORE-TIPOS-DE-DADO = inteiro, real, logico, cadeia, caracter, vazio;
- * @FILTRO-ARVORE-TIPOS-DE-SIMBOLO = variavel, vetor, matriz, funcao;
- */

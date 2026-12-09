@@ -1,36 +1,24 @@
-//Exemplo 38: condicional múltipla
-//Sistema para verificar qual o maior entre dois números informados pelo teclado
-//Entrando com valores iguais pelo teclado
+/*
+ * Exemplo 38 — se, senao se, senao
+ * O problema das duas notas (Exemplos 36 e 37) com uma condicional
+ * múltipla: três possibilidades, uma única estrutura.
+ */
 programa
 {
-	
 	funcao inicio()
 	{
-		inteiro numero1, numero2
+		inteiro nota1, nota2
 
-		escreva("Digite o número 1: ")
-		leia(numero1)
-
-		escreva("Digite o número 2: ")
-		leia(numero2)
-
-		se (numero1 > numero2) {
-			escreva("Número 1 maior")
-		} senao se (numero1 < numero2) {
-			escreva("Número 2 maior")
+		escreva("Digite a nota 1: ")
+		leia(nota1)
+		escreva("Digite a nota 2: ")
+		leia(nota2)
+		se (nota1 > nota2) {
+			escreva("A nota 1 é maior")
+		} senao se (nota1 < nota2) {
+			escreva("A nota 2 é maior")
 		} senao {
-			escreva("Números iguais")
+			escreva("As notas são iguais")
 		}
 	}
 }
-/* $$$ Portugol Studio $$$ 
- * 
- * Esta seção do arquivo guarda informações do Portugol Studio.
- * Você pode apagá-la se estiver utilizando outro editor.
- * 
- * @POSICAO-CURSOR = 483; 
- * @PONTOS-DE-PARADA = ;
- * @SIMBOLOS-INSPECIONADOS = ;
- * @FILTRO-ARVORE-TIPOS-DE-DADO = inteiro, real, logico, cadeia, caracter, vazio;
- * @FILTRO-ARVORE-TIPOS-DE-SIMBOLO = variavel, vetor, matriz, funcao;
- */

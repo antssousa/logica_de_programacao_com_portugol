@@ -1,38 +1,26 @@
-//Exemplo 37: condicional composto
-//Sistema para verificar qual é o maior entre dois números informados pelo teclado
-//Entrando com valores iguais pelo teclado
+/*
+ * Exemplo 37 — se dentro de se
+ * Corrigindo o Exemplo 36: primeiro verificamos se as notas são
+ * diferentes e só então qual delas é a maior.
+ */
 programa
 {
-	
 	funcao inicio()
 	{
-		inteiro numero1, numero2
+		inteiro nota1, nota2
 
-		escreva("Digite o número 1:")
-		leia(numero1)
-
-		escreva("Digite o número 2:")
-		leia(numero2)
-
-		se (numero1 != numero2) {
-			se (numero1 > numero2) {
-				escreva("Número 1 maior")
+		escreva("Digite a nota 1: ")
+		leia(nota1)
+		escreva("Digite a nota 2: ")
+		leia(nota2)
+		se (nota1 != nota2) {
+			se (nota1 > nota2) {
+				escreva("A nota 1 é maior")
 			} senao {
-				escreva("Número 2 maior")
+				escreva("A nota 2 é maior")
 			}
 		} senao {
-			escreva("Números iguais")
+			escreva("As notas são iguais")
 		}
 	}
 }
-/* $$$ Portugol Studio $$$ 
- * 
- * Esta seção do arquivo guarda informações do Portugol Studio.
- * Você pode apagá-la se estiver utilizando outro editor.
- * 
- * @POSICAO-CURSOR = 497; 
- * @PONTOS-DE-PARADA = ;
- * @SIMBOLOS-INSPECIONADOS = ;
- * @FILTRO-ARVORE-TIPOS-DE-DADO = inteiro, real, logico, cadeia, caracter, vazio;
- * @FILTRO-ARVORE-TIPOS-DE-SIMBOLO = variavel, vetor, matriz, funcao;
- */

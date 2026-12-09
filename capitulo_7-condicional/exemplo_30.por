@@ -1,27 +1,19 @@
-//Exemplo 30: condicional simples para verificar se uma pessoa é maior de idade
+/*
+ * Exemplo 30 — Pode ir sozinho à excursão?
+ * Na excursão da escola, alunos com 16 anos ou mais podem ir sem
+ * autorização dos pais. O programa lê a idade e avisa apenas quando
+ * a autorização não é necessária.
+ */
 programa
 {
-	
 	funcao inicio()
 	{
 		inteiro idade
 
 		escreva("Digite sua idade: ")
 		leia(idade)
-
-		se (idade >= 18) {
-			escreva("Maior de idade")
+		se (idade >= 16) {
+			escreva("Não precisa de autorização dos pais")
 		}
 	}
 }
-/* $$$ Portugol Studio $$$ 
- * 
- * Esta seção do arquivo guarda informações do Portugol Studio.
- * Você pode apagá-la se estiver utilizando outro editor.
- * 
- * @POSICAO-CURSOR = 229; 
- * @PONTOS-DE-PARADA = ;
- * @SIMBOLOS-INSPECIONADOS = ;
- * @FILTRO-ARVORE-TIPOS-DE-DADO = inteiro, real, logico, cadeia, caracter, vazio;
- * @FILTRO-ARVORE-TIPOS-DE-SIMBOLO = variavel, vetor, matriz, funcao;
- */

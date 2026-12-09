@@ -1,39 +1,28 @@
+/*
+ * Exercício 31 — Medidas da camiseta da turma
+ * Para a encomenda das camisetas, leia o tamanho (P, M ou G) e mostre
+ * a largura e o comprimento da peça, em metros.
+ */
 programa
 {
-	
 	funcao inicio()
 	{
 		caracter tamanho
 
-		escreva("Digite o tamanho da blusa (P, M ou G): ")
+		escreva("Digite o tamanho da camiseta (P, M ou G): ")
 		leia(tamanho)
-
 		escolha (tamanho) {
 			caso 'P':
-				escreva("O tamanho da blusa P é 0.46 X 0.55")
+				escreva("Camiseta P: 0.46 x 0.66")
 			pare
-
 			caso 'M':
-				escreva("O tamanho da blusa M é 0.51 X 0.56")
+				escreva("Camiseta M: 0.50 x 0.70")
 			pare
-
 			caso 'G':
-				escreva("O tamanho da blusa G é 0.52 X 0.58")
+				escreva("Camiseta G: 0.54 x 0.74")
 			pare
-
 			caso contrario:
 				escreva("Tamanho inválido.")
 		}
 	}
 }
-/* $$$ Portugol Studio $$$ 
- * 
- * Esta seção do arquivo guarda informações do Portugol Studio.
- * Você pode apagá-la se estiver utilizando outro editor.
- * 
- * @POSICAO-CURSOR = 415; 
- * @PONTOS-DE-PARADA = ;
- * @SIMBOLOS-INSPECIONADOS = ;
- * @FILTRO-ARVORE-TIPOS-DE-DADO = inteiro, real, logico, cadeia, caracter, vazio;
- * @FILTRO-ARVORE-TIPOS-DE-SIMBOLO = variavel, vetor, matriz, funcao;
- */

@@ -1,28 +1,19 @@
-//Exemplo 60: Exemplo de validação dos dados de entrada
+/*
+ * Exemplo 60 — Validando a idade
+ * O curso de primeiros socorros da escola aceita alunos a partir de
+ * 16 anos. O programa pede a idade de novo enquanto ela for menor que 16.
+ */
 programa
 {
-	
 	funcao inicio()
 	{
 		inteiro idade
 
-		escreva("****** Sistema para agendamento da prova CNH ******\n")
-
+		escreva("****** Inscrição no curso de primeiros socorros ******\n")
 		faca {
-			escreva("Atenção! todos os candidatos devem ser maiores que 18(anos). \n")
-			escreva("Digite a idade do candidato: ")
+			escreva("Atenção! O curso é para alunos com 16 anos ou mais. \n")
+			escreva("Digite a idade do aluno: ")
 			leia(idade)
-		} enquanto (idade < 18)
+		} enquanto (idade < 16)
 	}
 }
-/* $$$ Portugol Studio $$$ 
- * 
- * Esta seção do arquivo guarda informações do Portugol Studio.
- * Você pode apagá-la se estiver utilizando outro editor.
- * 
- * @POSICAO-CURSOR = 350; 
- * @PONTOS-DE-PARADA = ;
- * @SIMBOLOS-INSPECIONADOS = ;
- * @FILTRO-ARVORE-TIPOS-DE-DADO = inteiro, real, logico, cadeia, caracter, vazio;
- * @FILTRO-ARVORE-TIPOS-DE-SIMBOLO = variavel, vetor, matriz, funcao;
- */

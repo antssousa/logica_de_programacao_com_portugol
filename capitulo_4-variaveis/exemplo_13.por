@@ -1,24 +1,16 @@
-//Exemplo 13: atribuição de valores fixos no algoritmo
+/*
+ * Exemplo 13 — Valores fixos e troca de valor
+ * O professor de Educação Física anota a idade e o peso de um atleta da
+ * equipe de futsal. A variável pode receber um valor já na declaração e
+ * depois ter esse valor trocado.
+ */
 programa
 {
-	
 	funcao inicio()
 	{
-		inteiro idadeAtleta = 25
+		inteiro idadeAtleta = 15
 		real pesoAtleta
-
-		pesoAtleta = 75.4
-		idadeAtleta = 30
+		pesoAtleta = 58.4
+		idadeAtleta = 16
 	}
 }
-/* $$$ Portugol Studio $$$ 
- * 
- * Esta seção do arquivo guarda informações do Portugol Studio.
- * Você pode apagá-la se estiver utilizando outro editor.
- * 
- * @POSICAO-CURSOR = 177; 
- * @PONTOS-DE-PARADA = ;
- * @SIMBOLOS-INSPECIONADOS = ;
- * @FILTRO-ARVORE-TIPOS-DE-DADO = inteiro, real, logico, cadeia, caracter, vazio;
- * @FILTRO-ARVORE-TIPOS-DE-SIMBOLO = variavel, vetor, matriz, funcao;
- */

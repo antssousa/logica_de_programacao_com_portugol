@@ -1,46 +1,33 @@
-//Exemplo 83: Exemplo de função com passagem de parâmetro por valor.
+/*
+ * Exemplo 83 — Relembrando a passagem por valor
+ * O mesmo programa do Exemplo 82. Execute com mais de 10 pães de
+ * queijo e repare que o preço unitário mostrado em inicio() não mudou.
+ */
 programa
 {
-	funcao real calcularPrecoBiscoito(inteiro qtdBiscoito, real valorBiscoito) {
-		real resultado
-
-		se (qtdBiscoito > 10) {
-			valorBiscoito = valorBiscoito * 0.9
-			escreva("Desconto de 10% devido à quantidade da compra. Valor R$ ", valorBiscoito)
+	funcao real calcularTotal(inteiro quantidade, real precoUnitario) {
+		real total
+		se (quantidade > 10) {
+			precoUnitario = precoUnitario * 0.9
+			escreva("Desconto de 10% pela quantidade. Preço unitário: R$ ", precoUnitario)
 		}
-
-		resultado = valorBiscoito * qtdBiscoito
-
-		retorne resultado
+		total = precoUnitario * quantidade
+		retorne total
 	}
-	
+
 	funcao inicio()
 	{
-		inteiro quantidadeBiscoito
-		real valorBiscoito, valorPagar
+		inteiro quantidade
+		real precoUnitario, valorPagar
 
-		escreva("Digite a quantidade de biscoitos desejada: ")
-		leia(quantidadeBiscoito)
-
-		escreva("Digite o valor de biscoito desejada: ")
-		leia(valorBiscoito)
-  
-		valorPagar = calcularPrecoBiscoito(quantidadeBiscoito, valorBiscoito)
-
+		escreva("Digite a quantidade de pães de queijo: ")
+		leia(quantidade)
+		escreva("Digite o preço de um pão de queijo: ")
+		leia(precoUnitario)
+		valorPagar = calcularTotal(quantidade, precoUnitario)
 		escreva("\n")
-		escreva("O biscoito sem desconto R$ ", valorBiscoito)
+		escreva("Preço unitário em inicio(): R$ ", precoUnitario)
 		escreva("\n")
-		escreva("Valor total a ser pago é de R$ ", valorPagar)
+		escreva("Valor total a pagar: R$ ", valorPagar)
 	}
 }
-/* $$$ Portugol Studio $$$ 
- * 
- * Esta seção do arquivo guarda informações do Portugol Studio.
- * Você pode apagá-la se estiver utilizando outro editor.
- * 
- * @POSICAO-CURSOR = 400; 
- * @PONTOS-DE-PARADA = ;
- * @SIMBOLOS-INSPECIONADOS = ;
- * @FILTRO-ARVORE-TIPOS-DE-DADO = inteiro, real, logico, cadeia, caracter, vazio;
- * @FILTRO-ARVORE-TIPOS-DE-SIMBOLO = variavel, vetor, matriz, funcao;
- */

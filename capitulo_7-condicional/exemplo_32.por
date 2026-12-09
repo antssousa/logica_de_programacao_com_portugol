@@ -1,29 +1,20 @@
-//Exemplo 32: condicional simples para verificar se uma pessoa é maior de idade
+/*
+ * Exemplo 32 — se e senao
+ * O mesmo programa com senao: se a condição for falsa, executa o outro
+ * bloco. Assim a condição é testada uma vez só.
+ */
 programa
 {
-	
 	funcao inicio()
 	{
 		inteiro idade
 
 		escreva("Digite sua idade: ")
 		leia(idade)
-
-		se (idade >= 18) {
-			escreva("Maior de idade")
+		se (idade >= 16) {
+			escreva("Não precisa de autorização dos pais")
 		} senao {
-			escreva("Menor de idade")
+			escreva("Precisa trazer a autorização assinada")
 		}
 	}
 }
-/* $$$ Portugol Studio $$$ 
- * 
- * Esta seção do arquivo guarda informações do Portugol Studio.
- * Você pode apagá-la se estiver utilizando outro editor.
- * 
- * @POSICAO-CURSOR = 181; 
- * @PONTOS-DE-PARADA = ;
- * @SIMBOLOS-INSPECIONADOS = ;
- * @FILTRO-ARVORE-TIPOS-DE-DADO = inteiro, real, logico, cadeia, caracter, vazio;
- * @FILTRO-ARVORE-TIPOS-DE-SIMBOLO = variavel, vetor, matriz, funcao;
- */

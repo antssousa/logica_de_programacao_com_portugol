@@ -1,33 +1,21 @@
-//Exemplo 55: Algoritmo de uma clínica para vacinação de 30 (trinta) recém-nascidos com a vacina BCG
+/*
+ * Exemplo 55 — enquanto com contador
+ * Na campanha de doação de livros, 30 alunos trouxeram livros. O
+ * programa lê quantos livros cada um trouxe e mostra a média por aluno.
+ */
 programa
-{  
-	
+{
 	funcao inicio()
 	{
-		inteiro totalDiasNascimento = 0, diasNascimento, contador
+		inteiro totalLivros = 0, livros, contador
 
 		contador = 1
-
 		enquanto (contador <= 30) {
-			escreva("Digite a quantidade de dias do recém-nascido: ")
-			leia(diasNascimento)
-
-			totalDiasNascimento = totalDiasNascimento + diasNascimento
-
+			escreva("Quantos livros o aluno ", contador, " trouxe? ")
+			leia(livros)
+			totalLivros = totalLivros + livros
 			contador++
 		}
-
-		escreva("\nMédia dos bebês vacinados no dia foi de : ", totalDiasNascimento / 30, " dias.")
+		escreva("\nMédia de livros por aluno: ", totalLivros / 30, " livro(s).")
 	}
 }
-/* $$$ Portugol Studio $$$ 
- * 
- * Esta seção do arquivo guarda informações do Portugol Studio.
- * Você pode apagá-la se estiver utilizando outro editor.
- * 
- * @POSICAO-CURSOR = 415; 
- * @PONTOS-DE-PARADA = ;
- * @SIMBOLOS-INSPECIONADOS = ;
- * @FILTRO-ARVORE-TIPOS-DE-DADO = inteiro, real, logico, cadeia, caracter, vazio;
- * @FILTRO-ARVORE-TIPOS-DE-SIMBOLO = variavel, vetor, matriz, funcao;
- */

@@ -1,30 +1,20 @@
+/*
+ * Exercício 32 — Latinhas recicladas
+ * Cinco grupos da turma recolheram latinhas para a campanha de
+ * reciclagem. Leia quantas latinhas cada grupo trouxe e mostre o total.
+ */
 programa
 {
-	
 	funcao inicio()
 	{
-		inteiro numero, contador, soma
+		inteiro latinhas, grupo, soma
 
 		soma = 0
-		
-		para (contador = 1; contador <= 5; contador++) {
-			escreva("Digite um número inteiro: ")
-			leia(numero)
-
-			soma = soma + numero
+		para (grupo = 1; grupo <= 5; grupo++) {
+			escreva("Latinhas do grupo ", grupo, ": ")
+			leia(latinhas)
+			soma = soma + latinhas
 		}
-
-		escreva("A soma de todos os números equivale a ", soma)
+		escreva("Total de latinhas recolhidas: ", soma)
 	}
 }
-/* $$$ Portugol Studio $$$ 
- * 
- * Esta seção do arquivo guarda informações do Portugol Studio.
- * Você pode apagá-la se estiver utilizando outro editor.
- * 
- * @POSICAO-CURSOR = 280; 
- * @PONTOS-DE-PARADA = ;
- * @SIMBOLOS-INSPECIONADOS = ;
- * @FILTRO-ARVORE-TIPOS-DE-DADO = inteiro, real, logico, cadeia, caracter, vazio;
- * @FILTRO-ARVORE-TIPOS-DE-SIMBOLO = variavel, vetor, matriz, funcao;
- */
