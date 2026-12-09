@@ -1,0 +1,21 @@
+name: Verificar capítulos
+
+on:
+  pull_request:
+    paths: ["livro/**", "scripts/**", "tests/**"]
+  push:
+    branches: [main]
+    paths: ["livro/**", "scripts/**", "tests/**"]
+
+jobs:
+  verificar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Testes do verificador
+        run: python3 -m unittest discover -s tests -v
+      - name: Modelo obrigatório dos capítulos
+        run: python3 scripts/verificar_capitulo.py
