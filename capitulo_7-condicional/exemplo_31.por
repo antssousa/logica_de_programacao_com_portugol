@@ -1,31 +1,21 @@
-//Exemplo 31: condicional simples para verificar se uma pessoa é maior de idade
+/*
+ * Exemplo 31 — Dois se separados
+ * Para avisar também quem precisa da autorização, a primeira ideia é
+ * usar um segundo se com a condição contrária.
+ */
 programa
 {
-	
 	funcao inicio()
 	{
 		inteiro idade
 
 		escreva("Digite sua idade: ")
 		leia(idade)
-
-		se (idade >= 18) {
-			escreva("Maior de idade")
+		se (idade >= 16) {
+			escreva("Não precisa de autorização dos pais")
 		}
-
-		se (idade < 18) {
-			escreva("Menor de idade")
+		se (idade < 16) {
+			escreva("Precisa trazer a autorização assinada")
 		}
 	}
 }
-/* $$$ Portugol Studio $$$ 
- * 
- * Esta seção do arquivo guarda informações do Portugol Studio.
- * Você pode apagá-la se estiver utilizando outro editor.
- * 
- * @POSICAO-CURSOR = 235; 
- * @PONTOS-DE-PARADA = ;
- * @SIMBOLOS-INSPECIONADOS = ;
- * @FILTRO-ARVORE-TIPOS-DE-DADO = inteiro, real, logico, cadeia, caracter, vazio;
- * @FILTRO-ARVORE-TIPOS-DE-SIMBOLO = variavel, vetor, matriz, funcao;
- */

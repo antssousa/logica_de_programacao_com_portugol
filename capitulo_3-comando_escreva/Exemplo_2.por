@@ -1,20 +1,12 @@
-//Exemplo 2: código com o comando escreva
+/*
+ * Exemplo 2 — O comando escreva
+ * A professora Helena quer que o computador do laboratório mostre o
+ * nome da disciplina assim que o programa for executado.
+ */
 programa
 {
-	
 	funcao inicio()
 	{
-		escreva("Casa do Código")
+		escreva("Lógica de Programação - Turma 1A")
 	}
 }
-/* $$$ Portugol Studio $$$ 
- * 
- * Esta seção do arquivo guarda informações do Portugol Studio.
- * Você pode apagá-la se estiver utilizando outro editor.
- * 
- * @POSICAO-CURSOR = 108; 
- * @PONTOS-DE-PARADA = ;
- * @SIMBOLOS-INSPECIONADOS = ;
- * @FILTRO-ARVORE-TIPOS-DE-DADO = inteiro, real, logico, cadeia, caracter, vazio;
- * @FILTRO-ARVORE-TIPOS-DE-SIMBOLO = variavel, vetor, matriz, funcao;
- */

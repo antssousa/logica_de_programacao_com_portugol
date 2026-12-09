@@ -1,71 +1,69 @@
+/*
+ * Exercício 52 — Entrega do uniforme
+ * A loja que faz o uniforme da escola cobra uma taxa de entrega que
+ * depende do prazo: 3 dias úteis (R$ 25), 5 dias (R$ 20), 7 dias
+ * (R$ 15) ou 10 dias (R$ 10). Crie uma função para cada prazo, que
+ * recebe o valor da compra e retorna o total com a taxa. Repita até o
+ * usuário escolher 5 (Sair).
+ */
 programa
-{	
-
-	funcao real entregaEmTresDiasUteis(real valorPago) {
-		retorne valorPago + 25.0
+{
+	funcao real entregaEmTresDiasUteis(real valorCompra) {
+		retorne valorCompra + 25.0
 	}
 
-	funcao real entregaEmCincoDiasUteis(real valorPago) {
-		retorne valorPago + 20.0
+	funcao real entregaEmCincoDiasUteis(real valorCompra) {
+		retorne valorCompra + 20.0
 	}
 
-	funcao real entregaEmSeteDiasUteis(real valorPago) {
-		retorne valorPago + 15.0
+	funcao real entregaEmSeteDiasUteis(real valorCompra) {
+		retorne valorCompra + 15.0
 	}
 
-	funcao real entregaEmDezDiasUteis(real valorPago) {
-		retorne valorPago + 10.0
+	funcao real entregaEmDezDiasUteis(real valorCompra) {
+		retorne valorCompra + 10.0
 	}
 
 	funcao exibeValorTotal(real valorTotal) {
-		escreva("\nO valor total a ser pago é R$ ", valorTotal)
+		escreva("\nO valor total a pagar é R$ ", valorTotal)
 	}
-
 
 	funcao inicio()
 	{
-		real valorPago, valorTotal
+		real valorCompra, valorTotal
 		inteiro prazo
 
-		faca  {
-			escreva("\n--------------------|LIVRARIA|--------------------")
+		faca {
+			escreva("\n--------------------|UNIFORMES|--------------------")
 			escreva("\n1 - Entrega em 3 dias úteis.")
 			escreva("\n2 - Entrega em 5 dias úteis.")
 			escreva("\n3 - Entrega em 7 dias úteis.")
 			escreva("\n4 - Entrega em 10 dias úteis.")
 			escreva("\n5 - Sair.")
-	
-			escreva("\nDigite o total a ser pago pelo cliente: R$ ")
-			leia(valorPago)
-	
+			escreva("\nDigite o valor da compra: R$ ")
+			leia(valorCompra)
 			escreva("Digite o prazo de entrega desejado: ")
 			leia(prazo)
-	
 			escolha (prazo) {
 				caso 1:
-					entregaEmTresDiasUteis(valorPago)
-					valorTotal = entregaEmTresDiasUteis(valorPago)
+					valorTotal = entregaEmTresDiasUteis(valorCompra)
 					exibeValorTotal(valorTotal)
 				pare
-	
 				caso 2:
-					entregaEmCincoDiasUteis(valorPago)
-					valorTotal = entregaEmCincoDiasUteis(valorPago)
+					valorTotal = entregaEmCincoDiasUteis(valorCompra)
 					exibeValorTotal(valorTotal)
 				pare
-	
 				caso 3:
-					entregaEmSeteDiasUteis(valorPago)
-					valorTotal = entregaEmSeteDiasUteis(valorPago)
+					valorTotal = entregaEmSeteDiasUteis(valorCompra)
 					exibeValorTotal(valorTotal)
 				pare
-	
 				caso 4:
-					entregaEmDezDiasUteis(valorPago)
-					valorTotal = entregaEmDezDiasUteis(valorPago)
+					valorTotal = entregaEmDezDiasUteis(valorCompra)
 					exibeValorTotal(valorTotal)
 				pare
-	
+				caso 5:
+					escreva("\nSaindo do sistema.")
+				pare
 				caso contrario:
 					escreva("\nPrazo inválido!")
 			}
@@ -73,14 +71,3 @@ programa
 		} enquanto (prazo != 5)
 	}
 }
-/* $$$ Portugol Studio $$$ 
- * 
- * Esta seção do arquivo guarda informações do Portugol Studio.
- * Você pode apagá-la se estiver utilizando outro editor.
- * 
- * @POSICAO-CURSOR = 1696; 
- * @PONTOS-DE-PARADA = ;
- * @SIMBOLOS-INSPECIONADOS = ;
- * @FILTRO-ARVORE-TIPOS-DE-DADO = inteiro, real, logico, cadeia, caracter, vazio;
- * @FILTRO-ARVORE-TIPOS-DE-SIMBOLO = variavel, vetor, matriz, funcao;
- */

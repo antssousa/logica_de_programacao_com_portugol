@@ -1,20 +1,12 @@
-//Exemplo 3: código com erro na sintaxe do comando escreva
+/*
+ * Exemplo 3 — Um erro de sintaxe (este programa NÃO compila de propósito)
+ * O Caio copiou o Exemplo 2, mas esqueceu de fechar o parêntese do
+ * escreva. Execute e leia a mensagem de erro que o Portugol Studio mostra.
+ */
 programa
 {
-	
 	funcao inicio()
 	{
-		escreva("Casa do código"
+		escreva("Lógica de Programação - Turma 1A"
 	}
 }
-/* $$$ Portugol Studio $$$ 
- * 
- * Esta seção do arquivo guarda informações do Portugol Studio.
- * Você pode apagá-la se estiver utilizando outro editor.
- * 
- * @POSICAO-CURSOR = 123; 
- * @PONTOS-DE-PARADA = ;
- * @SIMBOLOS-INSPECIONADOS = ;
- * @FILTRO-ARVORE-TIPOS-DE-DADO = inteiro, real, logico, cadeia, caracter, vazio;
- * @FILTRO-ARVORE-TIPOS-DE-SIMBOLO = variavel, vetor, matriz, funcao;
- */

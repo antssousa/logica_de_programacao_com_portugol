@@ -1,7 +1,10 @@
-//Exemplo 52: Apresentar a tabuada de 3 de forma decrescente.
+/*
+ * Exemplo 52 — Contando para trás
+ * A tabuada do 3 em ordem decrescente: o contador começa em 10 e
+ * diminui de 1 em 1 com contador--.
+ */
 programa
 {
-	
 	funcao inicio()
 	{
 		inteiro contador
@@ -12,14 +15,3 @@ programa
 		}
 	}
 }
-/* $$$ Portugol Studio $$$ 
- * 
- * Esta seção do arquivo guarda informações do Portugol Studio.
- * Você pode apagá-la se estiver utilizando outro editor.
- * 
- * @POSICAO-CURSOR = 239; 
- * @PONTOS-DE-PARADA = ;
- * @SIMBOLOS-INSPECIONADOS = ;
- * @FILTRO-ARVORE-TIPOS-DE-DADO = inteiro, real, logico, cadeia, caracter, vazio;
- * @FILTRO-ARVORE-TIPOS-DE-SIMBOLO = variavel, vetor, matriz, funcao;
- */

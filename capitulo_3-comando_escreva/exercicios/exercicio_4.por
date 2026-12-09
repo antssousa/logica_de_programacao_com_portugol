@@ -1,19 +1,12 @@
+/*
+ * Exercício 4 — Mensagem de boas-vindas
+ * Escreva um programa que dê as boas-vindas aos alunos no primeiro dia
+ * de aula de Lógica de Programação.
+ */
 programa
 {
-	
 	funcao inicio()
 	{
-		escreva("Sejam bem-vindos ao livro sobre Algoritmos da Casa do Código")
+		escreva("Sejam bem-vindos às aulas de Lógica de Programação com Portugol!")
 	}
 }
-/* $$$ Portugol Studio $$$ 
- * 
- * Esta seção do arquivo guarda informações do Portugol Studio.
- * Você pode apagá-la se estiver utilizando outro editor.
- * 
- * @POSICAO-CURSOR = 109; 
- * @PONTOS-DE-PARADA = ;
- * @SIMBOLOS-INSPECIONADOS = ;
- * @FILTRO-ARVORE-TIPOS-DE-DADO = inteiro, real, logico, cadeia, caracter, vazio;
- * @FILTRO-ARVORE-TIPOS-DE-SIMBOLO = variavel, vetor, matriz, funcao;
- */

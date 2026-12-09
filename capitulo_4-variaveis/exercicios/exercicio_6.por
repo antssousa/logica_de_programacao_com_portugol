@@ -1,36 +1,30 @@
+/*
+ * Exercício 6 — Ficha do aluno
+ * A secretaria precisa de um programa que guarde e mostre os dados de
+ * um aluno: nome, turno, matrícula, data de nascimento e ano que cursa.
+ * Atribua valores fixos e exiba todos eles, um por linha.
+ */
 programa
 {
-	
 	funcao inicio()
 	{
 		cadeia nomeAluno
-		caracter generoAluno
+		caracter turnoAluno
 		inteiro matriculaAluno
 		cadeia dataNascimentoAluno
-		inteiro serieAluno
+		inteiro anoAluno
 
-		nomeAluno = "Lucas Pereira de Lima"
-		generoAluno = 'M'
+		nomeAluno = "Beatriz Souza"
+		turnoAluno = 'M'
 		matriculaAluno = 2234
-		dataNascimentoAluno = "15/04/1999"
-		serieAluno = 9
+		dataNascimentoAluno = "15/04/2010"
+		anoAluno = 1
 
 		escreva("Informações do Aluno\n")
 		escreva("Nome: ", nomeAluno, "\n")
-		escreva("Gênero: ", generoAluno, "\n")
+		escreva("Turno (M/T/N): ", turnoAluno, "\n")
 		escreva("Matrícula: ", matriculaAluno, "\n")
 		escreva("Data de nascimento: ", dataNascimentoAluno, "\n")
-		escreva("Série: ", serieAluno)
+		escreva("Ano: ", anoAluno, "º")
 	}
 }
-/* $$$ Portugol Studio $$$ 
- * 
- * Esta seção do arquivo guarda informações do Portugol Studio.
- * Você pode apagá-la se estiver utilizando outro editor.
- * 
- * @POSICAO-CURSOR = 154; 
- * @PONTOS-DE-PARADA = ;
- * @SIMBOLOS-INSPECIONADOS = ;
- * @FILTRO-ARVORE-TIPOS-DE-DADO = inteiro, real, logico, cadeia, caracter, vazio;
- * @FILTRO-ARVORE-TIPOS-DE-SIMBOLO = variavel, vetor, matriz, funcao;
- */

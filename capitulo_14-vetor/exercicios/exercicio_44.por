@@ -1,27 +1,23 @@
+/*
+ * Exercício 44 — Cartão fidelidade da cantina
+ * A cada 10 lanches registrados no cartão, o próximo é grátis. Guarde
+ * em um vetor o valor dos 10 lanches e, no fim, mostre o total gasto e
+ * a mensagem do prêmio.
+ */
 programa
 {
-	
 	funcao inicio()
 	{
-		real catelaFidelizacao[10]
+		real cartaoFidelidade[10], total
 		inteiro contador
 
+		total = 0.0
 		para (contador = 0; contador < 10; contador++) {
-			escreva("Digite o valor pago: R$ ")
-			leia(catelaFidelizacao[contador])
+			escreva("Valor do ", contador + 1, "º lanche: R$ ")
+			leia(cartaoFidelidade[contador])
+			total = total + cartaoFidelidade[contador]
 		}
-
-		escreva("\nHoje o seu almoço é uma cortesia da casa. Parabéns!")
+		escreva("\nTotal gasto nos 10 lanches: R$ ", total)
+		escreva("\nParabéns! O seu próximo lanche é grátis.")
 	}
 }
-/* $$$ Portugol Studio $$$ 
- * 
- * Esta seção do arquivo guarda informações do Portugol Studio.
- * Você pode apagá-la se estiver utilizando outro editor.
- * 
- * @POSICAO-CURSOR = 217; 
- * @PONTOS-DE-PARADA = ;
- * @SIMBOLOS-INSPECIONADOS = ;
- * @FILTRO-ARVORE-TIPOS-DE-DADO = inteiro, real, logico, cadeia, caracter, vazio;
- * @FILTRO-ARVORE-TIPOS-DE-SIMBOLO = variavel, vetor, matriz, funcao;
- */

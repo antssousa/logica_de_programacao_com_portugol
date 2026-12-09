@@ -1,27 +1,19 @@
-//Exemplo 27: algoritmo do exemplo da compra do videogame
+/*
+ * Exemplo 27 — A primeira decisão
+ * O Caio juntou R$ 350,00 da mesada para comprar um fone de ouvido. O
+ * programa lê o preço anunciado e só mostra a mensagem se o dinheiro
+ * for suficiente.
+ */
 programa
 {
-	
 	funcao inicio()
 	{
-		real precoVideoGame
+		real precoFone
 
-		escreva("Digite o preço do anúncio do videogame: ")
-		leia(precoVideoGame)
-
-		se (precoVideoGame <= 1200.00) {
-			escreva("Oba! Tenho dinheiro para comprar meu videogame.")
+		escreva("Digite o preço anunciado do fone de ouvido: ")
+		leia(precoFone)
+		se (precoFone <= 350.00) {
+			escreva("Oba! Tenho dinheiro para comprar o fone.")
 		}
 	}
 }
-/* $$$ Portugol Studio $$$ 
- * 
- * Esta seção do arquivo guarda informações do Portugol Studio.
- * Você pode apagá-la se estiver utilizando outro editor.
- * 
- * @POSICAO-CURSOR = 293; 
- * @PONTOS-DE-PARADA = ;
- * @SIMBOLOS-INSPECIONADOS = ;
- * @FILTRO-ARVORE-TIPOS-DE-DADO = inteiro, real, logico, cadeia, caracter, vazio;
- * @FILTRO-ARVORE-TIPOS-DE-SIMBOLO = variavel, vetor, matriz, funcao;
- */

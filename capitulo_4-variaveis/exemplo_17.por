@@ -1,22 +1,14 @@
-//Exemplo 17: exibição na tela de valor de uma variável
+/*
+ * Exemplo 17 — Texto e variável juntos
+ * Para a mensagem ficar clara, o escreva mistura texto (entre aspas) e
+ * variável, separados por vírgula.
+ */
 programa
 {
-	
 	funcao inicio()
 	{
-		inteiro idade, anoNascimento = 1981, anoAtual = 2021
+		inteiro idade, anoNascimento = 2010, anoAtual = 2026
 		idade = anoAtual - anoNascimento
-		escreva("Você tem ", idade, " anos.")
+		escreva("A Bia completa ", idade, " anos este ano.")
 	}
 }
-/* $$$ Portugol Studio $$$ 
- * 
- * Esta seção do arquivo guarda informações do Portugol Studio.
- * Você pode apagá-la se estiver utilizando outro editor.
- * 
- * @POSICAO-CURSOR = 223; 
- * @PONTOS-DE-PARADA = ;
- * @SIMBOLOS-INSPECIONADOS = ;
- * @FILTRO-ARVORE-TIPOS-DE-DADO = inteiro, real, logico, cadeia, caracter, vazio;
- * @FILTRO-ARVORE-TIPOS-DE-SIMBOLO = variavel, vetor, matriz, funcao;
- */

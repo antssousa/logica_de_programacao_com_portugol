@@ -1,23 +1,15 @@
-//Exemplo 5: código com \n
+/*
+ * Exemplo 5 — Quebrando a linha com \n
+ * A mesma classificação do Exemplo 4, agora com \n no fim de cada texto
+ * para que cada turma apareça em uma linha.
+ */
 programa
 {
-	
 	funcao inicio()
 	{
-		escreva("Tabela do campeonato brasileiro 2020 \n")
-		escreva("1 Flamengo 71 \n")
-		escreva("2 Internacional 70 \n")
-		escreva("3 Atlético-MG 68 \n")
+		escreva("Torneio de queimada - classificação \n")
+		escreva("1 Turma 1A 9 \n")
+		escreva("2 Turma 1B 7 \n")
+		escreva("3 Turma 1C 4 \n")
 	}
 }
-/* $$$ Portugol Studio $$$ 
- * 
- * Esta seção do arquivo guarda informações do Portugol Studio.
- * Você pode apagá-la se estiver utilizando outro editor.
- * 
- * @POSICAO-CURSOR = 213; 
- * @PONTOS-DE-PARADA = ;
- * @SIMBOLOS-INSPECIONADOS = ;
- * @FILTRO-ARVORE-TIPOS-DE-DADO = inteiro, real, logico, cadeia, caracter, vazio;
- * @FILTRO-ARVORE-TIPOS-DE-SIMBOLO = variavel, vetor, matriz, funcao;
- */

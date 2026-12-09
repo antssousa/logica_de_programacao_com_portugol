@@ -1,33 +1,23 @@
+/*
+ * Exercício 34 — Time de vôlei
+ * O professor de Educação Física mediu os 12 alunos que querem entrar
+ * no time de vôlei. Leia as alturas e conte quantos têm mais de 1.75 m.
+ */
 programa
 {
-	
 	funcao inicio()
 	{
 		real altura
-		inteiro contador, quantidadeAtletasMaisUmNoventa
+		inteiro aluno, maisDeUmSetentaECinco
 
-		quantidadeAtletasMaisUmNoventa = 0
-
-		para (contador = 1; contador <= 12; contador++) {
-			escreva("Digite a altura do atleta: ")
+		maisDeUmSetentaECinco = 0
+		para (aluno = 1; aluno <= 12; aluno++) {
+			escreva("Digite a altura do aluno ", aluno, ": ")
 			leia(altura)
-
-			se (altura > 1.90) {
-				quantidadeAtletasMaisUmNoventa++
+			se (altura > 1.75) {
+				maisDeUmSetentaECinco++
 			}
 		}
-
-		escreva("Número de atletas com mais de 1.90: ", quantidadeAtletasMaisUmNoventa)
+		escreva("Alunos com mais de 1.75 m: ", maisDeUmSetentaECinco)
 	}
 }
-/* $$$ Portugol Studio $$$ 
- * 
- * Esta seção do arquivo guarda informações do Portugol Studio.
- * Você pode apagá-la se estiver utilizando outro editor.
- * 
- * @POSICAO-CURSOR = 404; 
- * @PONTOS-DE-PARADA = ;
- * @SIMBOLOS-INSPECIONADOS = ;
- * @FILTRO-ARVORE-TIPOS-DE-DADO = inteiro, real, logico, cadeia, caracter, vazio;
- * @FILTRO-ARVORE-TIPOS-DE-SIMBOLO = variavel, vetor, matriz, funcao;
- */

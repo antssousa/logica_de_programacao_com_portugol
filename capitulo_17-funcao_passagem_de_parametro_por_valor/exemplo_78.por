@@ -1,27 +1,18 @@
-//Exemplo 78: Exemplo de variável local criada dentro de um escopo do comando se
+/*
+ * Exemplo 78 — Variável local fora do escopo (este programa NÃO compila de propósito)
+ * A variável notaAjustada foi declarada dentro do bloco do se, então
+ * só existe ali. Ao tentar usá-la depois do se, o Portugol Studio
+ * avisa que ela não foi declarada neste escopo.
+ */
 programa
 {
 	funcao inicio()
 	{
-		
-	inteiro idade = 18
+		inteiro nota = 6
 
-	se (idade == 18) {
-		inteiro novaIdadeLocal = 20
-	}
-
-	escreva("Nova idade é ", novaIdadeLocal)
-	
+		se (nota == 6) {
+			inteiro notaAjustada = 7
+		}
+		escreva("A nota ajustada é ", notaAjustada)
 	}
 }
-/* $$$ Portugol Studio $$$ 
- * 
- * Esta seção do arquivo guarda informações do Portugol Studio.
- * Você pode apagá-la se estiver utilizando outro editor.
- * 
- * @POSICAO-CURSOR = 193; 
- * @PONTOS-DE-PARADA = ;
- * @SIMBOLOS-INSPECIONADOS = ;
- * @FILTRO-ARVORE-TIPOS-DE-DADO = inteiro, real, logico, cadeia, caracter, vazio;
- * @FILTRO-ARVORE-TIPOS-DE-SIMBOLO = variavel, vetor, matriz, funcao;
- */

@@ -1,22 +1,14 @@
-//Exemplo 16: exibição na tela de valor de uma variável
+/*
+ * Exemplo 16 — Mostrando o valor de uma variável
+ * O mesmo cálculo do Exemplo 15, agora exibindo o resultado. Repare que
+ * a variável vai no escreva sem aspas.
+ */
 programa
 {
-	
 	funcao inicio()
 	{
-		inteiro idade, anoNascimento = 1981, anoAtual = 2021
+		inteiro idade, anoNascimento = 2010, anoAtual = 2026
 		idade = anoAtual - anoNascimento
 		escreva(idade)
 	}
 }
-/* $$$ Portugol Studio $$$ 
- * 
- * Esta seção do arquivo guarda informações do Portugol Studio.
- * Você pode apagá-la se estiver utilizando outro editor.
- * 
- * @POSICAO-CURSOR = 207; 
- * @PONTOS-DE-PARADA = ;
- * @SIMBOLOS-INSPECIONADOS = ;
- * @FILTRO-ARVORE-TIPOS-DE-DADO = inteiro, real, logico, cadeia, caracter, vazio;
- * @FILTRO-ARVORE-TIPOS-DE-SIMBOLO = variavel, vetor, matriz, funcao;
- */

@@ -1,10 +1,14 @@
-//Exemplo 71: Algoritmo para armazenar 6 notas de 15 alunos e mais a média final do aluno
+/*
+ * Exemplo 71 — Notas do grupo de estudos
+ * O grupo de estudos da Bia tem 3 alunos, e cada um fez 6 avaliações.
+ * A matriz tem uma linha por aluno e 7 colunas: as colunas 0 a 5 guardam
+ * as notas e a coluna 6 guarda a média.
+ */
 programa
 {
-	
 	funcao inicio()
 	{
-		real notasAlunos[15][7], totalNotaAluno
+		real notasAlunos[3][7], totalNotaAluno
 		inteiro linha, coluna
 
 		para (linha = 0; linha < 3; linha++) {
@@ -15,9 +19,8 @@ programa
 				leia(notasAlunos[linha][coluna])
 				totalNotaAluno = totalNotaAluno + notasAlunos[linha][coluna]
 			}
-			notasAlunos[linha][7] = totalNotaAluno / 6
+			notasAlunos[linha][6] = totalNotaAluno / 6
 		}
-
 		para (linha = 0; linha < 3; linha++) {
 			escreva("\n")
 			para (coluna = 0; coluna < 7; coluna++) {
@@ -26,14 +29,3 @@ programa
 		}
 	}
 }
-/* $$$ Portugol Studio $$$ 
- * 
- * Esta seção do arquivo guarda informações do Portugol Studio.
- * Você pode apagá-la se estiver utilizando outro editor.
- * 
- * @POSICAO-CURSOR = 552; 
- * @PONTOS-DE-PARADA = ;
- * @SIMBOLOS-INSPECIONADOS = ;
- * @FILTRO-ARVORE-TIPOS-DE-DADO = inteiro, real, logico, cadeia, caracter, vazio;
- * @FILTRO-ARVORE-TIPOS-DE-SIMBOLO = variavel, vetor, matriz, funcao;
- */

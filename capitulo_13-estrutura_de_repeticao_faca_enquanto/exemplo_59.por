@@ -1,32 +1,24 @@
-//Exemplo 59: Exemplo de utilização do comando faça enquanto para exibição do menu
+/*
+ * Exemplo 59 — Menu que se repete
+ * O menu do Sistema de Notas da Turma 1A aparece de novo até o usuário
+ * escolher a opção 5 (Sair). Cada opção ainda será programada.
+ */
 programa
 {
-	
 	funcao inicio()
 	{
 		inteiro opcao
 
 		faca {
-			escreva("****** MENU DE PRODUTOS ******\n\n")
-			escreva("1 - Cadastrar novo produto\n")
-			escreva("2 - Listar produtos\n")
-			escreva("3 - Alterar produto\n")
-			escreva("4 - Excluir produto\n")
+			escreva("****** SISTEMA DE NOTAS - TURMA 1A ******\n\n")
+			escreva("1 - Cadastrar aluno\n")
+			escreva("2 - Listar alunos\n")
+			escreva("3 - Lançar nota\n")
+			escreva("4 - Excluir aluno\n")
 			escreva("5 - Sair\n")
 			escreva("Digite a opção desejada: ")
 			leia(opcao)
-			//condicional para cada um dos itens do menu
+			// aqui entrará uma condicional para cada item do menu
 		} enquanto (opcao != 5)
 	}
 }
-/* $$$ Portugol Studio $$$ 
- * 
- * Esta seção do arquivo guarda informações do Portugol Studio.
- * Você pode apagá-la se estiver utilizando outro editor.
- * 
- * @POSICAO-CURSOR = 474; 
- * @PONTOS-DE-PARADA = ;
- * @SIMBOLOS-INSPECIONADOS = ;
- * @FILTRO-ARVORE-TIPOS-DE-DADO = inteiro, real, logico, cadeia, caracter, vazio;
- * @FILTRO-ARVORE-TIPOS-DE-SIMBOLO = variavel, vetor, matriz, funcao;
- */

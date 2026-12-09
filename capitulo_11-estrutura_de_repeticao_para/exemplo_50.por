@@ -1,7 +1,10 @@
-//Exemplo 50: Algoritmo para imprimir a tabuada de 3
+/*
+ * Exemplo 50 — Tabuada do 3
+ * O contador vai de 1 a 10 e, a cada volta, o programa mostra o
+ * contador multiplicado por 3.
+ */
 programa
 {
-	
 	funcao inicio()
 	{
 		inteiro contador
@@ -12,14 +15,3 @@ programa
 		}
 	}
 }
-/* $$$ Portugol Studio $$$ 
- * 
- * Esta seção do arquivo guarda informações do Portugol Studio.
- * Você pode apagá-la se estiver utilizando outro editor.
- * 
- * @POSICAO-CURSOR = 202; 
- * @PONTOS-DE-PARADA = ;
- * @SIMBOLOS-INSPECIONADOS = ;
- * @FILTRO-ARVORE-TIPOS-DE-DADO = inteiro, real, logico, cadeia, caracter, vazio;
- * @FILTRO-ARVORE-TIPOS-DE-SIMBOLO = variavel, vetor, matriz, funcao;
- */

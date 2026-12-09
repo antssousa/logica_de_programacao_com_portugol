@@ -1,16 +1,18 @@
-//Exemplo 74: Exemplo de função sem retorno
+/*
+ * Exemplo 74 — Uma função que ninguém chama
+ * A Bia criou a função calcularDesconto para a cantina, mas esqueceu de
+ * chamá-la em inicio(). Execute: a mensagem da função não aparece,
+ * porque uma função só roda quando é chamada.
+ */
 programa
 {
-	funcao calcularPorcentagem() {
-			escreva("Dentro da função calcular porcentagem\n")
-
-			real numero = 30.0, porcentagem = 20.0, resultado
-
-			resultado = (numero * (porcentagem / 100))
-
-			escreva("O resultado da porcentagem é ", resultado)
+	funcao calcularDesconto() {
+		escreva("Dentro da função calcularDesconto\n")
+		real preco = 30.0, porcentagem = 20.0, desconto
+		desconto = preco * (porcentagem / 100)
+		escreva("O desconto é de R$ ", desconto)
 	}
-	
+
 	funcao inicio()
 	{
 		escreva("Início do programa principal")
@@ -18,14 +20,3 @@ programa
 		escreva("Final do programa principal")
 	}
 }
-/* $$$ Portugol Studio $$$ 
- * 
- * Esta seção do arquivo guarda informações do Portugol Studio.
- * Você pode apagá-la se estiver utilizando outro editor.
- * 
- * @POSICAO-CURSOR = 424; 
- * @PONTOS-DE-PARADA = ;
- * @SIMBOLOS-INSPECIONADOS = ;
- * @FILTRO-ARVORE-TIPOS-DE-DADO = inteiro, real, logico, cadeia, caracter, vazio;
- * @FILTRO-ARVORE-TIPOS-DE-SIMBOLO = variavel, vetor, matriz, funcao;
- */

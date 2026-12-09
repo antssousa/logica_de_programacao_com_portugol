@@ -1,26 +1,18 @@
-//Exemplo 28: condicional simples para verificar se a pessoa tem altura mínima para entrar no brinquedo
+/*
+ * Exemplo 28 — Condição falsa no limite
+ * Na gincana, a parede de escalada exige altura MAIOR que 1.50 m. Com
+ * altura de exatamente 1.50 a condição é falsa, então a mensagem não
+ * aparece, mas o programa continua depois do se.
+ */
 programa
 {
-	
 	funcao inicio()
 	{
-		real altura = 1.65
+		real altura = 1.50
 
-		se (altura > 1.65) {
-			escreva("Altura permitida")
+		se (altura > 1.50) {
+			escreva("Pode subir na parede de escalada")
 		}
-
-		escreva("\nContinuação do algoritmo")
+		escreva("\nContinuação do programa")
 	}
 }
-/* $$$ Portugol Studio $$$ 
- * 
- * Esta seção do arquivo guarda informações do Portugol Studio.
- * Você pode apagá-la se estiver utilizando outro editor.
- * 
- * @POSICAO-CURSOR = 162; 
- * @PONTOS-DE-PARADA = ;
- * @SIMBOLOS-INSPECIONADOS = ;
- * @FILTRO-ARVORE-TIPOS-DE-DADO = inteiro, real, logico, cadeia, caracter, vazio;
- * @FILTRO-ARVORE-TIPOS-DE-SIMBOLO = variavel, vetor, matriz, funcao;
- */

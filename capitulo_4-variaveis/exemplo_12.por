@@ -1,20 +1,13 @@
-//Exemplo 12: atribuição
+/*
+ * Exemplo 12 — Atribuição
+ * Depois de declarar a variável, usamos o sinal = para guardar um valor
+ * nela. Aqui guardamos a idade do aluno atendido na enfermaria.
+ */
 programa
 {
-	
 	funcao inicio()
 	{
-		idadePaciente = 40
+		inteiro idadeAluno
+		idadeAluno = 15
 	}
 }
-/* $$$ Portugol Studio $$$ 
- * 
- * Esta seção do arquivo guarda informações do Portugol Studio.
- * Você pode apagá-la se estiver utilizando outro editor.
- * 
- * @POSICAO-CURSOR = 83; 
- * @PONTOS-DE-PARADA = ;
- * @SIMBOLOS-INSPECIONADOS = ;
- * @FILTRO-ARVORE-TIPOS-DE-DADO = inteiro, real, logico, cadeia, caracter, vazio;
- * @FILTRO-ARVORE-TIPOS-DE-SIMBOLO = variavel, vetor, matriz, funcao;
- */

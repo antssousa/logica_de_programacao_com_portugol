@@ -1,28 +1,19 @@
-//Exemplo 65: Algoritmo para ler e armazenar os seguintes modelos de carro: Uno, HB20, Argo, Fit e Onix
+/*
+ * Exemplo 65 — Preenchendo e consultando posições
+ * O programa guarda as 5 disciplinas da segunda-feira, uma em cada
+ * posição, e mostra a que está no índice 2 (a terceira aula).
+ */
 programa
 {
-	
 	funcao inicio()
 	{
-		cadeia carro[5]
+		cadeia disciplina[5]
 
-		carro[0] = "Uno"
-		carro[1] = "HB20"
-		carro[2] = "Argo"
-		carro[3] = "Fit"
-		carro[4] = "Onix"
-
-		escreva("O modelo de carro armazenado no índice 2 é ", carro[2])
+		disciplina[0] = "Matemática"
+		disciplina[1] = "Português"
+		disciplina[2] = "Lógica de Programação"
+		disciplina[3] = "História"
+		disciplina[4] = "Educação Física"
+		escreva("A disciplina guardada no índice 2 é ", disciplina[2])
 	}
 }
-/* $$$ Portugol Studio $$$ 
- * 
- * Esta seção do arquivo guarda informações do Portugol Studio.
- * Você pode apagá-la se estiver utilizando outro editor.
- * 
- * @POSICAO-CURSOR = 325; 
- * @PONTOS-DE-PARADA = ;
- * @SIMBOLOS-INSPECIONADOS = ;
- * @FILTRO-ARVORE-TIPOS-DE-DADO = inteiro, real, logico, cadeia, caracter, vazio;
- * @FILTRO-ARVORE-TIPOS-DE-SIMBOLO = variavel, vetor, matriz, funcao;
- */

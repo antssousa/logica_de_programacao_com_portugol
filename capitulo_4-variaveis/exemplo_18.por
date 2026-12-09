@@ -1,25 +1,15 @@
-//Exemplo 18: exibição na tela de valor de uma variável
+/*
+ * Exemplo 18 — Exibindo valores reais
+ * A ficha da enfermaria mostra o peso e a altura do Caio. Valores reais
+ * usam ponto, e não vírgula, como separador decimal.
+ */
 programa
 {
-	
 	funcao inicio()
 	{
-		real peso = 85.5
+		real peso = 62.5
 		real altura
-		altura = 1.80
-
-		escreva("Você pesa ", peso, " e tem ", altura, " de altura")
-		
+		altura = 1.72
+		escreva("O Caio pesa ", peso, " kg e tem ", altura, " m de altura.")
 	}
 }
-/* $$$ Portugol Studio $$$ 
- * 
- * Esta seção do arquivo guarda informações do Portugol Studio.
- * Você pode apagá-la se estiver utilizando outro editor.
- * 
- * @POSICAO-CURSOR = 138; 
- * @PONTOS-DE-PARADA = ;
- * @SIMBOLOS-INSPECIONADOS = ;
- * @FILTRO-ARVORE-TIPOS-DE-DADO = inteiro, real, logico, cadeia, caracter, vazio;
- * @FILTRO-ARVORE-TIPOS-DE-SIMBOLO = variavel, vetor, matriz, funcao;
- */

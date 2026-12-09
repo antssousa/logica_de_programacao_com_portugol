@@ -1,7 +1,10 @@
-//Exemplo 51: Algoritmo para imprimir a tabuada de 3 com a saída formatada
+/*
+ * Exemplo 51 — Tabuada do 3 formatada
+ * O mesmo laço do Exemplo 50, agora mostrando a conta completa em cada
+ * linha, como nas tabuadas do caderno.
+ */
 programa
 {
-	
 	funcao inicio()
 	{
 		inteiro contador
@@ -12,14 +15,3 @@ programa
 		}
 	}
 }
-/* $$$ Portugol Studio $$$ 
- * 
- * Esta seção do arquivo guarda informações do Portugol Studio.
- * Você pode apagá-la se estiver utilizando outro editor.
- * 
- * @POSICAO-CURSOR = 250; 
- * @PONTOS-DE-PARADA = ;
- * @SIMBOLOS-INSPECIONADOS = ;
- * @FILTRO-ARVORE-TIPOS-DE-DADO = inteiro, real, logico, cadeia, caracter, vazio;
- * @FILTRO-ARVORE-TIPOS-DE-SIMBOLO = variavel, vetor, matriz, funcao;
- */

@@ -1,47 +1,36 @@
-//Exemplo 54: Algoritmo do caixa eletrônico
+/*
+ * Exemplo 54 — Arrecadação da rifa
+ * Dez alunos venderam rifas para a formatura. O programa lê quanto cada
+ * um arrecadou e, no fim, mostra a maior arrecadação, a média e o total.
+ */
 programa
 {
-	
 	funcao inicio()
 	{
-		real valorSacado, maiorValorSacado = 0.0, mediaValorSacado, totalValorSacado = 0.0
+		real valorArrecadado, maiorValor = 0.0, totalArrecadado = 0.0
 		inteiro cont
 
 		para (cont = 1; cont <= 10; cont++) {
-			escreva("****** Bem-vindo ao Caixa eletrônico ******")
+			escreva("****** Rifa da formatura ******")
 			escreva("\n")
-			escreva(" Qual valor que deseja sacar: ")
-			leia(valorSacado)
-
-			se (cont == 1) { //Entra na condição apenas quando for o primeiro saque
-				maiorValorSacado = valorSacado
-			} senao { //Demais saque
-				se (maiorValorSacado < valorSacado) { //Verifica se o novo valor lido é maior
-					maiorValorSacado = valorSacado
+			escreva(" Quanto o aluno ", cont, " arrecadou: ")
+			leia(valorArrecadado)
+			se (cont == 1) { // só na primeira volta: o primeiro valor é o maior até agora
+				maiorValor = valorArrecadado
+			} senao { // nas demais voltas
+				se (valorArrecadado > maiorValor) { // o novo valor é maior?
+					maiorValor = valorArrecadado
 				}
 			}
-
-			//Controla a soma de todos os valores sacados
-			totalValorSacado = totalValorSacado + valorSacado
+			// acumula a soma de todos os valores
+			totalArrecadado = totalArrecadado + valorArrecadado
 		}
-
-		escreva("Relatório do dia")
+		escreva("Relatório da rifa")
 		escreva("\n")
-		escreva("Maior valor sacado: ", maiorValorSacado)
+		escreva("Maior arrecadação: ", maiorValor)
 		escreva("\n")
-		escreva("Média do valor sacado: ", totalValorSacado / 10)
+		escreva("Média por aluno: ", totalArrecadado / 10)
 		escreva("\n")
-		escreva("Total de valor sacado: ", totalValorSacado)
+		escreva("Total arrecadado: ", totalArrecadado)
 	}
 }
-/* $$$ Portugol Studio $$$ 
- * 
- * Esta seção do arquivo guarda informações do Portugol Studio.
- * Você pode apagá-la se estiver utilizando outro editor.
- * 
- * @POSICAO-CURSOR = 984; 
- * @PONTOS-DE-PARADA = ;
- * @SIMBOLOS-INSPECIONADOS = ;
- * @FILTRO-ARVORE-TIPOS-DE-DADO = inteiro, real, logico, cadeia, caracter, vazio;
- * @FILTRO-ARVORE-TIPOS-DE-SIMBOLO = variavel, vetor, matriz, funcao;
- */

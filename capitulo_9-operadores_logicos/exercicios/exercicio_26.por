@@ -1,46 +1,37 @@
+/*
+ * Exercício 26 — Monitor do laboratório
+ * Para ser monitor do laboratório de informática, o aluno precisa:
+ * ter 15 anos ou mais; ter feito 2 ou mais semestres do curso de
+ * informática OU 1 ano ou mais no clube de robótica; e não ter recebido
+ * advertência nos últimos 12 meses. Leia os dados e diga se ele pode.
+ */
 programa
 {
-	
 	funcao inicio()
 	{
-		inteiro idade, anosHabilitacaoCarteiraB, anosHabilitacaoCarteiraC
-		caracter infracaoNosUltimosDozeMeses
+		inteiro idade, semestresInformatica, anosRobotica
+		caracter advertenciaUltimos12Meses
 
-		escreva("Entre com a sua idade: ")
+		escreva("Digite a sua idade: ")
 		leia(idade)
-
-		escreva("Entre com a quantidade de anos que esta habilitado com a carteira de motorista B: ")
-		leia(anosHabilitacaoCarteiraB)
-
-		escreva("Entre com a quantidade de anos que esta habilitado com a carteira de motorista C: ")
-		leia(anosHabilitacaoCarteiraC)
-
-		escreva("Possui infração dirigindo nos últimos 12 meses? s ou n: ")
-		leia(infracaoNosUltimosDozeMeses)
-
-		se (idade >= 21) {
-			se (anosHabilitacaoCarteiraB >= 2 ou anosHabilitacaoCarteiraC >= 1) {
-				se (infracaoNosUltimosDozeMeses == 'n') {
-					escreva("Está apto para tirar a carteira de motorista do tipo D.")
+		escreva("Quantos semestres do curso de informática você fez? ")
+		leia(semestresInformatica)
+		escreva("Há quantos anos você está no clube de robótica? ")
+		leia(anosRobotica)
+		escreva("Recebeu advertência nos últimos 12 meses? s ou n: ")
+		leia(advertenciaUltimos12Meses)
+		se (idade >= 15) {
+			se (semestresInformatica >= 2 ou anosRobotica >= 1) {
+				se (advertenciaUltimos12Meses == 'n') {
+					escreva("Pode ser monitor do laboratório.")
 				} senao {
-					escreva("Não está apto para tirar carteira de motorista do tipo D.")
+					escreva("Não pode ser monitor do laboratório.")
 				}
 			} senao {
-				escreva("Não está apto para tirar carteira de motorista do tipo D.")
+				escreva("Não pode ser monitor do laboratório.")
 			}
 		} senao {
-			escreva("Não está apto para tirar carteira de motorista do tipo D.")
+			escreva("Não pode ser monitor do laboratório.")
 		}
 	}
 }
-/* $$$ Portugol Studio $$$ 
- * 
- * Esta seção do arquivo guarda informações do Portugol Studio.
- * Você pode apagá-la se estiver utilizando outro editor.
- * 
- * @POSICAO-CURSOR = 525; 
- * @PONTOS-DE-PARADA = ;
- * @SIMBOLOS-INSPECIONADOS = ;
- * @FILTRO-ARVORE-TIPOS-DE-DADO = inteiro, real, logico, cadeia, caracter, vazio;
- * @FILTRO-ARVORE-TIPOS-DE-SIMBOLO = variavel, vetor, matriz, funcao;
- */

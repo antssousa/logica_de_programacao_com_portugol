@@ -1,7 +1,10 @@
-//Exemplo 11: outra forma de declaração de variáveis para algoritmo de hospital
+/*
+ * Exemplo 11 — A mesma ficha, uma variável por linha
+ * Mesmo programa do Exemplo 10, agora com cada variável declarada em
+ * uma linha separada. As duas formas são equivalentes.
+ */
 programa
 {
-	
 	funcao inicio()
 	{
 		inteiro idade
@@ -10,14 +13,3 @@ programa
 		real peso
 	}
 }
-/* $$$ Portugol Studio $$$ 
- * 
- * Esta seção do arquivo guarda informações do Portugol Studio.
- * Você pode apagá-la se estiver utilizando outro editor.
- * 
- * @POSICAO-CURSOR = 173; 
- * @PONTOS-DE-PARADA = ;
- * @SIMBOLOS-INSPECIONADOS = ;
- * @FILTRO-ARVORE-TIPOS-DE-DADO = inteiro, real, logico, cadeia, caracter, vazio;
- * @FILTRO-ARVORE-TIPOS-DE-SIMBOLO = variavel, vetor, matriz, funcao;
- */

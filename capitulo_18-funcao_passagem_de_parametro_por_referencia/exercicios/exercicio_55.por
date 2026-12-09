@@ -1,56 +1,39 @@
+/*
+ * Exercício 55 — Reajuste de preços da cantina
+ * Leia o preço atual do salgado e do suco, o valor do reajuste e qual
+ * item será reajustado (S para salgado ou J para suco). Uma função
+ * recebe o preço por referência e soma o reajuste a ele. Mostre os dois
+ * preços finais, arredondados com 2 casas.
+ */
 programa
 {
-	inclua biblioteca Matematica --> mat
-	
-	funcao real reajustaValorGasolina(real &valorGasolina, real &valorReajuste) {
-		retorne valorGasolina + valorReajuste
+	inclua biblioteca Matematica --> mat
+
+	funcao reajustarPreco(real &preco, real reajuste) {
+		preco = preco + reajuste
 	}
 
-	funcao real reajustaValorEtanol(real &valorEtanol, real &valorReajuste) {
-		retorne valorEtanol + valorReajuste
-	}
-	
 	funcao inicio()
 	{
-		real valorGasolina, valorEtanol, valorReajuste, valorFinalGasolina, valorFinalEtanol
-		caracter combustivel
+		real precoSalgado, precoSuco, reajuste
+		caracter item
 
-		valorFinalGasolina = 0.0
-		valorFinalEtanol = 0.0
-
-		escreva("Digite o valor atual da gasolina: R$ ")
-		leia(valorGasolina)
-
-		escreva("Digite o valor atual do etanol: R$ ")
-		leia(valorEtanol)
-
+		escreva("Digite o preço atual do salgado: R$ ")
+		leia(precoSalgado)
+		escreva("Digite o preço atual do suco: R$ ")
+		leia(precoSuco)
 		escreva("Digite o valor do reajuste: R$ ")
-		leia(valorReajuste)
-
-		escreva("G - Gasolina\nE - Etanol\nEscolha o combustivel de reajuste: ")
-		leia(combustivel)
-
-		se (combustivel == 'G') {
-			valorFinalGasolina = reajustaValorGasolina(valorGasolina, valorReajuste)
-		} senao se (combustivel == 'E') {
-			valorFinalEtanol = reajustaValorEtanol(valorEtanol, valorReajuste)
-			valorFinalGasolina = reajustaValorGasolina(valorGasolina, valorReajuste)
-			valorFinalGasolina = valorFinalGasolina + (valorFinalGasolina * 0.27)
+		leia(reajuste)
+		escreva("S - Salgado\nJ - Suco\nEscolha o item a reajustar: ")
+		leia(item)
+		se (item == 'S') {
+			reajustarPreco(precoSalgado, reajuste)
+		} senao se (item == 'J') {
+			reajustarPreco(precoSuco, reajuste)
+		} senao {
+			escreva("\nItem inválido, nenhum preço foi alterado.")
 		}
-
-		
-		escreva("\nValor da gasolina: R$ ", mat.arredondar(valorFinalGasolina, 2))
-		escreva("\nValor do etanol: R$ ", mat.arredondar(valorFinalEtanol, 2))
+		escreva("\nPreço do salgado: R$ ", mat.arredondar(precoSalgado, 2))
+		escreva("\nPreço do suco: R$ ", mat.arredondar(precoSuco, 2))
 	}
 }
-/* $$$ Portugol Studio $$$ 
- * 
- * Esta seção do arquivo guarda informações do Portugol Studio.
- * Você pode apagá-la se estiver utilizando outro editor.
- * 
- * @POSICAO-CURSOR = 1118; 
- * @PONTOS-DE-PARADA = ;
- * @SIMBOLOS-INSPECIONADOS = ;
- * @FILTRO-ARVORE-TIPOS-DE-DADO = inteiro, real, logico, cadeia, caracter, vazio;
- * @FILTRO-ARVORE-TIPOS-DE-SIMBOLO = variavel, vetor, matriz, funcao;
- */

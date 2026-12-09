@@ -1,23 +1,16 @@
-//Exemplo 4: código com comando escreva
+/*
+ * Exemplo 4 — Vários escreva seguidos
+ * A turma organizou um torneio de queimada e a Bia quer mostrar a
+ * classificação na tela. Observe que, sem quebra de linha, tudo sai
+ * grudado em uma única linha.
+ */
 programa
 {
-	
 	funcao inicio()
 	{
-		escreva("Tabela do campeonato brasileiro 2020")
-		escreva("1 Flamengo 71")
-		escreva("2 Internacional 70")
-		escreva("3 Atlético-MG 68")
+		escreva("Torneio de queimada - classificação")
+		escreva("1 Turma 1A 9")
+		escreva("2 Turma 1B 7")
+		escreva("3 Turma 1C 4")
 	}
 }
-/* $$$ Portugol Studio $$$ 
- * 
- * Esta seção do arquivo guarda informações do Portugol Studio.
- * Você pode apagá-la se estiver utilizando outro editor.
- * 
- * @POSICAO-CURSOR = 210; 
- * @PONTOS-DE-PARADA = ;
- * @SIMBOLOS-INSPECIONADOS = ;
- * @FILTRO-ARVORE-TIPOS-DE-DADO = inteiro, real, logico, cadeia, caracter, vazio;
- * @FILTRO-ARVORE-TIPOS-DE-SIMBOLO = variavel, vetor, matriz, funcao;
- */

@@ -1,27 +1,17 @@
-//Exemplo 23: gasolina com a leitura dos dados pelo teclado
+/*
+ * Exemplo 23 — Lendo valores do teclado
+ * O mesmo cálculo das cópias do Exemplo 22, mas agora o preço da cópia e
+ * a quantidade são digitados por quem usa o programa.
+ */
 programa
 {
-	
 	funcao inicio()
 	{
-		real precoGasolina, total, qtdLitros
+		real precoCopia, total, qtdCopias
 
-		leia(precoGasolina)
-		leia(qtdLitros)
-
-		total = precoGasolina * qtdLitros
-
-		escreva("Você deve pagar R$ ", total)
+		leia(precoCopia)
+		leia(qtdCopias)
+		total = precoCopia * qtdCopias
+		escreva("A turma deve pagar R$ ", total)
 	}
 }
-/* $$$ Portugol Studio $$$ 
- * 
- * Esta seção do arquivo guarda informações do Portugol Studio.
- * Você pode apagá-la se estiver utilizando outro editor.
- * 
- * @POSICAO-CURSOR = 215; 
- * @PONTOS-DE-PARADA = ;
- * @SIMBOLOS-INSPECIONADOS = ;
- * @FILTRO-ARVORE-TIPOS-DE-DADO = inteiro, real, logico, cadeia, caracter, vazio;
- * @FILTRO-ARVORE-TIPOS-DE-SIMBOLO = variavel, vetor, matriz, funcao;
- */

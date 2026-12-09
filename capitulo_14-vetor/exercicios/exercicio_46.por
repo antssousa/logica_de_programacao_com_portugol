@@ -1,6 +1,10 @@
+/*
+ * Exercício 46 — Artilheiro do interclasses
+ * Leia o nome e os gols dos 11 jogadores da Turma 1A no campeonato
+ * interclasses, guardando-os em dois vetores, e mostre o artilheiro.
+ */
 programa
 {
-	
 	funcao inicio()
 	{
 		cadeia nomes[11], artilheiro
@@ -8,37 +12,21 @@ programa
 
 		maiorQuantidadeGols = 0
 		artilheiro = ""
-
 		para (contador = 0; contador < 11; contador++) {
-			escreva("Digite o ", contador + 1, "° nome do jogador: ")
+			escreva("Digite o nome do ", contador + 1, "º jogador: ")
 			leia(nomes[contador])
-			
-			escreva("Digite a quantidade de gols do ", nomes[contador], ": ")
+			escreva("Digite a quantidade de gols de ", nomes[contador], ": ")
 			leia(gols[contador])
-
-			se (contador == 1) {
+			se (contador == 0) {
 				maiorQuantidadeGols = gols[contador]
 				artilheiro = nomes[contador]
 			} senao {
-				se (maiorQuantidadeGols < gols[contador]) {
+				se (gols[contador] > maiorQuantidadeGols) {
 					maiorQuantidadeGols = gols[contador]
 					artilheiro = nomes[contador]
 				}
 			}
 		}
-
 		escreva("\nArtilheiro: ", artilheiro, " - ", maiorQuantidadeGols, " gols.")
-
 	}
 }
-/* $$$ Portugol Studio $$$ 
- * 
- * Esta seção do arquivo guarda informações do Portugol Studio.
- * Você pode apagá-la se estiver utilizando outro editor.
- * 
- * @POSICAO-CURSOR = 255; 
- * @PONTOS-DE-PARADA = ;
- * @SIMBOLOS-INSPECIONADOS = ;
- * @FILTRO-ARVORE-TIPOS-DE-DADO = inteiro, real, logico, cadeia, caracter, vazio;
- * @FILTRO-ARVORE-TIPOS-DE-SIMBOLO = variavel, vetor, matriz, funcao;
- */

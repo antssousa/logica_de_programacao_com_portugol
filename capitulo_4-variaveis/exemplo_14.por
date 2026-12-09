@@ -1,23 +1,15 @@
-//Exemplo 14: atribuição através do valor de outra variável
+/*
+ * Exemplo 14 — Copiando o valor de outra variável
+ * A cantina vai reajustar o preço do salgado. Antes de mudar o preço,
+ * o programa guarda o preço antigo copiando o valor da variável atual.
+ */
 programa
 {
-	
 	funcao inicio()
 	{
 		real precoAtual, precoAntigo
-		precoAtual = 10.50
+		precoAtual = 6.50
 		precoAntigo = precoAtual
-		precoAtual = 11.50
+		precoAtual = 7.00
 	}
 }
-/* $$$ Portugol Studio $$$ 
- * 
- * Esta seção do arquivo guarda informações do Portugol Studio.
- * Você pode apagá-la se estiver utilizando outro editor.
- * 
- * @POSICAO-CURSOR = 197; 
- * @PONTOS-DE-PARADA = ;
- * @SIMBOLOS-INSPECIONADOS = ;
- * @FILTRO-ARVORE-TIPOS-DE-DADO = inteiro, real, logico, cadeia, caracter, vazio;
- * @FILTRO-ARVORE-TIPOS-DE-SIMBOLO = variavel, vetor, matriz, funcao;
- */

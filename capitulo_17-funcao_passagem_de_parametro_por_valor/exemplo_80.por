@@ -1,31 +1,21 @@
-//Exemplo 80: Exemplo de função com passagem de parâmetro por valor.
+/*
+ * Exemplo 80 — Parâmetros por valor
+ * A função calcularDesconto agora recebe o preço e a porcentagem como
+ * parâmetros. Os valores 30.0 e 20.0 são copiados para dentro dela.
+ */
 programa
 {
-	funcao real calcularPorcentagem(real numero, real porcentagem) {
-		real resultado
-
-		resultado = (numero * (porcentagem / 100))
-
-		retorne resultado
+	funcao real calcularDesconto(real preco, real porcentagem) {
+		real desconto
+		desconto = preco * (porcentagem / 100)
+		retorne desconto
 	}
-	
+
 	funcao inicio()
 	{
-		real porcentagemCalculada
+		real descontoCalculado
 
-		porcentagemCalculada = calcularPorcentagem(30.0, 20.0)
-
-		escreva("A porcentagem calculada foi: ", porcentagemCalculada)
+		descontoCalculado = calcularDesconto(30.0, 20.0)
+		escreva("O desconto calculado foi de R$ ", descontoCalculado)
 	}
 }
-/* $$$ Portugol Studio $$$ 
- * 
- * Esta seção do arquivo guarda informações do Portugol Studio.
- * Você pode apagá-la se estiver utilizando outro editor.
- * 
- * @POSICAO-CURSOR = 68; 
- * @PONTOS-DE-PARADA = ;
- * @SIMBOLOS-INSPECIONADOS = ;
- * @FILTRO-ARVORE-TIPOS-DE-DADO = inteiro, real, logico, cadeia, caracter, vazio;
- * @FILTRO-ARVORE-TIPOS-DE-SIMBOLO = variavel, vetor, matriz, funcao;
- */

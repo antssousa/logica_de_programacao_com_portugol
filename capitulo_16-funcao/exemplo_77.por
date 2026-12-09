@@ -1,33 +1,23 @@
-//Exemplo 77: Exemplo de função da porcentagem COM retorno da função. Compare com o exemplo 75 para entender as mudanças necessárias para que a função calcularPorcentagem retorne um valor.
+/*
+ * Exemplo 77 — Função com retorno
+ * Compare com o Exemplo 75: agora calcularDesconto não mostra o
+ * resultado; ela o devolve com retorne, e quem chamou decide o que fazer
+ * com o valor.
+ */
 programa
 {
-	funcao real calcularPorcentagem() {
-		escreva("Dentro da função calcular porcentagem\n")
-
-		real numero = 30.0, porcentagem = 20.0, resultado
-
-		resultado = (numero * (porcentagem / 100))
-
-		retorne resultado
+	funcao real calcularDesconto() {
+		escreva("Dentro da função calcularDesconto\n")
+		real preco = 30.0, porcentagem = 20.0, desconto
+		desconto = preco * (porcentagem / 100)
+		retorne desconto
 	}
-	
+
 	funcao inicio()
 	{
-		real porcentagemCalculada
+		real descontoCalculado
 
-		porcentagemCalculada = calcularPorcentagem()
-
-		escreva("A porcentagem calculada foi: ", porcentagemCalculada)
+		descontoCalculado = calcularDesconto()
+		escreva("O desconto calculado foi de R$ ", descontoCalculado)
 	}
 }
-/* $$$ Portugol Studio $$$ 
- * 
- * Esta seção do arquivo guarda informações do Portugol Studio.
- * Você pode apagá-la se estiver utilizando outro editor.
- * 
- * @POSICAO-CURSOR = 216; 
- * @PONTOS-DE-PARADA = ;
- * @SIMBOLOS-INSPECIONADOS = ;
- * @FILTRO-ARVORE-TIPOS-DE-DADO = inteiro, real, logico, cadeia, caracter, vazio;
- * @FILTRO-ARVORE-TIPOS-DE-SIMBOLO = variavel, vetor, matriz, funcao;
- */

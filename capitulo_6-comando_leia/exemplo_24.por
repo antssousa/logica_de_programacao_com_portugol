@@ -1,24 +1,15 @@
-//Exemplo 24: atribuição por valor lido do teclado
+/*
+ * Exemplo 24 — Leitura sem mensagem
+ * A professora Helena digita quantos alunos vieram à aula. Repare que o
+ * programa espera a digitação sem avisar o que deve ser digitado.
+ */
 programa
 {
-	
 	funcao inicio()
 	{
 		inteiro qtdAlunos
-		
-		leia(qtdAlunos)
 
+		leia(qtdAlunos)
 		escreva("Quantidade de alunos presentes: ", qtdAlunos)
 	}
 }
-/* $$$ Portugol Studio $$$ 
- * 
- * Esta seção do arquivo guarda informações do Portugol Studio.
- * Você pode apagá-la se estiver utilizando outro editor.
- * 
- * @POSICAO-CURSOR = 111; 
- * @PONTOS-DE-PARADA = ;
- * @SIMBOLOS-INSPECIONADOS = ;
- * @FILTRO-ARVORE-TIPOS-DE-DADO = inteiro, real, logico, cadeia, caracter, vazio;
- * @FILTRO-ARVORE-TIPOS-DE-SIMBOLO = variavel, vetor, matriz, funcao;
- */

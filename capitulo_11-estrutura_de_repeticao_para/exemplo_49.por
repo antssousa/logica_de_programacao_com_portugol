@@ -1,26 +1,17 @@
-//Exemplo 49: algoritmo com a estrutura de repetição para
+/*
+ * Exemplo 49 — Repetindo com para
+ * A professora Helena pediu que a Bia mostrasse "Bom dia, turma!"
+ * cinco vezes. Em vez de cinco escreva, usamos um laço para.
+ */
 programa
 {
-	
 	funcao inicio()
 	{
 		inteiro contador
 
 		escreva("Início do programa")
-
 		para (contador = 1; contador <= 5; contador++) {
-			escreva("\nBom dia")
+			escreva("\nBom dia, turma!")
 		}
 	}
 }
-/* $$$ Portugol Studio $$$ 
- * 
- * Esta seção do arquivo guarda informações do Portugol Studio.
- * Você pode apagá-la se estiver utilizando outro editor.
- * 
- * @POSICAO-CURSOR = 221; 
- * @PONTOS-DE-PARADA = ;
- * @SIMBOLOS-INSPECIONADOS = ;
- * @FILTRO-ARVORE-TIPOS-DE-DADO = inteiro, real, logico, cadeia, caracter, vazio;
- * @FILTRO-ARVORE-TIPOS-DE-SIMBOLO = variavel, vetor, matriz, funcao;
- */

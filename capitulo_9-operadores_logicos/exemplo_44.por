@@ -1,37 +1,25 @@
-//Exemplo 44
-//verificando se uma pessoa está apta para prova para carteira de habilitação para motos, utilizando operadores lógicos.
+/*
+ * Exemplo 44 — Quem pode ir à olimpíada? (operador e)
+ * As mesmas regras do Exemplo 43 em uma única condição com o operador
+ * lógico e: todas as partes precisam ser verdadeiras.
+ */
 programa
 {
-	
 	funcao inicio()
 	{
 		inteiro idade
-		real horasTeoricas, horasPraticas
+		real horasTreino, problemasResolvidos
 
-		escreva("Digite a idade do(a) candidato(a): ")
+		escreva("Digite a idade do(a) aluno(a): ")
 		leia(idade)
-
-		escreva("Digite a quantidade de horas teóricas assistida: ")
-		leia(horasTeoricas)
-
-		escreva("Digite a quantidade de horas práticas assistida: ")
-		leia(horasPraticas)
-
-		se ((idade >= 18 e horasTeoricas >= 45.0) e horasPraticas >= 20.0) {
-			escreva("Apto(a)")
+		escreva("Digite as horas de treino feitas: ")
+		leia(horasTreino)
+		escreva("Digite quantos problemas da lista foram resolvidos: ")
+		leia(problemasResolvidos)
+		se ((idade >= 14 e horasTreino >= 20.0) e problemasResolvidos >= 30.0) {
+			escreva("Pode representar a escola")
 		} senao {
-			escreva("Não apto(a)")
+			escreva("Ainda não pode representar a escola")
 		}
 	}
 }
-/* $$$ Portugol Studio $$$ 
- * 
- * Esta seção do arquivo guarda informações do Portugol Studio.
- * Você pode apagá-la se estiver utilizando outro editor.
- * 
- * @POSICAO-CURSOR = 589; 
- * @PONTOS-DE-PARADA = ;
- * @SIMBOLOS-INSPECIONADOS = ;
- * @FILTRO-ARVORE-TIPOS-DE-DADO = inteiro, real, logico, cadeia, caracter, vazio;
- * @FILTRO-ARVORE-TIPOS-DE-SIMBOLO = variavel, vetor, matriz, funcao;
- */

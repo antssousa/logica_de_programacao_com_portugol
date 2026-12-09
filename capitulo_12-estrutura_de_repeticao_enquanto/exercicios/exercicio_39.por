@@ -1,68 +1,51 @@
+/*
+ * Exercício 39 — Corrida de carrinhos da feira de ciências
+ * Cada equipe fez um carrinho movido a balão. Leia o nome da equipe e a
+ * velocidade medida (km/h), quantas vezes o usuário quiser. No fim,
+ * mostre a equipe mais rápida, a mais lenta e a média das velocidades.
+ */
 programa
 {
-	
 	funcao inicio()
 	{
-		cadeia nome, nomePilotoVoltaMaisRapida, nomePilotoVoltaMaisLenta, resposta
-		real velocidade, voltaMaisRapida, voltaMaisLenta, mediaVoltas, velocidadeTotalVoltas
-		logico desejaAdicionarPiloto
-		inteiro numeroVoltas
+		cadeia equipe, equipeMaisRapida, equipeMaisLenta, resposta
+		real velocidade, maiorVelocidade, menorVelocidade, mediaVelocidades, somaVelocidades
+		inteiro numeroCorridas
 
 		resposta = "sim"
-		numeroVoltas = 0
-		velocidadeTotalVoltas = 0.0
-		voltaMaisLenta = 0.0
-		voltaMaisRapida = 0.0
-		nomePilotoVoltaMaisLenta = ""
-		nomePilotoVoltaMaisRapida = ""
-		
+		numeroCorridas = 0
+		somaVelocidades = 0.0
+		menorVelocidade = 0.0
+		maiorVelocidade = 0.0
+		equipeMaisLenta = ""
+		equipeMaisRapida = ""
 		enquanto (resposta == "sim") {
-			escreva("Digite o nome do piloto: ")
-			leia(nome)
-
-			escreva("Digite a velocidade da volta do piloto ", nome, ": ")
+			escreva("Digite o nome da equipe: ")
+			leia(equipe)
+			escreva("Digite a velocidade do carrinho da equipe ", equipe, ": ")
 			leia(velocidade)
-
-			numeroVoltas++
-			velocidadeTotalVoltas = velocidadeTotalVoltas + velocidade
-			
-			se (numeroVoltas == 1) {
-				voltaMaisRapida = velocidade
-				nomePilotoVoltaMaisRapida = nome
-				
-				voltaMaisLenta = velocidade
-				nomePilotoVoltaMaisLenta = nome
+			numeroCorridas++
+			somaVelocidades = somaVelocidades + velocidade
+			se (numeroCorridas == 1) {
+				maiorVelocidade = velocidade
+				equipeMaisRapida = equipe
+				menorVelocidade = velocidade
+				equipeMaisLenta = equipe
 			}
-
-			se (voltaMaisRapida < velocidade) {
-				voltaMaisRapida = velocidade
-				nomePilotoVoltaMaisRapida = nome
+			se (velocidade > maiorVelocidade) {
+				maiorVelocidade = velocidade
+				equipeMaisRapida = equipe
 			}
-
-			se (voltaMaisLenta > velocidade) {
-				voltaMaisLenta = velocidade
-				nomePilotoVoltaMaisLenta = nome
+			se (velocidade < menorVelocidade) {
+				menorVelocidade = velocidade
+				equipeMaisLenta = equipe
 			}
-
-			escreva("Deseja adicionar mais um piloto? sim ou não: ")
+			escreva("Deseja registrar outra equipe? sim ou não: ")
 			leia(resposta)
 		}
-
-		mediaVoltas = velocidadeTotalVoltas / numeroVoltas
-
-		escreva("\nNome do piloto com a volta mais rápida: ", nomePilotoVoltaMaisRapida)
-		escreva("\nNome do piloto com a volta mais lenta: ", nomePilotoVoltaMaisLenta)
-		escreva("\nMédia das voltas de todos os pilotos: ", mediaVoltas, " km/h")
+		mediaVelocidades = somaVelocidades / numeroCorridas
+		escreva("\nEquipe mais rápida: ", equipeMaisRapida)
+		escreva("\nEquipe mais lenta: ", equipeMaisLenta)
+		escreva("\nMédia das velocidades: ", mediaVelocidades, " km/h")
 	}
 }
-/* $$$ Portugol Studio $$$ 
- * 
- * Esta seção do arquivo guarda informações do Portugol Studio.
- * Você pode apagá-la se estiver utilizando outro editor.
- * 
- * @POSICAO-CURSOR = 1478; 
- * @PONTOS-DE-PARADA = ;
- * @SIMBOLOS-INSPECIONADOS = ;
- * @FILTRO-ARVORE-TIPOS-DE-DADO = inteiro, real, logico, cadeia, caracter, vazio;
- * @FILTRO-ARVORE-TIPOS-DE-SIMBOLO = variavel, vetor, matriz, funcao;
- */

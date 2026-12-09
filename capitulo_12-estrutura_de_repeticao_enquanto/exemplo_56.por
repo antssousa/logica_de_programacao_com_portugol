@@ -1,36 +1,24 @@
-//Exemplo 56: Algoritmo de uma clínica para vacinação de 30 (trinta) recém-nascidos com a vacina BCG
+/*
+ * Exemplo 56 — enquanto sem saber quantas vezes
+ * Nem sempre sabemos quantos alunos vão doar. Aqui o laço continua
+ * enquanto o usuário responder "sim", e a média usa a quantidade de
+ * doações contadas.
+ */
 programa
 {
-	
 	funcao inicio()
 	{
-		inteiro totalDiasNascimento = 0, diasNascimento, qtdVacinas = 0
-
+		inteiro totalLivros = 0, livros, qtdDoacoes = 0
 		cadeia continuar = "sim"
 
 		enquanto (continuar == "sim") {
-			escreva("Digite a quantidade de dias do recém-nascido: ")
-			leia(diasNascimento)
-
-			totalDiasNascimento = totalDiasNascimento + diasNascimento
-
-			qtdVacinas++
-
-			escreva("Digite sim para continuar e não para sair do programa: ")
+			escreva("Quantos livros o aluno trouxe? ")
+			leia(livros)
+			totalLivros = totalLivros + livros
+			qtdDoacoes++
+			escreva("Digite sim para registrar outra doação ou não para encerrar: ")
 			leia(continuar)
 		}
-
-		escreva("\nMédias dos bebês vacinados no dia foi de : ", totalDiasNascimento / qtdVacinas)
+		escreva("\nMédia de livros por doação: ", totalLivros / qtdDoacoes)
 	}
 }
-/* $$$ Portugol Studio $$$ 
- * 
- * Esta seção do arquivo guarda informações do Portugol Studio.
- * Você pode apagá-la se estiver utilizando outro editor.
- * 
- * @POSICAO-CURSOR = 619; 
- * @PONTOS-DE-PARADA = ;
- * @SIMBOLOS-INSPECIONADOS = ;
- * @FILTRO-ARVORE-TIPOS-DE-DADO = inteiro, real, logico, cadeia, caracter, vazio;
- * @FILTRO-ARVORE-TIPOS-DE-SIMBOLO = variavel, vetor, matriz, funcao;
- */

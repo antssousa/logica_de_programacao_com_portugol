@@ -1,51 +1,36 @@
-//Exemplo 47:
-//Programa para a escolha do sabor do sorvete, utilizando tipo de variável inteiro
+/*
+ * Exemplo 47 — escolha com código inteiro
+ * A cantina tem quatro sucos naturais, cada um com um código. O aluno
+ * digita o código e o programa mostra o suco e as calorias do copo.
+ */
 programa
 {
-	
 	funcao inicio()
 	{
-		inteiro tipoSorvete
+		inteiro codigoSuco
 
-		escreva("Sabores dos sorvetes de frutas\n")
-		escreva("Código 1 - Sabor: Uva \n")
-		escreva("Código 2 - Sabor: Morango \n")
-		escreva("Código 3 - Sabor: Manga \n")
-		escreva("Código 4 - Sabor: Amora \n")
-
-		escreva("Digite o código do sabor (1 até 4): ")
-		leia(tipoSorvete)
-
-		escolha (tipoSorvete) {
+		escreva("Sucos naturais da cantina\n")
+		escreva("Código 1 - Laranja \n")
+		escreva("Código 2 - Maracujá \n")
+		escreva("Código 3 - Goiaba \n")
+		escreva("Código 4 - Limão \n")
+		escreva("Digite o código do suco (1 até 4): ")
+		leia(codigoSuco)
+		escolha (codigoSuco) {
 			caso 1:
-				escreva("Sorvete de Uva - 70 calorias")
+				escreva("Suco de laranja - 110 calorias")
 			pare
-
 			caso 2:
-				escreva("Sorvete de Morango - 70 calorias")
+				escreva("Suco de maracujá - 95 calorias")
 			pare
-
 			caso 3:
-				escreva("Sorvete de Manga - 71 calorias")
+				escreva("Suco de goiaba - 100 calorias")
 			pare
-
 			caso 4:
-				escreva("Sorvete de Amora - 54 calorias")
+				escreva("Suco de limão - 60 calorias")
 			pare
-
 			caso contrario:
 				escreva("Código inválido")
 		}
 	}
 }
-/* $$$ Portugol Studio $$$ 
- * 
- * Esta seção do arquivo guarda informações do Portugol Studio.
- * Você pode apagá-la se estiver utilizando outro editor.
- * 
- * @POSICAO-CURSOR = 773; 
- * @PONTOS-DE-PARADA = ;
- * @SIMBOLOS-INSPECIONADOS = ;
- * @FILTRO-ARVORE-TIPOS-DE-DADO = inteiro, real, logico, cadeia, caracter, vazio;
- * @FILTRO-ARVORE-TIPOS-DE-SIMBOLO = variavel, vetor, matriz, funcao;
- */
