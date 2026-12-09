@@ -1,9 +1,10 @@
 // Junta os capítulos num único Markdown pronto para o Pandoc.
-// - Ordem: textos/00-*, livro/capitulo-*, livro/apendice-*, textos/99-*.
+// - Ordem: livro/capitulo-*, livro/apendice-*, textos/99-*. Os créditos
+//   (textos/00-*) entram pelo gerar.sh, logo depois da folha de rosto.
 //   (livro/00-sumario.md é o plano do livro e fica de fora.)
 // - Troca cada bloco ```mermaid por uma imagem PNG gerada no Chromium.
-// - Troca tabulação por 4 espaços dentro de blocos de código (o Kindle
-//   ignora tab-size) e tira as marcas internas "erro", "infinito", "nao".
+// - Troca tabulação por 4 espaços dentro de blocos de código (os leitores de eBook
+//   ignoram tab-size) e tira as marcas internas "erro", "infinito", "nao".
 // Uso: node publicacao/preparar.mjs   (na raiz do repositório)
 import fs from 'node:fs';
 import path from 'node:path';
@@ -19,7 +20,6 @@ fs.mkdirSync(figs, { recursive: true });
 
 const livro = path.join(raiz, 'livro');
 const lista = [
-  ...fs.readdirSync(path.join(pub, 'textos')).filter(f => f.startsWith('00-')).map(f => path.join(pub, 'textos', f)),
   ...fs.readdirSync(livro).filter(f => /^capitulo-\d+.*\.md$/.test(f)).sort().map(f => path.join(livro, f)),
   ...fs.readdirSync(livro).filter(f => /^apendice-.*\.md$/.test(f)).sort().map(f => path.join(livro, f)),
   ...fs.readdirSync(path.join(pub, 'textos')).filter(f => f.startsWith('99-')).map(f => path.join(pub, 'textos', f)),
@@ -57,7 +57,7 @@ for (const arq of lista) {
 }
 fs.writeFileSync(path.join(build, 'livro.md'), saida);
 
-// Renderiza os diagramas Mermaid em PNG (3x, nítido no papel e no Kindle).
+// Renderiza os diagramas Mermaid em PNG (3x, nítido no papel e no eBook).
 const browser = await chromium.launch();
 const page = await browser.newPage({ deviceScaleFactor: 3 });
 await page.setContent('<html><body style="margin:0;background:#fff"><div id="d"></div></body></html>');

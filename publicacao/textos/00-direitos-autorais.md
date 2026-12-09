@@ -1,3 +1,5 @@
+::: {#creditos}
+
 # Créditos {.unnumbered .unlisted}
 
 **Introdução à Programação usando Portugol Studio**
@@ -10,6 +12,10 @@ Portugol Studio é um software livre desenvolvido pelo LITE/UNIVALI. Os nomes de
 
 Os códigos deste livro foram testados no núcleo oficial do Portugol Studio, em Node.js e no navegador Chromium. Os personagens e a Escola são fictícios.
 
-ISBN (impresso): TROCAR ou apagar esta linha
+ISBN: TROCAR pelo ISBN da CBL ou apagar esta linha
+
+TROCAR: ficha catalográfica (CIP) da CBL, se comprar
 
 Primeira edição, 2027. <!-- TROCAR -->
+
+:::

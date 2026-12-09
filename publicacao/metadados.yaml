@@ -12,10 +12,11 @@ description: >
   Livro de introdução à lógica de programação com Portugol Studio, com
   códigos explicados, testes de mesa, exercícios e problemas no estilo da OBI.
 subject: "Lógica de programação; Algoritmos; Portugol; JavaScript"
-# identifier: ISBN do eBook, se tiver (o KDP não exige ISBN para eBook)
+# ISBN: o do livro impresso vai em textos/00-direitos-autorais.md e no portal
+# da gráfica. Se publicar o EPUB, ele precisa de outro ISBN (um por formato):
 # identifier:
 #   - scheme: ISBN-13
 #     text: 978-XX-XXXXX-XX-X
-# Capa do eBook: coloque em publicacao/capa/capa-ebook.jpg (1600 x 2560 px, RGB)
+# Capa do eBook (opcional): publicacao/capa/capa-ebook.jpg
 toc-title: "Sumário"
 ...

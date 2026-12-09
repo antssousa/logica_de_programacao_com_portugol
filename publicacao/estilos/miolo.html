@@ -34,9 +34,6 @@ $endif$
 $endif$
 </head>
 <body>
-$for(include-before)$
-$include-before$
-$endfor$
 $if(title)$
 <header id="title-block-header" class="titulo-livro">
 <h1 class="title">$title$</h1>
@@ -57,6 +54,10 @@ $abstract$
 $endif$
 </header>
 $endif$
+<!-- Créditos no verso da folha de rosto, antes do sumário -->
+$for(include-before)$
+$include-before$
+$endfor$
 $if(toc)$
 <nav id="$idprefix$TOC" role="doc-toc">
 $if(toc-title)$

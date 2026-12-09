@@ -1,23 +1,34 @@
-/* Só para o PDF de miolo (capa comum). Página 6 x 9 pol. (15,24 x 22,86 cm).
-   Margens acima do mínimo do KDP para 301-500 páginas: 0,625 pol. no lado
-   da lombada (usamos 0,75 pol.) e 0,25 pol. nos outros lados (usamos mais). */
-@page { size: 6in 9in; margin: 0.7in 0.55in 0.75in 0.55in; }
-@page :left  { margin-left: 0.55in; margin-right: 0.8in;
-  @bottom-left { content: counter(page); font: 9pt sans-serif; } }
-@page :right { margin-left: 0.8in;  margin-right: 0.55in;
-  @bottom-right { content: counter(page); font: 9pt sans-serif; } }
+/* Só para o PDF de miolo do livro impresso. Página 16 x 23 cm.
+   Margens que atendem UICLAP e Clube de Autores ao mesmo tempo:
+   - UICLAP: interna (lombada) 2,0-2,5 cm; externas 1,5-2,0 cm.
+   - Clube de Autores: no mínimo 2 cm de margem no texto.
+   Usamos 2,3 cm na lombada e 2,0 cm nos outros lados. */
+@page { size: 160mm 230mm; margin: 20mm 20mm 20mm 20mm; }
+@page :left  { margin-left: 20mm; margin-right: 23mm;
+  @bottom-left { content: counter(page); font: 9pt sans-serif; margin-bottom: 8mm; } }
+@page :right { margin-left: 23mm; margin-right: 20mm;
+  @bottom-right { content: counter(page); font: 9pt sans-serif; margin-bottom: 8mm; } }
 @page :first { @bottom-right { content: none; } }
 html { font-size: 10.5pt; }
 body { font-family: "DejaVu Serif", "Liberation Serif", serif; text-align: justify; }
-h1, h2, h3, h4 { font-family: "DejaVu Sans", "Liberation Sans", sans-serif; text-align: left; }
+h1, h2, h3, h4 { font-family: "DejaVu Sans", "Liberation Sans", sans-serif; text-align: left;
+  hyphens: manual; -webkit-hyphens: manual; }
 pre, code { font-family: "DejaVu Sans Mono", "Liberation Mono", monospace; }
-pre { font-size: 8.3pt; background: #f2f2f2; border-left: 2px solid #555; text-align: left; }
+/* Fundo cinza claro: sai bem na impressão P&B em papel offset ou creme. */
+pre { font-size: 8.3pt; background: #eeeeee; border-left: 2px solid #555; text-align: left; }
 p, li { orphans: 2; widows: 2; }
 table { page-break-inside: avoid; break-inside: avoid; }
-.titulo-livro { page-break-after: always; break-after: page; text-align: center; padding-top: 2.5in; }
-.titulo-livro h1 { break-before: avoid; page-break-before: avoid; font-size: 22pt; }
-nav#TOC { page-break-after: always; break-after: page; }
-nav#TOC ul { list-style: none; padding-left: 1em; }
 a { color: inherit; text-decoration: none; }
-h1, h2, h3, h4 { hyphens: manual; -webkit-hyphens: manual; }
-img.diagrama, .diagrama img { max-height: 3.2in; }
+img.diagrama, .diagrama img { max-height: 85mm; }
+.titulo-livro { page-break-after: always; break-after: page; text-align: center; padding-top: 60mm; }
+.titulo-livro h1 { break-before: avoid; page-break-before: avoid; font-size: 22pt; }
+nav#TOC { break-before: page; page-break-before: always; page-break-after: always; break-after: page; }
+nav#TOC li { display: flex; justify-content: space-between; gap: 1em; margin: 0.15em 0; }
+nav#TOC .pag { white-space: nowrap; }
+nav#TOC ul { list-style: none; padding-left: 1em; }
+/* Página em branco inserida por abrir_na_direita.py para que cada capítulo
+   comece numa página ímpar (lado direito do livro aberto). */
+.pagina-branca { break-before: page; page-break-before: always; height: 1px; }
+/* Créditos no verso da folha de rosto: texto pequeno, no pé da página. */
+#creditos { font-size: 8.5pt; }
+#creditos h1 { font-size: 11pt; margin-top: 90mm; }

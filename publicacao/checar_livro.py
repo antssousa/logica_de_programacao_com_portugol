@@ -1,17 +1,17 @@
 #!/usr/bin/env python3
-"""Checagens mecânicas do livro antes de publicar no KDP.
+"""Checagens mecânicas do livro antes de mandar para a gráfica.
 
 Uso (na raiz do repositório):
-    python3 publicacao/checar_kdp.py                 # todos os capítulos e apêndices
-    python3 publicacao/checar_kdp.py livro/capitulo-05-*.md
-    python3 publicacao/checar_kdp.py --largura 60    # limite de colunas no código
+    python3 publicacao/checar_livro.py                 # todos os capítulos e apêndices
+    python3 publicacao/checar_livro.py livro/capitulo-05-*.md
+    python3 publicacao/checar_livro.py --largura 60    # limite de colunas no código
 
 Não corrige nada: lista "arquivo:linha — problema" para a revisão humana.
 Sai com código 1 se encontrar algum problema de nível ERRO.
 
 O que confere:
-  * linhas de código mais largas que o limite (quebram feio no Kindle e no 6x9);
-  * tabelas com muitas colunas (ficam ilegíveis no Kindle);
+  * linhas de código mais largas que o limite (quebram feio no 16 x 23 cm e no eBook);
+  * tabelas com muitas colunas (ficam apertadas na página e ilegíveis no eBook);
   * imagens sem texto alternativo;
   * saltos de nível de título (## direto para ####);
   * marcadores pendentes (TROCAR, TODO, XXX, ???);
@@ -71,7 +71,7 @@ def checar(arq: Path, largura: int):
         if l.startswith("|") and re.match(r"^\|\s*:?-{3,}", l):
             cols = l.strip().strip("|").count("|") + 1
             if cols > MAX_COLUNAS_TABELA:
-                achados.append(("AVISO", i, f"tabela com {cols} colunas (Kindle: até {MAX_COLUNAS_TABELA})"))
+                achados.append(("AVISO", i, f"tabela com {cols} colunas (limite sugerido: {MAX_COLUNAS_TABELA})"))
         # imagens sem alt
         for m in re.finditer(r"!\[\s*\]\(", l):
             achados.append(("AVISO", i, "imagem sem texto alternativo"))
