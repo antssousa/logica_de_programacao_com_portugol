@@ -311,11 +311,12 @@ Cada capítulo desta parte retoma problemas olímpicos já resolvidos em Portugo
 
 ## Elementos pós-textuais (≈ 14 p.)
 
-- Apêndice A – Gabaritos comentados (se não ficarem no fim de cada capítulo)
-- Apêndice B – Referência rápida da sintaxe do Portugol Studio
-- Apêndice C – Referência rápida Portugol × JavaScript
-- Apêndice D – Mensagens de erro mais comuns do Portugol Studio e o que significam
-- Apêndice E – Como treinar para olimpíadas de programação: a OBI, juízes on-line e a lista dos problemas do livro por dificuldade
+- Apêndice A – Referência rápida da sintaxe do Portugol Studio
+- Apêndice B – Referência rápida Portugol × JavaScript
+- Apêndice C – Mensagens de erro mais comuns do Portugol Studio e o que significam
+- Apêndice D – Como treinar para olimpíadas de programação: a OBI, juízes on-line e a lista dos problemas do livro por dificuldade
+
+Os gabaritos comentados ficaram no fim de cada capítulo, por isso não há apêndice de gabaritos.
 - Referências
 
 ---
@@ -343,4 +344,4 @@ Cada capítulo desta parte retoma problemas olímpicos já resolvidos em Portugo
 2. **Ordem dos laços.** Segui a sua proposta (`enquanto`, `faca-enquanto`, `para`). O repositório atual usa a ordem inversa (`para` primeiro).
 3. **Bibliotecas antes do uso.** Hoje `exercicio_27` (operadores lógicos) e `exercicio_48` (matriz) usam `inclua biblioteca` antes do capítulo de bibliotecas. Na nova ordem, ou eles mudam de lugar ou o capítulo 14 sobe.
 4. **Origem dos exemplos atuais.** O `exercicio_4.por` imprime "Sejam bem-vindos ao livro sobre Algoritmos da Casa do Código", o que sugere que parte dos 85 exemplos acompanha outro livro publicado. Recomendo usar os arquivos como base de ideias e reescrever os enunciados e o contexto em torno do sistema de notas e dos personagens deste livro.
-5. **Problemas olímpicos originais.** Os problemas listados são clássicos de treino (Collatz, primos, campo minado, palíndromo) com histórias novas. Não proponho copiar enunciados de provas da OBI; o Apêndice E indica onde encontrar as provas oficiais.
+5. **Problemas olímpicos originais.** Os problemas listados são clássicos de treino (Collatz, primos, campo minado, palíndromo) com histórias novas. Não proponho copiar enunciados de provas da OBI; o Apêndice D indica onde encontrar as provas oficiais.
