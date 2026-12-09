@@ -1,0 +1,21 @@
+---
+# Metadados do livro (usados pelo Pandoc no EPUB e no PDF).
+# Troque os campos marcados com TROCAR antes de gerar a versão final.
+title: "Introdução à Programação usando Portugol Studio"
+subtitle: "Lógica de programação com Portugol e primeiros passos em JavaScript"  # TROCAR se quiser
+author: "Antonio"            # TROCAR pelo nome completo que vai na capa
+lang: pt-BR
+date: "2027"                 # TROCAR pelo ano de publicação
+rights: "© 2027 Antonio. Todos os direitos reservados."   # TROCAR
+publisher: "Publicação independente"
+description: >
+  Livro de introdução à lógica de programação com Portugol Studio, com
+  códigos explicados, testes de mesa, exercícios e problemas no estilo da OBI.
+subject: "Lógica de programação; Algoritmos; Portugol; JavaScript"
+# identifier: ISBN do eBook, se tiver (o KDP não exige ISBN para eBook)
+# identifier:
+#   - scheme: ISBN-13
+#     text: 978-XX-XXXXX-XX-X
+# Capa do eBook: coloque em publicacao/capa/capa-ebook.jpg (1600 x 2560 px, RGB)
+toc-title: "Sumário"
+...
