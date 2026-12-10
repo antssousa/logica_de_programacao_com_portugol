@@ -7,16 +7,21 @@ Uso:
 Sem argumentos, confere todos os arquivos livro/capitulo-*.md.
 Sai com código 1 se algum capítulo tiver problema.
 
+As respostas não ficam no livro: o gabarito de livro/capitulo-NN-tema.md fica
+em gabaritos/capitulo-NN-tema.md (mesmo nome de arquivo).
+
 O que é conferido (modelo de 11 itens do sumário):
   * as seções do modelo, nesta ordem: objetivos, situação-problema, testes de
     mesa, erros comuns, para pensar, exercícios sugeridos, problemas estilo
-    olimpíada, resumo e gabarito;
+    olimpíada e resumo;
+  * nenhuma seção de gabarito dentro do capítulo;
   * de 3 a 5 objetivos de aprendizagem;
   * pelo menos 2 tabelas de teste de mesa (coluna 'Passo');
   * pelo menos 12 exercícios, nos três níveis (fixação, aplicação, desafio),
-    todos com resposta no gabarito;
+    todos com resposta no arquivo de gabarito;
   * 2 ou 3 problemas estilo olimpíada, cada um com tarefa, entrada, saída,
     restrições e tabela de exemplos, e com solução e teste de mesa no gabarito;
+  * os blocos de código do arquivo de gabarito, com as mesmas regras;
   * blocos ```portugol (menos os marcados ```portugol erro) com a estrutura programa { funcao inicio() { ... } },
     chaves e aspas balanceadas e sem sintaxe de outras linguagens;
   * blocos de código com a linguagem indicada.
@@ -35,8 +40,9 @@ SECOES = [
     ("Exercícios sugeridos", r"^## Exercícios"),
     ("Problemas estilo olimpíada", r"^## Problemas (no )?estilo olimpíada"),
     ("Resumo do capítulo", r"^## Resumo"),
-    ("Gabarito comentado", r"^## Gabarito"),
 ]
+
+PASTA_GABARITOS = Path(__file__).resolve().parent.parent / "gabaritos"
 
 NIVEIS = ["Fixação", "Aplicação", "Desafio"]
 MIN_EXERCICIOS = 12
@@ -116,9 +122,33 @@ def secao(texto, titulo_regex):
     return resto[: fim.start()] if fim else resto
 
 
-def verificar(caminho):
+def caminho_do_gabarito(caminho):
+    return PASTA_GABARITOS / Path(caminho).name
+
+
+def verificar_blocos(texto, prefixo=""):
+    erros = []
+    for lang, codigo, linha, marcas in blocos_de_codigo(texto):
+        if not lang:
+            erros.append(f"{prefixo}linha {linha}: bloco de código sem linguagem indicada")
+        elif lang == "portugol" and "erro" not in marcas:
+            erros.extend(prefixo + e for e in verificar_portugol(codigo, linha))
+    return erros
+
+
+def verificar(caminho, caminho_gabarito=None):
     texto = Path(caminho).read_text(encoding="utf-8")
     erros = []
+
+    if re.search(r"^## Gabarito", texto, re.M):
+        erros.append("o capítulo tem seção de gabarito; as respostas ficam em gabaritos/")
+    arq_gabarito = Path(caminho_gabarito) if caminho_gabarito else caminho_do_gabarito(caminho)
+    if arq_gabarito.exists():
+        gabarito = arq_gabarito.read_text(encoding="utf-8")
+        erros.extend(verificar_blocos(gabarito, prefixo="gabarito, "))
+    else:
+        gabarito = ""
+        erros.append(f"falta o arquivo de gabarito {arq_gabarito}")
 
     if not re.match(r"# Capítulo \d+ – ", texto):
         erros.append("o arquivo deve começar com '# Capítulo N – Título'")
@@ -149,7 +179,6 @@ def verificar(caminho):
     if numeros != list(range(1, len(numeros) + 1)):
         erros.append(f"numeração dos exercícios fora de sequência: {numeros}")
 
-    gabarito = secao(texto, r"^## Gabarito")
     sem_resposta = [n for n in numeros if not re.search(rf"^\*\*{n}\.\*\*", gabarito, re.M)]
     if sem_resposta:
         erros.append(f"exercícios sem resposta no gabarito: {sem_resposta}")
@@ -159,11 +188,7 @@ def verificar(caminho):
         erros.append(f"a seção 'Testes de mesa' tem {len(tabelas)} tabela(s) com coluna 'Passo' "
                      f"(mínimo {MIN_TESTES_DE_MESA})")
 
-    for lang, codigo, linha, marcas in blocos_de_codigo(texto):
-        if not lang:
-            erros.append(f"linha {linha}: bloco de código sem linguagem indicada")
-        elif lang == "portugol" and "erro" not in marcas:
-            erros.extend(verificar_portugol(codigo, linha))
+    erros.extend(verificar_blocos(texto))
 
     erros.extend(verificar_olimpiada(secao(texto, SECOES[6][1]), gabarito))
 

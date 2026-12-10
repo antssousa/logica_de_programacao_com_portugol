@@ -22,7 +22,7 @@
 8. **Exercícios sugeridos:** pelo menos 12, em três níveis (fixação, aplicação e desafio)
 9. **Problemas estilo olimpíada:** 2 ou 3 por capítulo, no formato da OBI
 10. Resumo em tópicos
-11. Gabarito comentado, incluindo a solução e um teste de mesa de cada problema olímpico
+11. Gabarito comentado, publicado à parte (fora do livro), incluindo a solução e um teste de mesa de cada problema olímpico
 
 ### Formato dos problemas estilo olimpíada
 
@@ -316,7 +316,7 @@ Cada capítulo desta parte retoma problemas olímpicos já resolvidos em Portugo
 - Apêndice C – Mensagens de erro mais comuns do Portugol Studio e o que significam
 - Apêndice D – Como treinar para olimpíadas de programação: a OBI, juízes on-line e a lista dos problemas do livro por dificuldade
 
-Os gabaritos comentados ficaram no fim de cada capítulo, por isso não há apêndice de gabaritos.
+Os gabaritos comentados não fazem parte do livro: ficam na pasta `gabaritos/` do repositório, para publicação à parte.
 - Referências
 
 ---

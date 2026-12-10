@@ -4,7 +4,7 @@ Este apêndice é para consulta. Ele não ensina nada novo: reúne, em tabelas c
 
 Todo programa deste apêndice foi executado no núcleo oficial do Portugol Studio, como os dos capítulos.
 
-> **Dica:** os gabaritos comentados dos exercícios ficaram no fim de cada capítulo, logo depois dos problemas. Por isso este livro não tem um apêndice só de gabaritos.
+> **Dica:** as respostas comentadas dos exercícios e dos problemas não fazem parte do livro. Elas são publicadas separadamente.
 
 ---
 
