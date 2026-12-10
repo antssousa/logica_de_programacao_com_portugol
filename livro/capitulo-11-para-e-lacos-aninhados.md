@@ -4,11 +4,11 @@
 
 Ao final deste capítulo, você será capaz de:
 
-1. **Escrever** laços com `para`, identificando a inicialização, a condição e a atualização.
-2. **Contar** de forma crescente, decrescente e com passos diferentes de 1.
-3. **Encontrar** o maior e o menor valor de uma série de dados.
-4. **Construir** laços aninhados e prever, com um teste de mesa, quantas vezes o laço de dentro executa.
-5. **Escolher** entre `enquanto`, `faca-enquanto` e `para` de acordo com o problema.
+1. Escrever laços com `para`, identificando a inicialização, a condição e a atualização.
+2. Contar de forma crescente, decrescente e com passos diferentes de 1.
+3. Encontrar o maior e o menor valor de uma série de dados.
+4. Construir laços aninhados e prever, com um teste de mesa, quantas vezes o laço de dentro executa.
+5. Escolher entre `enquanto`, `faca-enquanto` e `para` de acordo com o problema.
 
 ---
 

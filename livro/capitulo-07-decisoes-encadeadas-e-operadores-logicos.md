@@ -4,11 +4,11 @@
 
 Ao final deste capítulo, você será capaz de:
 
-1. **Escrever** decisões com mais de dois caminhos usando `senao se`.
-2. **Colocar** um `se` dentro de outro (aninhamento) e reconhecer quando isso deixa o código confuso.
-3. **Combinar** condições com os operadores lógicos `e`, `ou` e `nao`.
-4. **Montar** a tabela-verdade de uma condição composta e usá-la para testar um programa.
-5. **Simplificar** decisões trocando aninhamentos por condições compostas, sem mudar o resultado.
+1. Escrever decisões com mais de dois caminhos usando `senao se`.
+2. Colocar um `se` dentro de outro (aninhamento) e reconhecer quando isso deixa o código confuso.
+3. Combinar condições com os operadores lógicos `e`, `ou` e `nao`.
+4. Montar a tabela-verdade de uma condição composta e usá-la para testar um programa.
+5. Simplificar decisões trocando aninhamentos por condições compostas, sem mudar o resultado.
 
 ---
 
@@ -311,7 +311,7 @@ programa
 }
 ```
 
-Os parênteses internos são essenciais. Sem eles, o `e` seria calculado primeiro, e a condição viraria `idade < 18 ou (estudante == 'S' e terca == 'N')`: um menor de idade ganharia meia até na terça.
+Aqui os parênteses internos são obrigatórios. Sem eles, o `e` seria calculado primeiro, e a condição viraria `idade < 18 ou (estudante == 'S' e terca == 'N')`: um menor de idade ganharia meia até na terça.
 
 ### Curto-circuito
 

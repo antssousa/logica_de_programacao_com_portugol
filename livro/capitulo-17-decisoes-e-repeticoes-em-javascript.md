@@ -4,10 +4,10 @@
 
 Ao final deste capítulo, você será capaz de:
 
-1. **Traduzir** decisões do Portugol para `if`, `else if`, `else` e `switch`.
-2. **Explicar** a diferença entre `===` e `==` e usar sempre a comparação estrita.
-3. **Traduzir** repetições para `while`, `do...while` e `for`.
-4. **Reescrever** em JavaScript problemas olímpicos já resolvidos em Portugol, conferindo o resultado com testes de mesa.
+1. Traduzir decisões do Portugol para `if`, `else if`, `else` e `switch`.
+2. Explicar a diferença entre `===` e `==` e usar sempre a comparação estrita.
+3. Traduzir repetições para `while`, `do...while` e `for`.
+4. Reescrever em JavaScript problemas olímpicos já resolvidos em Portugol, conferindo o resultado com testes de mesa.
 
 ---
 

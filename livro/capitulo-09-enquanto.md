@@ -4,11 +4,11 @@
 
 Ao final deste capítulo, você será capaz de:
 
-1. **Explicar** por que a repetição é necessária e como a estrutura `enquanto` funciona.
-2. **Usar** variáveis contadoras e acumuladoras, inicializando-as corretamente.
-3. **Controlar** uma repetição por contagem, por valor sentinela e por flag (variável `logico`).
-4. **Acompanhar**, num teste de mesa, o valor das variáveis a cada volta do laço.
-5. **Identificar** a causa de um laço infinito e corrigi-la.
+1. Explicar por que a repetição é necessária e como a estrutura `enquanto` funciona.
+2. Usar variáveis contadoras e acumuladoras, inicializando-as corretamente.
+3. Controlar uma repetição por contagem, por valor sentinela e por flag (variável `logico`).
+4. Acompanhar, num teste de mesa, o valor das variáveis a cada volta do laço.
+5. Identificar a causa de um laço infinito e corrigi-la.
 
 ---
 
@@ -31,7 +31,7 @@ soma = media1 + media2 + media3 + ... + media35
 
 > — Trinta e cinco variáveis e trinta e cinco `leia`? — espantou-se a Bia. — E se a turma tiver 36 alunos, tem que mudar o programa?
 
-O que o Caio está fazendo à mão, o computador sabe fazer sozinho: **repetir** os mesmos comandos quantas vezes for preciso. Mas, para isso, o programa precisa saber **quando parar**. A professora não sabe quantos alunos virão; ela só sabe que, quando acabar, vai avisar. Este capítulo mostra como.
+O que o Caio está fazendo à mão, o computador sabe fazer sozinho: **repetir** os mesmos comandos quantas vezes for preciso. Mas, para isso, o programa precisa saber **quando parar**. A professora não sabe quantos alunos virão; ela só sabe que, quando acabar, vai avisar. Neste capítulo você vai ver como o programa repete os comandos e percebe esse aviso.
 
 ---
 
@@ -39,7 +39,7 @@ O que o Caio está fazendo à mão, o computador sabe fazer sozinho: **repetir**
 
 Repare no que se repete no programa do Caio: a cada aluno, ele **lê uma média** e **soma** ao total. São sempre os mesmos dois passos. Em vez de escrevê-los 35 vezes, vamos escrevê-los **uma vez** e pedir ao computador: "faça isso de novo enquanto ainda houver alunos".
 
-Essa ideia já apareceu no capítulo 1, no algoritmo de lavar a louça: "**enquanto** houver louça suja, pegue um prato, lave, enxágue e coloque no escorredor". Uma estrutura que repete comandos se chama **laço** (ou **loop**, em inglês), e cada execução dos comandos repetidos é uma **volta** (ou **iteração**).
+Você faz isso no dia a dia sem perceber, por exemplo ao lavar a louça: "**enquanto** houver louça suja, pegue um prato, lave, enxágue e coloque no escorredor". Uma estrutura que repete comandos se chama **laço** (ou **loop**, em inglês), e cada execução dos comandos repetidos é uma **volta** (ou **iteração**).
 
 O Portugol Studio tem três estruturas de repetição: `enquanto` (este capítulo), `faca ... enquanto` (capítulo 10) e `para` (capítulo 11).
 

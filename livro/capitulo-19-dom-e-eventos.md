@@ -4,11 +4,11 @@
 
 Ao final deste capítulo, você será capaz de:
 
-1. **Montar** uma página HTML mínima com campo de texto (`input`), botão (`button`) e área de resultado (`div`).
-2. **Ler e alterar** a página pelo JavaScript com `document.querySelector`, `value` e `textContent`.
-3. **Executar** código quando o usuário clica, com `addEventListener`.
-4. **Aplicar** um pouco de CSS para deixar a página apresentável.
-5. **Fazer testes de mesa** de uma página, acompanhando o que muda a cada clique.
+1. Montar uma página HTML mínima com campo de texto (`input`), botão (`button`) e área de resultado (`div`).
+2. Ler e alterar a página pelo JavaScript com `document.querySelector`, `value` e `textContent`.
+3. Executar código quando o usuário clica, com `addEventListener`.
+4. Aplicar um pouco de CSS para deixar a página apresentável.
+5. Fazer testes de mesa de uma página, acompanhando o que muda a cada clique.
 
 ---
 

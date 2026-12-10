@@ -4,11 +4,11 @@
 
 Ao final deste capítulo, você será capaz de:
 
-1. **Usar** o comando `leia` para receber valores digitados pelo usuário, em variáveis de qualquer tipo.
-2. **Combinar** `escreva` e `leia` para que o programa explique ao usuário o que ele deve digitar.
-3. **Construir** programas completos com as três etapas: entrada, processamento e saída.
-4. **Adaptar** um programa ao formato de olimpíada: ler sem mensagens e mostrar só o que o enunciado pede.
-5. **Fazer** o teste de mesa de um programa com leitura, registrando os valores digitados.
+1. Usar o comando `leia` para receber valores digitados pelo usuário, em variáveis de qualquer tipo.
+2. Combinar `escreva` e `leia` para que o programa explique ao usuário o que ele deve digitar.
+3. Construir programas completos com as três etapas: entrada, processamento e saída.
+4. Adaptar um programa ao formato de olimpíada: ler sem mensagens e mostrar só o que o enunciado pede.
+5. Fazer o teste de mesa de um programa com leitura, registrando os valores digitados.
 
 ---
 

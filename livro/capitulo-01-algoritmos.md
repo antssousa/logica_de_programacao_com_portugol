@@ -4,11 +4,11 @@
 
 Ao final deste capítulo, você será capaz de:
 
-1. **Definir** o que é um algoritmo e **reconhecer** algoritmos em situações do dia a dia.
-2. **Aplicar** as quatro etapas do pensamento computacional (decomposição, reconhecimento de padrões, abstração e algoritmo) a um problema simples.
-3. **Identificar** a entrada, o processamento e a saída de um problema.
-4. **Escrever** um mesmo algoritmo em descrição narrativa, em pseudocódigo e em fluxograma.
-5. **Explicar** a diferença entre um algoritmo e um programa, e para que serve uma linguagem de programação.
+1. Definir o que é um algoritmo e reconhecer algoritmos em situações do dia a dia.
+2. Aplicar as quatro etapas do pensamento computacional (decomposição, reconhecimento de padrões, abstração e algoritmo) a um problema simples.
+3. Identificar a entrada, o processamento e a saída de um problema.
+4. Escrever um mesmo algoritmo em descrição narrativa, em pseudocódigo e em fluxograma.
+5. Explicar a diferença entre um algoritmo e um programa, e para que serve uma linguagem de programação.
 
 ---
 
@@ -42,15 +42,15 @@ Neste capítulo você vai aprender a escrever essas instruções de um jeito cla
 
 Você usa algoritmos o tempo todo, mesmo sem saber o nome.
 
-- A **receita de bolo** diz quais ingredientes usar e em que ordem misturar.
-- A **rota de casa até a escola** diz em qual rua virar, em qual ponto descer do ônibus.
-- A **fila da cantina** tem uma regra: entra no fim, espera a vez, pede, paga, sai.
+- A receita de bolo diz quais ingredientes usar e em que ordem misturar.
+- A rota de casa até a escola diz em qual rua virar e em qual ponto descer do ônibus.
+- A fila da cantina tem uma regra: entra no fim, espera a vez, pede, paga e sai.
 
-Todos esses exemplos têm algo em comum: são **sequências de passos** que, se seguidas na ordem certa, levam a um resultado.
+Nos três casos há uma **sequência de passos** que, seguida na ordem certa, leva a um resultado.
 
 > **Definição:** um **algoritmo** é uma sequência **finita** de passos, **bem definidos** e em uma **ordem** determinada, que resolve um problema ou realiza uma tarefa.
 
-Cada palavra em destaque importa:
+Veja o que cada palavra em destaque quer dizer:
 
 | Característica | O que significa | Exemplo do que **não** pode |
 | --- | --- | --- |
@@ -70,7 +70,7 @@ Quando você explica algo a um amigo, ele preenche as lacunas sozinho. Se você 
 - não pula passos "óbvios";
 - faz exatamente o que está escrito, mesmo que esteja errado.
 
-Por isso, programar é, antes de tudo, aprender a **pensar com precisão**.
+Por isso, para programar você precisa aprender a **pensar com precisão**.
 
 ---
 
@@ -284,7 +284,7 @@ Ao executar, o Portugol Studio mostra no console:
 A média da Bia é 8.0
 ```
 
-Compare com o pseudocódigo do Exemplo 2: a ideia é a mesma, só mudou a forma de escrever. **A lógica vem antes da linguagem.** É por isso que este capítulo não teve nenhum programa de verdade.
+Compare com o pseudocódigo do Exemplo 2: a ideia é a mesma, só mudou a forma de escrever. A lógica vem antes da linguagem, e por isso este capítulo não teve nenhum programa de verdade.
 
 > **Curiosidade:** o Portugol Studio foi criado na Universidade do Vale do Itajaí (Univali), em Santa Catarina, justamente para ensinar programação em português a iniciantes.
 
@@ -331,7 +331,7 @@ Num fluxograma com decisão, vale testar **um valor para cada caminho**. Vamos e
 | 4 | Mostrar 'Em recuperação' | 5.5 | | Em recuperação |
 | 5 | Fim | | | |
 
-Repare que cada execução passou por **cinco** símbolos, e não por todos os seis: o paralelogramo do outro caminho ficou de fora. É assim que uma decisão funciona.
+Cada execução passou por cinco dos seis símbolos: o paralelogramo do outro caminho ficou de fora.
 
 > **Dica:** além de um valor para cada caminho, teste o **valor de fronteira**, aquele que fica exatamente no limite da pergunta. Aqui, é a média 7.0. Ela deve dar "Aprovada", porque a pergunta é `media >= 7` (maior **ou igual**). O exercício 4 pede esse teste.
 
@@ -411,7 +411,7 @@ fim
 
 Anote a sua resposta antes de continuar. Depois faça o teste de mesa e confira.
 
-> **Dica:** o segredo está na linha `b <- a - b`. Quando ela é executada, quanto vale `a`? Ainda é 5? (A resposta está no gabarito, exercício "Para pensar".)
+> **Dica:** preste atenção na linha `b <- a - b`. Quando ela é executada, quanto vale `a`? Ainda é 5? (A resposta está no gabarito, exercício "Para pensar".)
 
 ---
 
@@ -804,4 +804,4 @@ Teste de mesa do exemplo 1:
 | 3 | `total <- F + 5 * P` | 12 | 3 | 27 | |
 | 4 | `escreva total` | 12 | 3 | 27 | 27 |
 
-Os exemplos 2 e 3 dão 0 e 200. O exemplo 2 testa o caso de **limite** (nada a somar), um tipo de exemplo que as olimpíadas adoram. Repare que a multiplicação é feita antes da soma, como na matemática. Quando você aprender `leia` no capítulo 5, vai transformar este pseudocódigo num programa que pode ser enviado a um juiz de olimpíada.
+Os exemplos 2 e 3 dão 0 e 200. O exemplo 2 testa o caso de **limite** (nada a somar), um tipo de exemplo muito comum nas olimpíadas. Repare que a multiplicação é feita antes da soma, como na matemática. Quando você aprender `leia` no capítulo 5, vai transformar este pseudocódigo num programa que pode ser enviado a um juiz de olimpíada.

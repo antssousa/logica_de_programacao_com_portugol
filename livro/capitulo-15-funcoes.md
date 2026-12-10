@@ -4,11 +4,11 @@
 
 Ao final deste capítulo, você será capaz de:
 
-1. **Dividir** um programa em funções, cada uma com uma responsabilidade.
-2. **Escrever** funções com e sem parâmetros, com e sem retorno (`retorne`).
-3. **Distinguir** variáveis locais de globais e prever onde cada uma pode ser usada.
-4. **Explicar** a diferença entre passagem por valor e por referência (`&`) com um teste de mesa.
-5. **Passar** vetores como parâmetro para funções.
+1. Dividir um programa em funções, cada uma com uma responsabilidade.
+2. Escrever funções com e sem parâmetros, com e sem retorno (`retorne`).
+3. Distinguir variáveis locais de globais e prever onde cada uma pode ser usada.
+4. Explicar a diferença entre passagem por valor e por referência (`&`) com um teste de mesa.
+5. Passar vetores como parâmetro para funções.
 
 ---
 

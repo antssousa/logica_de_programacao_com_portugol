@@ -4,10 +4,10 @@
 
 Ao final deste capítulo, você será capaz de:
 
-1. **Criar** e percorrer arrays em JavaScript com `length`, `push`, `for` e `for...of`.
-2. **Representar** matrizes como arrays de arrays, sem cair na armadilha das linhas compartilhadas.
-3. **Escrever** funções com `function` e com a sintaxe de seta (`=>`), usando `return`.
-4. **Explicar** o que acontece com números e com arrays passados para uma função, e como substituir a passagem por referência do Portugol.
+1. Criar e percorrer arrays em JavaScript com `length`, `push`, `for` e `for...of`.
+2. Representar matrizes como arrays de arrays, sem cair na armadilha das linhas compartilhadas.
+3. Escrever funções com `function` e com a sintaxe de seta (`=>`), usando `return`.
+4. Explicar o que acontece com números e com arrays passados para uma função, e como substituir a passagem por referência do Portugol.
 
 ---
 

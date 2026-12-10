@@ -4,11 +4,11 @@
 
 Ao final deste capítulo, você será capaz de:
 
-1. **Explicar** o que é uma variável usando a analogia das gavetas da memória.
-2. **Escolher** o tipo adequado (`inteiro`, `real`, `caracter`, `cadeia` ou `logico`) para cada dado de um problema.
-3. **Declarar** variáveis e constantes com nomes válidos e **atribuir** valores a elas.
-4. **Mostrar** o valor de variáveis no console, misturando-as com texto no `escreva`.
-5. **Acompanhar**, num teste de mesa, como o valor de cada variável muda a cada atribuição.
+1. Explicar o que é uma variável usando a analogia das gavetas da memória.
+2. Escolher o tipo adequado (`inteiro`, `real`, `caracter`, `cadeia` ou `logico`) para cada dado de um problema.
+3. Declarar variáveis e constantes com nomes válidos e atribuir valores a elas.
+4. Mostrar o valor de variáveis no console, misturando-as com texto no `escreva`.
+5. Acompanhar, num teste de mesa, como o valor de cada variável muda a cada atribuição.
 
 ---
 

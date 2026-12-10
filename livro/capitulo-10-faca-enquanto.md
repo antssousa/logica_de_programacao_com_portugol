@@ -4,10 +4,10 @@
 
 Ao final deste capítulo, você será capaz de:
 
-1. **Escrever** laços com `faca { ... } enquanto (...)`, que executam o bloco pelo menos uma vez.
-2. **Explicar** a diferença prática entre `enquanto` e `faca-enquanto` e escolher entre os dois.
-3. **Construir** um menu que se repete até o usuário escolher sair.
-4. **Validar** a entrada de dados, pedindo de novo enquanto o valor digitado for inválido.
+1. Escrever laços com `faca { ... } enquanto (...)`, que executam o bloco pelo menos uma vez.
+2. Explicar a diferença prática entre `enquanto` e `faca-enquanto` e escolher entre os dois.
+3. Construir um menu que se repete até o usuário escolher sair.
+4. Validar a entrada de dados, pedindo de novo enquanto o valor digitado for inválido.
 
 ---
 

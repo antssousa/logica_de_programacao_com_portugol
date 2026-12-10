@@ -4,11 +4,11 @@
 
 Ao final deste capítulo, você será capaz de:
 
-1. **Reconhecer** quando uma cadeia de `senao se` pode ser trocada por `escolha`.
-2. **Escrever** a estrutura `escolha` com `caso`, `pare` e `caso contrario`.
-3. **Usar** o `escolha` com valores `inteiro` e `caracter`.
-4. **Explicar**, com um teste de mesa, o que acontece quando se esquece o `pare`.
-5. **Construir** um menu de opções para o usuário.
+1. Reconhecer quando uma cadeia de `senao se` pode ser trocada por `escolha`.
+2. Escrever a estrutura `escolha` com `caso`, `pare` e `caso contrario`.
+3. Usar o `escolha` com valores `inteiro` e `caracter`.
+4. Explicar, com um teste de mesa, o que acontece quando se esquece o `pare`.
+5. Construir um menu de opções para o usuário.
 
 ---
 
@@ -195,7 +195,7 @@ Opção inválida.
 | `caso 0:` | Sair. Por enquanto, o programa termina de qualquer jeito depois de uma opção. |
 | `caso contrario:` | Pega qualquer número que não seja 0, 1, 2 ou 3. Como é o último, não precisa de `pare`. |
 
-> **Curiosidade:** o menu ainda tem um defeito: ele executa **uma** opção e o programa acaba. Um menu de verdade volta a aparecer até o usuário escolher "Sair". Para isso, falta a **repetição**, assunto dos capítulos 9 e 10. Lá, este mesmo menu vai ganhar vida.
+> **Curiosidade:** o menu ainda tem um defeito: ele executa **uma** opção e o programa acaba. Um menu de verdade volta a aparecer até o usuário escolher "Sair". Para isso, falta a **repetição**, assunto dos capítulos 9 e 10. Lá, este mesmo menu vai passar a se repetir.
 
 **Exemplo 8.2 – Sabores de sorvete com caracter**
 

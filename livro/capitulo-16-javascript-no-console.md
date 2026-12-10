@@ -4,10 +4,10 @@
 
 Ao final deste capítulo, você será capaz de:
 
-1. **Executar** programas em JavaScript no console do navegador e no Node.js.
-2. **Traduzir** programas sequenciais do Portugol para o JavaScript usando uma tabela de equivalências.
-3. **Declarar** variáveis com `let` e `const` e explicar o que é tipagem dinâmica.
-4. **Mostrar** dados com `console.log` e **ler** dados com `prompt()`, convertendo texto em número com `Number()` e `parseInt()`.
+1. Executar programas em JavaScript no console do navegador e no Node.js.
+2. Traduzir programas sequenciais do Portugol para o JavaScript usando uma tabela de equivalências.
+3. Declarar variáveis com `let` e `const` e explicar o que é tipagem dinâmica.
+4. Mostrar dados com `console.log` e ler dados com `prompt()`, convertendo texto em número com `Number()` e `parseInt()`.
 
 ---
 

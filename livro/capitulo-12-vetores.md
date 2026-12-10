@@ -4,11 +4,11 @@
 
 Ao final deste capítulo, você será capaz de:
 
-1. **Declarar** vetores, inicializá-los e acessar suas posições pelo índice, começando em 0.
-2. **Preencher** e **percorrer** um vetor com `para`.
-3. **Resolver** problemas que exigem guardar todos os dados antes de processá-los, como listar valores acima da média.
-4. **Usar** vetores paralelos para guardar informações relacionadas (nome e nota).
-5. **Usar** um vetor de contagem para calcular frequências.
+1. Declarar vetores, inicializá-los e acessar suas posições pelo índice, começando em 0.
+2. Preencher e percorrer um vetor com `para`.
+3. Resolver problemas que exigem guardar todos os dados antes de processá-los, como listar valores acima da média.
+4. Usar vetores paralelos para guardar informações relacionadas (nome e nota).
+5. Usar um vetor de contagem para calcular frequências.
 
 ---
 
@@ -128,7 +128,7 @@ A saída é `quarta` e `6`. Com o tamanho escrito (`dias[5]`), a lista precisa t
 
 ## 12.3 Preenchendo e percorrendo um vetor com para
 
-O casamento perfeito: um `para` com `i` indo de 0 a N − 1 visita cada posição exatamente uma vez.
+Um `para` com `i` indo de 0 a N − 1 visita cada posição do vetor exatamente uma vez, por isso os dois aparecem quase sempre juntos.
 
 **Exemplo 12.2 – Lendo e mostrando as notas**
 

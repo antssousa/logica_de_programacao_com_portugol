@@ -4,10 +4,10 @@
 
 Ao final deste capítulo, você será capaz de:
 
-1. **Transformar** uma lista de requisitos em funções, variáveis e elementos de página.
-2. **Planejar** um sistema em Portugol e traduzi-lo, parte por parte, para uma página com JavaScript.
-3. **Construir** o sistema em etapas pequenas, testando cada etapa antes de seguir.
-4. **Testar** o sistema com casos escolhidos de propósito, inclusive os casos-limite, e registrar os resultados em testes de mesa.
+1. Transformar uma lista de requisitos em funções, variáveis e elementos de página.
+2. Planejar um sistema em Portugol e traduzi-lo, parte por parte, para uma página com JavaScript.
+3. Construir o sistema em etapas pequenas, testando cada etapa antes de seguir.
+4. Testar o sistema com casos escolhidos de propósito, inclusive os casos-limite, e registrar os resultados em testes de mesa.
 
 ---
 
@@ -49,7 +49,7 @@ Repare no que **não** está na lista: editar um aluno, guardar os dados depois 
 
 ## 20.2 Planejando: do algoritmo em Portugol para a página
 
-O coração do sistema (R3 e R4) não tem nada de página: é lógica pura. Por isso, a professora pediu que ele fosse escrito primeiro em Portugol, onde a turma já sabe testar tudo. Os dados estão fixos no código para que o teste seja sempre o mesmo.
+A parte principal do sistema (R3 e R4) não depende da página: é só lógica. Por isso, a professora pediu que ele fosse escrito primeiro em Portugol, onde a turma já sabe testar tudo. Os dados estão fixos no código para que o teste seja sempre o mesmo.
 
 ```portugol
 programa
@@ -321,7 +321,7 @@ As mesmas saídas do Portugol: a tradução não mudou a lógica.
 | `return;` nos `if` | Se algo é inválido, mostra a mensagem e sai, **sem** lançar o aluno (R2). |
 | `atualizar()` | Redesenha boletim e resumo a cada lançamento (R7). |
 
-> **Curiosidade:** separar "calcular" (`boletim`, `resumo`, que devolvem texto) de "mostrar" (`atualizar`, que mexe no DOM) é uma prática que profissionais seguem em sistemas enormes. A vantagem aparece já aqui: as funções de cálculo podem ser testadas no console, sem página nenhuma.
+> **Curiosidade:** separar "calcular" (`boletim`, `resumo`, que devolvem texto) de "mostrar" (`atualizar`, que mexe no DOM) é comum em sistemas grandes, e a vantagem aparece já aqui: as funções de cálculo podem ser testadas no console, sem página nenhuma.
 
 ---
 
@@ -758,6 +758,6 @@ Saída: `1 Bia 9.5`, `2 Ana 8`, `3 Davi 8` e `4 Caio 5`. Comentário: a função
 
 Você começou este livro escrevendo receitas de bolo e terminou com um sistema que roda no navegador de qualquer pessoa. No caminho, aprendeu o que não muda de uma linguagem para outra: variáveis, decisões, repetições, vetores, funções e, principalmente, o hábito de **testar à mão** antes de confiar no computador.
 
-A Bia já está pensando no próximo sistema. O Caio, que errou em quase todos os capítulos, descobriu que errar, achar o erro e entender por que ele aconteceu é exatamente o que um programador faz o dia inteiro. E a professora Helena deixou um último recado no quadro:
+A Bia já está pensando no próximo sistema. O Caio, que errou em quase todos os capítulos, descobriu que errar, achar o erro e entender por que ele aconteceu é boa parte do trabalho de quem programa. E a professora Helena deixou um último recado no quadro:
 
 > — Agora vocês sabem pensar como programadores. O resto é praticar. Comecem pelos problemas da OBI.

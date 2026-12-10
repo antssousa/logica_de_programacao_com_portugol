@@ -4,11 +4,11 @@
 
 Ao final deste capítulo, você será capaz de:
 
-1. **Incluir** uma biblioteca no programa com `inclua biblioteca ... --> apelido` e chamar suas funções.
-2. **Usar** as funções da biblioteca `Matematica` para potência, raiz e arredondamento.
-3. **Manipular** cadeias com a biblioteca `Texto`: tamanho, maiúsculas, caracteres e trechos.
-4. **Sortear** números com a biblioteca `Util` e **converter** valores com a biblioteca `Tipos`.
-5. **Percorrer** uma cadeia caractere por caractere com `para`.
+1. Incluir uma biblioteca no programa com `inclua biblioteca ... --> apelido` e chamar suas funções.
+2. Usar as funções da biblioteca `Matematica` para potência, raiz e arredondamento.
+3. Manipular cadeias com a biblioteca `Texto`: tamanho, maiúsculas, caracteres e trechos.
+4. Sortear números com a biblioteca `Util` e converter valores com a biblioteca `Tipos`.
+5. Percorrer uma cadeia caractere por caractere com `para`.
 
 ---
 

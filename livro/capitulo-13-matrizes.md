@@ -4,10 +4,10 @@
 
 Ao final deste capítulo, você será capaz de:
 
-1. **Representar** dados organizados em linhas e colunas com uma matriz.
-2. **Declarar** matrizes e acessar seus elementos com `m[linha][coluna]`.
-3. **Percorrer** uma matriz com dois `para` aninhados, por linhas e por colunas.
-4. **Calcular** totais por linha, por coluna e nas diagonais.
+1. Representar dados organizados em linhas e colunas com uma matriz.
+2. Declarar matrizes e acessar seus elementos com `m[linha][coluna]`.
+3. Percorrer uma matriz com dois `para` aninhados, por linhas e por colunas.
+4. Calcular totais por linha, por coluna e nas diagonais.
 
 ---
 

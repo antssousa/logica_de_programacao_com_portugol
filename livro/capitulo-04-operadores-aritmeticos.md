@@ -4,11 +4,11 @@
 
 Ao final deste capítulo, você será capaz de:
 
-1. **Usar** os operadores `+`, `-`, `*`, `/` e `%` em expressões no Portugol Studio.
-2. **Prever** o resultado de uma divisão entre inteiros e de uma divisão com números reais.
-3. **Calcular** o valor de uma expressão respeitando a precedência dos operadores e **usar** parênteses para mudar a ordem das contas.
-4. **Aplicar** os operadores `++`, `--`, `+=` e similares para atualizar variáveis.
-5. **Montar** textos juntando cadeias e valores com o operador `+`.
+1. Usar os operadores `+`, `-`, `*`, `/` e `%` em expressões no Portugol Studio.
+2. Prever o resultado de uma divisão entre inteiros e de uma divisão com números reais.
+3. Calcular o valor de uma expressão respeitando a precedência dos operadores e usar parênteses para mudar a ordem das contas.
+4. Aplicar os operadores `++`, `--`, `+=` e similares para atualizar variáveis.
+5. Montar textos juntando cadeias e valores com o operador `+`.
 
 ---
 

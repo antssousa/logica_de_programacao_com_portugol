@@ -4,11 +4,11 @@
 
 Ao final deste capítulo, você será capaz de:
 
-1. **Instalar** o Portugol Studio, ou abrir a versão web, e **executar** um programa.
-2. **Identificar** as partes obrigatórias de um programa: `programa`, `funcao inicio()` e as chaves.
-3. **Escrever** programas que mostram textos no console com `escreva`, usando `\n` e `\t` para organizar a saída.
-4. **Documentar** um programa com comentários `//` e `/* */`.
-5. **Interpretar** uma mensagem de erro de sintaxe e **corrigir** o código.
+1. Instalar o Portugol Studio, ou abrir a versão web, e executar um programa.
+2. Identificar as partes obrigatórias de um programa: `programa`, `funcao inicio()` e as chaves.
+3. Escrever programas que mostram textos no console com `escreva`, usando `\n` e `\t` para organizar a saída.
+4. Documentar um programa com comentários `//` e `/* */`.
+5. Interpretar uma mensagem de erro de sintaxe e corrigir o código.
 
 ---
 
@@ -186,7 +186,7 @@ O que você espera ver? Três linhas? Execute e veja:
 Turma 1ALógica de ProgramaçãoProfessora Helena
 ```
 
-Tudo grudado numa linha só! O `escreva` mostra o texto e **deixa o cursor parado logo depois da última letra**. O próximo `escreva` continua escrevendo dali. Para pular de linha, você precisa pedir. É o assunto da próxima seção.
+Saiu tudo grudado numa linha só. O `escreva` mostra o texto e **deixa o cursor parado logo depois da última letra**. O próximo `escreva` continua escrevendo dali. Para pular de linha, você precisa pedir. É o assunto da próxima seção.
 
 > **Dica:** o `escreva` também aceita vários textos separados por vírgula: `escreva("Turma ", "1A")` mostra `Turma 1A`. Isso vai ser muito útil a partir do capítulo 3, quando você quiser misturar textos com valores guardados na memória.
 
@@ -332,7 +332,7 @@ Esta também aparece.
 
 Lembra da **sintaxe** (capítulo 1)? São as regras de escrita da linguagem. Quando você quebra uma regra, o Portugol Studio **não executa** o programa: ele mostra uma mensagem na área de mensagens, abaixo do console, e marca a linha do problema no editor.
 
-Toda mensagem de erro traz duas informações valiosas:
+Toda mensagem de erro traz duas informações:
 
 1. **Onde:** o número da **linha** (e às vezes a coluna) em que o Portugol Studio percebeu o problema.
 2. **O quê:** uma descrição curta, como "era esperado um `)`" ou "a cadeia não foi fechada".
@@ -885,7 +885,7 @@ Saída:
   +-+--+-+
 ```
 
-Comentário: para mostrar **uma** barra invertida, escreve-se **duas** dentro das aspas (`\\`). Repare que a quebra de linha foi para um item separado do `escreva` (`"     /\\", "\n"`). Isso não é enfeite: no Portugol Studio, uma `\\` encostada num `\n` dentro da mesma cadeia (`"/\\\n"`) é mal interpretada, e o console mostra os caracteres `\n` em vez de pular de linha. Separar os dois itens com vírgula resolve. Confira o desenho com um teste de mesa, linha por linha.
+Comentário: para mostrar **uma** barra invertida, escreve-se **duas** dentro das aspas (`\\`). Repare que a quebra de linha foi para um item separado do `escreva` (`"     /\\", "\n"`). Há um motivo: no Portugol Studio, uma `\\` encostada num `\n` dentro da mesma cadeia (`"/\\\n"`) é mal interpretada, e o console mostra os caracteres `\n` em vez de pular de linha. Separar os dois itens com vírgula resolve. Confira o desenho com um teste de mesa, linha por linha.
 
 ### Problemas estilo olimpíada
 

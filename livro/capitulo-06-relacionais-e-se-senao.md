@@ -4,11 +4,11 @@
 
 Ao final deste capítulo, você será capaz de:
 
-1. **Avaliar** expressões relacionais, dizendo se valem `verdadeiro` ou `falso`.
-2. **Usar** os operadores `>`, `<`, `>=`, `<=`, `==` e `!=` com números, caracteres e cadeias.
-3. **Escrever** programas que executam um bloco de comandos só quando uma condição é verdadeira, com `se`.
-4. **Escrever** programas que escolhem entre dois caminhos, com `se ... senao`.
-5. **Identificar**, num teste de mesa, qual caminho o programa seguiu para cada entrada.
+1. Avaliar expressões relacionais, dizendo se valem `verdadeiro` ou `falso`.
+2. Usar os operadores `>`, `<`, `>=`, `<=`, `==` e `!=` com números, caracteres e cadeias.
+3. Escrever programas que executam um bloco de comandos só quando uma condição é verdadeira, com `se`.
+4. Escrever programas que escolhem entre dois caminhos, com `se ... senao`.
+5. Identificar, num teste de mesa, qual caminho o programa seguiu para cada entrada.
 
 ---
 
