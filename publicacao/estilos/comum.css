@@ -1,0 +1,24 @@
+/* Estilo base, compartilhado pelo EPUB e pelo PDF. */
+body { font-family: serif; line-height: 1.4; hyphens: auto; -webkit-hyphens: auto; }
+h1 { page-break-before: always; break-before: page; margin-top: 2em; }
+h1, h2, h3 { page-break-after: avoid; break-after: avoid; font-family: sans-serif; }
+p { text-indent: 0; margin: 0 0 0.6em 0; }
+blockquote { margin: 0.6em 1.2em; font-style: normal; }
+code { font-family: monospace; font-size: 0.9em; }
+pre {
+  font-family: monospace; font-size: 0.8em; line-height: 1.25;
+  white-space: pre-wrap; word-wrap: break-word;
+  border-left: 3px solid #888; padding: 0.4em 0.6em; margin: 0.6em 0;
+  page-break-inside: avoid; break-inside: avoid;
+}
+/* Correção conhecida: no Kindle, o realce do Pandoc põe cada linha num
+   <span> e o leitor mostra uma linha em branco depois de cada linha. */
+pre > code.sourceCode > span { display: inline; }
+pre > code.sourceCode > span > a:first-child::before { text-decoration: none; }
+table { border-collapse: collapse; margin: 0.6em 0; font-size: 0.9em; }
+th, td { border: 1px solid #999; padding: 0.2em 0.4em; vertical-align: top; }
+thead th { font-weight: bold; }
+figure { margin: 0.8em 0; text-align: center; page-break-inside: avoid; break-inside: avoid; }
+img { max-width: 100%; height: auto; }
+figcaption { font-size: 0.85em; }
+hr { border: none; border-top: 1px solid #bbb; margin: 1em 20%; }
