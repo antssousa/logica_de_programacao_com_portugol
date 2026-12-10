@@ -1,8 +1,8 @@
 ---
 # Metadados do livro (usados pelo Pandoc no EPUB e no PDF).
 # Troque os campos marcados com TROCAR antes de gerar a versão final.
-title: "Introdução à Programação usando Portugol Studio"
-subtitle: "Lógica de programação com Portugol e primeiros passos em JavaScript"  # TROCAR se quiser
+title: "Lógica de Programação com Portugol"
+subtitle: "do algoritmo à página web"
 author: "Antonio"            # TROCAR pelo nome completo que vai na capa
 lang: pt-BR
 date: "2027"                 # TROCAR pelo ano de publicação

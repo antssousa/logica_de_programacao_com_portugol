@@ -1,4 +1,4 @@
-# Introdução à Programação usando Portugol Studio
+# Lógica de Programação com Portugol: do algoritmo à página web
 
 ## Sumário detalhado (proposta para aprovação, versão 2)
 
