@@ -27,6 +27,9 @@ a { color: inherit; text-decoration: none; }
 img.diagrama, .diagrama img { max-height: 85mm; }
 .titulo-livro { page-break-after: always; break-after: page; text-align: center; padding-top: 60mm; }
 .titulo-livro h1 { break-before: avoid; page-break-before: avoid; font-size: 22pt; }
+.titulo-livro h1, .titulo-livro p { text-align: center; }
+.titulo-livro .subtitle { font-family: "DejaVu Sans", "Liberation Sans", sans-serif; font-size: 14pt; margin-top: 0.4em; }
+.titulo-livro .author { font-size: 12pt; margin-top: 40mm; }
 nav#TOC { break-before: page; page-break-before: always; page-break-after: always; break-after: page; }
 nav#TOC li { display: flex; justify-content: space-between; gap: 1em; margin: 0.15em 0; }
 nav#TOC .pag { white-space: nowrap; }
