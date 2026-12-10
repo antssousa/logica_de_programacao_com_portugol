@@ -11,7 +11,7 @@ Ao final deste capítulo, você será capaz de:
 
 ---
 
-## Situação-problema: o Sistema de Notas da Turma 1A
+## Situação-problema: o sistema completo
 
 Desde o capítulo 1, o "Sistema de Notas da Turma 1A" cresceu aos pedaços: a média (capítulo 4), a leitura do teclado (capítulo 5), a situação do aluno (capítulos 6 e 7), o menu (capítulos 8 e 10), os vetores da turma (capítulo 12), o boletim com funções (capítulo 15), a página (capítulo 19).
 
@@ -47,7 +47,7 @@ Repare no que **não** está na lista: editar um aluno, guardar os dados depois 
 
 ---
 
-## 20.2 Planejando: do algoritmo em Portugol para a página
+## 20.2 Planejando: do Portugol à página
 
 A parte principal do sistema (R3 e R4) não depende da página: é só lógica. Por isso, a professora pediu que ele fosse escrito primeiro em Portugol, onde a turma já sabe testar tudo. Os dados estão fixos no código para que o teste seja sempre o mesmo.
 

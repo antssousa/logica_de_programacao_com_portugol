@@ -11,7 +11,7 @@ Ao final deste capítulo, você será capaz de:
 
 ---
 
-## Situação-problema: o boletim de quatro bimestres
+## Situação-problema: quatro bimestres
 
 O ano letivo tem quatro bimestres, e cada aluno tem uma nota por bimestre. A professora Helena desenhou no quadro o boletim que quer imprimir:
 
@@ -29,7 +29,7 @@ A tabela da professora tem **duas** dimensões: linhas (alunos) e colunas (bimes
 
 ---
 
-## 13.1 Linhas e colunas: tabela de notas por bimestre
+## 13.1 Linhas e colunas
 
 Uma **matriz** é um vetor de duas dimensões: uma tabela em que cada elemento é identificado por **dois** índices, o da **linha** e o da **coluna**. Assim como no vetor, todos os elementos são do mesmo tipo, e os índices começam em 0.
 
@@ -287,7 +287,7 @@ Total de poltronas livres: 15
 
 ## Testes de mesa
 
-### Teste 1 – Soma por linha numa matriz 3 × 4 (Exemplo 13.2)
+### Teste 1 – Soma por linha (Exemplo 13.2)
 
 Matriz `notas` com os valores da situação-problema. Acompanhamos `soma` em cada volta do laço de dentro.
 
@@ -352,7 +352,7 @@ Esquecer as chaves internas ou colocar uma linha com quantidade de valores difer
 Dois `para` aninhados com `se (i == j)` funcionam, mas visitam N × N elementos para usar só N.
 **Como corrigir:** um laço só, com `m[i][i]`.
 
-**8. Esquecer o "\n" ao mostrar a matriz.**
+**8. Esquecer o `"\n"` ao mostrar a matriz.**
 Tudo sai numa linha só.
 **Como corrigir:** o `"\n"` vai no laço de fora, depois do de dentro (capítulo 11).
 

@@ -12,7 +12,7 @@ Ao final deste capítulo, você será capaz de:
 
 ---
 
-## Situação-problema: a calculadora que a coordenação vai usar
+## Situação-problema: a calculadora da escola
 
 A coordenação gostou do programa do ônibus da excursão (capítulo 5, refeito em JavaScript no capítulo 16), mas fez um pedido:
 

@@ -11,7 +11,7 @@ Ao final deste capítulo, você será capaz de:
 
 ---
 
-## Situação-problema: a turma que não tem tamanho fixo
+## Situação-problema: turma sem tamanho fixo
 
 No capítulo 12, a professora Helena precisou decidir de antemão o tamanho do vetor de notas: `real notas[40]`. Se entrasse um aluno novo, o programa precisaria ser alterado.
 
@@ -435,7 +435,7 @@ Três problemas já resolvidos em Portugol, agora em JavaScript. Os enunciados c
 | 1 | `3`<br>`3`<br>`1`<br>`0`<br>`0`<br>`0`<br>`0`<br>`0`<br>`0`<br>`1`<br>`0` | `*10`<br>`221`<br>`1*1` |
 | 2 | `1`<br>`4`<br>`0`<br>`1`<br>`1`<br>`0` | `1**1` |
 
-### Problema 3 – MDC pelo algoritmo de Euclides (capítulo 15)
+### Problema 3 – MDC de Euclides (capítulo 15)
 
 - **Tarefa:** calcular o MDC de A e B com o algoritmo de Euclides, numa função `mdc(a, b)`.
 - **Entrada:** duas linhas, com A e B.

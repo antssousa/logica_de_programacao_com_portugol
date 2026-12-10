@@ -12,7 +12,7 @@ Ao final deste capítulo, você será capaz de:
 
 ---
 
-## Situação-problema: médias com casas demais e nomes bagunçados
+## Situação-problema: médias e nomes
 
 O boletim do capítulo 13 mostrou a média do Caio como `6.625`, e a média da turma no 1º bimestre como `6.666666666666667`. A professora Helena torceu o nariz:
 
@@ -261,7 +261,7 @@ Com `ana beatriz souza`, a saída é `Iniciais: ABS`.
 
 ---
 
-## 14.4 Biblioteca Util: números sorteados e pausas
+## 14.4 Biblioteca Util: sorteios e pausas
 
 | Função | O que faz | Exemplo |
 | --- | --- | --- |
@@ -316,7 +316,7 @@ A cada execução, o número secreto é outro. A única mudança em relação ao
 
 ---
 
-## 14.5 Biblioteca Tipos: convertendo texto em número
+## 14.5 Biblioteca Tipos: texto em número
 
 Às vezes um número chega como cadeia: o usuário digitou `"42"` num campo de texto, ou o número faz parte de um código como `"1A-2026"`. Para fazer contas, é preciso convertê-lo.
 
@@ -368,7 +368,7 @@ Com `2026-1A-0457`, a saída é `Soma dos dígitos: 27` (2 + 0 + 2 + 6 + 1 + 0 +
 
 ## Testes de mesa
 
-### Teste 1 – Percorrendo uma cadeia caractere por caractere (Exemplo 14.4)
+### Teste 1 – Letra por letra (Exemplo 14.4)
 
 Entrada: `ana bia`. Tamanho: 7.
 
@@ -384,7 +384,7 @@ Entrada: `ana bia`. Tamanho: 7.
 
 Saída: `Iniciais: AB`. O teste de mesa mostra o papel do `anterior`: ele "lembra" o caractere da volta passada, como o `anterior` do Problema 3 do capítulo 11.
 
-### Teste 2 – Soma dos dígitos com caracteres misturados (Exemplo 14.6)
+### Teste 2 – Soma dos dígitos (Exemplo 14.6)
 
 Entrada: `7B-30`.
 

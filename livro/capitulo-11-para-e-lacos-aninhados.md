@@ -12,7 +12,7 @@ Ao final deste capítulo, você será capaz de:
 
 ---
 
-## Situação-problema: a maior e a menor média da turma
+## Situação-problema: maior e menor média
 
 A coordenação pediu à professora Helena um relatório da Turma 1A: além da média geral, quer saber qual foi a **maior** e qual foi a **menor** média da turma. Desta vez, há uma diferença em relação ao capítulo 9:
 
@@ -375,7 +375,7 @@ Na linha 1, o laço de dentro dá 1 volta; na linha 2, dá 2 voltas, e assim por
 
 ---
 
-## 11.5 Qual laço usar? Quadro comparativo dos três
+## 11.5 Qual laço usar?
 
 | | `enquanto` | `faca-enquanto` | `para` |
 | --- | --- | --- | --- |
@@ -411,7 +411,7 @@ Entradas: `6.5`, `9.0`, `4.5`, `8.0`.
 
 Saída: média geral 28.0 / 4 = 7.0, maior 9.0, menor 4.5. Repare no passo 5: o `i` chega a 5, a condição é testada, dá falso, e o bloco não executa. O `i++` sempre acontece **uma vez a mais** que o número de voltas.
 
-### Teste 2 – Laço aninhado com i e j (triângulo de asteriscos)
+### Teste 2 – Triângulo de asteriscos
 
 | Passo | i | j | j <= i? | Ação | Linha da saída até agora |
 | --- | --- | --- | --- | --- | --- |
@@ -461,7 +461,7 @@ O menor nunca é atualizado (nenhuma média é menor que 0).
 `para (inteiro i ...)` dentro de outro `para (inteiro i ...)`: o Portugol Studio recusa, porque `i` já existe naquele trecho.
 **Como corrigir:** use `i` no de fora e `j` no de dentro.
 
-**8. Colocar o "\n" no lugar errado em laços aninhados.**
+**8. Colocar o `"\n"` no lugar errado em laços aninhados.**
 Dentro do laço de dentro, ele quebra a linha a cada caractere; fora dos dois laços, tudo sai numa linha só.
 **Como corrigir:** o `"\n"` fica no laço de fora, logo depois do laço de dentro.
 

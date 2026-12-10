@@ -11,7 +11,7 @@ Ao final deste capítulo, você será capaz de:
 
 ---
 
-## Situação-problema: o menu que não volta e a nota 75
+## Situação-problema: o menu e a nota 75
 
 No capítulo 8, o Sistema de Notas ganhou um menu. A professora Helena testou e voltou com duas queixas:
 
@@ -46,7 +46,7 @@ Funciona, mas o pedido da nota aparece **duas vezes** no código: uma antes do l
 
 ---
 
-## 10.1 faca { ... } enquanto (...): executa pelo menos uma vez
+## 10.1 faca-enquanto: pelo menos uma vez
 
 ```text
 faca
@@ -122,7 +122,7 @@ Nota registrada: 7.5
 
 ---
 
-## 10.2 Diferença prática entre enquanto e faca-enquanto
+## 10.2 enquanto ou faca-enquanto?
 
 | | `enquanto` | `faca-enquanto` |
 | --- | --- | --- |
@@ -168,7 +168,7 @@ A condição `x < 5` é falsa desde o início. O `enquanto` não executa nada. O
 
 ---
 
-## 10.3 Repetindo o menu até o usuário escolher sair
+## 10.3 O menu que se repete
 
 O menu é o uso mais típico do `faca-enquanto`: ele precisa aparecer pelo menos uma vez, e só deixa de aparecer quando o usuário escolhe "Sair".
 
@@ -341,7 +341,7 @@ Com as entradas `x`, `s` e `S`, a pergunta aparece três vezes (o `s` minúsculo
 
 ## Testes de mesa
 
-### Teste 1 – Usuário que digita duas notas inválidas (Exemplo 10.1)
+### Teste 1 – Duas notas inválidas (Exemplo 10.1)
 
 Entradas: `75`, `-2`, `7.5`.
 

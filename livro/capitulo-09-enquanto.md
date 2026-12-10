@@ -175,7 +175,7 @@ Este programa resolve o caso de **uma turma de 5**. Para 35 alunos, basta trocar
 
 ---
 
-## 9.4 Repetição controlada por sentinela e por flag
+## 9.4 Sentinela e flag
 
 ### Sentinela
 

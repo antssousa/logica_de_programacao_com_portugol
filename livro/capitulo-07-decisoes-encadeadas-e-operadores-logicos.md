@@ -12,7 +12,7 @@ Ao final deste capítulo, você será capaz de:
 
 ---
 
-## Situação-problema: aprovado, recuperação ou reprovado
+## Situação-problema: notas e faltas
 
 O boletim do capítulo 6 só conhece dois resultados: aprovado ou reprovado. Na reunião do conselho de classe, a professora Helena trouxe as regras completas da escola:
 
@@ -346,7 +346,7 @@ Com `alunos = 0`, a primeira condição é falsa, e a divisão por zero nunca ac
 
 ---
 
-## 7.5 Simplificando condições com operadores lógicos
+## 7.5 Simplificando condições
 
 Compare as duas formas de dizer "a média está entre 5 e 7":
 

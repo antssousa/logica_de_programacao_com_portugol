@@ -213,7 +213,7 @@ Se a média for 8.0, o dedo vai do losango para a seta **Sim**. Se for 5.5, vai 
 
 ---
 
-## 1.6 Teste de mesa sem computador: seguindo um fluxograma
+## 1.6 Teste de mesa de um fluxograma
 
 Como saber se um algoritmo está certo antes de transformá-lo em programa? Fazendo um **teste de mesa**: você finge ser o computador e executa cada passo com lápis e papel, anotando o valor de cada nome em uma tabela.
 

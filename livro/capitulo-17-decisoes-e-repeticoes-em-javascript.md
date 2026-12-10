@@ -11,7 +11,7 @@ Ao final deste capítulo, você será capaz de:
 
 ---
 
-## Situação-problema: a situação final do aluno, agora no navegador
+## Situação-problema: o boletim no navegador
 
 No capítulo 16, o boletim foi para o JavaScript, mas só calculava a média. Falta a parte mais importante, a que os pais leem primeiro: **aprovado, recuperação ou reprovado**, com a regra da frequência do capítulo 7. E falta o menu do capítulo 10, que repete até a professora escolher sair.
 

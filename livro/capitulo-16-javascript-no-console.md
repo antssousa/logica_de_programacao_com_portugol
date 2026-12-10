@@ -11,7 +11,7 @@ Ao final deste capítulo, você será capaz de:
 
 ---
 
-## Situação-problema: o sistema precisa sair do Portugol
+## Situação-problema: sair do Portugol
 
 O Sistema de Notas da Turma 1A ficou bom. Tão bom que a coordenação quer usá-lo em todas as turmas, e a pergunta inevitável apareceu:
 
@@ -61,7 +61,7 @@ Os programas deste livro foram escritos para funcionar nos dois lugares: no nave
 
 ---
 
-## 16.2 Tabela de equivalências Portugol × JavaScript
+## 16.2 Equivalências Portugol × JavaScript
 
 | Ideia | Portugol | JavaScript |
 | --- | --- | --- |
@@ -130,7 +130,7 @@ Em códigos antigos e em muitos tutoriais, você vai encontrar `var idade = 15`.
 
 ---
 
-## 16.4 Saída com console.log e entrada com prompt()
+## 16.4 console.log e prompt()
 
 ### console.log
 
@@ -269,7 +269,7 @@ Média mínima para aprovação: 7
 
 ## Testes de mesa
 
-### Teste 1 – O mesmo programa em Portugol e em JavaScript, coluna a coluna
+### Teste 1 – Portugol e JavaScript lado a lado
 
 O Exemplo 16.1 com as entradas `Caio`, `5`, `7` e `9`. Nas colunas, o valor de cada variável **e o seu tipo** em cada linguagem.
 
@@ -314,7 +314,7 @@ Somas viram concatenações (`"7" + "8"` = `"78"`).
 `287 / 100` dá 2.87, não 2.
 **Como corrigir:** `Math.floor(287 / 100)`.
 
-**4. Colocar "\n" no fim do console.log.**
+**4. Colocar `"\n"` no fim do console.log.**
 Aparece uma linha em branco a mais, porque o `console.log` já quebra a linha.
 **Como corrigir:** tire o `"\n"`.
 

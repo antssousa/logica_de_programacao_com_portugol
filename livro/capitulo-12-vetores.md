@@ -46,7 +46,7 @@ A última linha da tabela é a mais importante: como o índice pode ser uma vari
 
 ---
 
-## 12.2 Declaração, índice começando em 0, tamanho fixo
+## 12.2 Declaração, índice e tamanho
 
 ```text
 tipo nome[tamanho]
@@ -126,7 +126,7 @@ A saída é `quarta` e `6`. Com o tamanho escrito (`dias[5]`), a lista precisa t
 
 ---
 
-## 12.3 Preenchendo e percorrendo um vetor com para
+## 12.3 Percorrendo um vetor com para
 
 Um `para` com `i` indo de 0 a N − 1 visita cada posição do vetor exatamente uma vez, por isso os dois aparecem quase sempre juntos.
 
@@ -180,7 +180,7 @@ Notas digitadas: 8.5 6.0 9.5 7.0
 
 ---
 
-## 12.4 Busca, soma, média e valores acima da média
+## 12.4 Busca, soma e média
 
 Com as notas guardadas, a situação-problema finalmente tem solução.
 
@@ -433,7 +433,7 @@ Compare com o capítulo 8: sem vetor, seriam 11 variáveis contadoras e um `esco
 
 Com vetores, o teste de mesa ganha uma coluna para cada posição (ou uma coluna com o vetor inteiro).
 
-### Teste 1 – Vetor sendo preenchido posição por posição (Exemplo 12.2)
+### Teste 1 – Preenchendo o vetor (Exemplo 12.2)
 
 Entradas: `8.5`, `6.0`, `9.5`, `7.0`.
 

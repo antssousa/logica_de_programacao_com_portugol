@@ -65,7 +65,7 @@ Nos capítulos 1 a 4, que ainda não têm `leia`, os desafios são de lógica ou
 1.3 Entrada, processamento e saída
 1.4 Descrição narrativa e pseudocódigo
 1.5 Fluxogramas: símbolos e como ler um
-1.6 Teste de mesa sem computador: seguindo um fluxograma
+1.6 Teste de mesa de um fluxograma
 1.7 Do algoritmo ao programa: o que é uma linguagem de programação
 - **Situação-problema:** explicar, passo a passo, como calcular a média do bimestre.
 - **Testes de mesa:** fluxograma da média; fluxograma "aprovado ou não".
@@ -114,7 +114,7 @@ Nos capítulos 1 a 4, que ainda não têm `leia`, os desafios são de lógica ou
 5.1 O programa conversando com o usuário
 5.2 `leia()` com cada tipo de dado
 5.3 Mensagem antes da leitura: o par `escreva` + `leia`
-5.4 Montando o ciclo entrada, processamento e saída
+5.4 Entrada, processamento e saída
 5.5 Entrada e saída no estilo olimpíada: ler sem mensagens e imprimir só o pedido
 - **Situação-problema:** o sistema de notas passa a pedir as notas pelo teclado.
 - **Códigos explicados:** boletim com leitura; o mesmo programa no formato de olimpíada.
@@ -143,7 +143,7 @@ Nos capítulos 1 a 4, que ainda não têm `leia`, os desafios são de lógica ou
 7.2 `se` dentro de `se` (aninhamento) e quando evitar
 7.3 Operadores lógicos `e`, `ou`, `nao`
 7.4 Tabela-verdade sem medo
-7.5 Simplificando condições com operadores lógicos
+7.5 Simplificando condições
 - **Situação-problema:** aprovado, recuperação ou reprovado, agora considerando também a frequência.
 - **Códigos explicados:** situação final com nota e frequência; versão aninhada e versão com `e`.
 - **Testes de mesa:** tabela-verdade de uma condição composta; quatro alunos passando pelo mesmo programa.
@@ -169,7 +169,7 @@ Nos capítulos 1 a 4, que ainda não têm `leia`, os desafios são de lógica ou
 9.1 Por que repetir: digitar 35 notas à mão
 9.2 `enquanto (condição)`: teste antes de entrar
 9.3 Contadores e acumuladores
-9.4 Repetição controlada por sentinela e por flag (`logico`)
+9.4 Sentinela e flag (`logico`)
 9.5 Laço infinito: como acontece e como sair
 - **Situação-problema:** calcular a média de uma turma inteira, sem saber quantos alunos virão.
 - **Códigos explicados:** média da turma com sentinela; contagem de multados no radar.
@@ -180,7 +180,7 @@ Nos capítulos 1 a 4, que ainda não têm `leia`, os desafios são de lógica ou
 ### Capítulo 10 – A estrutura faca-enquanto: menus e validação (12 p.)
 10.1 `faca { … } enquanto (…)`: executa pelo menos uma vez
 10.2 Diferença prática entre `enquanto` e `faca-enquanto`
-10.3 Repetindo o menu até o usuário escolher sair
+10.3 O menu que se repete
 10.4 Validando a entrada (nota entre 0 e 10)
 - **Situação-problema:** o menu do sistema de notas passa a se repetir, e notas inválidas são recusadas.
 - **Códigos explicados:** menu com `faca-enquanto`; validação de nota.
@@ -193,7 +193,7 @@ Nos capítulos 1 a 4, que ainda não têm `leia`, os desafios são de lógica ou
 11.2 Contagem crescente e decrescente (tabuada)
 11.3 Maior e menor valor de uma série
 11.4 Laços aninhados (tabuada completa, quadro de horários)
-11.5 Qual laço usar? Quadro comparativo dos três
+11.5 Qual laço usar?
 - **Situação-problema:** a turma tem exatamente 35 alunos; mostrar a maior e a menor média.
 - **Códigos explicados:** tabuada; maior e menor média; tabuleiro com laços aninhados.
 - **Testes de mesa:** variável `i` a cada volta; laço aninhado com `i` e `j`.
@@ -206,9 +206,9 @@ Nos capítulos 1 a 4, que ainda não têm `leia`, os desafios são de lógica ou
 
 ### Capítulo 12 – Vetores (16 p.)
 12.1 O problema das 35 variáveis
-12.2 Declaração, índice começando em 0, tamanho fixo
+12.2 Declaração, índice e tamanho
 12.3 Preenchendo e percorrendo um vetor com `para`
-12.4 Busca, soma, média e valores acima da média
+12.4 Busca, soma e média
 12.5 Vetores paralelos (nome e nota)
 12.6 Vetor de contagem (frequência)
 - **Situação-problema:** guardar as notas da turma para listar quem ficou acima da média.
@@ -218,7 +218,7 @@ Nos capítulos 1 a 4, que ainda não têm `leia`, os desafios são de lógica ou
 - **Material de apoio:** Ex 62 a Ex 68; Exerc 43 a 46; Aula05 – Vetores; Exercícios06 – Vetores (com resolvidos).
 
 ### Capítulo 13 – Matrizes (12 p.)
-13.1 Linhas e colunas: tabela de notas por bimestre
+13.1 Linhas e colunas
 13.2 Declaração e acesso `m[linha][coluna]`
 13.3 Percorrendo com dois `para`
 13.4 Totais por linha e por coluna; diagonais
@@ -262,7 +262,7 @@ Cada capítulo desta parte retoma problemas olímpicos já resolvidos em Portugo
 
 ### Capítulo 16 – A mesma lógica, outra linguagem: JavaScript no console (16 p.)
 16.1 Onde o JavaScript roda: console do navegador e VS Code + Node.js
-16.2 Tabela de equivalências Portugol × JavaScript
+16.2 Equivalências Portugol × JavaScript
 16.3 `let` e `const` (e por que não usar `var`); tipagem dinâmica
 16.4 Saída com `console.log` e entrada com `prompt()`
 16.5 Texto para número: `Number()` e `parseInt()`
@@ -302,7 +302,7 @@ Cada capítulo desta parte retoma problemas olímpicos já resolvidos em Portugo
 
 ### Capítulo 20 – Projeto final integrador (12 p.)
 20.1 Requisitos do Sistema de Notas da Turma 1A na web
-20.2 Planejando: do algoritmo em Portugol para a página
+20.2 Planejando: do Portugol à página
 20.3 Construindo passo a passo (lançar notas, calcular médias, mostrar situação)
 20.4 Testando e melhorando
 - **Material de apoio:** Aula07D – Exercícios HTML/JS.

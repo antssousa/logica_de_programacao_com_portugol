@@ -12,7 +12,7 @@ Ao final deste capítulo, você será capaz de:
 
 ---
 
-## Situação-problema: um programa para cada aluno?
+## Situação-problema: um programa por aluno?
 
 O Sistema de Notas da Turma 1A já calcula a média da Bia corretamente. A professora Helena testou e gostou. Depois, fez uma pergunta:
 
@@ -149,7 +149,7 @@ Repare em dois detalhes:
 
 ---
 
-## 5.3 A mensagem antes da leitura: o par escreva + leia
+## 5.3 A pergunta antes da leitura
 
 O Exemplo 5.2 funciona, mas imagine a cena: o usuário executa e vê o console vazio, com o cursor piscando. O que ele deve digitar? O nome? A idade? Em que ordem?
 
@@ -189,7 +189,7 @@ Três cuidados que fazem diferença:
 
 ---
 
-## 5.4 Montando o ciclo entrada, processamento e saída
+## 5.4 Entrada, processamento e saída
 
 Agora o Sistema de Notas pode funcionar para qualquer aluno. Veja como a Bia organizou o programa nas três etapas do capítulo 1, usando comentários para separar cada uma.
 

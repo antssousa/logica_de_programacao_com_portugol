@@ -12,7 +12,7 @@ Ao final deste capítulo, você será capaz de:
 
 ---
 
-## Situação-problema: o programa que ficou grande demais
+## Situação-problema: o programa gigante
 
 O Sistema de Notas da Turma 1A cresceu. O menu do capítulo 10, as validações, os vetores do capítulo 12, a busca com nomes em maiúsculas do capítulo 14: tudo dentro de uma única `funcao inicio()`, com mais de 150 linhas. A professora Helena pediu uma mudança pequena, "aceitar notas com meio ponto, mas não com 7.3", e o Caio passou uma tarde inteira procurando **todos** os lugares em que uma nota era lida e validada.
 

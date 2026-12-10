@@ -192,7 +192,7 @@ Saiu tudo grudado numa linha só. O `escreva` mostra o texto e **deixa o cursor 
 
 ---
 
-## 2.5 Quebra de linha \n e tabulação \t
+## 2.5 Quebra de linha `\n` e tabulação `\t`
 
 Dentro das aspas, a barra invertida `\` seguida de uma letra forma um **código especial**. Ela não aparece na tela: ela dá uma **ordem** ao console.
 
@@ -237,7 +237,7 @@ programa
 
 E dois `\n` seguidos (`\n\n`) deixam uma **linha em branco**.
 
-### Alinhando com \t
+### Alinhando com `\t`
 
 Agora, o pedido da professora Helena. A Bia quer que os valores fiquem alinhados numa coluna, mesmo que os rótulos ("Disciplina:", "Bimestre:") tenham tamanhos diferentes. É para isso que serve o `\t`.
 
@@ -376,7 +376,7 @@ O Portugol Studio mostra um erro por vez, na ordem em que encontra. Corrija o pr
 
 Nos programas deste capítulo não há contas nem valores guardados. O que muda a cada comando é **o que está no console** e **onde está o cursor**. Por isso, o teste de mesa acompanha o console. Nas tabelas, o símbolo `▌` marca a posição do cursor, e `<br>` separa as linhas da tela.
 
-### Teste 1 – Cabeçalho com \n
+### Teste 1 – Cabeçalho com `\n`
 
 ```portugol
 programa
