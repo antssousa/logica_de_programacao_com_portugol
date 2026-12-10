@@ -69,12 +69,19 @@ programa
 
 
 def verificar_texto(texto):
-    with tempfile.NamedTemporaryFile("w", suffix=".md", delete=False, encoding="utf-8") as f:
-        f.write(texto)
-    try:
-        return vc.verificar(f.name)
-    finally:
-        Path(f.name).unlink()
+    """Confere um capítulo de teste.
+
+    Para facilitar os testes, o texto traz o gabarito no fim, depois de
+    '## Gabarito comentado'. Essa parte vai para um arquivo separado, como no
+    livro, em que as respostas ficam em gabaritos/.
+    """
+    capitulo, _, gabarito = texto.partition("## Gabarito comentado\n")
+    with tempfile.TemporaryDirectory() as pasta:
+        cap = Path(pasta) / "capitulo.md"
+        gab = Path(pasta) / "gabarito.md"
+        cap.write_text(capitulo, encoding="utf-8")
+        gab.write_text("# Gabarito\n\n" + gabarito, encoding="utf-8")
+        return vc.verificar(cap, gab)
 
 
 class TestModeloDeCapitulo(unittest.TestCase):
@@ -87,6 +94,29 @@ class TestModeloDeCapitulo(unittest.TestCase):
         for cap in capitulos:
             with self.subTest(capitulo=cap.name):
                 self.assertEqual(vc.verificar(cap), [])
+
+    def test_gabarito_dentro_do_capitulo(self):
+        with tempfile.TemporaryDirectory() as pasta:
+            cap = Path(pasta) / "capitulo.md"
+            gab = Path(pasta) / "gabarito.md"
+            cap.write_text(CAPITULO_MINIMO, encoding="utf-8")
+            gab.write_text(CAPITULO_MINIMO.partition("## Gabarito comentado\n")[2],
+                           encoding="utf-8")
+            erros = vc.verificar(cap, gab)
+        self.assertTrue(any("seção de gabarito" in e for e in erros))
+
+    def test_sem_arquivo_de_gabarito(self):
+        with tempfile.TemporaryDirectory() as pasta:
+            cap = Path(pasta) / "capitulo.md"
+            cap.write_text(CAPITULO_MINIMO.partition("## Gabarito comentado\n")[0],
+                           encoding="utf-8")
+            erros = vc.verificar(cap, Path(pasta) / "nao-existe.md")
+        self.assertTrue(any("falta o arquivo de gabarito" in e for e in erros))
+
+    def test_gabaritos_existem_para_todos_os_capitulos(self):
+        for cap in sorted((RAIZ / "livro").glob("capitulo-*.md")):
+            with self.subTest(capitulo=cap.name):
+                self.assertTrue((RAIZ / "gabaritos" / cap.name).exists())
 
     def test_falta_secao(self):
         texto = CAPITULO_MINIMO.replace("## Erros comuns", "## Outra coisa")

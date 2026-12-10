@@ -2,7 +2,7 @@
 
 # Créditos {.unnumbered .unlisted}
 
-**Introdução à Programação usando Portugol Studio**
+**Lógica de Programação com Portugol: do algoritmo à página web**
 
 © 2027 Antonio. Todos os direitos reservados. <!-- TROCAR nome e ano -->
 

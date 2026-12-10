@@ -98,7 +98,7 @@ A mesma mensagem, com outras palavras no fim, aparece em vários casos:
 **Causa:** os dois lados da operação não combinam.
 **Correção:** use o tipo certo na declaração, converta com a biblioteca `Tipos` (capítulo 14) ou, no caso do `%`, trabalhe com `inteiro`.
 
-### "A expressão não foi finalizada corretamente. Insira o caracter ')'"
+### "A expressão não foi finalizada corretamente"
 
 ```portugol erro
 programa
@@ -150,7 +150,7 @@ programa
 }
 ```
 
-> A expressão ''"Olá)\n\t}\n}'' não era esperada neste local, remova a expressão para corrigir o problema
+> A expressão `''"Olá)\n\t}\n}''` não era esperada neste local, remova a expressão para corrigir o problema
 >
 > A expressão não foi iniciada corretamente. Insira o caracter '(' para corrigir o problema.
 
@@ -203,7 +203,7 @@ programa
 **Causa:** faltaram os dois-pontos depois de `caso contrario` (ou depois do valor de um `caso`).
 **Correção:** `caso contrario:`.
 
-### "... é uma constante, e portanto, não pode ter seu valor alterado"
+### "... não pode ter seu valor alterado"
 
 ```portugol erro
 programa
@@ -255,7 +255,7 @@ programa
 **Causa:** a função não existe ou o nome está diferente (maiúsculas contam).
 **Correção:** declare a função (capítulo 15) ou corrija o nome.
 
-### "A função ... espera 2 parâmetros, mas foi passado apenas 1"
+### "A função ... espera 2 parâmetros"
 
 ```portugol erro
 programa
@@ -276,7 +276,7 @@ programa
 
 **Correção:** passe um valor para cada parâmetro, na mesma ordem da declaração.
 
-### "A função ... possui situações que não retornam nenhum valor"
+### "... situações que não retornam nenhum valor"
 
 ```portugol erro
 programa
@@ -320,7 +320,7 @@ programa
 
 Estes programas **compilam**: o erro só aparece quando a linha problemática é executada.
 
-### "Você tentou acessar um índice de vetor ou matriz inválido"
+### "Você tentou acessar um índice ... inválido"
 
 ```portugol erro
 programa
@@ -360,7 +360,7 @@ programa
 
 ## C.3 Avisos
 
-### "O valor da expressão á direita da atribuição será truncado"
+### "O valor ... será truncado"
 
 ```portugol
 programa

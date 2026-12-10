@@ -68,7 +68,7 @@ A capa é a única parte que o pipeline não faz. Na UICLAP:
 1. Comece a publicação no portal e envie o miolo. O portal mostra as **medidas da capa aberta**, com a largura da lombada calculada pelo número de páginas e pelo papel.
 2. Monte a capa aberta: sangria de 0,5 cm + contracapa + lombada + frente + sangria de 0,5 cm, com orelhas opcionais de 5 a 10 cm. A largura total pode ter no máximo 63 cm.
 3. Salve em **JPG de 300 a 600 dpi**. Deixe livre a área do código de barras.
-4. Título, subtítulo e nome do autor devem ser idênticos na capa, na folha de rosto e nos metadados.
+4. Título, subtítulo e nome do autor devem ser idênticos na capa, na folha de rosto e nos metadados. Título: **Lógica de Programação com Portugol**; subtítulo: **do algoritmo à página web** (já estão em `metadados.yaml` e em `textos/00-direitos-autorais.md`).
 
 Canva ou um designer resolvem bem. O Clube de Autores tem um editor de capa próprio, com gabarito.
 
@@ -79,7 +79,7 @@ Canva ou um designer resolvem bem. O Clube de Autores tem um editor de capa pró
 3. Gere o miolo com `bash publicacao/gerar.sh` e confira `publicacao/build/miolo-16x23-pb.pdf` página por página.
 4. Crie a conta em portal.uiclap.com. Cadastre CPF, documento, comprovante de residência e dados bancários ou Pix.
 5. Use a **Calculadora** do portal para ver o custo de 16 × 23 cm, 444 páginas e papel branco, e decida o seu ganho por exemplar.
-6. **Novo Título**. Preencha título, subtítulo, sinopse, autor, categorias (Informática / Programação; Didáticos), idioma, faixa etária (a partir de 14 anos), palavras-chave e ISBN (opcional).
+6. **Novo Título**. Preencha título ("Lógica de Programação com Portugol"), subtítulo ("do algoritmo à página web"), sinopse, autor, categorias (Informática / Programação; Didáticos), idioma, faixa etária (a partir de 14 anos), palavras-chave e ISBN (opcional).
 7. Envie o miolo (`miolo-16x23-pb.pdf`) e a capa (JPG). Escolha brochura, papel offset branco e laminação fosca.
 8. Revise a prévia e publique. Compre o **exemplar teste** a preço de custo e confira o livro impresso antes de divulgar.
 9. Divulgue o link da Loja UICLAP. Ao chegar a 10 vendas, clique em **Publicar na Amazon** em Títulos > Finalizados. Faça todas as correções **antes**: cada alteração depois exige reenviar o livro para a Amazon.
