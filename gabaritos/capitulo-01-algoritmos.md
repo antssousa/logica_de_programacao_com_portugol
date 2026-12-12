@@ -36,7 +36,15 @@ Quem respondeu "8 e 2" usou o valor antigo de `a` (5) no passo 4. Mas no passo 3
 
 Comentário: 7.0 é o valor de fronteira. Se o fluxograma tivesse `media > 7` por engano, a Bia com 7.0 iria para a recuperação. Esse tipo de erro só aparece quando se testa exatamente o limite.
 
-**5.** Resposta possível:
+**5.** a) C. b) I. c) I. d) I. e) C.
+
+Comentário: no item c, o interpretador executa as primeiras linhas normalmente e só para quando chega à linha com erro. No item e, o compilador confere o programa inteiro antes de gerar o executável, então um único erro impede tudo.
+
+**6.** Resposta possível: o Portugol é uma pseudolinguagem porque é um pseudocódigo em português com regras exatas, criado para ensinar, e não para fazer programas profissionais. Vantagem: os comandos e as mensagens de erro estão em português, e a sintaxe é simples, então dá para se concentrar na lógica. O que ele não oferece: não é usado em empresas, não tem as bibliotecas de Python (para dados e inteligência artificial, por exemplo) e não roda dentro de uma página web, como o JavaScript.
+
+Comentário: aceite outras vantagens e limitações, desde que coerentes com a seção 1.8.
+
+**7.** Resposta possível:
 1. Entrar no fim da fila.
 2. Esperar até ser a sua vez.
 3. Escolher o salgado no cardápio.
@@ -49,7 +57,7 @@ Comentário: 7.0 é o valor de fronteira. Se o fluxograma tivesse `media > 7` po
 
 Comentário: confira se nenhum passo depende de algo que ainda não aconteceu (por exemplo, pagar antes de saber o preço).
 
-**6.** Resposta possível:
+**8.** Resposta possível:
 
 | Etapa | Escalação do time de futsal |
 | --- | --- |
@@ -58,7 +66,7 @@ Comentário: confira se nenhum passo depende de algo que ainda não aconteceu (p
 | Abstração | Não importam o nome do tênis nem a cor da camisa; importam disponibilidade e posição. |
 | Algoritmo | 1. Listar quem está disponível. 2. Escolher 1 goleiro. 3. Escolher 4 jogadores de linha. 4. Os demais ficam como reservas. 5. Divulgar a escalação. |
 
-**7.**
+**9.**
 
 ```text
 algoritmo Troco
@@ -79,7 +87,7 @@ fim
 
 Comentário: um erro comum é escrever `preco - valorPago`, que dá −2.50. O teste de mesa mostra o problema na hora.
 
-**8.**
+**10.**
 
 ```mermaid
 flowchart TD
@@ -89,7 +97,7 @@ flowchart TD
     D --> E([Fim])
 ```
 
-**9.**
+**11.**
 
 ```text
 algoritmo PontosInterclasse
@@ -112,7 +120,7 @@ fim
 
 Comentário: `derrotas` é lido mas não entra na conta, porque derrota vale 0. Isso é abstração (seção 1.2): o dado existe, mas não muda o resultado.
 
-**10.** Os dois erros: (1) a média é calculada antes de ler `p2`, então `p2` ainda está vazio no cálculo; (2) o algoritmo nunca mostra a média (falta a saída). No teste de mesa, ao chegar em `media <- (p1 + p2) / 2`, a coluna `p2` está em branco. Versão corrigida:
+**12.** Os dois erros: (1) a média é calculada antes de ler `p2`, então `p2` ainda está vazio no cálculo; (2) o algoritmo nunca mostra a média (falta a saída). No teste de mesa, ao chegar em `media <- (p1 + p2) / 2`, a coluna `p2` está em branco. Versão corrigida:
 
 ```text
 algoritmo MediaDuasProvas
@@ -126,7 +134,7 @@ fim
 
 Com 6.0 e 8.0, a saída é 7.0.
 
-**11.** Resposta possível:
+**13.** Resposta possível:
 
 ```text
 algoritmo Estrelas
@@ -153,9 +161,9 @@ flowchart TD
 
 Conferência: com 2 fases, a saída é 2; com 3 fases, é 13. Comentário: o `se ... entao ... fimse` aqui é só pseudocódigo. A forma exata no Portugol Studio aparece no capítulo 6.
 
-**12.** Resposta esperada: discordar. Um algoritmo é a sequência de passos que resolve o problema, e pode ser escrito em português, em pseudocódigo ou em fluxograma. Um programa é esse algoritmo escrito em uma linguagem de programação, seguindo a sintaxe dela, para que o computador consiga executá-lo. O mesmo algoritmo pode virar programas diferentes em Portugol ou em JavaScript. E um programa pode estar com a sintaxe certa e a semântica errada, quando o algoritmo por trás dele está errado (como a média de 17.67 do Caio).
+**14.** Resposta esperada: discordar. Um algoritmo é a sequência de passos que resolve o problema, e pode ser escrito em português, em pseudocódigo ou em fluxograma. Um programa é esse algoritmo escrito em uma linguagem de programação, seguindo a sintaxe dela, para que o computador consiga executá-lo. O mesmo algoritmo pode virar programas diferentes em Portugol ou em JavaScript. E um programa pode estar com a sintaxe certa e a semântica errada, quando o algoritmo por trás dele está errado (como a média de 17.67 do Caio).
 
-**13.**
+**15.**
 
 ```text
 algoritmo NotaComPeso
