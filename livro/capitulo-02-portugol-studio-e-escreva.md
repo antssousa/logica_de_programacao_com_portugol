@@ -111,13 +111,13 @@ Pense numa escola:
 | Parte | O que significa | Pode faltar? |
 | --- | --- | --- |
 | `programa` | Avisa que o arquivo é um programa em Portugol. | Não |
-| `{` no fim da linha de `programa` | Abre o bloco do programa. | Não |
+| `{`  | Abre o bloco do programa. | Não |
 | `funcao` | Palavra que declara uma função (um bloco de comandos com nome). | Não |
 | `inicio` | Nome da função por onde a execução começa. Precisa ser exatamente `inicio`, sem acento. | Não |
 | `()` | Parênteses obrigatórios depois do nome de toda função. | Não |
-| `{` no fim da linha de `funcao inicio()` | Abre o bloco da função. | Não |
-| `}` da função | Fecha o bloco da função `inicio`. | Não |
-| `}` do programa (o último) | Fecha o bloco do programa. | Não |
+| `{`  | Abre o bloco da função. | Não |
+| `}`  | Fecha o bloco da função `inicio`. | Não |
+| `}`  | Fecha o bloco do programa. | Não |
 
 > **Atenção:** toda chave que abre `{` precisa de uma chave que fecha `}`. Repare na indentação (o recuo para a direita): o que está dentro de um bloco fica um passo mais para dentro. O computador não exige isso, mas a indentação mostra, só de olhar, onde cada bloco começa e termina. Neste livro, a chave que abre fica no fim da linha do comando (`programa {`, `funcao inicio() {`), e a chave que fecha fica sozinha, alinhada com o começo desse comando.
 
