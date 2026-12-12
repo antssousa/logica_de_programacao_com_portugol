@@ -39,7 +39,7 @@ Um vetor é isso: um conjunto de variáveis do mesmo tipo, com um nome só, em q
 | Variáveis soltas | Vetor |
 | --- | --- |
 | `nota1`, `nota2`, `nota3`, ... | `notas[0]`, `notas[1]`, `notas[2]`, ... |
-| O número faz parte do **nome** | O número é um **valor**, e pode ser uma variável: `notas[i]` |
+| O número faz parte do nome | O número é um valor, e pode ser uma variável: `notas[i]` |
 | 35 declarações | 1 declaração |
 
 A última linha da tabela é a mais importante: como o índice pode ser uma variável, um `para` percorre o vetor inteiro.
@@ -87,9 +87,9 @@ Visualmente, o vetor `notas` fica assim na memória:
 
 | Linha | O que faz |
 | --- | --- |
-| `real notas[4]` | Cria um vetor de 4 reais. O número entre colchetes é o **tamanho**. |
-| `notas[0] = 8.5` | Guarda 8.5 na posição de índice **0**, a primeira. |
-| `notas[3] = 7.0` | Guarda 7.0 na posição de índice 3, a **última**. Num vetor de tamanho 4, os índices vão de 0 a 3. |
+| `real notas[4]` | Cria um vetor de 4 reais. O número entre colchetes é o tamanho. |
+| `notas[0] = 8.5` | Guarda 8.5 na posição de índice 0, a primeira. |
+| `notas[3] = 7.0` | Guarda 7.0 na posição de índice 3, a última. Num vetor de tamanho 4, os índices vão de 0 a 3. |
 | `notas[0] + notas[1]` | Cada posição se comporta como uma variável comum: entra em contas, em `escreva`, em `leia`, em condições. |
 
 Três regras fundamentais:
@@ -164,8 +164,8 @@ Notas digitadas: 8.5 6.0 9.5 7.0
 
 | Linha | O que faz |
 | --- | --- |
-| `const inteiro TAMANHO = 4` | O tamanho como constante: serve para declarar o vetor **e** para os laços. Para a turma real, troque 4 por 35 numa linha só. |
-| `para (inteiro i = 0; i < TAMANHO; i++)` | O padrão de percorrer: começa em **0** e vai **enquanto `i < TAMANHO`**. Nunca `<=`. |
+| `const inteiro TAMANHO = 4` | O tamanho como constante: serve para declarar o vetor e para os laços. Para a turma real, troque 4 por 35 numa linha só. |
+| `para (inteiro i = 0; i < TAMANHO; i++)` | O padrão de percorrer: começa em 0 e vai enquanto `i < TAMANHO`. Nunca `<=`. |
 | `escreva("Nota do aluno ", i + 1, ": ")` | Para o usuário, os alunos são numerados de 1 a 4; para o vetor, de 0 a 3. O `i + 1` faz a tradução. |
 | `leia(notas[i])` | O `leia` guarda o valor direto na posição `i`. |
 | `escreva(notas[i], " ")` | Um vetor não pode ser mostrado inteiro com `escreva(notas)`: é preciso mostrar posição por posição. |
@@ -231,10 +231,10 @@ Total acima da média: 2
 
 | Linha | O que faz |
 | --- | --- |
-| Laço 1 | Lê as 5 notas **uma vez só** e guarda cada uma em sua posição. |
+| Laço 1 | Lê as 5 notas uma vez só e guarda cada uma em sua posição. |
 | Laço 2 | Percorre o vetor somando: o acumulador do capítulo 9, agora lendo do vetor em vez do teclado. |
-| `media = soma / TAMANHO` | A média só fica pronta **depois** do laço 2. |
-| Laço 3 | Percorre o vetor **de novo**, agora que a média é conhecida. As notas continuam lá: o vetor "lembrou" todas. |
+| `media = soma / TAMANHO` | A média só fica pronta depois do laço 2. |
+| Laço 3 | Percorre o vetor de novo, agora que a média é conhecida. As notas continuam lá: o vetor "lembrou" todas. |
 | `i + 1` na saída | Traduz o índice para o número do aluno. |
 
 Os três laços são independentes e seguem o mesmo esqueleto. Esse é o padrão de quase todo programa com vetores: ler tudo, depois processar.
@@ -324,7 +324,7 @@ Com `Bia`, `7`, `Caio`, `3`, `Davi`, `9`, `Eva`, `5`, a saída final é `Artilhe
 | --- | --- |
 | `cadeia nomes[JOGADORES]` e `inteiro gols[JOGADORES]` | Dois vetores, tipos diferentes, mesmo tamanho. |
 | `leia(nomes[i])` e `leia(gols[i])` | Na mesma volta, o mesmo `i`: nome e gols ficam "alinhados". |
-| `artilheiro = 0` | Em vez de guardar o **maior número de gols**, guardamos a **posição** do maior. Começa supondo que é o primeiro. |
+| `artilheiro = 0` | Em vez de guardar o maior número de gols, guardamos a posição do maior. Começa supondo que é o primeiro. |
 | `para (inteiro i = 1; ...)` | Começa do 1, porque a posição 0 já é a candidata. |
 | `gols[i] > gols[artilheiro]` | Compara com os gols de quem é o artilheiro até agora. |
 | `nomes[artilheiro]` | Com a posição em mãos, pegamos o nome no vetor paralelo. |
@@ -389,7 +389,7 @@ Nota 5: 1 aluno(s)
 | --- | --- |
 | `inteiro contagem[11]` | 11 posições: índices de 0 a 10, uma para cada nota possível. |
 | Primeiro `para` | Zera todos os contadores. |
-| `contagem[nota]++` | A nota lida **é** o índice: se a nota é 7, soma 1 em `contagem[7]`. Não há nenhum `se` para descobrir qual contador usar. |
+| `contagem[nota]++` | A nota lida é o índice: se a nota é 7, soma 1 em `contagem[7]`. Não há nenhum `se` para descobrir qual contador usar. |
 | `se (nota >= 0 e nota <= 10)` | Protege o vetor: uma nota 15 tentaria acessar `contagem[15]`, que não existe. |
 | Último `para`, de 10 a 0 | Mostra só as notas que apareceram, da maior para a menor. |
 
@@ -408,10 +408,10 @@ Entradas: `8.5`, `6.0`, `9.5`, `7.0`.
 | Passo | i | i < 4? | Comando | notas[0] | notas[1] | notas[2] | notas[3] |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | – | | `real notas[4]` | 0.0 | 0.0 | 0.0 | 0.0 |
-| 2 | 0 | V | `leia(notas[0])` | **8.5** | 0.0 | 0.0 | 0.0 |
-| 3 | 1 | V | `leia(notas[1])` | 8.5 | **6.0** | 0.0 | 0.0 |
-| 4 | 2 | V | `leia(notas[2])` | 8.5 | 6.0 | **9.5** | 0.0 |
-| 5 | 3 | V | `leia(notas[3])` | 8.5 | 6.0 | 9.5 | **7.0** |
+| 2 | 0 | V | `leia(notas[0])` | 8.5 | 0.0 | 0.0 | 0.0 |
+| 3 | 1 | V | `leia(notas[1])` | 8.5 | 6.0 | 0.0 | 0.0 |
+| 4 | 2 | V | `leia(notas[2])` | 8.5 | 6.0 | 9.5 | 0.0 |
+| 5 | 3 | V | `leia(notas[3])` | 8.5 | 6.0 | 9.5 | 7.0 |
 | 6 | 4 | F: sai | | 8.5 | 6.0 | 9.5 | 7.0 |
 
 A cada volta, uma casa muda: aquela cujo índice é o valor atual de `i`. No passo 6, o `i` chega a 4, mas o laço termina antes de tentar usar `notas[4]`.
@@ -424,10 +424,10 @@ Vetor: `{7.5, 10.0, 6.0, 9.0, 10.0, 4.5}`; procurada = 10.0.
 | --- | --- | --- | --- | --- | --- | --- |
 | 1 | – | | | | início | -1 |
 | 2 | 0 | 7.5 | F | (não testa) | – | -1 |
-| 3 | 1 | 10.0 | V | V | `posicao = 1` | **1** |
+| 3 | 1 | 10.0 | V | V | `posicao = 1` | 1 |
 | 4 | 2 | 6.0 | F | (não testa) | – | 1 |
 | 5 | 3 | 9.0 | F | (não testa) | – | 1 |
-| 6 | 4 | 10.0 | V | **F** | – | 1 |
+| 6 | 4 | 10.0 | V | F | – | 1 |
 | 7 | 5 | 4.5 | F | (não testa) | – | 1 |
 
 Saída: `Primeiro 10.0 encontrado: aluno 2` (posição 1 + 1). No passo 6, o segundo 10.0 é encontrado, mas `posicao == -1` já é falso, e o primeiro achado é preservado. O "(não testa)" é o curto-circuito do `e` (capítulo 7).

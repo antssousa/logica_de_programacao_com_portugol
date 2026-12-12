@@ -66,9 +66,9 @@ As três partes, separadas por ponto e vírgula:
 
 | Parte | No exemplo | Quando executa |
 | --- | --- | --- |
-| **Inicialização** | `inteiro i = 1` | **Uma vez**, antes de tudo. |
-| **Condição** | `i <= 5` | **Antes de cada volta**. Se for falsa, o laço termina. |
-| **Atualização** | `i++` | **Depois de cada volta**, antes de testar a condição de novo. |
+| Inicialização | `inteiro i = 1` | Uma vez, antes de tudo. |
+| Condição | `i <= 5` | Antes de cada volta. Se for falsa, o laço termina. |
+| Atualização | `i++` | Depois de cada volta, antes de testar a condição de novo. |
 
 ```mermaid
 flowchart TD
@@ -134,7 +134,7 @@ Com `7`, a saída vai de `7 x 1 = 7` até `7 x 10 = 70`.
 | --- | --- |
 | `leia(numero)` | Lê de qual número é a tabuada. |
 | `para (inteiro i = 1; i <= 10; i++)` | `i` vai de 1 a 10: é o multiplicador. |
-| `escreva(numero, " x ", i, " = ", numero * i, "\n")` | Usa a variável de controle **dentro** do bloco, tanto para mostrar quanto para calcular. |
+| `escreva(numero, " x ", i, " = ", numero * i, "\n")` | Usa a variável de controle dentro do bloco, tanto para mostrar quanto para calcular. |
 
 Compare com o exercício 5 do capítulo 9: a mesma tabuada com `enquanto` precisava de três linhas a mais e de uma variável declarada fora.
 
@@ -224,7 +224,7 @@ Menor média: 4.5
 | --- | --- |
 | `const inteiro ALUNOS = 4` | Para testar, 4 alunos. Na turma real, basta trocar para 35: o resto do programa não muda. |
 | `maior = 0.0` e `menor = 0.0` | Valores provisórios, só para o Portugol Studio não reclamar de variável sem valor. Serão substituídos na primeira volta. |
-| `se (i == 1)` | Na **primeira** volta, a primeira média é, ao mesmo tempo, a maior e a menor vista até agora. |
+| `se (i == 1)` | Na primeira volta, a primeira média é, ao mesmo tempo, a maior e a menor vista até agora. |
 | `se (media > maior)` | Nas demais voltas, se a média nova for maior que a maior até agora, ela assume o posto. |
 | `se (media < menor)` | O mesmo para a menor. São dois `se` independentes, sem `senao`: uma média pode ser comparada com os dois. |
 
@@ -262,10 +262,10 @@ Tabuada do 3: 3 6 9 12 15
 
 | Linha | O que faz |
 | --- | --- |
-| `para (inteiro i = 1; i <= 3; i++)` | Laço **de fora**: uma volta para cada tabuada (cada **linha** da saída). |
+| `para (inteiro i = 1; i <= 3; i++)` | Laço de fora: uma volta para cada tabuada (cada linha da saída). |
 | `escreva("Tabuada do ", i, ": ")` | Executa 3 vezes, uma por linha. |
-| `para (inteiro j = 1; j <= 5; j++)` | Laço **de dentro**: recomeça do 1 a cada volta do de fora. |
-| `escreva(i * j, " ")` | Executa 3 × 5 = **15 vezes** no total. |
+| `para (inteiro j = 1; j <= 5; j++)` | Laço de dentro: recomeça do 1 a cada volta do de fora. |
+| `escreva(i * j, " ")` | Executa 3 × 5 = 15 vezes no total. |
 | `escreva("\n")` | Depois do laço de dentro, ainda dentro do de fora: termina cada linha. |
 
 > **Dica:** em laços aninhados que desenham ou mostram tabelas, o laço de fora costuma cuidar das linhas e o de dentro, das colunas. O `"\n"` fica no laço de fora, logo depois do de dentro.
@@ -348,7 +348,7 @@ Na linha 1, o laço de dentro dá 1 volta; na linha 2, dá 2 voltas, e assim por
 | --- | --- | --- | --- |
 | Teste da condição | Antes de cada volta | Depois de cada volta | Antes de cada volta |
 | Execuções mínimas | 0 | 1 | 0 |
-| Número de voltas | Desconhecido de antemão | Desconhecido de antemão | **Conhecido** de antemão (ou calculável) |
+| Número de voltas | Desconhecido de antemão | Desconhecido de antemão | Conhecido de antemão (ou calculável) |
 | Uso típico | Sentinela, "até acontecer algo", contas que param numa condição | Menu, validação, jogadas | Contagens, tabuadas, percorrer N alunos, vetores |
 | Exemplo do livro | Média com sentinela (cap. 9) | Menu do Sistema de Notas (cap. 10) | Maior e menor média de 35 alunos (cap. 11) |
 

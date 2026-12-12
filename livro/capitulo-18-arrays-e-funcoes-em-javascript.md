@@ -87,11 +87,11 @@ Acima da média: 2
 
 | Linha | O que faz |
 | --- | --- |
-| `const notas = [];` | Cria um array **vazio**: `notas.length` é 0. |
+| `const notas = [];` | Cria um array vazio: `notas.length` é 0. |
 | `notas.push(nota);` | Acrescenta a nota no fim. Na primeira vez, ela vai para a posição 0; na segunda, para a 1; e assim por diante. |
 | `i < notas.length` | O laço vai até o tamanho atual do array, seja ele qual for. |
 | `notas.join(" ")` | Junta os elementos num texto, com `" "` entre eles. |
-| `for (const n of notas)` | O **for...of** percorre os **valores** do array, sem índice. A cada volta, `n` recebe o próximo elemento. Pode ser `const`, porque cada volta cria um `n` novo. |
+| `for (const n of notas)` | O for...of percorre os valores do array, sem índice. A cada volta, `n` recebe o próximo elemento. Pode ser `const`, porque cada volta cria um `n` novo. |
 
 > **Dica:** use `for...of` quando você só precisa dos valores (somar, contar, procurar). Use o `for` com índice quando precisa saber a posição (o maior está em qual índice?) ou quando vai alterar o array.
 
@@ -163,7 +163,7 @@ O Caio alterou só a linha 0, mas a linha 1 mudou junto! O `fill(linha)` não co
 | --- | --- |
 | `funcao real media(real a, real b) { retorne (a + b) / 2 }` | `function media(a, b) { return (a + b) / 2; }` |
 | `funcao vazio mostrar(cadeia s) { ... }` | `function mostrar(s) { ... }` |
-| tipo de retorno e dos parâmetros | **não se escreve** |
+| tipo de retorno e dos parâmetros | não se escreve |
 
 Uma função que não executa `return` devolve `undefined`. Não há erro de compilação para isso, nem para um número errado de argumentos: um argumento que falta chega como `undefined`; um argumento a mais é ignorado.
 
@@ -290,7 +290,7 @@ console.log(total, notas.join(" "));
 | --- | --- | --- | --- | --- | --- |
 | 1 | `let total = 50;` | 50 | | | |
 | 2 | `const notas = [8, 6];` | 50 | [8, 6] | | |
-| 3 | chamada `zerar(total, notas)` | 50 | [8, 6] | 50 (cópia) | o **mesmo** [8, 6] |
+| 3 | chamada `zerar(total, notas)` | 50 | [8, 6] | 50 (cópia) | o mesmo [8, 6] |
 | 4 | `n = 0;` | 50 | [8, 6] | 0 | o mesmo [8, 6] |
 | 5 | `v[0] = 0;` | 50 | [0, 6] | 0 | o mesmo [0, 6] |
 | 6 | fim da função | 50 | [0, 6] | (some) | (some) |

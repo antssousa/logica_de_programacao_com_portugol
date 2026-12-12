@@ -146,7 +146,7 @@ Com a entrada `4`, `8.0`, `9.5`, `5.0`, `8.7`, as duas versões mostram a média
 
 | Em Portugol | Em JavaScript | O que acontece |
 | --- | --- | --- |
-| `leia(nota)` já dá um número | `prompt()` devolve **texto** | `"7" + "8"` dá `"78"`. Converta com `Number(...)`. |
+| `leia(nota)` já dá um número | `prompt()` devolve texto | `"7" + "8"` dá `"78"`. Converta com `Number(...)`. |
 | `7 / 2` dá `3` | `7 / 2` dá `3.5` | Para divisão inteira, `Math.floor(7 / 2)`. |
 | `==` compara | `==` converte tipos antes | `0 == ""` é `true`. Use sempre `===`. |
 | Variável sem valor é erro de compilação | Variável sem valor vale `undefined` | O programa roda e mostra `NaN` ou `undefined` mais adiante. |

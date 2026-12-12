@@ -25,7 +25,7 @@ programa {
 | `escreva(...)` | Mostra valores na tela. Separe vários valores com vírgula. |
 | `"\n"` | Quebra de linha dentro de uma cadeia. `"\t"` é tabulação. |
 | `//` e `/* ... */` | Comentário de uma linha e de várias linhas. |
-| Ponto e vírgula | **Não existe** no Portugol Studio. Um `;` no fim da linha é erro (veja o Apêndice C). |
+| Ponto e vírgula | Não existe no Portugol Studio. Um `;` no fim da linha é erro (veja o Apêndice C). |
 
 ---
 
@@ -34,7 +34,7 @@ programa {
 | Tipo | Guarda | Exemplos de valor |
 | --- | --- | --- |
 | `inteiro` | números sem casas decimais | `15`, `-3`, `0` |
-| `real` | números com casas decimais (use **ponto**) | `7.5`, `-0.25`, `10.0` |
+| `real` | números com casas decimais (use ponto) | `7.5`, `-0.25`, `10.0` |
 | `cadeia` | textos, entre aspas duplas | `"Bia"`, `"1A"`, `""` |
 | `caracter` | um único símbolo, entre aspas simples | `'A'`, `'7'`, `'?'` |
 | `logico` | verdadeiro ou falso | `verdadeiro`, `falso` |
@@ -59,9 +59,9 @@ Saída: `Bia (1A): verdadeiro, faltas = 3`.
 
 | Regra | Detalhe |
 | --- | --- |
-| Nome de variável | Começa com letra ou `_`, sem espaço e sem acento. `Idade` e `idade` são nomes **diferentes**. |
+| Nome de variável | Começa com letra ou `_`, sem espaço e sem acento. `Idade` e `idade` são nomes diferentes. |
 | Usar antes de dar valor | Erro de compilação ("não foi inicializada"). |
-| `inteiro n = 15.5` | Só gera um **aviso**: o valor é truncado para `15`. |
+| `inteiro n = 15.5` | Só gera um aviso: o valor é truncado para `15`. |
 | `const` | Recebe o valor na declaração e não muda mais. Não aceita expressão, só um valor direto. Por costume, o nome vai em MAIÚSCULAS. |
 
 ---
@@ -120,7 +120,7 @@ programa {
 | --- | --- |
 | `leia(variavel)` | Espera o usuário digitar e guarda na variável. O tipo da variável decide o que é aceito. |
 | Vários valores | `leia(a, b, c)` lê três valores em sequência. |
-| Mensagem antes | Use um `escreva` antes do `leia` para dizer o que digitar. Em olimpíada, **não** (veja o Apêndice D). |
+| Mensagem antes | Use um `escreva` antes do `leia` para dizer o que digitar. Em olimpíada, não (veja o Apêndice D). |
 
 ---
 
@@ -247,8 +247,8 @@ Soma: 31.2
 | Regra | Detalhe |
 | --- | --- |
 | Declaração | `tipo nome[tamanho]` e `tipo nome[linhas][colunas]`. |
-| Índices | Começam em **0**. Num vetor de 4 posições, o último índice é 3. |
-| Fora dos limites | Erro **de execução**: o programa compila e para no meio. |
+| Índices | Começam em 0. Num vetor de 4 posições, o último índice é 3. |
+| Fora dos limites | Erro de execução: o programa compila e para no meio. |
 | Tamanho | `u.numero_elementos(v)`, `u.numero_linhas(m)`, `u.numero_colunas(m)` (biblioteca `Util`). |
 
 ---
@@ -292,8 +292,8 @@ Saída:
 | --- | --- |
 | `funcao tipo nome(parâmetros)` | Devolve um valor com `retorne`. Todo caminho da função precisa chegar a um `retorne`. |
 | `funcao nome(parâmetros)` | Não devolve valor (é o mesmo que escrever `funcao vazio nome(...)`). |
-| `tipo nome` no parâmetro | Passagem **por valor**: a função recebe uma cópia. |
-| `tipo &nome` no parâmetro | Passagem **por referência**: mudar o parâmetro muda a variável de quem chamou. |
+| `tipo nome` no parâmetro | Passagem por valor: a função recebe uma cópia. |
+| `tipo &nome` no parâmetro | Passagem por referência: mudar o parâmetro muda a variável de quem chamou. |
 | Vetor como parâmetro | `funcao real soma(real v[])`: os colchetes ficam vazios. |
 
 ---

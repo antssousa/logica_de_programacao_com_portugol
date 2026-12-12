@@ -56,12 +56,12 @@ Salve esse texto como `excursao.html` (no Bloco de Notas, escolha "Todos os arqu
 | Linha | O que faz |
 | --- | --- |
 | `<!DOCTYPE html>` | Avisa ao navegador que é uma página HTML moderna. |
-| `<html lang="pt-BR">` ... `</html>` | Envolve a página inteira. Quase toda tag tem uma de **abertura** e uma de **fechamento**, com `/`. |
-| `<head>` ... `</head>` | Informações **sobre** a página, que não aparecem no corpo: codificação (`UTF-8`, para os acentos) e o título da aba. |
+| `<html lang="pt-BR">` ... `</html>` | Envolve a página inteira. Quase toda tag tem uma de abertura e uma de fechamento, com `/`. |
+| `<head>` ... `</head>` | Informações sobre a página, que não aparecem no corpo: codificação (`UTF-8`, para os acentos) e o título da aba. |
 | `<body>` ... `</body>` | O conteúdo que aparece. |
 | `<h1>`, `<p>` | Título e parágrafo. |
 | `<input id="alunos" type="number">` | Um campo para digitar. `type="number"` faz o navegador aceitar só números (e mostrar setinhas). O `input` não tem tag de fechamento. |
-| `id="alunos"` | O **identificador** do elemento: um nome único na página, que o JavaScript vai usar para encontrá-lo. É como o nome de uma variável. |
+| `id="alunos"` | O identificador do elemento: um nome único na página, que o JavaScript vai usar para encontrá-lo. É como o nome de uma variável. |
 | `<button id="calcular">Calcular</button>` | Um botão; o texto entre as tags é o que aparece nele. |
 | `<div id="resultado"></div>` | Uma "caixa" vazia, onde o programa vai escrever a resposta. |
 
@@ -76,7 +76,7 @@ Quando o navegador abre a página, ele monta na memória uma "árvore" com todos
 | Comando | O que faz |
 | --- | --- |
 | `document.querySelector("#alunos")` | Devolve o elemento com `id="alunos"`. O `#` indica que é um `id`. |
-| `campo.value` | O texto digitado num `input`. É **sempre texto** (string), mesmo com `type="number"`. |
+| `campo.value` | O texto digitado num `input`. É sempre texto (string), mesmo com `type="number"`. |
 | `caixa.textContent = "..."` | Troca o texto que aparece dentro de um elemento, como a `div`. |
 
 As três linhas abaixo são o "`leia` e `escreva`" da página:
@@ -152,14 +152,14 @@ Digitando 90 e 40 e clicando em Calcular, a `div` passa a mostrar `São necessá
 
 | Linha | O que faz |
 | --- | --- |
-| `<script>` ... `</script>` | O JavaScript da página. Fica no **fim** do `body`, para que todos os elementos já existam quando o código procurar por eles. |
-| `const campoAlunos = document.querySelector("#alunos");` | Guarda o **elemento** (não o valor!) numa constante. O elemento é sempre o mesmo; o valor dele é que muda. |
+| `<script>` ... `</script>` | O JavaScript da página. Fica no fim do `body`, para que todos os elementos já existam quando o código procurar por eles. |
+| `const campoAlunos = document.querySelector("#alunos");` | Guarda o elemento (não o valor!) numa constante. O elemento é sempre o mesmo; o valor dele é que muda. |
 | `function calcular() { ... }` | Tudo o que deve acontecer a cada clique. |
-| `campoAlunos.value === ""` | Campo vazio? O `value` é lido **dentro** da função, no momento do clique, para pegar o que está digitado agora. |
+| `campoAlunos.value === ""` | Campo vazio? O `value` é lido dentro da função, no momento do clique, para pegar o que está digitado agora. |
 | `return;` | Encerra a função sem devolver nada. Aqui funciona como "pare por aqui": a mensagem já foi mostrada. |
 | `Math.floor((N + C - 1) / C)` | A fórmula do capítulo 5. |
-| `resultado.textContent = ...` | O "escreva" da página: substitui o texto da `div`. Cada clique **troca** o texto, não acrescenta. |
-| `botao.addEventListener("click", calcular);` | Liga o clique à função. Esta linha executa uma vez, quando a página carrega; depois disso, o programa fica **esperando**. |
+| `resultado.textContent = ...` | O "escreva" da página: substitui o texto da `div`. Cada clique troca o texto, não acrescenta. |
+| `botao.addEventListener("click", calcular);` | Liga o clique à função. Esta linha executa uma vez, quando a página carrega; depois disso, o programa fica esperando. |
 
 > **Curiosidade:** o programa da página não tem um "fim" como o `inicio` do Portugol. Depois de executar o `<script>`, ele fica parado, e só volta a executar quando um evento acontece. Esse jeito de programar se chama programação orientada a eventos, e é como funcionam praticamente todos os aplicativos com botões, do celular ao caixa eletrônico.
 

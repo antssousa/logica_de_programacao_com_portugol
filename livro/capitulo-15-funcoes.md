@@ -34,10 +34,10 @@ Dividir o programa em funções traz quatro vantagens:
 
 | Vantagem | O que significa | No caso do Caio |
 | --- | --- | --- |
-| **Reaproveitamento** | Escreve uma vez, usa várias | A validação da nota, escrita uma vez, chamada nos quatro lugares |
-| **Manutenção** | Muda num lugar só | A regra do meio ponto mudaria em uma função |
-| **Legibilidade** | O nome explica o que o trecho faz | `lerNotaValida()` diz mais que oito linhas de `faca-enquanto` |
-| **Divisão do trabalho** | Cada função pode ser escrita e testada separadamente | A Bia faz `calcularMedia`, o Caio faz `mostrarSituacao` |
+| Reaproveitamento | Escreve uma vez, usa várias | A validação da nota, escrita uma vez, chamada nos quatro lugares |
+| Manutenção | Muda num lugar só | A regra do meio ponto mudaria em uma função |
+| Legibilidade | O nome explica o que o trecho faz | `lerNotaValida()` diz mais que oito linhas de `faca-enquanto` |
+| Divisão do trabalho | Cada função pode ser escrita e testada separadamente | A Bia faz `calcularMedia`, o Caio faz `mostrarSituacao` |
 
 ---
 
@@ -83,9 +83,9 @@ Relatório de frequência
 
 | Linha | O que faz |
 | --- | --- |
-| `funcao mostrarCabecalho()` | **Declara** a função: o nome e, entre parênteses, os parâmetros (nenhum, aqui). Fica dentro de `programa`, fora de `inicio`. |
-| As três linhas de `escreva` | O **corpo** da função: o que acontece cada vez que ela é chamada. |
-| `mostrarCabecalho()` dentro de `inicio` | **Chama** a função: o programa "pula" para o corpo dela, executa tudo e **volta** para a linha seguinte à chamada. |
+| `funcao mostrarCabecalho()` | Declara a função: o nome e, entre parênteses, os parâmetros (nenhum, aqui). Fica dentro de `programa`, fora de `inicio`. |
+| As três linhas de `escreva` | O corpo da função: o que acontece cada vez que ela é chamada. |
+| `mostrarCabecalho()` dentro de `inicio` | Chama a função: o programa "pula" para o corpo dela, executa tudo e volta para a linha seguinte à chamada. |
 
 O programa sempre começa pela `inicio`. As outras funções só executam quando são chamadas, na ordem das chamadas, e não na ordem em que aparecem no arquivo.
 
@@ -129,7 +129,7 @@ Boletim
 | Linha | O que faz |
 | --- | --- |
 | `funcao desenharLinha(inteiro tamanho, caracter simbolo)` | Dois parâmetros, cada um com tipo e nome, separados por vírgula. |
-| `desenharLinha(10, '*')` | Os **argumentos** 10 e `'*'` são copiados para `tamanho` e `simbolo`, **na ordem**: o primeiro argumento vai para o primeiro parâmetro. |
+| `desenharLinha(10, '*')` | Os argumentos 10 e `'*'` são copiados para `tamanho` e `simbolo`, na ordem: o primeiro argumento vai para o primeiro parâmetro. |
 | `desenharLinha(20, '-')` | Na segunda chamada, os mesmos parâmetros recebem outros valores. |
 | `i <= tamanho` | Dentro da função, os parâmetros são variáveis comuns. |
 
@@ -208,9 +208,9 @@ Aprovado
 | Linha | O que faz |
 | --- | --- |
 | `const real MEDIA_MINIMA = 7.0` | Fora de todas as funções: pode ser usada por qualquer uma (seção 15.5). |
-| `n1 = lerNotaValida(1)` | Chama a função e **guarda o valor devolvido**. A chamada "vira" o valor retornado. |
-| `funcao real lerNotaValida(inteiro numero)` | O `real` depois de `funcao` diz o **tipo do retorno**. |
-| `retorne nota` | Devolve o valor de `nota` para quem chamou e **encerra** a função na hora. |
+| `n1 = lerNotaValida(1)` | Chama a função e guarda o valor devolvido. A chamada "vira" o valor retornado. |
+| `funcao real lerNotaValida(inteiro numero)` | O `real` depois de `funcao` diz o tipo do retorno. |
+| `retorne nota` | Devolve o valor de `nota` para quem chamou e encerra a função na hora. |
 | `funcao real calcularMedia(real a, real b, real c)` | Três parâmetros, um retorno. O corpo cabe numa linha. |
 | `retorne (a + b + c) / 3` | O `retorne` aceita uma expressão inteira. |
 | `funcao mostrarSituacao(real media)` | Sem tipo: não devolve nada, só mostra. |
@@ -251,8 +251,8 @@ O escopo de uma variável é o trecho do programa em que ela existe.
 
 | Tipo | Onde é declarada | Onde pode ser usada |
 | --- | --- | --- |
-| **Local** | Dentro de uma função (inclusive os parâmetros) | Só dentro daquela função |
-| **Global** | Dentro de `programa`, fora de todas as funções | Em todas as funções |
+| Local | Dentro de uma função (inclusive os parâmetros) | Só dentro daquela função |
+| Global | Dentro de `programa`, fora de todas as funções | Em todas as funções |
 
 No Exemplo 15.3, `n1` é local da `inicio`, e `nota` é local da `lerNotaValida`. Uma não enxerga a outra. Se `mostrarSituacao` tentasse usar `n1`, o Portugol Studio diria "A variável n1 não foi declarada neste escopo". Já `MEDIA_MINIMA` é global: todas as funções a enxergam.
 
@@ -342,18 +342,18 @@ Depois de comerPorReferencia: 7 biscoitos
 
 | Linha | O que faz |
 | --- | --- |
-| `funcao comerPorValor(inteiro biscoitos)` | Por valor: `biscoitos` é uma **cópia** de `pote`. É como tirar uma foto do pote e comer os biscoitos da foto. |
+| `funcao comerPorValor(inteiro biscoitos)` | Por valor: `biscoitos` é uma cópia de `pote`. É como tirar uma foto do pote e comer os biscoitos da foto. |
 | `biscoitos = biscoitos - 3` em `comerPorValor` | Muda a cópia (7), mas o `pote` continua com 10. |
-| `funcao comerPorReferencia(inteiro &biscoitos)` | Por referência: o `&` faz `biscoitos` ser **o próprio** `pote`, com outro nome. É o pote de verdade. |
+| `funcao comerPorReferencia(inteiro &biscoitos)` | Por referência: o `&` faz `biscoitos` ser o próprio `pote`, com outro nome. É o pote de verdade. |
 | `biscoitos = biscoitos - 3` em `comerPorReferencia` | Muda o pote de verdade: depois da chamada, `pote` vale 7. |
 
 Quando usar cada uma:
 
 | Use... | Quando... | Exemplo |
 | --- | --- | --- |
-| **Por valor** (padrão) | a função só precisa **ler** o valor | `calcularMedia(n1, n2, n3)` |
-| **Retorno** | a função produz **um** resultado | `media = calcularMedia(...)` |
-| **Por referência** (`&`) | a função precisa **alterar** variáveis de quem chamou, ou devolver **mais de um** resultado | `trocar(a, b)`, `lerIntervalo(min, max)` |
+| Por valor (padrão) | a função só precisa ler o valor | `calcularMedia(n1, n2, n3)` |
+| Retorno | a função produz um resultado | `media = calcularMedia(...)` |
+| Por referência (`&`) | a função precisa alterar variáveis de quem chamou, ou devolver mais de um resultado | `trocar(a, b)`, `lerIntervalo(min, max)` |
 
 > **Atenção:** num parâmetro por referência, o argumento precisa ser uma variável. `comerPorReferencia(10)` é erro: não há pote nenhum para alterar. O Portugol Studio avisa: "Não é possível passar uma expressão constante para o parâmetro, pois este parâmetro espera uma referência".
 
@@ -414,10 +414,10 @@ Saída: `Média: 7.0`, `Maior: 9.0` e `8.0 5.0 9.0 6.0 7.0`.
 | Linha | O que faz |
 | --- | --- |
 | `real v[]` | O parâmetro é um vetor de reais, de qualquer tamanho. |
-| `mediaDoVetor(notas, N)` | Na chamada, passa-se só o **nome** do vetor, sem colchetes. |
+| `mediaDoVetor(notas, N)` | Na chamada, passa-se só o nome do vetor, sem colchetes. |
 | `inteiro tamanho` | O tamanho viaja junto, para os laços. |
 | `funcao real maiorDoVetor` | A técnica do capítulo 11 (o primeiro como referência), agora reaproveitável para qualquer vetor de reais. |
-| `v[i] = mat.arredondar(v[i], 0)` | Uma função pode **alterar** as posições do vetor recebido. |
+| `v[i] = mat.arredondar(v[i], 0)` | Uma função pode alterar as posições do vetor recebido. |
 
 > **Atenção:** no Portugol Studio, vetores são sempre passados por referência, mesmo sem o `&`. Se a função mudar `v[i]`, o vetor original muda. Isso evita copiar vetores enormes a cada chamada, mas exige cuidado: uma função que só deveria ler o vetor não deve alterá-lo.
 
@@ -464,8 +464,8 @@ funcao trocar(inteiro &a, inteiro &b) {
 | --- | --- | --- | --- | --- | --- | --- |
 | 1 | antes da chamada | – | – | – | 5 | 2 |
 | 2 | `inteiro aux = a` | 5 | 2 | 5 | 5 | 2 |
-| 3 | `a = b` | 2 | 2 | 5 | **2** | 2 |
-| 4 | `b = aux` | 2 | 5 | 5 | 2 | **5** |
+| 3 | `a = b` | 2 | 2 | 5 | 2 | 2 |
+| 4 | `b = aux` | 2 | 5 | 5 | 2 | 5 |
 | 5 | depois da chamada | – | – | – | 2 | 5 |
 
 As colunas `a` e `x` andam juntas: são a mesma variável. Sem o `&`, as colunas da `inicio` ficariam com 5 e 2 até o fim, e a troca aconteceria só nas cópias.

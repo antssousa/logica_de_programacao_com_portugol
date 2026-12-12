@@ -70,8 +70,8 @@ Cada variável tem um tipo, que diz que espécie de valor ela pode guardar. O Po
 | --- | --- | --- | --- |
 | `inteiro` | Números sem parte decimal, positivos ou negativos | `15`, `0`, `-3`, `2026` | Idade, quantidade de alunos, ano, gols |
 | `real` | Números com parte decimal | `6.5`, `8.0`, `-0.75`, `1.80` | Notas, preços, altura, temperatura |
-| `caracter` | **Um único** caractere, entre aspas **simples** | `'A'`, `'M'`, `'7'`, `'?'` | Turno (`'M'`, `'T'`, `'N'`), tamanho de camiseta, conceito (`'A'`) |
-| `cadeia` | Um texto de qualquer tamanho, entre aspas **duplas** | `"Beatriz"`, `"1A"`, `""` | Nome, turma, endereço, e-mail |
+| `caracter` | Um único caractere, entre aspas simples | `'A'`, `'M'`, `'7'`, `'?'` | Turno (`'M'`, `'T'`, `'N'`), tamanho de camiseta, conceito (`'A'`) |
+| `cadeia` | Um texto de qualquer tamanho, entre aspas duplas | `"Beatriz"`, `"1A"`, `""` | Nome, turma, endereço, e-mail |
 | `logico` | Só dois valores possíveis: `verdadeiro` ou `falso` | `verdadeiro`, `falso` | "Está matriculada?", "Pagou a cantina?" |
 
 Três detalhes que confundem no começo:
@@ -200,7 +200,7 @@ O valor precisa combinar com o tipo da gaveta:
 | --- | --- | --- |
 | `inteiro idade = 15` | Sim | Número inteiro em gaveta `inteiro`. |
 | `real nota = 8` | Sim | Um inteiro cabe numa gaveta `real`; ela passa a guardar `8.0`. |
-| `inteiro idade = 15.5` | Não como você espera | Um número com parte decimal não cabe inteiro numa gaveta `inteiro`. O Portugol Studio mostra um **aviso** ("o valor será truncado") e guarda só `15`: a parte decimal é **cortada**, sem arredondar. |
+| `inteiro idade = 15.5` | Não como você espera | Um número com parte decimal não cabe inteiro numa gaveta `inteiro`. O Portugol Studio mostra um aviso ("o valor será truncado") e guarda só `15`: a parte decimal é cortada, sem arredondar. |
 | `cadeia turma = 1A` | Não | Faltam as aspas: `"1A"`. |
 | `caracter turno = "M"` | Não | Aspas duplas formam uma `cadeia`; para `caracter` use `'M'`. |
 | `logico pagou = "verdadeiro"` | Não | Com aspas é texto. O valor lógico é `verdadeiro`, sem aspas. |
@@ -315,8 +315,8 @@ Notas:      6.5 | 8.0 | 9.5
 | `inteiro idade = 15` | Idade em anos completos: número sem vírgula. |
 | `logico matriculada = verdadeiro` | Uma resposta de sim ou não. `verdadeiro` vai sem aspas. |
 | `real nota1 = 6.5` (e as outras) | Notas podem ter parte decimal, então são `real`. Ponto no lugar da vírgula. |
-| `escreva("Nome:       ", nome, "\n")` | Três itens: o rótulo (texto fixo), o **valor** de `nome` e a quebra de linha. |
-| `escreva("Turma:      ", turma, " (turno ", turno, ")\n")` | Cinco itens, alternando texto e variáveis. Repare nos espaços **dentro** das aspas: o `escreva` não coloca espaço sozinho entre os itens. |
+| `escreva("Nome:       ", nome, "\n")` | Três itens: o rótulo (texto fixo), o valor de `nome` e a quebra de linha. |
+| `escreva("Turma:      ", turma, " (turno ", turno, ")\n")` | Cinco itens, alternando texto e variáveis. Repare nos espaços dentro das aspas: o `escreva` não coloca espaço sozinho entre os itens. |
 | `escreva("Matriculada: ", matriculada, "\n")` | Uma variável `logico` aparece como `verdadeiro` ou `falso`. |
 | `escreva("Notas:      ", nota1, ...)` | `8.0` aparece com `.0`: o Portugol Studio sempre mostra um `real` com parte decimal. |
 

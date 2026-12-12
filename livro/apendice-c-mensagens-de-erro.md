@@ -10,8 +10,8 @@ Há dois tipos de erro:
 
 | Tipo | Quando aparece | O que acontece |
 | --- | --- | --- |
-| **Erro de compilação** | antes de o programa começar | O programa nem roda. A mensagem aparece na aba de mensagens, com linha e coluna. |
-| **Erro de execução** | no meio da execução | O programa começa, mostra o que já tinha mostrado e para na linha do problema. |
+| Erro de compilação | antes de o programa começar | O programa nem roda. A mensagem aparece na aba de mensagens, com linha e coluna. |
+| Erro de execução | no meio da execução | O programa começa, mostra o que já tinha mostrado e para na linha do problema. |
 
 Há ainda os avisos: o programa roda, mas o Portugol Studio desconfia de algo.
 
@@ -82,10 +82,10 @@ A mesma mensagem, com outras palavras no fim, aparece em vários casos:
 
 | Código | Mensagem |
 | --- | --- |
-| `inteiro n = "dez"` | Não é possível **atribuir** uma expressão do tipo "cadeia" à uma expressão do tipo "inteiro". |
-| `escreva(x % 2)` com `real x` | Não é possível obter o **módulo** entre uma expressão do tipo "real" e uma expressão do tipo "inteiro". |
-| `se (s == 3)` com `cadeia s` | Não é possível **comparar a igualdade** entre uma expressão do tipo "cadeia" e uma expressão do tipo "inteiro". |
-| `se (ok e 3)` com `logico ok` | Não é possível executar a **operação lógica E** entre uma expressão do tipo "lógico" e uma expressão do tipo "inteiro". |
+| `inteiro n = "dez"` | Não é possível atribuir uma expressão do tipo "cadeia" à uma expressão do tipo "inteiro". |
+| `escreva(x % 2)` com `real x` | Não é possível obter o módulo entre uma expressão do tipo "real" e uma expressão do tipo "inteiro". |
+| `se (s == 3)` com `cadeia s` | Não é possível comparar a igualdade entre uma expressão do tipo "cadeia" e uma expressão do tipo "inteiro". |
+| `se (ok e 3)` com `logico ok` | Não é possível executar a operação lógica E entre uma expressão do tipo "lógico" e uma expressão do tipo "inteiro". |
 
 **Causa:** os dois lados da operação não combinam.
 **Correção:** use o tipo certo na declaração, converta com a biblioteca `Tipos` (capítulo 14) ou, no caso do `%`, trabalhe com `inteiro`.

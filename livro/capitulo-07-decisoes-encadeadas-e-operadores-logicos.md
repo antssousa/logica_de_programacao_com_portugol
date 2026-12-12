@@ -106,8 +106,8 @@ programa {
 
 | Linha | O que faz |
 | --- | --- |
-| `se (media >= 7)` | Primeira pergunta. Se for verdadeira, mostra `Aprovado` e **acabou**: as outras perguntas nem são feitas. |
-| `senao se (media >= 5)` | Só é testada se a primeira deu falso. Ou seja, quando o programa chega aqui, **já sabe** que a média é menor que 7. Por isso não precisa escrever "média maior ou igual a 5 **e** menor que 7". |
+| `se (media >= 7)` | Primeira pergunta. Se for verdadeira, mostra `Aprovado` e acabou: as outras perguntas nem são feitas. |
+| `senao se (media >= 5)` | Só é testada se a primeira deu falso. Ou seja, quando o programa chega aqui, já sabe que a média é menor que 7. Por isso não precisa escrever "média maior ou igual a 5 e menor que 7". |
 | `senao` | Quem chegou aqui respondeu "não" às duas perguntas: média menor que 5. |
 
 > **Dica:** a ordem das condições importa. Se você trocar e perguntar primeiro `media >= 5`, um aluno com média 9 responde "sim" a essa pergunta e recebe `Recuperação`, porque a cadeia para na primeira verdadeira. Em faixas de valores, comece pela faixa mais alta (com `>=`) ou pela mais baixa (com `<`), e siga em ordem.
@@ -156,7 +156,7 @@ programa {
 | `se (frequencia < FREQUENCIA_MINIMA)` | A pergunta de fora: frequência é a regra mais forte, então vem primeiro. |
 | `escreva("Reprovado por falta\n")` | Quem faltou demais para aqui. A média nem é olhada. |
 | `senao {` | Abre o bloco de quem tem frequência suficiente. |
-| A cadeia `se` / `senao se` / `senao` de dentro | É o Exemplo 7.1 inteiro, colocado dentro do `senao`. Repare no **recuo duplo**: ele mostra que essas decisões só acontecem dentro do `senao`. |
+| A cadeia `se` / `senao se` / `senao` de dentro | É o Exemplo 7.1 inteiro, colocado dentro do `senao`. Repare no recuo duplo: ele mostra que essas decisões só acontecem dentro do `senao`. |
 | `}` final | Fecha o `senao` de fora. Cada `{` tem o seu `}`. |
 
 O aninhamento funciona, mas cobra um preço: cada nível empurra o código para a direita e aumenta a quantidade de chaves para conferir. Com três ou quatro níveis, o programa vira uma escada difícil de ler. Nas próximas seções, você vai ver como os operadores lógicos ajudam a "achatar" essa escada.
@@ -171,9 +171,9 @@ Os operadores lógicos combinam condições, formando uma condição composta. O
 
 | Operador | Significado | A condição composta é verdadeira quando... | Exemplo |
 | --- | --- | --- | --- |
-| `e` | as duas coisas | **as duas** condições são verdadeiras | `media >= 5 e media < 7` |
-| `ou` | pelo menos uma | **pelo menos uma** das condições é verdadeira | `turno == 'M' ou turno == 'T'` |
-| `nao` | o contrário | a condição é **falsa** | `nao (media >= 7)` |
+| `e` | as duas coisas | as duas condições são verdadeiras | `media >= 5 e media < 7` |
+| `ou` | pelo menos uma | pelo menos uma das condições é verdadeira | `turno == 'M' ou turno == 'T'` |
+| `nao` | o contrário | a condição é falsa | `nao (media >= 7)` |
 
 **Exemplo 7.3 – Situação final, versão com operadores lógicos**
 
@@ -366,7 +366,7 @@ Considere a condição `media >= 7 e frequencia >= 75`. Chamando de A a primeira
 
 | Passo | Aluno | media | frequencia | A: media >= 7 | B: frequencia >= 75 | A e B |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Bia | 8.5 | 95 | V | V | **V** |
+| 1 | Bia | 8.5 | 95 | V | V | V |
 | 2 | Davi | 9.0 | 60 | V | F | F |
 | 3 | Eva | 6.0 | 80 | F | V | F |
 | 4 | Caio | 4.0 | 70 | F | F | F |

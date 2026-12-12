@@ -195,9 +195,9 @@ Comentário: a flag começando em `falso` garante a primeira volta, que é exata
 
 | Passo | r | r != 'S' | r != 'N' | `ou` | `e` |
 | --- | --- | --- | --- | --- | --- |
-| 1 | S | F | V | **V** | F |
-| 2 | N | V | F | **V** | F |
-| 3 | X | V | V | **V** | V |
+| 1 | S | F | V | V | F |
+| 2 | N | V | F | V | F |
+| 3 | X | V | V | V | V |
 
 Com `ou`, a coluna é toda V: o laço repetiria para sempre, mesmo com `leia`. Com `e`, só repete para letras inválidas. Correção:
 

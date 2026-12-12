@@ -94,10 +94,10 @@ programa {
 
 | Linha | O que faz |
 | --- | --- |
-| `contador = 5` | **Inicialização**: o valor de partida, antes do laço. |
-| `enquanto (contador >= 1)` | A **condição**: testada antes de cada volta. |
+| `contador = 5` | Inicialização: o valor de partida, antes do laço. |
+| `enquanto (contador >= 1)` | A condição: testada antes de cada volta. |
 | `escreva(contador, "... ")` | O trabalho de cada volta. |
-| `contador = contador - 1` | A **atualização**: muda a variável da condição. Sem essa linha, o contador seria 5 para sempre, e o laço não terminaria. |
+| `contador = contador - 1` | A atualização: muda a variável da condição. Sem essa linha, o contador seria 5 para sempre, e o laço não terminaria. |
 | `escreva("Fogo!\n")` | Fora do laço: executa uma vez, depois que a condição fica falsa. |
 
 Todo laço controlado por uma variável tem essas três partes: inicialização, condição e atualização. Esqueça uma, e o laço não funciona.
@@ -112,8 +112,8 @@ Dois tipos de variável aparecem em quase todo laço:
 
 | Tipo | O que faz | Forma típica | Valor inicial |
 | --- | --- | --- | --- |
-| **Contador** | Conta **quantas vezes** algo aconteceu | `quantidade = quantidade + 1` ou `quantidade++` | 0 |
-| **Acumulador** | **Soma** valores que vão chegando | `soma = soma + valor` | 0 |
+| Contador | Conta quantas vezes algo aconteceu | `quantidade = quantidade + 1` ou `quantidade++` | 0 |
+| Acumulador | Soma valores que vão chegando | `soma = soma + valor` | 0 |
 
 O contador aumenta sempre de 1 em 1. O acumulador aumenta de valor em valor. Os dois precisam começar em zero antes do laço. Lembre do capítulo 3: uma variável sem valor nem pode ser usada (o Portugol Studio recusa), e, se fosse inicializada dentro do laço, voltaria a zero a cada volta.
 
@@ -157,7 +157,7 @@ Média: 7.2
 
 | Linha | O que faz |
 | --- | --- |
-| `alunosLidos = 0` e `soma = 0.0` | Inicialização do contador e do acumulador, **fora** do laço. |
+| `alunosLidos = 0` e `soma = 0.0` | Inicialização do contador e do acumulador, fora do laço. |
 | `enquanto (alunosLidos < 5)` | Repete enquanto não tiver lido 5 alunos. Com `< 5` e começando em 0, são 5 voltas: 0, 1, 2, 3, 4. |
 | `escreva("Nota do aluno ", alunosLidos + 1, ": ")` | Mostra o número do aluno começando em 1, para o usuário. |
 | `soma = soma + nota` | O acumulador recebe a nota desta volta. |
@@ -224,10 +224,10 @@ Média da turma: 7.0
 | Linha | O que faz |
 | --- | --- |
 | `const real FIM = -1.0` | O sentinela, com nome. Fica claro o que o `-1` significa. |
-| Primeiro `leia(media)`, **antes** do laço | **Leitura inicial**: o `enquanto` precisa de um valor para testar já na primeira vez. |
+| Primeiro `leia(media)`, antes do laço | Leitura inicial: o `enquanto` precisa de um valor para testar já na primeira vez. |
 | `enquanto (media != FIM)` | "Enquanto o valor lido não for o aviso de fim." |
-| `soma = soma + media` e `quantidade = quantidade + 1` | Processa o valor que **já foi lido**. |
-| Segundo `leia(media)`, **no fim** do bloco | Lê o **próximo** valor, que será testado na condição. É a atualização deste laço. |
+| `soma = soma + media` e `quantidade = quantidade + 1` | Processa o valor que já foi lido. |
+| Segundo `leia(media)`, no fim do bloco | Lê o próximo valor, que será testado na condição. É a atualização deste laço. |
 | `se (quantidade > 0)` | Protege contra divisão por zero, caso a professora digite `-1` logo de cara. |
 
 > **Atenção:** o sentinela não pode entrar na soma nem na contagem. Por isso o padrão é "ler antes do laço; dentro do laço, primeiro processar, depois ler o próximo". Se você inverter a ordem (ler e somar logo em seguida), o `-1` acaba somado. O Teste 2 mostra isso.
@@ -287,7 +287,7 @@ Atenção: houve infração gravíssima!
 | --- | --- |
 | `houveGravissima = falso` | A flag começa "abaixada": até agora, nada aconteceu. |
 | `carros++` | Contador de todos os carros. |
-| `se (velocidade > LIMITE)` + `multados++` | Contador **condicional**: só conta quem passou do limite. Um `se` dentro do laço. |
+| `se (velocidade > LIMITE)` + `multados++` | Contador condicional: só conta quem passou do limite. Um `se` dentro do laço. |
 | `houveGravissima = verdadeiro` | A flag "levanta" e nunca mais abaixa, mesmo que os próximos carros sejam lentos. |
 | `se (houveGravissima)` | Depois do laço, a flag responde: "aconteceu pelo menos uma vez?". Como ela é `logico`, não precisa de `== verdadeiro`. |
 
@@ -395,7 +395,7 @@ Com as mesmas entradas:
 | 2 | 1 | 8.0 | | 8.0 | 1 |
 | 3 | 2 | 6.0 | | 14.0 | 2 |
 | 4 | 3 | 7.0 | | 21.0 | 3 |
-| 5 | 4 | -1.0 | | **20.0** | **4** |
+| 5 | 4 | -1.0 | | 20.0 | 4 |
 | 6 | – | -1.0 | F: sai | 20.0 | 4 |
 
 Saída: `Média da turma: 5.0`. Errado! O `-1` foi somado e contado como se fosse um aluno. O teste de mesa mostra exatamente onde: na volta 4, o valor é lido e processado antes de a condição ter a chance de barrá-lo.

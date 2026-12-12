@@ -105,9 +105,9 @@ Nota registrada: 7.5
 | Linha | O que faz |
 | --- | --- |
 | `faca` | Marca o início do laço. Não tem condição: o bloco começa a executar direto. |
-| `escreva` + `leia(nota)` | O pedido aparece **uma vez só** no código. |
+| `escreva` + `leia(nota)` | O pedido aparece uma vez só no código. |
 | `se (nota < 0 ou nota > 10)` | Mensagem de erro, só para quem digitou errado. A condição é a mesma do laço. |
-| `enquanto (nota < 0 ou nota > 10)` | Depois do bloco: "a nota está fora da faixa? Então repita". Repare que, aqui, o `enquanto` vem **depois** do `}`, e não tem bloco próprio. |
+| `enquanto (nota < 0 ou nota > 10)` | Depois do bloco: "a nota está fora da faixa? Então repita". Repare que, aqui, o `enquanto` vem depois do `}`, e não tem bloco próprio. |
 | `escreva("Nota registrada: ", ...)` | Só chega aqui com uma nota entre 0 e 10. |
 
 > **Atenção:** a condição do `faca-enquanto` diz quando repetir, e não quando parar. Para validar, escreva a condição do valor inválido: "repita enquanto a nota for menor que 0 ou maior que 10". Um erro clássico é escrever a condição do valor válido (`nota >= 0 e nota <= 10`), o que repete justamente quando o usuário acerta.
@@ -118,8 +118,8 @@ Nota registrada: 7.5
 
 | | `enquanto` | `faca-enquanto` |
 | --- | --- | --- |
-| Onde fica o teste | **Antes** do bloco | **Depois** do bloco |
-| Execuções mínimas | **Zero** | **Uma** |
+| Onde fica o teste | Antes do bloco | Depois do bloco |
+| Execuções mínimas | Zero | Uma |
 | Quando usar | Quando pode ser que o bloco não deva executar nenhuma vez (lista vazia, sentinela digitado de cara) | Quando o bloco precisa acontecer pelo menos uma vez (menu, pedido de dado, jogada) |
 | Leitura em voz alta | "Enquanto a condição valer, faça isto." | "Faça isto; e repita enquanto a condição valer." |
 
@@ -249,11 +249,11 @@ Até logo, professora!
 
 | Linha | O que faz |
 | --- | --- |
-| `quantidade = 0` e `soma = 0.0` | Contador e acumulador, **fora** do laço do menu: as notas lançadas precisam ser lembradas de uma volta para outra. |
+| `quantidade = 0` e `soma = 0.0` | Contador e acumulador, fora do laço do menu: as notas lançadas precisam ser lembradas de uma volta para outra. |
 | `faca {` (o de fora) | Começa o laço do menu. |
 | O bloco de `escreva` + `leia(opcao)` | Mostra o menu a cada volta. O `\n` no começo separa um menu do outro. |
-| `escolha (opcao)` | O mesmo `escolha` do capítulo 8, agora **dentro** de um laço. |
-| `faca { ... } enquanto (nota < 0 ou nota > 10)` no `caso 1` | Um laço **dentro** de outro: a validação da nota. Só sai dele com uma nota válida. |
+| `escolha (opcao)` | O mesmo `escolha` do capítulo 8, agora dentro de um laço. |
+| `faca { ... } enquanto (nota < 0 ou nota > 10)` no `caso 1` | Um laço dentro de outro: a validação da nota. Só sai dele com uma nota válida. |
 | `caso 2` | Usa o que foi acumulado nas voltas anteriores. O `se (quantidade > 0)` evita a divisão por zero. |
 | `enquanto (opcao != 0)` | "Repita o menu enquanto a opção não for sair." Com 0, o `caso 0` se despede e o laço termina. |
 

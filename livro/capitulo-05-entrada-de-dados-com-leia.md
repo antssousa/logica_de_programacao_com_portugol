@@ -76,7 +76,7 @@ A primeira linha é o que o usuário digitou (o próprio console mostra enquanto
 
 | Linha | O que faz |
 | --- | --- |
-| `inteiro presentes` | Cria a gaveta que vai receber o valor digitado. A variável precisa existir **antes** do `leia`. |
+| `inteiro presentes` | Cria a gaveta que vai receber o valor digitado. A variável precisa existir antes do `leia`. |
 | `leia(presentes)` | Para a execução, espera o usuário digitar e apertar Enter, e guarda o valor em `presentes`. É como uma atribuição, só que o valor vem do teclado. |
 | `escreva(...)` | Usa o valor que foi lido. |
 
@@ -91,7 +91,7 @@ O `leia` funciona com os cinco tipos do capítulo 3. O que o usuário precisa di
 | Tipo da variável | O que o usuário digita | Exemplo de digitação |
 | --- | --- | --- |
 | `inteiro` | Um número sem parte decimal | `15` |
-| `real` | Um número, com **ponto** decimal | `8.5` |
+| `real` | Um número, com ponto decimal | `8.5` |
 | `caracter` | Um único caractere | `M` |
 | `cadeia` | Um texto (sem aspas) | `Beatriz Souza` |
 | `logico` | A palavra `verdadeiro` ou `falso` | `verdadeiro` |
@@ -239,8 +239,8 @@ Média mínima para aprovação: 7.0
 | Linha | O que faz |
 | --- | --- |
 | `const real MEDIA_MINIMA = 7.0` | Constante do capítulo 3. Ainda só é mostrada; no capítulo 6, ela vai decidir se o aluno foi aprovado. |
-| `cadeia nome` e `real nota1, nota2, nota3` | Gavetas para os dados de **entrada**. |
-| `real media` | Gaveta para o resultado do **processamento**. |
+| `cadeia nome` e `real nota1, nota2, nota3` | Gavetas para os dados de entrada. |
+| `real media` | Gaveta para o resultado do processamento. |
 | `escreva("Nome do aluno: ")` + `leia(nome)` | O par pergunta + leitura. Sem `\n`, o usuário digita na mesma linha. |
 | Os outros três pares | Mesma ideia, um para cada nota. |
 | `media = (nota1 + nota2 + nota3) / 3` | O processamento: a fórmula com parênteses do capítulo 4. Como as notas são `real`, a divisão também é real. |
@@ -289,7 +289,7 @@ programa {
 | Linha | O que faz |
 | --- | --- |
 | `real nota1, nota2, nota3, media` | As mesmas variáveis de antes. |
-| Os três `leia` | Leitura **sem** `escreva` antes: o juiz já sabe o que digitar. |
+| Os três `leia` | Leitura sem `escreva` antes: o juiz já sabe o que digitar. |
 | `media = ...` | Processamento idêntico ao do Exemplo 5.3. A lógica não mudou. |
 | `escreva(media, "\n")` | Só o número pedido, seguido de quebra de linha. Sem rótulo, sem enfeite. |
 

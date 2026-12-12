@@ -332,7 +332,7 @@ Os gabaritos comentados não fazem parte do livro: ficam na pasta `gabaritos/` d
 | IV – Organizando dados e código | 12 a 15 | 56 |
 | V – De Portugol para JavaScript | 16 a 20 | 68 |
 | Pós-textuais | — | 14 |
-| **Total** | **20** | **300** |
+| Total | 20 | 300 |
 
 **Conteúdo previsto:** cerca de 40 códigos explicados, 30 testes de mesa, 240 exercícios sugeridos e 45 problemas e desafios de treino olímpico (37 em Portugol e 8 retomados em JavaScript).
 

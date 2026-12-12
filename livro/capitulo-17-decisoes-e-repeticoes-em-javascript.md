@@ -72,7 +72,7 @@ Com `8.5` e `95`, a saída é `Aprovado`; com `9.0` e `60`, `Reprovado por falta
 | --- | --- |
 | `if (frequencia < FREQUENCIA_MINIMA) {` | Igual ao `se`, com a chave aberta na mesma linha, como no Portugol deste livro. |
 | `} else if (media >= 7) {` | O `else` fica na mesma linha da chave que fecha o bloco anterior, que é o estilo mais comum em JavaScript. No Portugol do livro, o `senao` vai na linha de baixo do `}`. É só estilo: as duas linguagens aceitam as duas formas. |
-| `media >= 5 && media < 7` | O `e` virou `&&`. A comparação dupla `5 <= media < 7` também **não** funciona em JavaScript: ela não dá erro, mas dá um resultado errado (veja os erros comuns). |
+| `media >= 5 && media < 7` | O `e` virou `&&`. A comparação dupla `5 <= media < 7` também não funciona em JavaScript: ela não dá erro, mas dá um resultado errado (veja os erros comuns). |
 | Indentação de 2 espaços | Convenção comum em JavaScript; o Portugol Studio usa tabulação. Para o computador, tanto faz. |
 
 ### switch
@@ -124,8 +124,8 @@ O JavaScript tem dois operadores de igualdade:
 
 | Operador | Nome | Compara | `"7" ? 7` |
 | --- | --- | --- | --- |
-| `===` | igualdade **estrita** | valor **e** tipo | `"7" === 7` é `false` |
-| `==` | igualdade **solta** | valor, depois de **converter** os tipos | `"7" == 7` é `true` |
+| `===` | igualdade estrita | valor e tipo | `"7" === 7` é `false` |
+| `==` | igualdade solta | valor, depois de converter os tipos | `"7" == 7` é `true` |
 | `!==` | diferença estrita | valor e tipo | `"7" !== 7` é `true` |
 | `!=` | diferença solta | valor, convertendo | `"7" != 7` é `false` |
 
@@ -225,7 +225,7 @@ Até logo, professora!
 
 | Linha | O que faz |
 | --- | --- |
-| `let opcao;` | Declarada **fora** do `do`, para que a condição `opcao !== 0`, que fica depois do bloco, consiga enxergá-la. Sem valor inicial: o JavaScript permite e deixa `undefined` até a primeira atribuição. |
+| `let opcao;` | Declarada fora do `do`, para que a condição `opcao !== 0`, que fica depois do bloco, consiga enxergá-la. Sem valor inicial: o JavaScript permite e deixa `undefined` até a primeira atribuição. |
 | `Number(prompt(...))` | Converte a opção em número; sem isso, `case 1:` nunca bateria com o texto `"1"`. |
 | `case 1: { ... }` | As chaves criam um bloco para o caso, onde a variável `nota` pode ser declarada com `let`. |
 | `do { ... } while (nota < 0 \|\| nota > 10);` | A validação do capítulo 10, com `\|\|` no lugar do `ou`. |
