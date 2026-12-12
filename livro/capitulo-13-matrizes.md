@@ -35,11 +35,7 @@ Uma matriz é um vetor de duas dimensões: uma tabela em que cada elemento é id
 
 O boletim, como matriz `notas`, fica assim:
 
-| | coluna 0 | coluna 1 | coluna 2 | coluna 3 |
-| --- | --- | --- | --- | --- |
-| linha 0 (Bia) | 8.0 | 9.0 | 7.5 | 9.5 |
-| linha 1 (Caio) | 5.0 | 6.5 | 7.0 | 8.0 |
-| linha 2 (Davi) | 7.0 | 7.0 | 8.0 | 6.0 |
+![Figura 13.1 – A matriz notas: 3 linhas (alunos) e 4 colunas (bimestres).](figuras/cap13-matriz-linha-coluna.svg)
 
 `notas[1][2]` é a nota do Caio (linha 1) no 3º bimestre (coluna 2): 7.0.
 
@@ -203,14 +199,13 @@ Repare que o acesso continua sendo `notas[a][b]`, com a linha primeiro. O que mu
 | Cada coluna | colunas | linhas | no início de cada coluna |
 | A matriz inteira | linhas | colunas | uma vez, antes de tudo |
 
+![Figura 13.2 – Somas por linha e por coluna da matriz notas.](figuras/cap13-totais.svg)
+
 ### Diagonais
 
 Numa matriz quadrada (mesmo número de linhas e colunas), há duas diagonais:
 
-| Diagonal | Elementos (matriz 3 × 3) | Regra |
-| --- | --- | --- |
-| Principal | `[0][0]`, `[1][1]`, `[2][2]` | linha == coluna |
-| Secundária | `[0][2]`, `[1][1]`, `[2][0]` | linha + coluna == N − 1 |
+![Figura 13.3 – As duas diagonais de uma matriz 3 × 3. O elemento do meio está nas duas.](figuras/cap13-diagonais.svg)
 
 Para percorrer uma diagonal, um laço basta: na principal, o elemento da volta `i` é `m[i][i]`; na secundária, `m[i][N - 1 - i]`.
 

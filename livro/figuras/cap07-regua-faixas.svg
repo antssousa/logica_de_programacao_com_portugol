@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 585 158" width="117.0mm" height="31.6mm" font-family="DejaVu Sans, Liberation Sans, sans-serif" xml:space="preserve">
+<rect width="585" height="158" fill="#fff"/>
+<defs><marker id="seta" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#000"/></marker><pattern id="hachura" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="#fff"/><line x1="0" y1="0" x2="0" y2="8" stroke="#000" stroke-width="1.6"/></pattern><pattern id="pontos" width="7" height="7" patternUnits="userSpaceOnUse"><rect width="7" height="7" fill="#fff"/><circle cx="3.5" cy="3.5" r="1.2" fill="#000"/></pattern></defs>
+<rect x="30.0" y="30" width="262.5" height="40" rx="0" fill="url(#pontos)" stroke="#000" stroke-width="1.5"/>
+<text x="161.25" y="20" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" text-anchor="middle" fill="#000" font-weight="bold">Reprovado</text>
+<text x="161.25" y="125" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" text-anchor="middle" fill="#000">media &lt; 5</text>
+<rect x="292.5" y="30" width="105.0" height="40" rx="0" fill="url(#hachura)" stroke="#000" stroke-width="1.5"/>
+<text x="345.0" y="20" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" text-anchor="middle" fill="#000" font-weight="bold">Recuperação</text>
+<text x="345.0" y="125" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" text-anchor="middle" fill="#000">5 ≤ media &lt; 7</text>
+<rect x="397.5" y="30" width="157.5" height="40" rx="0" fill="#bbb" stroke="#000" stroke-width="1.5"/>
+<text x="476.25" y="20" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" text-anchor="middle" fill="#000" font-weight="bold">Aprovado</text>
+<text x="476.25" y="125" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" text-anchor="middle" fill="#000">media ≥ 7</text>
+<path d="M30.0,70 L30.0,80" fill="none" stroke="#000" stroke-width="1.2"/>
+<text x="30.0" y="98" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" text-anchor="middle" fill="#000">0</text>
+<path d="M82.5,70 L82.5,80" fill="none" stroke="#000" stroke-width="1.2"/>
+<text x="82.5" y="98" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" text-anchor="middle" fill="#000">1</text>
+<path d="M135.0,70 L135.0,80" fill="none" stroke="#000" stroke-width="1.2"/>
+<text x="135.0" y="98" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" text-anchor="middle" fill="#000">2</text>
+<path d="M187.5,70 L187.5,80" fill="none" stroke="#000" stroke-width="1.2"/>
+<text x="187.5" y="98" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" text-anchor="middle" fill="#000">3</text>
+<path d="M240.0,70 L240.0,80" fill="none" stroke="#000" stroke-width="1.2"/>
+<text x="240.0" y="98" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" text-anchor="middle" fill="#000">4</text>
+<path d="M292.5,70 L292.5,80" fill="none" stroke="#000" stroke-width="1.2"/>
+<text x="292.5" y="98" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" text-anchor="middle" fill="#000">5</text>
+<path d="M345.0,70 L345.0,80" fill="none" stroke="#000" stroke-width="1.2"/>
+<text x="345.0" y="98" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" text-anchor="middle" fill="#000">6</text>
+<path d="M397.5,70 L397.5,80" fill="none" stroke="#000" stroke-width="1.2"/>
+<text x="397.5" y="98" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" text-anchor="middle" fill="#000">7</text>
+<path d="M450.0,70 L450.0,80" fill="none" stroke="#000" stroke-width="1.2"/>
+<text x="450.0" y="98" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" text-anchor="middle" fill="#000">8</text>
+<path d="M502.5,70 L502.5,80" fill="none" stroke="#000" stroke-width="1.2"/>
+<text x="502.5" y="98" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" text-anchor="middle" fill="#000">9</text>
+<path d="M555.0,70 L555.0,80" fill="none" stroke="#000" stroke-width="1.2"/>
+<text x="555.0" y="98" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" text-anchor="middle" fill="#000">10</text>
+<text x="292" y="148" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="12" text-anchor="middle" fill="#000" font-style="italic">5 já é Recuperação e 7 já é Aprovado: os limites usam &gt;=</text>
+</svg>

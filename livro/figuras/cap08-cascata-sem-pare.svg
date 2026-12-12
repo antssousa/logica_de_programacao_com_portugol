@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 585 330" width="117.0mm" height="66.0mm" font-family="DejaVu Sans, Liberation Sans, sans-serif" xml:space="preserve">
+<rect width="585" height="330" fill="#fff"/>
+<defs><marker id="seta" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#000"/></marker><pattern id="hachura" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="#fff"/><line x1="0" y1="0" x2="0" y2="8" stroke="#000" stroke-width="1.6"/></pattern><pattern id="pontos" width="7" height="7" patternUnits="userSpaceOnUse"><rect width="7" height="7" fill="#fff"/><circle cx="3.5" cy="3.5" r="1.2" fill="#000"/></pattern></defs>
+<text x="20" y="22" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="14" text-anchor="start" fill="#000" font-weight="bold">escolha (lugar)   com lugar = 1</text>
+<rect x="60" y="40" width="300" height="44" rx="0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="72" y="58" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" text-anchor="start" fill="#000" font-weight="bold">caso 1:</text>
+<text x="88" y="76" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="12" text-anchor="start" fill="#000">escreva("Medalha de ouro")</text>
+<text x="560" y="68" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="12" text-anchor="end" fill="#000" font-style="italic">Medalha de ouro</text>
+<rect x="60" y="98" width="300" height="44" rx="0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="72" y="116" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" text-anchor="start" fill="#000" font-weight="bold">caso 2:</text>
+<text x="88" y="134" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="12" text-anchor="start" fill="#000">escreva("Medalha de prata")</text>
+<text x="560" y="126" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="12" text-anchor="end" fill="#000" font-style="italic">Medalha de prata</text>
+<rect x="60" y="156" width="300" height="62" rx="0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="72" y="174" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" text-anchor="start" fill="#000" font-weight="bold">caso 3:</text>
+<text x="88" y="192" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="12" text-anchor="start" fill="#000">escreva("Medalha de bronze")</text>
+<rect x="60" y="202" width="300" height="16" rx="0" fill="#000" stroke="#000" stroke-width="1.5"/>
+<text x="210" y="215" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" text-anchor="middle" fill="#fff" font-weight="bold">pare</text>
+<path d="M360,210 L430,210 L430,282" fill="none" stroke="#000" stroke-width="2" marker-end="url(#seta)"/>
+<text x="438" y="262" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="12" text-anchor="start" fill="#000">sai do escolha</text>
+<text x="560" y="184" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="12" text-anchor="end" fill="#000" font-style="italic">Medalha de bronze</text>
+<rect x="60" y="232" width="300" height="44" rx="0" fill="#e6e6e6" stroke="#000" stroke-width="1.5"/>
+<text x="72" y="250" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" text-anchor="start" fill="#000" font-weight="bold">caso contrario:</text>
+<text x="88" y="268" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="12" text-anchor="start" fill="#000">escreva("Certificado...")</text>
+<path d="M30,30 L58,58" fill="none" stroke="#000" stroke-width="2" marker-end="url(#seta)"/>
+<path d="M40,62 L40,200" fill="none" stroke="#000" stroke-width="2.5" marker-end="url(#seta)"/>
+<text x="20" y="306.0" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="12" text-anchor="start" fill="#000">Sem pare, a execução não testa os outros casos:</text>
+<text x="20" y="321.6" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="12" text-anchor="start" fill="#000">ela desce até o primeiro pare ou até o fim do escolha.</text>
+</svg>

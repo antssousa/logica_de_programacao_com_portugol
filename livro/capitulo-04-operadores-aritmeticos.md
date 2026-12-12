@@ -94,6 +94,8 @@ Sobra(m) 1 fatia(s).
   1       <- resto:      7 % 2  = 1
 ```
 
+![Figura 4.1 – Divisão inteira e resto: 7 fatias para 2 pessoas.](figuras/cap04-pizza-divisao.svg)
+
 **Explicação linha a linha:**
 
 | Linha | O que faz |

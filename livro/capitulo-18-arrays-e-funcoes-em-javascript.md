@@ -299,6 +299,8 @@ console.log(total, notas.join(" "))
 
 Saída: `50 0 6`. A cópia `n` foi zerada e jogada fora; o array foi alterado de verdade, porque `v` e `notas` são dois nomes para o mesmo array.
 
+![Figura 18.1 – O número é copiado para a função; o array não: notas e v apontam para o mesmo.](figuras/cap18-copia-e-compartilhado.svg)
+
 ---
 
 ## Erros comuns

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 585 236" width="117.0mm" height="47.2mm" font-family="DejaVu Sans, Liberation Sans, sans-serif" xml:space="preserve">
+<rect width="585" height="236" fill="#fff"/>
+<defs><marker id="seta" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#000"/></marker><pattern id="hachura" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="#fff"/><line x1="0" y1="0" x2="0" y2="8" stroke="#000" stroke-width="1.6"/></pattern><pattern id="pontos" width="7" height="7" patternUnits="userSpaceOnUse"><rect width="7" height="7" fill="#fff"/><circle cx="3.5" cy="3.5" r="1.2" fill="#000"/></pattern></defs>
+<text x="144.0" y="16" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" text-anchor="middle" fill="#000" font-weight="bold">principal</text>
+<rect x="60" y="30" width="56" height="56" rx="0" fill="#bbb" stroke="#000" stroke-width="1.5"/>
+<text x="88.0" y="62.55" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" text-anchor="middle" fill="#000" font-weight="bold">[0][0]</text>
+<rect x="116" y="30" width="56" height="56" rx="0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="144.0" y="62.55" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" text-anchor="middle" fill="#000">[0][1]</text>
+<rect x="172" y="30" width="56" height="56" rx="0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="200.0" y="62.55" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" text-anchor="middle" fill="#000">[0][2]</text>
+<rect x="60" y="86" width="56" height="56" rx="0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="88.0" y="118.55" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" text-anchor="middle" fill="#000">[1][0]</text>
+<rect x="116" y="86" width="56" height="56" rx="0" fill="#bbb" stroke="#000" stroke-width="1.5"/>
+<text x="144.0" y="118.55" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" text-anchor="middle" fill="#000" font-weight="bold">[1][1]</text>
+<rect x="172" y="86" width="56" height="56" rx="0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="200.0" y="118.55" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" text-anchor="middle" fill="#000">[1][2]</text>
+<rect x="60" y="142" width="56" height="56" rx="0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="88.0" y="174.55" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" text-anchor="middle" fill="#000">[2][0]</text>
+<rect x="116" y="142" width="56" height="56" rx="0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="144.0" y="174.55" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" text-anchor="middle" fill="#000">[2][1]</text>
+<rect x="172" y="142" width="56" height="56" rx="0" fill="#bbb" stroke="#000" stroke-width="1.5"/>
+<text x="200.0" y="174.55" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" text-anchor="middle" fill="#000" font-weight="bold">[2][2]</text>
+<text x="144.0" y="222" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" text-anchor="middle" fill="#000">linha == coluna</text>
+<text x="441.0" y="16" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" text-anchor="middle" fill="#000" font-weight="bold">secundária</text>
+<rect x="357" y="30" width="56" height="56" rx="0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="385.0" y="62.55" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" text-anchor="middle" fill="#000">[0][0]</text>
+<rect x="413" y="30" width="56" height="56" rx="0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="441.0" y="62.55" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" text-anchor="middle" fill="#000">[0][1]</text>
+<rect x="469" y="30" width="56" height="56" rx="0" fill="#bbb" stroke="#000" stroke-width="1.5"/>
+<text x="497.0" y="62.55" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" text-anchor="middle" fill="#000" font-weight="bold">[0][2]</text>
+<rect x="357" y="86" width="56" height="56" rx="0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="385.0" y="118.55" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" text-anchor="middle" fill="#000">[1][0]</text>
+<rect x="413" y="86" width="56" height="56" rx="0" fill="#bbb" stroke="#000" stroke-width="1.5"/>
+<text x="441.0" y="118.55" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" text-anchor="middle" fill="#000" font-weight="bold">[1][1]</text>
+<rect x="469" y="86" width="56" height="56" rx="0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="497.0" y="118.55" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" text-anchor="middle" fill="#000">[1][2]</text>
+<rect x="357" y="142" width="56" height="56" rx="0" fill="#bbb" stroke="#000" stroke-width="1.5"/>
+<text x="385.0" y="174.55" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" text-anchor="middle" fill="#000" font-weight="bold">[2][0]</text>
+<rect x="413" y="142" width="56" height="56" rx="0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="441.0" y="174.55" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" text-anchor="middle" fill="#000">[2][1]</text>
+<rect x="469" y="142" width="56" height="56" rx="0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="497.0" y="174.55" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" text-anchor="middle" fill="#000">[2][2]</text>
+<text x="441.0" y="222" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" text-anchor="middle" fill="#000">linha + coluna == N - 1</text>
+</svg>

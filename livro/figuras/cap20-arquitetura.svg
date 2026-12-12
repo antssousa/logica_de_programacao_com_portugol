@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 585 330" width="117.0mm" height="66.0mm" font-family="DejaVu Sans, Liberation Sans, sans-serif" xml:space="preserve">
+<rect width="585" height="330" fill="#fff"/>
+<defs><marker id="seta" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#000"/></marker><pattern id="hachura" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="#fff"/><line x1="0" y1="0" x2="0" y2="8" stroke="#000" stroke-width="1.6"/></pattern><pattern id="pontos" width="7" height="7" patternUnits="userSpaceOnUse"><rect width="7" height="7" fill="#fff"/><circle cx="3.5" cy="3.5" r="1.2" fill="#000"/></pattern></defs>
+<rect x="10" y="10" width="565" height="50" rx="5" fill="#e6e6e6" stroke="#000" stroke-width="1.5"/>
+<text x="292.5" y="29" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="12" text-anchor="middle" fill="#000" font-weight="bold">a página (HTML)</text>
+<text x="292.5" y="46" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="10" text-anchor="middle" fill="#000">entrada: #nome #n1 #n2 #n3 #freq #lancar   ·   saída: #mensagem #boletim #resumo</text>
+<path d="M160,60 L160,90" fill="none" stroke="#000" stroke-width="2" marker-end="url(#seta)"/>
+<text x="168" y="80" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="10" text-anchor="start" fill="#000">clique → addEventListener("click", lancar)</text>
+<rect x="10" y="92" width="300" height="64" rx="5" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="160.0" y="111" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="12" text-anchor="middle" fill="#000" font-weight="bold">lancar()</text>
+<text x="160.0" y="128" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="10" text-anchor="middle" fill="#000">lê os campos com lerNumero()</text>
+<text x="160.0" y="141" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="10" text-anchor="middle" fill="#000">valida (R2): erro → #mensagem e return</text>
+<path d="M160,156 L160,180" fill="none" stroke="#000" stroke-width="2" marker-end="url(#seta)"/>
+<rect x="10" y="182" width="300" height="50" rx="5" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="160.0" y="201" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="12" text-anchor="middle" fill="#000" font-weight="bold">media()  situacao()</text>
+<text x="160.0" y="218" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="10" text-anchor="middle" fill="#000">R3 e R4: traduzidas do Portugol</text>
+<path d="M160,232 L160,256" fill="none" stroke="#000" stroke-width="2" marker-end="url(#seta)"/>
+<rect x="10" y="258" width="300" height="64" rx="5" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="160.0" y="277" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="12" text-anchor="middle" fill="#000" font-weight="bold">nomes  medias  situacoes</text>
+<text x="160.0" y="294" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="10" text-anchor="middle" fill="#000">arrays paralelos, com push</text>
+<text x="160.0" y="307" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="10" text-anchor="middle" fill="#000">(vetores do capítulo 12)</text>
+<path d="M310,290 L345,290" fill="none" stroke="#000" stroke-width="2" marker-end="url(#seta)"/>
+<rect x="347" y="182" width="228" height="140" rx="5" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="461.0" y="201" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="12" text-anchor="middle" fill="#000" font-weight="bold">atualizar()</text>
+<rect x="360" y="210" width="202" height="40" rx="5" fill="#e6e6e6" stroke="#000" stroke-width="1.5"/>
+<text x="461.0" y="229" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="12" text-anchor="middle" fill="#000" font-weight="bold">boletim()</text>
+<text x="461.0" y="246" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="10" text-anchor="middle" fill="#000">R5: uma linha por aluno</text>
+<rect x="360" y="262" width="202" height="46" rx="5" fill="#e6e6e6" stroke="#000" stroke-width="1.5"/>
+<text x="461.0" y="281" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="12" text-anchor="middle" fill="#000" font-weight="bold">resumo()</text>
+<text x="461.0" y="298" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="10" text-anchor="middle" fill="#000">R6: contadores e maior média</text>
+<path d="M461,182 L461,64" fill="none" stroke="#000" stroke-width="2" marker-end="url(#seta)" stroke-dasharray="6 4"/>
+<text x="470" y="112.0" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="10" text-anchor="start" fill="#000">textContent de</text>
+<text x="470" y="125.0" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="10" text-anchor="start" fill="#000">#boletim e #resumo</text>
+<text x="470" y="138.0" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="10" text-anchor="start" fill="#000">(R7)</text>
+</svg>

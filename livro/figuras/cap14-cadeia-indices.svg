@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 585 150" width="117.0mm" height="30.0mm" font-family="DejaVu Sans, Liberation Sans, sans-serif" xml:space="preserve">
+<rect width="585" height="150" fill="#fff"/>
+<defs><marker id="seta" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#000"/></marker><pattern id="hachura" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="#fff"/><line x1="0" y1="0" x2="0" y2="8" stroke="#000" stroke-width="1.6"/></pattern><pattern id="pontos" width="7" height="7" patternUnits="userSpaceOnUse"><rect width="7" height="7" fill="#fff"/><circle cx="3.5" cy="3.5" r="1.2" fill="#000"/></pattern></defs>
+<rect x="20.5" y="40" width="32" height="40" rx="0" fill="#bbb" stroke="#000" stroke-width="1.5"/>
+<text x="36.5" y="65.6" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="16" text-anchor="middle" fill="#000" font-weight="bold">a</text>
+<text x="36.5" y="100" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="11" text-anchor="middle" fill="#000">0</text>
+<rect x="52.5" y="40" width="32" height="40" rx="0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="68.5" y="65.6" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="16" text-anchor="middle" fill="#000">n</text>
+<text x="68.5" y="100" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="11" text-anchor="middle" fill="#000">1</text>
+<rect x="84.5" y="40" width="32" height="40" rx="0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="100.5" y="65.6" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="16" text-anchor="middle" fill="#000">a</text>
+<text x="100.5" y="100" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="11" text-anchor="middle" fill="#000">2</text>
+<rect x="116.5" y="40" width="32" height="40" rx="0" fill="#e6e6e6" stroke="#000" stroke-width="1.5"/>
+<text x="132.5" y="65.6" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="16" text-anchor="middle" fill="#000">␣</text>
+<text x="132.5" y="100" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="11" text-anchor="middle" fill="#000">3</text>
+<rect x="148.5" y="40" width="32" height="40" rx="0" fill="#bbb" stroke="#000" stroke-width="1.5"/>
+<text x="164.5" y="65.6" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="16" text-anchor="middle" fill="#000" font-weight="bold">b</text>
+<text x="164.5" y="100" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="11" text-anchor="middle" fill="#000">4</text>
+<rect x="180.5" y="40" width="32" height="40" rx="0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="196.5" y="65.6" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="16" text-anchor="middle" fill="#000">e</text>
+<text x="196.5" y="100" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="11" text-anchor="middle" fill="#000">5</text>
+<rect x="212.5" y="40" width="32" height="40" rx="0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="228.5" y="65.6" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="16" text-anchor="middle" fill="#000">a</text>
+<text x="228.5" y="100" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="11" text-anchor="middle" fill="#000">6</text>
+<rect x="244.5" y="40" width="32" height="40" rx="0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="260.5" y="65.6" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="16" text-anchor="middle" fill="#000">t</text>
+<text x="260.5" y="100" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="11" text-anchor="middle" fill="#000">7</text>
+<rect x="276.5" y="40" width="32" height="40" rx="0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="292.5" y="65.6" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="16" text-anchor="middle" fill="#000">r</text>
+<text x="292.5" y="100" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="11" text-anchor="middle" fill="#000">8</text>
+<rect x="308.5" y="40" width="32" height="40" rx="0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="324.5" y="65.6" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="16" text-anchor="middle" fill="#000">i</text>
+<text x="324.5" y="100" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="11" text-anchor="middle" fill="#000">9</text>
+<rect x="340.5" y="40" width="32" height="40" rx="0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="356.5" y="65.6" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="16" text-anchor="middle" fill="#000">z</text>
+<text x="356.5" y="100" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="11" text-anchor="middle" fill="#000">10</text>
+<rect x="372.5" y="40" width="32" height="40" rx="0" fill="#e6e6e6" stroke="#000" stroke-width="1.5"/>
+<text x="388.5" y="65.6" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="16" text-anchor="middle" fill="#000">␣</text>
+<text x="388.5" y="100" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="11" text-anchor="middle" fill="#000">11</text>
+<rect x="404.5" y="40" width="32" height="40" rx="0" fill="#bbb" stroke="#000" stroke-width="1.5"/>
+<text x="420.5" y="65.6" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="16" text-anchor="middle" fill="#000" font-weight="bold">s</text>
+<text x="420.5" y="100" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="11" text-anchor="middle" fill="#000">12</text>
+<rect x="436.5" y="40" width="32" height="40" rx="0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="452.5" y="65.6" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="16" text-anchor="middle" fill="#000">o</text>
+<text x="452.5" y="100" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="11" text-anchor="middle" fill="#000">13</text>
+<rect x="468.5" y="40" width="32" height="40" rx="0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="484.5" y="65.6" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="16" text-anchor="middle" fill="#000">u</text>
+<text x="484.5" y="100" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="11" text-anchor="middle" fill="#000">14</text>
+<rect x="500.5" y="40" width="32" height="40" rx="0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="516.5" y="65.6" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="16" text-anchor="middle" fill="#000">z</text>
+<text x="516.5" y="100" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="11" text-anchor="middle" fill="#000">15</text>
+<rect x="532.5" y="40" width="32" height="40" rx="0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="548.5" y="65.6" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="16" text-anchor="middle" fill="#000">a</text>
+<text x="548.5" y="100" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="11" text-anchor="middle" fill="#000">16</text>
+<text x="20.5" y="28" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="14" text-anchor="start" fill="#000" font-weight="bold">nome</text>
+<text x="564.5" y="28" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="12" text-anchor="end" fill="#000">numero_caracteres(nome) = 17</text>
+<text x="292" y="128" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="12" text-anchor="middle" fill="#000">obter_caracter(nome, i) devolve a letra da posição i (de 0 a 16)</text>
+<text x="292" y="146" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="12" text-anchor="middle" fill="#000">em cinza: letra logo depois de espaço = inicial → "ABS"</text>
+</svg>

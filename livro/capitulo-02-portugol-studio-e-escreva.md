@@ -71,7 +71,7 @@ Se você não pode instalar programas (no celular, num computador da biblioteca 
 
 Ao abrir o Portugol Studio, você vê a tela inicial, com botões para criar um programa novo, abrir um arquivo salvo, ver exemplos e pedir ajuda. Clique em Programar (ou no + de nova aba) e o editor aparece com um programa pronto.
 
-> **[Figura 2.1 – Tela do editor do Portugol Studio, com as quatro áreas numeradas]**
+![Figura 2.1 – Esquema da tela de programação do Portugol Studio, com as quatro áreas numeradas.](figuras/cap02-tela-portugol-studio.svg)
 
 A tela de programação tem quatro áreas principais:
 
@@ -107,6 +107,8 @@ Pense numa escola:
 
 - `programa { ... }` é o prédio inteiro. Tudo que faz parte do programa fica dentro dessas chaves.
 - `funcao inicio() { ... }` é a sala onde a aula começa. Quando você clica em Executar, o computador vai direto para essa sala e executa, de cima para baixo, os comandos que estão dentro dela.
+
+![Figura 2.2 – O esqueleto do programa: um bloco dentro do outro.](figuras/cap02-estrutura-programa.svg)
 
 | Parte | O que significa | Pode faltar? |
 | --- | --- | --- |

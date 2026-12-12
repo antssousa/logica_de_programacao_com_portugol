@@ -178,6 +178,8 @@ O fluxograma é o algoritmo desenhado. Cada tipo de passo tem um símbolo, e set
 | Losango | Decisão | Fazer uma pergunta de sim ou não |
 | Seta | Fluxo | Indica qual é o próximo passo |
 
+![Figura 1.1 – Os cinco símbolos do fluxograma.](figuras/cap01-simbolos-fluxograma.svg)
+
 **Exemplo 3 – Média do bimestre (fluxograma)**
 
 ```mermaid

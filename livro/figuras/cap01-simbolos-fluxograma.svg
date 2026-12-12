@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 585 160" width="117.0mm" height="32.0mm" font-family="DejaVu Sans, Liberation Sans, sans-serif" xml:space="preserve">
+<rect width="585" height="160" fill="#fff"/>
+<defs><marker id="seta" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#000"/></marker><pattern id="hachura" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="#fff"/><line x1="0" y1="0" x2="0" y2="8" stroke="#000" stroke-width="1.6"/></pattern><pattern id="pontos" width="7" height="7" patternUnits="userSpaceOnUse"><rect width="7" height="7" fill="#fff"/><circle cx="3.5" cy="3.5" r="1.2" fill="#000"/></pattern></defs>
+<rect x="10" y="33" width="100" height="44" rx="22" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="60" y="60" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" text-anchor="middle" fill="#000">Início</text>
+<polygon points="140,77 155,33 245,33 230,77" fill="#fff" stroke="#000" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="192" y="60" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" text-anchor="middle" fill="#000">Ler nota</text>
+<rect x="270" y="33" width="100" height="44" rx="0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="320" y="60" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" text-anchor="middle" fill="#000">soma ← a + b</text>
+<polygon points="445,25 495,55 445,85 395,55" fill="#fff" stroke="#000" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="445" y="60" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="12" text-anchor="middle" fill="#000">media ≥ 7?</text>
+<path d="M520,55 L575,55" fill="none" stroke="#000" stroke-width="2" marker-end="url(#seta)"/>
+<text x="60" y="112" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" text-anchor="middle" fill="#000" font-weight="bold">Terminal</text>
+<text x="60" y="131" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="12" text-anchor="middle" fill="#000">início e fim</text>
+<text x="192" y="112" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" text-anchor="middle" fill="#000" font-weight="bold">Entrada/Saída</text>
+<text x="192" y="131" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="12" text-anchor="middle" fill="#000">ler ou mostrar</text>
+<text x="320" y="112" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" text-anchor="middle" fill="#000" font-weight="bold">Processamento</text>
+<text x="320" y="131" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="12" text-anchor="middle" fill="#000">conta ou</text>
+<text x="320" y="146" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="12" text-anchor="middle" fill="#000">atribuição</text>
+<text x="445" y="112" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" text-anchor="middle" fill="#000" font-weight="bold">Decisão</text>
+<text x="445" y="131" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="12" text-anchor="middle" fill="#000">pergunta de</text>
+<text x="445" y="146" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="12" text-anchor="middle" fill="#000">sim ou não</text>
+<text x="547" y="112" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" text-anchor="middle" fill="#000" font-weight="bold">Fluxo</text>
+<text x="547" y="131" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="12" text-anchor="middle" fill="#000">próximo</text>
+<text x="547" y="146" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="12" text-anchor="middle" fill="#000">passo</text>
+</svg>

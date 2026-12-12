@@ -236,6 +236,8 @@ Menor média: 4.5
 
 Um laço pode ficar dentro de outro. Para cada volta do laço de fora, o laço de dentro faz todas as suas voltas. É como o relógio: para cada hora, o ponteiro dos minutos dá uma volta completa.
 
+![Figura 11.1 – Laços aninhados: a cada volta do laço de fora, o de dentro dá todas as suas voltas.](figuras/cap11-lacos-aninhados.svg)
+
 **Exemplo 11.5 – Tabuada completa (de 1 a 3, para caber na página)**
 
 ```portugol

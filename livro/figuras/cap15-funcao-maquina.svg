@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 585 230" width="117.0mm" height="46.0mm" font-family="DejaVu Sans, Liberation Sans, sans-serif" xml:space="preserve">
+<rect width="585" height="230" fill="#fff"/>
+<defs><marker id="seta" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#000"/></marker><pattern id="hachura" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="#fff"/><line x1="0" y1="0" x2="0" y2="8" stroke="#000" stroke-width="1.6"/></pattern><pattern id="pontos" width="7" height="7" patternUnits="userSpaceOnUse"><rect width="7" height="7" fill="#fff"/><circle cx="3.5" cy="3.5" r="1.2" fill="#000"/></pattern></defs>
+<text x="292" y="18" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="12" text-anchor="middle" fill="#000" font-style="italic">parâmetros</text>
+<rect x="190" y="26" width="64" height="28" rx="4" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="222.0" y="44.2" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="12" text-anchor="middle" fill="#000">a = 8.0</text>
+<path d="M222,56 L262,82" fill="none" stroke="#000" stroke-width="1.2" marker-end="url(#seta)"/>
+<rect x="264" y="26" width="64" height="28" rx="4" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="296.0" y="44.2" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="12" text-anchor="middle" fill="#000">b = 9.0</text>
+<path d="M296,56 L277,82" fill="none" stroke="#000" stroke-width="1.2" marker-end="url(#seta)"/>
+<rect x="338" y="26" width="64" height="28" rx="4" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="370.0" y="44.2" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="12" text-anchor="middle" fill="#000">c = 7.0</text>
+<path d="M370,56 L292,82" fill="none" stroke="#000" stroke-width="1.2" marker-end="url(#seta)"/>
+<polygon points="220,76 365,76 320,100 265,100" fill="#e6e6e6" stroke="#000" stroke-width="1.5" stroke-linejoin="round"/>
+<rect x="190" y="100" width="205" height="72" rx="8" fill="#e6e6e6" stroke="#000" stroke-width="2.5"/>
+<text x="292" y="126" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="15" text-anchor="middle" fill="#000" font-weight="bold">calcularMedia</text>
+<text x="292" y="150" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" text-anchor="middle" fill="#000">(a + b + c) / 3</text>
+<circle cx="215" cy="160" r="6" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<circle cx="370" cy="160" r="6" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<path d="M292,172 L292,196 L420,196" fill="none" stroke="#000" stroke-width="2" marker-end="url(#seta)"/>
+<rect x="424" y="182" width="90" height="28" rx="4" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="469.0" y="201.25" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="15" text-anchor="middle" fill="#000" font-weight="bold">8.0</text>
+<text x="468" y="226" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="12" text-anchor="middle" fill="#000">media recebe 8.0</text>
+<text x="20" y="120.0" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="12" text-anchor="start" fill="#000">media = calcularMedia(</text>
+<text x="20" y="135.6" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="12" text-anchor="start" fill="#000">          n1, n2, n3)</text>
+<path d="M100,104 C110,60 150,42 186,40" fill="none" stroke="#000" stroke-width="1.2" marker-end="url(#seta)" stroke-dasharray="6 4"/>
+<text x="352" y="190" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="12" text-anchor="middle" fill="#000">retorne</text>
+</svg>

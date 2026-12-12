@@ -59,6 +59,8 @@ const prompt = require("prompt-sync")()
 
 Os programas deste livro foram escritos para funcionar nos dois lugares: no navegador, como estão; no Node.js, com essa linha a mais no começo.
 
+![Figura 16.1 – Os dois lugares para rodar JavaScript: o console do navegador e o terminal do VS Code com Node.js (esquema).](figuras/cap16-onde-roda.svg)
+
 ---
 
 ## 16.2 Equivalências Portugol × JavaScript

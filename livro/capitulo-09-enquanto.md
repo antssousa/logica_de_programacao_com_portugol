@@ -117,6 +117,8 @@ Dois tipos de variável aparecem em quase todo laço:
 
 O contador aumenta sempre de 1 em 1. O acumulador aumenta de valor em valor. Os dois precisam começar em zero antes do laço. Lembre do capítulo 3: uma variável sem valor nem pode ser usada (o Portugol Studio recusa), e, se fosse inicializada dentro do laço, voltaria a zero a cada volta.
 
+![Figura 9.1 – Contador e acumulador no Exemplo 9.2, volta a volta.](figuras/cap09-contador-acumulador.svg)
+
 **Exemplo 9.2 – Notas de 5 alunos (repetição por contagem)**
 
 ```portugol

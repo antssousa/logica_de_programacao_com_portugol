@@ -25,6 +25,8 @@ A Bia abriu um arquivo novo e começou a digitar `<!DOCTYPE html>`. A professora
 
 O Caio, que já tinha apagado muito código ao longo do ano, concordou com a cabeça.
 
+![Figura 20.1 – Aonde vamos chegar: o sistema pronto, com os quatro alunos de teste lançados.](figuras/cap20-pagina-final.png){.captura}
+
 ---
 
 ## 20.1 Requisitos
@@ -107,6 +109,8 @@ Com a lógica testada, o plano da página é uma tabela de "de → para":
 | Boletim (R5) | `para` com `escreva` | `for` montando linhas de texto num `<pre>` |
 | Resumo (R6) | contadores e "maior" (capítulos 9 e 12) | os mesmos contadores, numa função `resumo()` |
 | Atualizar (R7) | (não existe: o programa terminava) | uma função `atualizar()` chamada a cada lançamento |
+
+![Figura 20.2 – O caminho de um lançamento: da página às funções e de volta à página.](figuras/cap20-arquitetura.svg)
 
 **Explicação linha a linha (do programa em Portugol):**
 
