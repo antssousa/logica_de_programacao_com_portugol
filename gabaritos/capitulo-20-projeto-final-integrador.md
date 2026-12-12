@@ -7,7 +7,7 @@
 | 1 | média das médias | (10 + 4) / 2 | 7 |
 | 2 | média de todas as notas | (10 + 10 + 4 + 4 + 4) / 5 | 6.4 |
 
-Qual é a "certa" depende do que a escola decide: na primeira, cada **aluno** pesa igual; na segunda, cada **nota**. É uma decisão que vira requisito.
+Qual é a "certa" depende do que a escola decide: na primeira, cada aluno pesa igual; na segunda, cada nota. É uma decisão que vira requisito.
 
 **1.** a) não conferível b) conferível c) conferível d) não conferível (seria conferível com um número: "deve mostrar o boletim em menos de 1 segundo").
 
@@ -84,7 +84,7 @@ testar("T6", situacao(media(5, 5, 5), 74), "Reprovado por falta");
 testar("T7", situacao(media(0, 0, 0), 100), "Reprovado por nota");
 ```
 
-Saída: seis linhas começando com `OK`. Comentário: isso é um **teste automatizado** em miniatura. Mude `m >= 7` para `m > 7` e rode de novo: o T5 passa a mostrar `FALHOU`. Testes assim avisam na hora quando uma mudança quebra uma regra.
+Saída: seis linhas começando com `OK`. Comentário: isso é um teste automatizado em miniatura. Mude `m >= 7` para `m > 7` e rode de novo: o T5 passa a mostrar `FALHOU`. Testes assim avisam na hora quando uma mudança quebra uma regra.
 
 **9.** Requisito: "Recusar nota com mais de uma casa decimal." Em `lerNumero`, antes do `return x;`:
 
@@ -94,7 +94,7 @@ if (!Number.isInteger(x * 10)) {
 }
 ```
 
-Comentário: 7.3 × 10 = 73 é inteiro; 7.25 × 10 = 72.5 não é. Conferimos todos os valores de 0.0 a 10.0 digitados com uma casa, e o teste funciona para todos. Mas cuidado com números que vêm de **contas**: `0.1 * 3` dá `0.30000000000000004`, e `0.1 * 3 * 10` não é inteiro. Reais guardados no computador podem ter pequenos erros de arredondamento, e esse teste só é seguro com o valor exatamente como foi digitado.
+Comentário: 7.3 × 10 = 73 é inteiro; 7.25 × 10 = 72.5 não é. Conferimos todos os valores de 0.0 a 10.0 digitados com uma casa, e o teste funciona para todos. Mas cuidado com números que vêm de contas: `0.1 * 3` dá `0.30000000000000004`, e `0.1 * 3 * 10` não é inteiro. Reais guardados no computador podem ter pequenos erros de arredondamento, e esse teste só é seguro com o valor exatamente como foi digitado.
 
 **10.** A estrutura de dados vira:
 
@@ -107,7 +107,7 @@ e, no boletim, `alunos[i].nome`, `alunos[i].media`, `alunos[i].situacao`. Um arr
 
 **11.** Depois de cada alteração, `localStorage.setItem("turma1A", JSON.stringify(alunos));`. Ao carregar a página: `const salvo = localStorage.getItem("turma1A"); if (salvo !== null) { alunos.push(...JSON.parse(salvo)); atualizar(); }`. O `JSON.stringify` transforma o array em texto, porque o `localStorage` só guarda textos.
 
-**12.** Adapte a solução do Problema 3 para os três arrays paralelos: a cada troca de posição, troque nos **três** arrays, e chame `atualizar()` no fim.
+**12.** Adapte a solução do Problema 3 para os três arrays paralelos: a cada troca de posição, troque nos três arrays, e chame `atualizar()` no fim.
 
 **13.** Resposta pessoal. Confira se cada requisito é conferível e se cada um tem pelo menos um caso de teste.
 
@@ -234,4 +234,4 @@ Teste de mesa com o exemplo 1 (nomes = [Caio, Ana, Davi, Bia], medias = [5, 8, 8
 | 2 | 1 | Ana e Davi empatam com 8; `"Ana" < "Davi"` | 1 | [Bia, Ana, Davi, Caio] |
 | 3 | 2 | Davi (8) vem antes de Caio (5) | 2 | [Bia, Ana, Davi, Caio] |
 
-Saída: `1 Bia 9.5`, `2 Ana 8`, `3 Davi 8` e `4 Caio 5`. Comentário: a função `vemAntes` concentra **todo** o critério do ranking; para mudar a regra (por exemplo, ordenar só por nome), basta mudar essa função. O array `textos` guarda a média como foi lida, para que a saída mostre `9.5` e `8` exatamente como na entrada. Os três arrays são trocados juntos, como no exercício 12. A comparação `nomes[i] < nomes[j]` funciona porque os nomes não têm acento e começam com maiúscula; com acentos, seria preciso `localeCompare`, assunto para pesquisar no MDN.
+Saída: `1 Bia 9.5`, `2 Ana 8`, `3 Davi 8` e `4 Caio 5`. Comentário: a função `vemAntes` concentra todo o critério do ranking; para mudar a regra (por exemplo, ordenar só por nome), basta mudar essa função. O array `textos` guarda a média como foi lida, para que a saída mostre `9.5` e `8` exatamente como na entrada. Os três arrays são trocados juntos, como no exercício 12. A comparação `nomes[i] < nomes[j]` funciona porque os nomes não têm acento e começam com maiúscula; com acentos, seria preciso `localeCompare`, assunto para pesquisar no MDN.

@@ -16,7 +16,7 @@ Ao final deste capítulo, você será capaz de:
 
 O boletim do capítulo 6 só conhece dois resultados: aprovado ou reprovado. Na reunião do conselho de classe, a professora Helena trouxe as regras completas da escola:
 
-> — Quem tem **frequência menor que 75%** está reprovado por falta, não importa a nota. Para quem tem frequência suficiente, vale a média: **7 ou mais**, aprovado; **de 5 até menos de 7**, recuperação; **menos de 5**, reprovado.
+> — Quem tem frequência menor que 75% está reprovado por falta, não importa a nota. Para quem tem frequência suficiente, vale a média: 7 ou mais, aprovado; de 5 até menos de 7, recuperação; menos de 5, reprovado.
 
 O Caio tentou resolver com o que já sabia:
 
@@ -58,7 +58,7 @@ Este capítulo traz três ferramentas para isso: o `senao se`, o `se` dentro de 
 
 ## 7.1 senao se: várias faixas de resultado
 
-Quando há **mais de dois caminhos** e só um deles pode acontecer, encadeamos as perguntas com `senao se`:
+Quando há mais de dois caminhos e só um deles pode acontecer, encadeamos as perguntas com `senao se`:
 
 ```text
 se (condição 1)
@@ -75,7 +75,7 @@ senao
 }
 ```
 
-O programa testa as condições **de cima para baixo**. Na **primeira** que for verdadeira, executa aquele bloco e **pula todo o resto** da cadeia. O `senao` final é opcional: ele pega quem não se encaixou em nenhuma condição.
+O programa testa as condições de cima para baixo. Na primeira que for verdadeira, executa aquele bloco e pula todo o resto da cadeia. O `senao` final é opcional: ele pega quem não se encaixou em nenhuma condição.
 
 ```mermaid
 flowchart TD
@@ -124,13 +124,13 @@ programa
 | `senao se (media >= 5)` | Só é testada se a primeira deu falso. Ou seja, quando o programa chega aqui, **já sabe** que a média é menor que 7. Por isso não precisa escrever "média maior ou igual a 5 **e** menor que 7". |
 | `senao` | Quem chegou aqui respondeu "não" às duas perguntas: média menor que 5. |
 
-> **Dica:** a **ordem** das condições importa. Se você trocar e perguntar primeiro `media >= 5`, um aluno com média 9 responde "sim" a essa pergunta e recebe `Recuperação`, porque a cadeia para na primeira verdadeira. Em faixas de valores, comece pela faixa mais alta (com `>=`) ou pela mais baixa (com `<`), e siga em ordem.
+> **Dica:** a ordem das condições importa. Se você trocar e perguntar primeiro `media >= 5`, um aluno com média 9 responde "sim" a essa pergunta e recebe `Recuperação`, porque a cadeia para na primeira verdadeira. Em faixas de valores, comece pela faixa mais alta (com `>=`) ou pela mais baixa (com `<`), e siga em ordem.
 
 ---
 
 ## 7.2 se dentro de se (aninhamento)
 
-Às vezes a segunda pergunta só faz sentido **depois** da primeira. A frequência é assim: só vale olhar a média de quem tem frequência suficiente. Podemos colocar uma decisão inteira **dentro** do bloco de outra. Isso se chama **aninhamento**.
+Às vezes a segunda pergunta só faz sentido depois da primeira. A frequência é assim: só vale olhar a média de quem tem frequência suficiente. Podemos colocar uma decisão inteira dentro do bloco de outra. Isso se chama aninhamento.
 
 **Exemplo 7.2 – Situação final, versão aninhada**
 
@@ -182,13 +182,13 @@ programa
 
 O aninhamento funciona, mas cobra um preço: cada nível empurra o código para a direita e aumenta a quantidade de chaves para conferir. Com três ou quatro níveis, o programa vira uma escada difícil de ler. Nas próximas seções, você vai ver como os operadores lógicos ajudam a "achatar" essa escada.
 
-> **Atenção:** no aninhamento, cada `senao` pertence ao `se` do **mesmo bloco** (o mais próximo, dentro das mesmas chaves). Com chaves e indentação corretas, isso fica visível. Sem chaves, é uma armadilha.
+> **Atenção:** no aninhamento, cada `senao` pertence ao `se` do mesmo bloco (o mais próximo, dentro das mesmas chaves). Com chaves e indentação corretas, isso fica visível. Sem chaves, é uma armadilha.
 
 ---
 
 ## 7.3 Operadores lógicos: e, ou, nao
 
-Os operadores lógicos **combinam** condições, formando uma **condição composta**. O resultado continua sendo `verdadeiro` ou `falso`.
+Os operadores lógicos combinam condições, formando uma condição composta. O resultado continua sendo `verdadeiro` ou `falso`.
 
 | Operador | Significado | A condição composta é verdadeira quando... | Exemplo |
 | --- | --- | --- | --- |
@@ -233,16 +233,16 @@ programa
 
 Agora não há mais escada: é uma única cadeia de quatro caminhos. O `senao se (media >= 5 e media < 7)` lê-se em voz alta como "a média está entre 5 (inclusive) e 7 (exclusive)?".
 
-> **Curiosidade:** nesta cadeia, o `e media < 7` é **redundante**: quem chega a esse `senao se` já tem média menor que 7. Deixamos a condição completa aqui porque ela deixa a faixa explícita para quem lê. No exercício 10, você vai decidir quando vale a pena simplificar.
+> **Curiosidade:** nesta cadeia, o `e media < 7` é redundante: quem chega a esse `senao se` já tem média menor que 7. Deixamos a condição completa aqui porque ela deixa a faixa explícita para quem lê. No exercício 10, você vai decidir quando vale a pena simplificar.
 
-Os três exemplos (7.1 a 7.3) mostram que o mesmo problema tem várias soluções corretas. A melhor é a que **outra pessoa** consegue ler e conferir mais depressa.
+Os três exemplos (7.1 a 7.3) mostram que o mesmo problema tem várias soluções corretas. A melhor é a que outra pessoa consegue ler e conferir mais depressa.
 
 ### Regras de escrita
 
-- Os operadores se escrevem **em minúsculas** e por extenso: `e`, `ou`, `nao` (sem til). `&&`, `||`, `!` e `E` maiúsculo não existem no Portugol Studio.
+- Os operadores se escrevem em minúsculas e por extenso: `e`, `ou`, `nao` (sem til). `&&`, `||`, `!` e `E` maiúsculo não existem no Portugol Studio.
 - **Cada lado** do `e` e do `ou` tem que ser uma condição completa. `media >= 5 e < 7` não funciona; o certo é `media >= 5 e media < 7`.
-- A comparação dupla da matemática, `5 <= media < 7`, **também não funciona**: o computador calcula `5 <= media` (que dá `verdadeiro` ou `falso`) e depois tenta comparar esse valor lógico com 7. O Portugol Studio recusa com "Tipos incompatíveis".
-- O `nao` tem **prioridade alta**: em `nao media >= 7`, ele tentaria negar `media` (um número) antes da comparação, e dá erro. Use sempre parênteses: `nao (media >= 7)`.
+- A comparação dupla da matemática, `5 <= media < 7`, também não funciona: o computador calcula `5 <= media` (que dá `verdadeiro` ou `falso`) e depois tenta comparar esse valor lógico com 7. O Portugol Studio recusa com "Tipos incompatíveis".
+- O `nao` tem prioridade alta: em `nao media >= 7`, ele tentaria negar `media` (um número) antes da comparação, e dá erro. Use sempre parênteses: `nao (media >= 7)`.
 
 ### Prioridade entre os operadores
 
@@ -259,13 +259,13 @@ Quando uma expressão mistura vários operadores, a ordem é:
 
 Exemplo: `verdadeiro ou falso e falso` vale `verdadeiro`, porque o `e` é calculado antes: `verdadeiro ou (falso e falso)` = `verdadeiro ou falso` = `verdadeiro`.
 
-> **Dica:** ninguém precisa decorar a tabela inteira. Quando misturar `e` com `ou`, **coloque parênteses** para deixar claro o que você quer. Parênteses a mais nunca deixam o programa errado; a falta deles, às vezes, sim.
+> **Dica:** ninguém precisa decorar a tabela inteira. Quando misturar `e` com `ou`, coloque parênteses para deixar claro o que você quer. Parênteses a mais nunca deixam o programa errado; a falta deles, às vezes, sim.
 
 ---
 
 ## 7.4 Tabela-verdade sem medo
 
-A **tabela-verdade** lista todas as combinações possíveis de `verdadeiro` (V) e `falso` (F) das condições e mostra o resultado da expressão em cada uma. Com duas condições, A e B, há quatro combinações:
+A tabela-verdade lista todas as combinações possíveis de `verdadeiro` (V) e `falso` (F) das condições e mostra o resultado da expressão em cada uma. Com duas condições, A e B, há quatro combinações:
 
 | A | B | A e B | A ou B | nao A |
 | --- | --- | --- | --- | --- |
@@ -276,13 +276,13 @@ A **tabela-verdade** lista todas as combinações possíveis de `verdadeiro` (V)
 
 Um jeito de lembrar:
 
-- **`e` é exigente:** só dá V se **todas** forem V. Basta um F para estragar.
-- **`ou` é tolerante:** só dá F se **todas** forem F. Basta um V para salvar.
+- **`e` é exigente:** só dá V se todas forem V. Basta um F para estragar.
+- **`ou` é tolerante:** só dá F se todas forem F. Basta um V para salvar.
 - **`nao` é do contra:** inverte o valor.
 
 **Exemplo 7.4 – Meia-entrada no cinema**
 
-O cinema dá meia-entrada para quem tem **menos de 18 anos** **ou** para quem é **estudante**. Mas na terça, dia de promoção, ninguém paga meia (todo mundo já paga o preço promocional).
+O cinema dá meia-entrada para quem tem menos de 18 anos ou para quem é estudante. Mas na terça, dia de promoção, ninguém paga meia (todo mundo já paga o preço promocional).
 
 ```portugol
 programa
@@ -315,10 +315,10 @@ Aqui os parênteses internos são obrigatórios. Sem eles, o `e` seria calculado
 
 ### Curto-circuito
 
-O Portugol Studio avalia `e` e `ou` da esquerda para a direita e **para assim que sabe a resposta**:
+O Portugol Studio avalia `e` e `ou` da esquerda para a direita e para assim que sabe a resposta:
 
-- Em `A e B`, se A é falso, o resultado já é falso, e B **nem é calculado**.
-- Em `A ou B`, se A é verdadeiro, o resultado já é verdadeiro, e B **nem é calculado**.
+- Em `A e B`, se A é falso, o resultado já é falso, e B nem é calculado.
+- Em `A ou B`, se A é verdadeiro, o resultado já é verdadeiro, e B nem é calculado.
 
 Isso permite proteger uma conta perigosa:
 
@@ -375,7 +375,7 @@ programa
 }
 ```
 
-As duas fazem a mesma coisa. **Um `se` dentro de outro `se`, sem `senao`, equivale a um único `se` com `e`.** A segunda versão é mais curta e mais fácil de ler.
+As duas fazem a mesma coisa. Um `se` dentro de outro `se`, sem `senao`, equivale a um único `se` com `e`. A segunda versão é mais curta e mais fácil de ler.
 
 Outras simplificações úteis:
 
@@ -387,12 +387,12 @@ Outras simplificações úteis:
 | `aprovado == falso` | `nao aprovado` | Lê-se como em português. |
 | dois `se` seguidos com o mesmo bloco | um `se` com `ou` | Evita repetir código. |
 
-E uma regra que vale guardar, conhecida como **lei de De Morgan**:
+E uma regra que vale guardar, conhecida como lei de De Morgan:
 
 - `nao (A e B)` é o mesmo que `nao A ou nao B`.
 - `nao (A ou B)` é o mesmo que `nao A e nao B`.
 
-Exemplo: "não é verdade que (a média é pelo menos 7 **e** a frequência é pelo menos 75)" é o mesmo que "a média é menor que 7 **ou** a frequência é menor que 75". Ou seja: para não ser aprovado, basta falhar em **uma** das exigências.
+Exemplo: "não é verdade que (a média é pelo menos 7 e a frequência é pelo menos 75)" é o mesmo que "a média é menor que 7 ou a frequência é menor que 75". Ou seja: para não ser aprovado, basta falhar em uma das exigências.
 
 > **Curiosidade:** Augustus De Morgan foi um matemático inglês do século XIX. As leis que levam o nome dele são usadas até hoje no projeto de circuitos eletrônicos: o processador do seu celular é feito de bilhões de pequenas portas `e`, `ou` e `nao`.
 
@@ -411,7 +411,7 @@ Considere a condição `media >= 7 e frequencia >= 75`. Chamando de A a primeira
 | 3 | Eva | 6.0 | 80 | F | V | F |
 | 4 | Caio | 4.0 | 70 | F | F | F |
 
-Só a Bia passa na condição. Repare que a tabela-verdade virou um **plano de testes**: um aluno para cada combinação de V e F. Se o programa acerta as quatro linhas, a condição está bem escrita.
+Só a Bia passa na condição. Repare que a tabela-verdade virou um plano de testes: um aluno para cada combinação de V e F. Se o programa acerta as quatro linhas, a condição está bem escrita.
 
 ### Teste 2 – Quatro alunos passando pelo Exemplo 7.3
 
@@ -422,7 +422,7 @@ Só a Bia passa na condição. Repare que a tabela-verdade virou um **plano de t
 | 3 | Eva | 6.0, 80 | F | F | V | 3º bloco | `Recuperação` |
 | 4 | Caio | 4.0, 80 | F | F | F | `senao` | `Reprovado por nota` |
 
-A coluna "(não testa)" é a parte mais importante: ela mostra que o `senao se` **para na primeira condição verdadeira**. O Davi tem média 9.0, mas a pergunta sobre a média nunca chega a ser feita para ele.
+A coluna "(não testa)" é a parte mais importante: ela mostra que o `senao se` para na primeira condição verdadeira. O Davi tem média 9.0, mas a pergunta sobre a média nunca chega a ser feita para ele.
 
 ### Teste 3 – A ordem errada
 
@@ -455,7 +455,7 @@ programa
 | --- | --- | --- | --- | --- |
 | 1 | 9.0 | V | (não testa) | `Recuperação` |
 
-Com a ordem errada, a condição `media >= 7` **nunca** é testada com valor verdadeiro: todo mundo com média 7 ou mais já parou na primeira. O bloco `Aprovado` virou **código morto**. A correção é perguntar primeiro `media >= 7`.
+Com a ordem errada, a condição `media >= 7` nunca é testada com valor verdadeiro: todo mundo com média 7 ou mais já parou na primeira. O bloco `Aprovado` virou código morto. A correção é perguntar primeiro `media >= 7`.
 
 ---
 
@@ -478,8 +478,8 @@ Como no Teste 3, um caso mais geral vem antes do mais específico e "rouba" os v
 **Como corrigir:** `se (turno == 'M' ou turno == 'T')`.
 
 **5. Confundir e com ou.**
-"Meia-entrada para menores de 18 e estudantes": em português, esse "e" quer dizer "os dois grupos", ou seja, quem é menor **ou** é estudante. Escrever `idade < 18 e estudante == 'S'` daria meia só para quem é as duas coisas.
-**Como corrigir:** pergunte-se: "uma pessoa precisa cumprir **as duas** condições, ou basta **uma**?". As duas: `e`. Basta uma: `ou`.
+"Meia-entrada para menores de 18 e estudantes": em português, esse "e" quer dizer "os dois grupos", ou seja, quem é menor ou é estudante. Escrever `idade < 18 e estudante == 'S'` daria meia só para quem é as duas coisas.
+**Como corrigir:** pergunte-se: "uma pessoa precisa cumprir as duas condições, ou basta uma?". As duas: `e`. Basta uma: `ou`.
 
 **6. Esquecer os parênteses ao misturar e com ou.**
 `idade < 18 ou estudante == 'S' e terca == 'N'` é calculado como `idade < 18 ou (estudante == 'S' e terca == 'N')`.
@@ -505,14 +505,14 @@ Três ou quatro `se` um dentro do outro, cada um sem `senao`.
 
 ## Para pensar
 
-A Bia escreveu duas versões da regra "o aluno pode participar da olimpíada se tem média pelo menos 8 **e** não tem nenhuma falta, **ou** se foi indicado pela professora".
+A Bia escreveu duas versões da regra "o aluno pode participar da olimpíada se tem média pelo menos 8 e não tem nenhuma falta, ou se foi indicado pela professora".
 
 ```text
 Versão 1: (media >= 8 e faltas == 0) ou indicado == 'S'
 Versão 2: media >= 8 e (faltas == 0 ou indicado == 'S')
 ```
 
-Encontre um aluno (valores de `media`, `faltas` e `indicado`) para o qual as duas versões dão resultados **diferentes**. Qual das duas versões corresponde à regra?
+Encontre um aluno (valores de `media`, `faltas` e `indicado`) para o qual as duas versões dão resultados diferentes. Qual das duas versões corresponde à regra?
 
 ---
 
@@ -526,7 +526,7 @@ a) `a == c e b > a` b) `a > b ou c > b` c) `nao (a == c)` d) `a < b e b < c` e) 
 
 **2.** Escreva a condição em Portugol:
 
-a) a nota está entre 0 e 10, inclusive os extremos b) o turno é manhã (`'M'`) ou tarde (`'T'`) c) a idade **não** está entre 13 e 17 d) o número é par e positivo e) o ano termina em 0 ou em 5
+a) a nota está entre 0 e 10, inclusive os extremos b) o turno é manhã (`'M'`) ou tarde (`'T'`) c) a idade não está entre 13 e 17 d) o número é par e positivo e) o ano termina em 0 ou em 5
 
 **3.** Complete a tabela-verdade de `A ou nao B`:
 
@@ -568,21 +568,21 @@ programa
 
 **6.** Faça um programa que leia um número inteiro e diga se ele é `positivo`, `negativo` ou `zero`.
 
-**7.** A cantina tem uma promoção: quem compra **3 ou mais** coxinhas **e** um suco ganha um bombom. Faça um programa que leia a quantidade de coxinhas e se comprou suco (`S`/`N`) e diga se o cliente ganha o bombom.
+**7.** A cantina tem uma promoção: quem compra 3 ou mais coxinhas e um suco ganha um bombom. Faça um programa que leia a quantidade de coxinhas e se comprou suco (`S`/`N`) e diga se o cliente ganha o bombom.
 
-**8.** Faça um programa que leia uma nota e mostre o **conceito**: `A` (9 a 10), `B` (7 a menos de 9), `C` (5 a menos de 7), `D` (0 a menos de 5). Se a nota for menor que 0 ou maior que 10, mostre `Nota inválida`.
+**8.** Faça um programa que leia uma nota e mostre o conceito: `A` (9 a 10), `B` (7 a menos de 9), `C` (5 a menos de 7), `D` (0 a menos de 5). Se a nota for menor que 0 ou maior que 10, mostre `Nota inválida`.
 
 **9.** Faça um programa que leia uma letra minúscula e diga se ela é `vogal` ou `consoante`.
 
 ### Desafio
 
-**10.** Reescreva o Exemplo 7.2 (versão aninhada) de forma que **nenhum** `se` fique dentro de outro e **nenhuma** condição use `e`. Dica: aproveite o fato de que o `senao se` só é testado quando as condições anteriores deram falso.
+**10.** Reescreva o Exemplo 7.2 (versão aninhada) de forma que nenhum `se` fique dentro de outro e nenhuma condição use `e`. Dica: aproveite o fato de que o `senao se` só é testado quando as condições anteriores deram falso.
 
-**11.** O Caio escreveu a regra "quem tem menos de 12 anos **ou** mais de 60 não paga ônibus" assim: `se (idade < 12 e idade > 60)`. Faça o teste de mesa com as idades 8, 30 e 70. O que acontece? Corrija.
+**11.** O Caio escreveu a regra "quem tem menos de 12 anos ou mais de 60 não paga ônibus" assim: `se (idade < 12 e idade > 60)`. Faça o teste de mesa com as idades 8, 30 e 70. O que acontece? Corrija.
 
-**12.** Faça um programa que leia três números inteiros **diferentes** e os mostre em **ordem crescente**. Use `senao se` e condições com `e`. (São seis ordens possíveis.)
+**12.** Faça um programa que leia três números inteiros diferentes e os mostre em ordem crescente. Use `senao se` e condições com `e`. (São seis ordens possíveis.)
 
-**13.** Usando a lei de De Morgan, reescreva cada condição **sem o `nao`**:
+**13.** Usando a lei de De Morgan, reescreva cada condição sem o `nao`:
 
 a) `nao (idade >= 18 e possuiCarteira == 'S')` b) `nao (turno == 'M' ou turno == 'T')` c) `nao (nota < 0 ou nota > 10)`
 
@@ -592,7 +592,7 @@ a) `nao (idade >= 18 e possuiCarteira == 'S')` b) `nao (turno == 'M' ou turno ==
 
 ### Problema 1 – Ano bissexto
 
-O calendário da escola para o ano que vem precisa saber se fevereiro terá 28 ou 29 dias. Pelas regras do calendário gregoriano, um ano é **bissexto** se for divisível por 4, **exceto** os anos divisíveis por 100, que só são bissextos se também forem divisíveis por 400.
+O calendário da escola para o ano que vem precisa saber se fevereiro terá 28 ou 29 dias. Pelas regras do calendário gregoriano, um ano é bissexto se for divisível por 4, exceto os anos divisíveis por 100, que só são bissextos se também forem divisíveis por 400.
 
 - **Tarefa:** dizer se um ano é bissexto.
 - **Entrada:** uma linha com o inteiro A, o ano.
@@ -608,7 +608,7 @@ O calendário da escola para o ano que vem precisa saber se fevereiro terá 28 o
 
 ### Problema 2 – Triângulo
 
-Na aula de Matemática, a professora entregou à turma vários palitos de tamanhos diferentes. Três palitos só formam um triângulo se **cada** lado for **menor** que a soma dos outros dois. Se formarem, o triângulo é **equilátero** (três lados iguais), **isósceles** (exatamente dois lados iguais) ou **escaleno** (três lados diferentes).
+Na aula de Matemática, a professora entregou à turma vários palitos de tamanhos diferentes. Três palitos só formam um triângulo se cada lado for menor que a soma dos outros dois. Se formarem, o triângulo é equilátero (três lados iguais), isósceles (exatamente dois lados iguais) ou escaleno (três lados diferentes).
 
 - **Tarefa:** dizer se os três palitos formam um triângulo e, se formarem, de que tipo.
 - **Entrada:** três linhas, cada uma com um inteiro: A, B e C, os comprimentos dos palitos.
@@ -622,11 +622,11 @@ Na aula de Matemática, a professora entregou à turma vários palitos de tamanh
 | 3 | `7`<br>`7`<br>`7` | `equilatero` |
 | 4 | `1`<br>`2`<br>`3` | `invalido` |
 
-> **Dica:** o exemplo 4 está na fronteira: 3 não é **menor** que 1 + 2, é igual. Palitos assim ficam "deitados" um sobre o outro.
+> **Dica:** o exemplo 4 está na fronteira: 3 não é menor que 1 + 2, é igual. Palitos assim ficam "deitados" um sobre o outro.
 
 ### Problema 3 – Desempate do campeonato
 
-No campeonato de futsal do intercolegial, dois times terminaram empatados no topo da tabela. O regulamento diz: vence quem tem **mais pontos**; se empatar em pontos, vence quem tem **maior saldo de gols**; se empatar também no saldo, vence quem marcou **mais gols**. Se empatar nos três critérios, haverá jogo extra.
+No campeonato de futsal do intercolegial, dois times terminaram empatados no topo da tabela. O regulamento diz: vence quem tem mais pontos; se empatar em pontos, vence quem tem maior saldo de gols; se empatar também no saldo, vence quem marcou mais gols. Se empatar nos três critérios, haverá jogo extra.
 
 - **Tarefa:** dizer quem é o campeão.
 - **Entrada:** seis linhas. As três primeiras contêm os inteiros P1, S1 e G1 (pontos, saldo e gols marcados do time A). As três seguintes contêm P2, S2 e G2, do time B.
@@ -644,12 +644,12 @@ No campeonato de futsal do intercolegial, dois times terminaram empatados no top
 
 ## Resumo do capítulo
 
-- `se ... senao se ... senao` escolhe **um** entre vários caminhos. As condições são testadas de cima para baixo, e a cadeia **para na primeira verdadeira**.
-- Em faixas de valores, a **ordem** das condições é decisiva. Teste um valor de cada faixa.
-- Um `se` pode ficar **dentro** de outro (aninhamento). Use quando a segunda pergunta só faz sentido depois da primeira, mas evite escadas profundas.
+- `se ... senao se ... senao` escolhe um entre vários caminhos. As condições são testadas de cima para baixo, e a cadeia para na primeira verdadeira.
+- Em faixas de valores, a ordem das condições é decisiva. Teste um valor de cada faixa.
+- Um `se` pode ficar dentro de outro (aninhamento). Use quando a segunda pergunta só faz sentido depois da primeira, mas evite escadas profundas.
 - Os operadores lógicos são `e` (as duas), `ou` (pelo menos uma) e `nao` (o contrário). Em Portugol, sempre em minúsculas e sem til.
 - Cada lado do `e`/`ou` precisa ser uma condição completa. `5 <= x < 7` não funciona: use `x >= 5 e x < 7`.
-- Prioridade: `nao`, aritméticos, relacionais, `e`, `ou`. Na dúvida, use **parênteses**.
-- A **tabela-verdade** lista todas as combinações de V e F e serve como plano de testes.
-- O `e` e o `ou` fazem **curto-circuito**: o lado direito só é calculado se for necessário.
+- Prioridade: `nao`, aritméticos, relacionais, `e`, `ou`. Na dúvida, use parênteses.
+- A tabela-verdade lista todas as combinações de V e F e serve como plano de testes.
+- O `e` e o `ou` fazem curto-circuito: o lado direito só é calculado se for necessário.
 - De Morgan: `nao (A e B)` = `nao A ou nao B`; `nao (A ou B)` = `nao A e nao B`.

@@ -14,7 +14,7 @@ Ao final deste capítulo, você será capaz de:
 
 ## Situação-problema: a média de 18
 
-Chegou a hora de o Sistema de Notas da Turma 1A fazer a primeira conta de verdade: a média da Bia. Ela tirou **7**, **8** e **9**. O Caio, que já tinha aprendido variáveis, se ofereceu para escrever o programa:
+Chegou a hora de o Sistema de Notas da Turma 1A fazer a primeira conta de verdade: a média da Bia. Ela tirou 7, 8 e 9. O Caio, que já tinha aprendido variáveis, se ofereceu para escrever o programa:
 
 ```portugol
 programa
@@ -39,13 +39,13 @@ Média da Bia: 18.0
 
 > — Dezoito? — riu a Bia. — Eu sou boa, mas não tanto. A nota máxima é 10!
 
-O programa não tem erro de **sintaxe**: o Portugol Studio entendeu tudo. O erro é de **semântica** (capítulo 1): o programa faz uma conta diferente da que o Caio queria. Ele já tinha aparecido no teste de mesa do capítulo 1, e agora você vai entender a regra por trás dele, a **precedência**, e aprender a corrigi-lo. No caminho, vai descobrir que a divisão no computador tem mais surpresas do que parece.
+O programa não tem erro de sintaxe: o Portugol Studio entendeu tudo. O erro é de semântica (capítulo 1): o programa faz uma conta diferente da que o Caio queria. Ele já tinha aparecido no teste de mesa do capítulo 1, e agora você vai entender a regra por trás dele, a precedência, e aprender a corrigi-lo. No caminho, vai descobrir que a divisão no computador tem mais surpresas do que parece.
 
 ---
 
 ## 4.1 Os operadores aritméticos
 
-Uma **expressão** é uma conta que o computador calcula e transforma num único valor. Ela é formada por **operandos** (números ou variáveis) e **operadores** (os sinais das contas).
+Uma expressão é uma conta que o computador calcula e transforma num único valor. Ela é formada por operandos (números ou variáveis) e operadores (os sinais das contas).
 
 | Operador | Operação | Exemplo | Resultado |
 | --- | --- | --- | --- |
@@ -57,7 +57,7 @@ Uma **expressão** é uma conta que o computador calcula e transforma num único
 
 Duas diferenças em relação ao caderno de matemática:
 
-- A multiplicação é o **asterisco** `*`. O `x` seria confundido com uma variável chamada `x`, e o ponto `·` não existe no teclado.
+- A multiplicação é o asterisco `*`. O `x` seria confundido com uma variável chamada `x`, e o ponto `·` não existe no teclado.
 - Não existe operador de potência. Para `3²`, escreva `3 * 3`. (No capítulo 14, você vai conhecer a biblioteca `Matematica`, que tem uma função para potências.)
 
 ### A divisão entre inteiros
@@ -90,7 +90,7 @@ Cada pessoa come 3 fatias.
 Sobra(m) 1 fatia(s).
 ```
 
-7 dividido por 2 não é 3.5? Na matemática, sim. Mas no Portugol Studio, quando os **dois** operandos são `inteiro`, a divisão também é inteira: o resultado é só o **quociente**, e a parte decimal é **descartada** (não arredondada). É a "conta armada" do ensino fundamental:
+7 dividido por 2 não é 3.5? Na matemática, sim. Mas no Portugol Studio, quando os dois operandos são `inteiro`, a divisão também é inteira: o resultado é só o quociente, e a parte decimal é descartada (não arredondada). É a "conta armada" do ensino fundamental:
 
 ```text
   7 | 2
@@ -107,7 +107,7 @@ Sobra(m) 1 fatia(s).
 | `sobra = fatias % pessoas` | O operador `%` (lê-se "resto" ou "módulo") devolve o **resto** da divisão inteira: 7 % 2 = **1**. |
 | `escreva(...)` | Mostra os dois resultados. |
 
-Basta **um** dos operandos ser `real` para a divisão ser real, com parte decimal:
+Basta um dos operandos ser `real` para a divisão ser real, com parte decimal:
 
 | Expressão | Tipos | Resultado |
 | --- | --- | --- |
@@ -118,7 +118,7 @@ Basta **um** dos operandos ser `real` para a divisão ser real, com parte decima
 | `10 / 3` | inteiro / inteiro | `3` |
 | `2 / 5` | inteiro / inteiro | `0` |
 
-> **Atenção:** a divisão inteira acontece **antes** de o resultado ser guardado. Em `real r = 7 / 2`, o computador calcula `7 / 2 = 3` (inteiro) e só depois guarda na gaveta `real`, que fica com `3.0`. A gaveta ser `real` não salva a conta. Para ter `3.5`, um dos operandos precisa ser real: `real r = 7.0 / 2`.
+> **Atenção:** a divisão inteira acontece antes de o resultado ser guardado. Em `real r = 7 / 2`, o computador calcula `7 / 2 = 3` (inteiro) e só depois guarda na gaveta `real`, que fica com `3.0`. A gaveta ser `real` não salva a conta. Para ter `3.5`, um dos operandos precisa ser real: `real r = 7.0 / 2`.
 
 ### Para que serve o resto?
 
@@ -131,13 +131,13 @@ O `%` parece estranho no começo, mas aparece o tempo todo na programação:
 | Qual o último dígito de um número? | `n % 10` | `2026 % 10 = 6` |
 | Tirando o último dígito, o que fica? | `n / 10` | `2026 / 10 = 202` |
 
-> **Atenção:** o `%` só funciona com **inteiros**. E dividir por zero (`/ 0` ou `% 0`) é um erro que interrompe o programa, como na matemática.
+> **Atenção:** o `%` só funciona com inteiros. E dividir por zero (`/ 0` ou `% 0`) é um erro que interrompe o programa, como na matemática.
 
 ---
 
 ## 4.2 Precedência e parênteses
 
-Voltemos à média de 18. Quando uma expressão tem vários operadores, o computador não faz as contas da esquerda para a direita, simplesmente. Ele segue a mesma regra da matemática, chamada **precedência**:
+Voltemos à média de 18. Quando uma expressão tem vários operadores, o computador não faz as contas da esquerda para a direita, simplesmente. Ele segue a mesma regra da matemática, chamada precedência:
 
 | Prioridade | Operadores | Regra |
 | --- | --- | --- |
@@ -154,7 +154,7 @@ Na conta do Caio, `nota1 + nota2 + nota3 / 3`, a divisão tem prioridade. O comp
 18.0
 ```
 
-Para que a soma aconteça antes da divisão, ela precisa estar **entre parênteses**:
+Para que a soma aconteça antes da divisão, ela precisa estar entre parênteses:
 
 **Exemplo 4.2 – Média com e sem parênteses**
 
@@ -194,7 +194,7 @@ Com parênteses: 8.0
 
 > **Dica:** na dúvida, use parênteses. `(a * b) + c` dá o mesmo resultado que `a * b + c`, mas deixa claro para quem lê o que você quis fazer. Parênteses a mais nunca atrapalham; parênteses a menos geram erros como o do Caio.
 
-Os parênteses podem ser **aninhados** (um dentro do outro). Nesse caso, resolve-se primeiro o mais de dentro:
+Os parênteses podem ser aninhados (um dentro do outro). Nesse caso, resolve-se primeiro o mais de dentro:
 
 ```text
 ((2 + 3) * (10 - 4)) / 3
@@ -209,13 +209,13 @@ Os parênteses podem ser **aninhados** (um dentro do outro). Nesse caso, resolve
 
 ## 4.3 Incremento e operadores compostos
 
-Muitas vezes queremos **atualizar** o valor de uma variável a partir dela mesma: somar 1 ao número de gols, tirar 2 do estoque, dobrar a pontuação. Com o que você já sabe:
+Muitas vezes queremos atualizar o valor de uma variável a partir dela mesma: somar 1 ao número de gols, tirar 2 do estoque, dobrar a pontuação. Com o que você já sabe:
 
 ```text
 gols = gols + 1
 ```
 
-Lembre: o lado direito é calculado primeiro (com o valor **atual** de `gols`), e o resultado substitui o valor antigo. Como isso é muito comum, existem atalhos:
+Lembre: o lado direito é calculado primeiro (com o valor atual de `gols`), e o resultado substitui o valor antigo. Como isso é muito comum, existem atalhos:
 
 | Atalho | Equivale a | Exemplo (com `x = 10` antes) | `x` depois |
 | --- | --- | --- | --- |
@@ -258,7 +258,7 @@ Pontos do time: 6
 
 ## 4.4 Concatenação de textos com +
 
-Com cadeias, o `+` não soma: ele **junta** (concatena) os textos, na ordem.
+Com cadeias, o `+` não soma: ele junta (concatena) os textos, na ordem.
 
 ```portugol
 programa
@@ -306,18 +306,18 @@ Turma 1A: 35 alunos
 
 > **Atenção:** "5" + "3" é `"53"`, e não 8: com aspas, são textos, e o `+` só junta. E cuidado com a ordem: em `"Total: " + 2 + 3`, o computador faz `"Total: " + 2` primeiro (dá `"Total: 2"`) e depois junta o 3, mostrando `Total: 23`. Para somar antes, use parênteses: `"Total: " + (2 + 3)` dá `Total: 5`.
 
-> **Dica:** para **mostrar** um texto com valores, a vírgula do `escreva` resolve: `escreva("Turma ", turma)`. A concatenação com `+` é útil quando você quer **guardar** o texto montado numa variável `cadeia`, para usar depois.
+> **Dica:** para mostrar um texto com valores, a vírgula do `escreva` resolve: `escreva("Turma ", turma)`. A concatenação com `+` é útil quando você quer guardar o texto montado numa variável `cadeia`, para usar depois.
 
 ---
 
 ## 4.5 Separando horas, minutos e segundos
 
-Juntando `/` e `%`, dá para resolver um problema clássico: converter uma quantidade de segundos em horas, minutos e segundos. O cronômetro da gincana da escola marcou **3725 segundos**. Quanto tempo é isso?
+Juntando `/` e `%`, dá para resolver um problema clássico: converter uma quantidade de segundos em horas, minutos e segundos. O cronômetro da gincana da escola marcou 3725 segundos. Quanto tempo é isso?
 
 O raciocínio:
 
-1. Uma hora tem 3600 segundos. Quantas horas **completas** cabem em 3725? É uma divisão inteira: `3725 / 3600 = 1`.
-2. O que **sobrou** depois de tirar as horas? É o resto: `3725 % 3600 = 125` segundos.
+1. Uma hora tem 3600 segundos. Quantas horas completas cabem em 3725? É uma divisão inteira: `3725 / 3600 = 1`.
+2. O que sobrou depois de tirar as horas? É o resto: `3725 % 3600 = 125` segundos.
 3. Desses 125, quantos minutos completos? `125 / 60 = 2`.
 4. E os segundos que sobram? `125 % 60 = 5`.
 
@@ -361,13 +361,13 @@ programa
 | `segundos = resto % SEGUNDOS_POR_MINUTO` | Segundos restantes: `5`. |
 | Os dois `escreva` | O primeiro não termina com `\n`, então o segundo continua na mesma linha (capítulo 2). |
 
-Esse mesmo padrão, **"quantos cabem" com `/` e "quanto sobra" com `%`**, resolve problemas de troco, de grupos, de embalagens e de calendários.
+Esse mesmo padrão, "quantos cabem" com `/` e "quanto sobra" com `%`, resolve problemas de troco, de grupos, de embalagens e de calendários.
 
 ---
 
 ## Testes de mesa
 
-Neste capítulo, o teste de mesa tem duas formas: **passo a passo dentro de uma expressão**, para ver a precedência funcionando, e **comando a comando**, acompanhando as variáveis.
+Neste capítulo, o teste de mesa tem duas formas: passo a passo dentro de uma expressão, para ver a precedência funcionando, e comando a comando, acompanhando as variáveis.
 
 ### Teste 1 – Uma expressão com precedência
 
@@ -382,7 +382,7 @@ Qual o valor de `resultado` depois de `inteiro resultado = 20 - 4 * 3 + 10 / 4 %
 | 4 | `20 - 12 = 8` | Agora `+` e `-`, da esquerda para a direita | `8 + 0` |
 | 5 | `8 + 0 = 8` | Última operação | `8` |
 
-Resultado: **8**. Os dois cuidados: `10 / 4` é `2` (e não 2.5), porque os dois são inteiros; e o `%` foi feito **depois** da divisão, porque eles têm a mesma prioridade e a divisão está mais à esquerda.
+Resultado: 8. Os dois cuidados: `10 / 4` é `2` (e não 2.5), porque os dois são inteiros; e o `%` foi feito depois da divisão, porque eles têm a mesma prioridade e a divisão está mais à esquerda.
 
 ### Teste 2 – Conversão de segundos
 
@@ -446,7 +446,7 @@ O Caio fez `inteiro soma = 23` e `real media = soma / 3`. Esperava `7.666...`, r
 **Como corrigir:** `quadrado = lado * lado`.
 
 **5. Usar `%` como porcentagem.**
-O Caio quis 10% de desconto e escreveu `desconto = preco % 10`. Isso dá o **resto** da divisão (e nem funciona se o preço for `real`).
+O Caio quis 10% de desconto e escreveu `desconto = preco % 10`. Isso dá o resto da divisão (e nem funciona se o preço for `real`).
 **Como corrigir:** porcentagem é multiplicação: `desconto = preco * 10 / 100` ou `desconto = preco * 0.10`.
 
 **6. Colchetes e chaves nas contas.**
@@ -462,7 +462,7 @@ O Caio quis 10% de desconto e escreveu `desconto = preco % 10`. Isso dá o **res
 **Como corrigir:** `nome + " " + sobrenome`.
 
 **9. Escrever a conta "ao contrário".**
-`nome + " " + sobrenome = nomeCompleto`. Do lado esquerdo do `=` só pode haver **uma variável**.
+`nome + " " + sobrenome = nomeCompleto`. Do lado esquerdo do `=` só pode haver uma variável.
 **Como corrigir:** `nomeCompleto = nome + " " + sobrenome`.
 
 ---
@@ -517,9 +517,9 @@ a) `escreva("2" + "2")` b) `escreva(2 + 2)` c) `escreva("2 + 2")` d) `escreva("S
 
 ### Aplicação
 
-**5.** Faça um programa que calcule e mostre a média **ponderada** da Bia, com nota1 = 6.0 (peso 2) e nota2 = 9.0 (peso 3). A fórmula é `(nota1 * 2 + nota2 * 3) / 5`. Confira: o resultado deve ser 7.8.
+**5.** Faça um programa que calcule e mostre a média ponderada da Bia, com nota1 = 6.0 (peso 2) e nota2 = 9.0 (peso 3). A fórmula é `(nota1 * 2 + nota2 * 3) / 5`. Confira: o resultado deve ser 7.8.
 
-**6.** Uma pizza tem 8 fatias. Faça um programa que, para 30 alunos, mostre quantas pizzas **inteiras** são necessárias para que cada aluno coma 1 fatia e quantas fatias vão sobrar. (Dica: pense primeiro em quantas pizzas completas os 30 alunos consomem e quantas fatias ficam faltando.)
+**6.** Uma pizza tem 8 fatias. Faça um programa que, para 30 alunos, mostre quantas pizzas inteiras são necessárias para que cada aluno coma 1 fatia e quantas fatias vão sobrar. (Dica: pense primeiro em quantas pizzas completas os 30 alunos consomem e quantas fatias ficam faltando.)
 
 **7.** Faça um programa que calcule o preço final de um tênis de R$ 250.00 com 15% de desconto, mostrando o valor do desconto e o preço final.
 
@@ -529,7 +529,7 @@ a) `escreva("2" + "2")` b) `escreva(2 + 2)` c) `escreva("2 + 2")` d) `escreva("S
 
 ### Desafio
 
-**10.** Converta 1000 dias em **anos**, **semanas** e **dias**, considerando que todo ano tem 365 dias. Faça o teste de mesa e confira com a "conta de volta".
+**10.** Converta 1000 dias em anos, semanas e dias, considerando que todo ano tem 365 dias. Faça o teste de mesa e confira com a "conta de volta".
 
 **11.** O Caio fez um programa para converter graus Celsius em Fahrenheit e testou com 25 °C. Esperava 77, mas o programa mostrou 57. Encontre o erro, explique-o usando a precedência e corrija.
 
@@ -564,7 +564,7 @@ programa
 }
 ```
 
-**13.** O número de um ônibus escolar tem 4 dígitos. Faça um programa que calcule a **soma dos dígitos** de um número de 4 dígitos (por exemplo, 2026 → 2 + 0 + 2 + 6 = 10), usando só `/`, `%` e variáveis.
+**13.** O número de um ônibus escolar tem 4 dígitos. Faça um programa que calcule a soma dos dígitos de um número de 4 dígitos (por exemplo, 2026 → 2 + 0 + 2 + 6 = 10), usando só `/`, `%` e variáveis.
 
 ---
 
@@ -574,7 +574,7 @@ Assim como no capítulo 3, os valores começam fixos no código. Troque-os pelos
 
 ### Problema 1 – Pacotes de figurinhas
 
-A papelaria da escola recebeu uma caixa com **F** figurinhas soltas e vai montar pacotes com **P** figurinhas cada. Só pacotes **completos** são vendidos; as figurinhas que sobrarem viram brinde.
+A papelaria da escola recebeu uma caixa com F figurinhas soltas e vai montar pacotes com P figurinhas cada. Só pacotes completos são vendidos; as figurinhas que sobrarem viram brinde.
 
 - **Tarefa:** calcular quantos pacotes completos podem ser montados e quantas figurinhas sobram.
 - **Entrada:** os inteiros `F` e `P`, guardados em variáveis no início do programa.
@@ -591,11 +591,11 @@ A papelaria da escola recebeu uma caixa com **F** figurinhas soltas e vai montar
 
 ### Problema 2 – Relógio da escola
 
-O relógio digital do pátio só sabe contar **segundos** desde o começo do dia. O técnico de informática pediu à turma 1A um programa que converta esse número em horas, minutos e segundos.
+O relógio digital do pátio só sabe contar segundos desde o começo do dia. O técnico de informática pediu à turma 1A um programa que converta esse número em horas, minutos e segundos.
 
 - **Tarefa:** converter `S` segundos em horas, minutos e segundos.
 - **Entrada:** o inteiro `S`, guardado numa variável no início do programa.
-- **Saída:** uma linha com três inteiros separados por `:`, na ordem horas, minutos e segundos, **sem zeros à esquerda**.
+- **Saída:** uma linha com três inteiros separados por `:`, na ordem horas, minutos e segundos, sem zeros à esquerda.
 - **Restrições:** 0 ≤ S < 86 400 (um dia tem 86 400 segundos).
 
 | Exemplo | Entrada | Saída |
@@ -611,10 +611,10 @@ O relógio digital do pátio só sabe contar **segundos** desde o começo do dia
 ## Resumo do capítulo
 
 - Os operadores aritméticos são `+`, `-`, `*`, `/` e `%` (resto). Não há operador de potência: use multiplicações.
-- **Divisão entre inteiros** descarta a parte decimal: `7 / 2 = 3`. Basta um operando real para a divisão ser real: `7.0 / 2 = 3.5`. Guardar o resultado numa variável `real` **não** muda o tipo da divisão.
-- O `%` dá o **resto** da divisão inteira e só funciona com inteiros. Com `/` e `%`, você resolve problemas de "quantos cabem" e "quanto sobra".
+- **Divisão entre inteiros** descarta a parte decimal: `7 / 2 = 3`. Basta um operando real para a divisão ser real: `7.0 / 2 = 3.5`. Guardar o resultado numa variável `real` não muda o tipo da divisão.
+- O `%` dá o resto da divisão inteira e só funciona com inteiros. Com `/` e `%`, você resolve problemas de "quantos cabem" e "quanto sobra".
 - **Precedência:** primeiro parênteses; depois `*`, `/`, `%`; por último `+`, `-`. Operadores de mesma prioridade são feitos da esquerda para a direita.
 - Parênteses mudam a ordem das contas. Na dúvida, use-os.
 - `x++`, `x--`, `x += n`, `x -= n`, `x *= n` e `x /= n` são atalhos para atualizar uma variável a partir do próprio valor.
-- Com cadeias, o `+` **concatena** (junta) textos. Números são convertidos em texto quando somados a uma cadeia.
-- O teste de mesa de uma expressão resolve **uma operação por passo**, na ordem da precedência. Para conferir uma conversão, faça a "conta de volta".
+- Com cadeias, o `+` concatena (junta) textos. Números são convertidos em texto quando somados a uma cadeia.
+- O teste de mesa de uma expressão resolve uma operação por passo, na ordem da precedência. Para conferir uma conversão, faça a "conta de volta".

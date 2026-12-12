@@ -17,9 +17,9 @@
 | 4 | três `escreva` | | 3.0 | 3.5 | 4.0 | `3.0`, `3.5`, `4.0` |
 | 5 | `escreva(a % b, " ", b % a, "\n")` | `7 % 2 = 1`; `2 % 7 = 2` | 3.0 | 3.5 | 4.0 | `1 2` |
 
-`r1` e `r3` são `real`, mas as contas foram feitas só com inteiros, então a parte decimal se perdeu **antes** de chegar à variável. E `2 % 7 = 2`: quando o dividendo é menor que o divisor, o quociente é 0 e o resto é o próprio dividendo. Com `r3 = (a + b) / 2.0`, a divisão passa a ser real, e `r3` vale `4.5`.
+`r1` e `r3` são `real`, mas as contas foram feitas só com inteiros, então a parte decimal se perdeu antes de chegar à variável. E `2 % 7 = 2`: quando o dividendo é menor que o divisor, o quociente é 0 e o resto é o próprio dividendo. Com `r3 = (a + b) / 2.0`, a divisão passa a ser real, e `r3` vale `4.5`.
 
-**1.** a) `3` b) `2` c) `3.4` d) `0` e) `5` f) `0` g) `8` (primeiro `9 / 2 = 4`, depois `4 * 2 = 8`) h) `9` (primeiro `9 * 2 = 18`, depois `18 / 2 = 9`). Os itens g e h mostram que, com divisão inteira, a **ordem** das operações muda o resultado.
+**1.** a) `3` b) `2` c) `3.4` d) `0` e) `5` f) `0` g) `8` (primeiro `9 / 2 = 4`, depois `4 * 2 = 8`) h) `9` (primeiro `9 * 2 = 18`, depois `18 / 2 = 9`). Os itens g e h mostram que, com divisão inteira, a ordem das operações muda o resultado.
 
 **2.** a) `4 * 2 = 8`; `3 + 8 = 11`. b) `3 + 4 = 7`; `7 * 2 = 14`. c) `20 / 4 = 5`; `5 / 5 = 1` (da esquerda para a direita). d) `4 / 2 = 2`; `20 / 2 = 10`. e) `10 - 2 = 8`; `8 - 3 = 5`. f) `2 - 3 = -1`; `10 - (-1) = 11`.
 
@@ -67,7 +67,7 @@ programa
 }
 ```
 
-Saída: `Pizzas: 4` e `Fatias que sobram: 2`. Comentário: `30 / 8 = 3` pizzas completas não bastam (faltariam 6 fatias). Somar `FATIAS_POR_PIZZA - 1` antes de dividir é um truque clássico para **arredondar a divisão inteira para cima** sem usar decisões: `(30 + 7) / 8 = 37 / 8 = 4`. Se fossem 32 alunos, `(32 + 7) / 8 = 4` também, sem pizza a mais. Uma solução com decisão ("se sobrar alguém, mais uma pizza") também é correta, e você vai saber escrevê-la no capítulo 6.
+Saída: `Pizzas: 4` e `Fatias que sobram: 2`. Comentário: `30 / 8 = 3` pizzas completas não bastam (faltariam 6 fatias). Somar `FATIAS_POR_PIZZA - 1` antes de dividir é um truque clássico para arredondar a divisão inteira para cima sem usar decisões: `(30 + 7) / 8 = 37 / 8 = 4`. Se fossem 32 alunos, `(32 + 7) / 8 = 4` também, sem pizza a mais. Uma solução com decisão ("se sobrar alguém, mais uma pizza") também é correta, e você vai saber escrevê-la no capítulo 6.
 
 **7.**
 
@@ -189,7 +189,7 @@ programa
 
 Ela mostra `77.0`, e com 26 °C mostraria `78.8`.
 
-**12.** `x` termina valendo **5**.
+**12.** `x` termina valendo 5.
 
 | Passo | Comando | Conta feita | x |
 | --- | --- | --- | --- |
@@ -221,7 +221,7 @@ programa
 }
 ```
 
-Saída: `Soma dos dígitos de 2026: 10`. Comentário: no capítulo 9, com repetição, você vai fazer isso para números com **qualquer** quantidade de dígitos.
+Saída: `Soma dos dígitos de 2026: 10`. Comentário: no capítulo 9, com repetição, você vai fazer isso para números com qualquer quantidade de dígitos.
 
 ### Treino olímpico
 

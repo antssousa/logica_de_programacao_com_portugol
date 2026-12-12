@@ -15,11 +15,11 @@ Ao final deste capítulo, você será capaz de:
 
 No capítulo 8, o Sistema de Notas ganhou um menu. A professora Helena testou e voltou com duas queixas:
 
-> — Primeira: eu escolho uma opção, o programa faz e **acaba**. Para fazer outra coisa, tenho que executar de novo. Segunda: ontem eu digitei a nota **75** em vez de **7.5**, e o programa aceitou. A média da turma foi parar nas alturas.
+> — Primeira: eu escolho uma opção, o programa faz e acaba. Para fazer outra coisa, tenho que executar de novo. Segunda: ontem eu digitei a nota 75 em vez de 7.5, e o programa aceitou. A média da turma foi parar nas alturas.
 
 A Bia percebeu que as duas queixas têm a mesma cara:
 
-> — Nos dois casos, o programa precisa fazer uma coisa **pelo menos uma vez** (mostrar o menu, pedir a nota) e depois **decidir se repete**: o menu volta se a opção não foi "sair"; a nota é pedida de novo se estiver fora de 0 a 10.
+> — Nos dois casos, o programa precisa fazer uma coisa pelo menos uma vez (mostrar o menu, pedir a nota) e depois decidir se repete: o menu volta se a opção não foi "sair"; a nota é pedida de novo se estiver fora de 0 a 10.
 
 O Caio tentou com o `enquanto` do capítulo 9:
 
@@ -42,7 +42,7 @@ programa
 }
 ```
 
-Funciona, mas o pedido da nota aparece **duas vezes** no código: uma antes do laço e outra dentro. Este capítulo apresenta uma estrutura que evita essa repetição.
+Funciona, mas o pedido da nota aparece duas vezes no código: uma antes do laço e outra dentro. Este capítulo apresenta uma estrutura que evita essa repetição.
 
 ---
 
@@ -60,7 +60,7 @@ Funciona assim:
 
 1. O programa executa o bloco.
 2. **Depois**, testa a condição.
-3. Se for **verdadeira**, volta ao passo 1. Se for **falsa**, segue em frente.
+3. Se for verdadeira, volta ao passo 1. Se for falsa, segue em frente.
 
 ```mermaid
 flowchart TD
@@ -70,7 +70,7 @@ flowchart TD
     B -- falso --> D[Comandos depois]
 ```
 
-Compare com o fluxograma do `enquanto` (capítulo 9): lá, o losango vem **antes** do bloco; aqui, vem **depois**. Por isso o bloco do `faca-enquanto` sempre executa **pelo menos uma vez**, mesmo que a condição seja falsa desde o começo.
+Compare com o fluxograma do `enquanto` (capítulo 9): lá, o losango vem antes do bloco; aqui, vem depois. Por isso o bloco do `faca-enquanto` sempre executa pelo menos uma vez, mesmo que a condição seja falsa desde o começo.
 
 **Exemplo 10.1 – Validação da nota**
 
@@ -118,7 +118,7 @@ Nota registrada: 7.5
 | `enquanto (nota < 0 ou nota > 10)` | Depois do bloco: "a nota está fora da faixa? Então repita". Repare que, aqui, o `enquanto` vem **depois** do `}`, e não tem bloco próprio. |
 | `escreva("Nota registrada: ", ...)` | Só chega aqui com uma nota entre 0 e 10. |
 
-> **Atenção:** a condição do `faca-enquanto` diz quando **repetir**, e não quando parar. Para validar, escreva a condição do valor **inválido**: "repita enquanto a nota for menor que 0 ou maior que 10". Um erro clássico é escrever a condição do valor válido (`nota >= 0 e nota <= 10`), o que repete justamente quando o usuário acerta.
+> **Atenção:** a condição do `faca-enquanto` diz quando repetir, e não quando parar. Para validar, escreva a condição do valor inválido: "repita enquanto a nota for menor que 0 ou maior que 10". Um erro clássico é escrever a condição do valor válido (`nota >= 0 e nota <= 10`), o que repete justamente quando o usuário acerta.
 
 ---
 
@@ -162,9 +162,9 @@ programa
 faca-enquanto: 10
 ```
 
-A condição `x < 5` é falsa desde o início. O `enquanto` não executa nada. O `faca-enquanto` executa uma vez e só **depois** descobre que não deveria repetir.
+A condição `x < 5` é falsa desde o início. O `enquanto` não executa nada. O `faca-enquanto` executa uma vez e só depois descobre que não deveria repetir.
 
-> **Dica:** qualquer laço com `faca-enquanto` pode ser reescrito com `enquanto` (geralmente repetindo alguns comandos antes do laço, como no programa do Caio), e vice-versa (com um `se` em volta). Escolha o que deixa o código **mais curto e mais claro** para aquele problema.
+> **Dica:** qualquer laço com `faca-enquanto` pode ser reescrito com `enquanto` (geralmente repetindo alguns comandos antes do laço, como no programa do Caio), e vice-versa (com um `se` em volta). Escolha o que deixa o código mais curto e mais claro para aquele problema.
 
 ---
 
@@ -277,13 +277,13 @@ Até logo, professora!
 | `caso 2` | Usa o que foi acumulado nas voltas anteriores. O `se (quantidade > 0)` evita a divisão por zero. |
 | `enquanto (opcao != 0)` | "Repita o menu enquanto a opção não for sair." Com 0, o `caso 0` se despede e o laço termina. |
 
-> **Curiosidade:** quase todo programa interativo que você usa (o caixa eletrônico, a máquina de refrigerante, o menu de um jogo) tem, no fundo, esta mesma estrutura: um laço que mostra opções, lê uma escolha, executa e volta, até o usuário sair. Os programadores chamam isso de **laço principal** (*main loop*).
+> **Curiosidade:** quase todo programa interativo que você usa (o caixa eletrônico, a máquina de refrigerante, o menu de um jogo) tem, no fundo, esta mesma estrutura: um laço que mostra opções, lê uma escolha, executa e volta, até o usuário sair. Os programadores chamam isso de laço principal (*main loop*).
 
 ---
 
 ## 10.4 Validando a entrada
 
-**Validar** é conferir se um dado digitado faz sentido **antes** de usá-lo. O padrão é sempre o mesmo:
+Validar é conferir se um dado digitado faz sentido antes de usá-lo. O padrão é sempre o mesmo:
 
 ```text
 faca
@@ -295,7 +295,7 @@ faca
 enquanto (dado inválido)
 ```
 
-Exemplos de condições de dado **inválido**:
+Exemplos de condições de dado inválido:
 
 | Dado | Condição de inválido |
 | --- | --- |
@@ -305,7 +305,7 @@ Exemplos de condições de dado **inválido**:
 | Quantidade positiva | `quantidade <= 0` |
 | Opção do menu de 0 a 3 | `opcao < 0 ou opcao > 3` |
 
-> **Atenção:** repare na linha "Resposta S ou N": a condição de inválido usa **`e`**. A resposta é inválida quando **não é S e também não é N**. Com `ou`, a condição seria sempre verdadeira (qualquer letra é diferente de S **ou** diferente de N), e o laço nunca terminaria. É a lei de De Morgan do capítulo 7: o contrário de `r == 'S' ou r == 'N'` é `r != 'S' e r != 'N'`.
+> **Atenção:** repare na linha "Resposta S ou N": a condição de inválido usa `e`. A resposta é inválida quando não é S e também não é N. Com `ou`, a condição seria sempre verdadeira (qualquer letra é diferente de S ou diferente de N), e o laço nunca terminaria. É a lei de De Morgan do capítulo 7: o contrário de `r == 'S' ou r == 'N'` é `r != 'S' e r != 'N'`.
 
 **Exemplo 10.4 – Validando uma resposta S/N**
 
@@ -378,8 +378,8 @@ No passo 3, a média mostrada é 14.0 / 2 = 7.0. O laço de fora deu 4 voltas; o
 ## Erros comuns
 
 **1. Escrever a condição de "válido" em vez da de "repetir".**
-`faca { leia(nota) } enquanto (nota >= 0 e nota <= 10)` repete quando a nota é **boa** e sai quando é ruim.
-**Como corrigir:** a condição do `faca-enquanto` é a condição para **repetir**: na validação, é a do valor **inválido**.
+`faca { leia(nota) } enquanto (nota >= 0 e nota <= 10)` repete quando a nota é boa e sai quando é ruim.
+**Como corrigir:** a condição do `faca-enquanto` é a condição para repetir: na validação, é a do valor inválido.
 
 **2. Usar ou no lugar de e na validação de opções.**
 `enquanto (resposta != 'S' ou resposta != 'N')` é sempre verdadeiro: laço infinito.
@@ -395,7 +395,7 @@ Em outras linguagens, `} while (...);` leva `;`. No Portugol Studio, `} enquanto
 
 **5. Inicializar o acumulador dentro do laço do menu.**
 `soma = 0.0` dentro do `faca` zera as notas a cada volta do menu.
-**Como corrigir:** inicialize **antes** do `faca`.
+**Como corrigir:** inicialize antes do `faca`.
 
 **6. Usar faca-enquanto quando o bloco pode não ter que executar.**
 Com sentinela, por exemplo: se a professora digitar `-1` logo de cara, um `faca-enquanto` mal escrito processaria o `-1`.
@@ -406,7 +406,7 @@ Um menu com `enquanto (opcao != 0)` que não mostra "0 - Sair" deixa o usuário 
 **Como corrigir:** a opção de saída aparece no menu e é tratada num `caso`.
 
 **8. Validar com se em vez de laço.**
-`leia(nota)` e depois `se (nota > 10) { leia(nota) }`: se o usuário errar **duas** vezes, o segundo erro passa.
+`leia(nota)` e depois `se (nota > 10) { leia(nota) }`: se o usuário errar duas vezes, o segundo erro passa.
 **Como corrigir:** validação é com laço, porque o usuário pode errar quantas vezes quiser.
 
 ---
@@ -445,7 +445,7 @@ programa
 
 a) `x = 1` e `faca { x++ } enquanto (x < 5)` b) `x = 10` e `faca { x++ } enquanto (x < 5)` c) `x = 10` e `enquanto (x < 5) { x++ }`
 
-**2.** Escreva a condição de dado **inválido** para:
+**2.** Escreva a condição de dado inválido para:
 
 a) mês de 1 a 12 b) letra do turno `M`, `T` ou `N` c) quantidade de pizzas entre 1 e 20 d) senha com exatamente 4 dígitos (de 1000 a 9999)
 
@@ -488,9 +488,9 @@ programa
 }
 ```
 
-**12.** Faça um programa de "caixa da cantina" com menu: 1 – registrar venda (lê o valor, validado como maior que 0), 2 – ver total e número de vendas, 3 – desfazer a última venda, 0 – fechar o caixa (mostra o resumo final). Pense: que informação você precisa guardar para conseguir desfazer **a última** venda?
+**12.** Faça um programa de "caixa da cantina" com menu: 1 – registrar venda (lê o valor, validado como maior que 0), 2 – ver total e número de vendas, 3 – desfazer a última venda, 0 – fechar o caixa (mostra o resumo final). Pense: que informação você precisa guardar para conseguir desfazer a última venda?
 
-**13.** Um número é **palíndromo** quando se lê igual de trás para frente (121, 4554, 7). Faça um programa que leia um inteiro positivo (validado) e diga se ele é palíndromo. Dica: monte o número invertido com o truque `n % 10` e `n / 10` do capítulo 9 e compare com o original.
+**13.** Um número é palíndromo quando se lê igual de trás para frente (121, 4554, 7). Faça um programa que leia um inteiro positivo (validado) e diga se ele é palíndromo. Dica: monte o número invertido com o truque `n % 10` e `n / 10` do capítulo 9 e compare com o original.
 
 ---
 
@@ -512,7 +512,7 @@ O cofre da secretaria tem uma senha numérica. O Caio esqueceu a senha e foi tes
 
 ### Problema 2 – Caixa eletrônico
 
-O caixa eletrônico da escola tem cédulas de 100, 50, 20, 10 e 5 reais, em quantidade suficiente. Para economizar cédulas, ele sempre entrega o saque com a **menor quantidade possível** de cédulas.
+O caixa eletrônico da escola tem cédulas de 100, 50, 20, 10 e 5 reais, em quantidade suficiente. Para economizar cédulas, ele sempre entrega o saque com a menor quantidade possível de cédulas.
 
 - **Tarefa:** dizer quantas cédulas o caixa entrega para um saque.
 - **Entrada:** uma linha com o inteiro V, o valor do saque.
@@ -526,16 +526,16 @@ O caixa eletrônico da escola tem cédulas de 100, 50, 20, 10 e 5 reais, em quan
 | 3 | `5` | `1` |
 | 4 | `300` | `3` |
 
-> **Dica:** a cada passo, entregue a **maior** cédula que não passa do valor que ainda falta. Para 185: 100 (faltam 85), 50 (faltam 35), 20 (faltam 15), 10 (faltam 5), 5 (falta 0). Com estas cédulas, essa estratégia sempre dá o menor número possível.
+> **Dica:** a cada passo, entregue a maior cédula que não passa do valor que ainda falta. Para 185: 100 (faltam 85), 50 (faltam 35), 20 (faltam 15), 10 (faltam 5), 5 (falta 0). Com estas cédulas, essa estratégia sempre dá o menor número possível.
 
 ---
 
 ## Resumo do capítulo
 
-- `faca { ... } enquanto (condição)` executa o bloco e **depois** testa: o bloco roda **pelo menos uma vez**.
-- `enquanto` testa **antes** (zero ou mais execuções); `faca-enquanto` testa **depois** (uma ou mais).
+- `faca { ... } enquanto (condição)` executa o bloco e depois testa: o bloco roda pelo menos uma vez.
+- `enquanto` testa antes (zero ou mais execuções); `faca-enquanto` testa depois (uma ou mais).
 - No Portugol Studio, não há `;` depois do `enquanto (...)` do `faca-enquanto`.
-- O **menu repetido** é o uso clássico: `faca { mostrar, ler, escolha } enquanto (opcao != SAIR)`.
-- **Validar** é pedir de novo enquanto o dado for inválido. A condição do laço é a do valor **inválido**.
-- Para "diferente de A e diferente de B", use **`e`**: com `ou`, a condição é sempre verdadeira.
-- Contadores e acumuladores de um menu ficam **fora** do laço, para serem lembrados entre as voltas.
+- O menu repetido é o uso clássico: `faca { mostrar, ler, escolha } enquanto (opcao != SAIR)`.
+- **Validar** é pedir de novo enquanto o dado for inválido. A condição do laço é a do valor inválido.
+- Para "diferente de A e diferente de B", use `e`: com `ou`, a condição é sempre verdadeira.
+- Contadores e acumuladores de um menu ficam fora do laço, para serem lembrados entre as voltas.

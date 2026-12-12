@@ -27,7 +27,7 @@ A Bia anotou: "liberdade = mais testes de mesa". Já estava virando um padrão d
 
 ## 18.1 Arrays
 
-Em JavaScript, o vetor se chama **array**.
+Em JavaScript, o vetor se chama array.
 
 | Portugol | JavaScript |
 | --- | --- |
@@ -39,12 +39,12 @@ Em JavaScript, o vetor se chama **array**.
 
 Diferenças importantes:
 
-- O array **não tem tamanho fixo**. `push` acrescenta um elemento no fim, e `length` cresce junto.
-- O array **não tem tipo fixo**. `[7, "Bia", true]` é permitido, mas é má ideia: guarde sempre o mesmo tipo de dado num array.
-- Ler uma posição que não existe **não dá erro**: devolve `undefined`. No Portugol, era erro de execução.
-- `console.log(v)` **mostra o array inteiro** (no Portugol, `escreva(v)` era erro). Para mostrar os elementos separados por espaço, use `v.join(" ")`.
+- O array não tem tamanho fixo. `push` acrescenta um elemento no fim, e `length` cresce junto.
+- O array não tem tipo fixo. `[7, "Bia", true]` é permitido, mas é má ideia: guarde sempre o mesmo tipo de dado num array.
+- Ler uma posição que não existe não dá erro: devolve `undefined`. No Portugol, era erro de execução.
+- `console.log(v)` mostra o array inteiro (no Portugol, `escreva(v)` era erro). Para mostrar os elementos separados por espaço, use `v.join(" ")`.
 
-> **Atenção:** um array declarado com `const` pode ter o **conteúdo** alterado (`push`, `v[0] = 5`). O `const` só impede que a variável passe a apontar para **outro** array (`v = [1, 2]` dá erro).
+> **Atenção:** um array declarado com `const` pode ter o conteúdo alterado (`push`, `v[0] = 5`). O `const` só impede que a variável passe a apontar para outro array (`v = [1, 2]` dá erro).
 
 **Exemplo 18.1 – Notas da turma, sem saber o tamanho**
 
@@ -93,13 +93,13 @@ Acima da média: 2
 | `notas.join(" ")` | Junta os elementos num texto, com `" "` entre eles. |
 | `for (const n of notas)` | O **for...of** percorre os **valores** do array, sem índice. A cada volta, `n` recebe o próximo elemento. Pode ser `const`, porque cada volta cria um `n` novo. |
 
-> **Dica:** use `for...of` quando você só precisa dos valores (somar, contar, procurar). Use o `for` com índice quando precisa saber a **posição** (o maior está em qual índice?) ou quando vai **alterar** o array.
+> **Dica:** use `for...of` quando você só precisa dos valores (somar, contar, procurar). Use o `for` com índice quando precisa saber a posição (o maior está em qual índice?) ou quando vai alterar o array.
 
 ---
 
 ## 18.2 Matrizes: arrays de arrays
 
-O JavaScript não tem matriz própria. Uma matriz é um **array cujos elementos são arrays**: cada elemento é uma linha.
+O JavaScript não tem matriz própria. Uma matriz é um array cujos elementos são arrays: cada elemento é uma linha.
 
 ```javascript
 const m = [
@@ -133,7 +133,7 @@ Saída:
 | `u.numero_colunas(m)` | `m[0].length` |
 | `inteiro m[3][4]` (tudo 0) | `Array.from({ length: 3 }, () => new Array(4).fill(0))` |
 
-A última linha da tabela merece explicação. `new Array(4).fill(0)` cria uma linha `[0, 0, 0, 0]`. `Array.from({ length: 3 }, ...)` cria um array de 3 posições, chamando a função de seta (seção 18.3) uma vez para **cada** posição. Cada chamada cria uma linha **nova**.
+A última linha da tabela merece explicação. `new Array(4).fill(0)` cria uma linha `[0, 0, 0, 0]`. `Array.from({ length: 3 }, ...)` cria um array de 3 posições, chamando a função de seta (seção 18.3) uma vez para cada posição. Cada chamada cria uma linha nova.
 
 A forma "óbvia" está errada, e o Caio caiu nela:
 
@@ -153,7 +153,7 @@ Saída:
 9 0 0
 ```
 
-O Caio alterou só a linha 0, mas a linha 1 mudou junto! O `fill(linha)` não copiou a linha: colocou **o mesmo array** nas duas posições. É o mesmo efeito do Teste 2, mais adiante.
+O Caio alterou só a linha 0, mas a linha 1 mudou junto! O `fill(linha)` não copiou a linha: colocou o mesmo array nas duas posições. É o mesmo efeito do Teste 2, mais adiante.
 
 ---
 
@@ -229,10 +229,10 @@ Situação: Aprovado
 
 ### O que a função recebe
 
-No Portugol, o `&` (capítulo 15) permitia que a função alterasse a variável de quem chamou. Em JavaScript **não existe `&`**. As regras são:
+No Portugol, o `&` (capítulo 15) permitia que a função alterasse a variável de quem chamou. Em JavaScript não existe `&`. As regras são:
 
-- **Números, textos e lógicos** são passados **por valor**: a função recebe uma cópia. Alterar o parâmetro não muda nada fora.
-- **Arrays** (e matrizes) são **compartilhados**: a função recebe o **mesmo** array. Alterar um elemento (`v[0] = 5`, `v.push(...)`) altera o array de quem chamou. É como o vetor do Portugol, que sempre era passado por referência.
+- **Números, textos e lógicos** são passados por valor: a função recebe uma cópia. Alterar o parâmetro não muda nada fora.
+- **Arrays** (e matrizes) são compartilhados: a função recebe o mesmo array. Alterar um elemento (`v[0] = 5`, `v.push(...)`) altera o array de quem chamou. É como o vetor do Portugol, que sempre era passado por referência.
 
 E a função `trocar(&a, &b)` do capítulo 15? Em JavaScript, a função devolve os valores novos, e quem chamou os guarda:
 
@@ -250,9 +250,9 @@ let y = 2;
 console.log(x, y);
 ```
 
-A saída é `2 9`. A linha `[x, y] = ordenarPar(x, y);` é uma **atribuição por desestruturação**: o primeiro elemento do array devolvido vai para `x`, o segundo para `y`. Com ela, até a troca simples fica em uma linha: `[x, y] = [y, x];`.
+A saída é `2 9`. A linha `[x, y] = ordenarPar(x, y);` é uma atribuição por desestruturação: o primeiro elemento do array devolvido vai para `x`, o segundo para `y`. Com ela, até a troca simples fica em uma linha: `[x, y] = [y, x];`.
 
-> **Curiosidade:** o `push`, o `join` e o `length` são escritos depois de um ponto, colados no array. Eles "pertencem" ao array: são chamados de **métodos** e **propriedades**. É a porta de entrada da orientação a objetos, assunto para um próximo livro. Você já usou um método no capítulo 17: `resposta.toUpperCase()`.
+> **Curiosidade:** o `push`, o `join` e o `length` são escritos depois de um ponto, colados no array. Eles "pertencem" ao array: são chamados de métodos e propriedades. É a porta de entrada da orientação a objetos, assunto para um próximo livro. Você já usou um método no capítulo 17: `resposta.toUpperCase()`.
 
 ---
 
@@ -330,7 +330,7 @@ As linhas ficam compartilhadas (seção 18.2).
 **Como corrigir:** `(x) => x * 2`, sem chaves, ou `(x) => { return x * 2; }`.
 
 **8. Usar for...in em vez de for...of.**
-`for (const n in notas)` percorre os **índices**, e como texto (`"0"`, `"1"`...).
+`for (const n in notas)` percorre os índices, e como texto (`"0"`, `"1"`...).
 **Como corrigir:** para valores, `for...of`.
 
 ---

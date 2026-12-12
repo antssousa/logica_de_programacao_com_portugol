@@ -14,9 +14,9 @@ Ao final deste capítulo, você será capaz de:
 
 ## Situação-problema: maior e menor média
 
-A coordenação pediu à professora Helena um relatório da Turma 1A: além da média geral, quer saber qual foi a **maior** e qual foi a **menor** média da turma. Desta vez, há uma diferença em relação ao capítulo 9:
+A coordenação pediu à professora Helena um relatório da Turma 1A: além da média geral, quer saber qual foi a maior e qual foi a menor média da turma. Desta vez, há uma diferença em relação ao capítulo 9:
 
-> — Agora eu sei exatamente quantos alunos são: **35**. Não preciso de sentinela.
+> — Agora eu sei exatamente quantos alunos são: 35. Não preciso de sentinela.
 
 O Caio fez com `enquanto`, como aprendeu:
 
@@ -34,7 +34,7 @@ enquanto (i <= 35)
 
 > — ...laço infinito — completou o Caio, que já tinha passado por isso.
 
-Quando se sabe **de antemão** quantas voltas o laço vai dar, existe uma estrutura que junta as três partes numa linha só.
+Quando se sabe de antemão quantas voltas o laço vai dar, existe uma estrutura que junta as três partes numa linha só.
 
 ---
 
@@ -67,7 +67,7 @@ programa
 1 2 3 4 5
 ```
 
-As três partes, separadas por **ponto e vírgula**:
+As três partes, separadas por ponto e vírgula:
 
 | Parte | No exemplo | Quando executa |
 | --- | --- | --- |
@@ -93,9 +93,9 @@ O `para` é um `enquanto` com as três partes organizadas num só lugar. Este `p
 | `escreva(i, " ")` | `{ escreva(i, " ")` |
 | `}` | `i++ }` |
 
-A variável do `para` (aqui, `i`) se chama **variável de controle**. Por tradição, usa-se `i` (de "índice"), e `j`, `k` para laços dentro de laços.
+A variável do `para` (aqui, `i`) se chama variável de controle. Por tradição, usa-se `i` (de "índice"), e `j`, `k` para laços dentro de laços.
 
-> **Atenção:** uma variável declarada **dentro** do `para` (`inteiro i = 1`) só existe dentro dele. Depois do `}`, usar `i` dá o erro "A variável i não foi declarada neste escopo". Se você precisar do valor de `i` depois do laço, declare-a antes: `inteiro i` e depois `para (i = 1; i <= 5; i++)`.
+> **Atenção:** uma variável declarada dentro do `para` (`inteiro i = 1`) só existe dentro dele. Depois do `}`, usar `i` dá o erro "A variável i não foi declarada neste escopo". Se você precisar do valor de `i` depois do laço, declare-a antes: `inteiro i` e depois `para (i = 1; i <= 5; i++)`.
 
 ---
 
@@ -111,7 +111,7 @@ Mudando as três partes, o `para` conta de qualquer jeito:
 | Pares de 0 a 20 | `para (inteiro i = 0; i <= 20; i += 2)` | 0, 2, 4, ..., 20 |
 | De 5 em 5 até 50 | `para (inteiro i = 5; i <= 50; i += 5)` | 5, 10, ..., 50 |
 
-> **Dica:** para contar o número de voltas de um `para` com passo 1, use: **último valor − primeiro valor + 1**. De 1 a 10: 10 − 1 + 1 = 10 voltas. De 0 a 9: 9 − 0 + 1 = 10 voltas. As duas formas, `i = 1; i <= 10` e `i = 0; i < 10`, dão 10 voltas; a segunda vai ser a mais usada com vetores, no capítulo 12.
+> **Dica:** para contar o número de voltas de um `para` com passo 1, use: último valor − primeiro valor + 1. De 1 a 10: 10 − 1 + 1 = 10 voltas. De 0 a 9: 9 − 0 + 1 = 10 voltas. As duas formas, `i = 1; i <= 10` e `i = 0; i < 10`, dão 10 voltas; a segunda vai ser a mais usada com vetores, no capítulo 12.
 
 **Exemplo 11.2 – Tabuada**
 
@@ -175,7 +175,7 @@ Fim da prova!
 
 Para encontrar o maior valor, a ideia é a mesma do exercício 10 do capítulo 6 e do exercício 10 do capítulo 9: guardar o "maior até agora" e compará-lo com cada valor novo.
 
-O cuidado é com o **valor inicial**. A técnica mais segura é usar o **primeiro valor lido** como maior e menor ao mesmo tempo.
+O cuidado é com o valor inicial. A técnica mais segura é usar o primeiro valor lido como maior e menor ao mesmo tempo.
 
 **Exemplo 11.4 – Maior e menor média da turma**
 
@@ -251,7 +251,7 @@ Menor média: 4.5
 
 ## 11.4 Laços aninhados
 
-Um laço pode ficar **dentro** de outro. Para cada volta do laço de fora, o laço de dentro faz **todas** as suas voltas. É como o relógio: para cada hora, o ponteiro dos minutos dá uma volta completa.
+Um laço pode ficar dentro de outro. Para cada volta do laço de fora, o laço de dentro faz todas as suas voltas. É como o relógio: para cada hora, o ponteiro dos minutos dá uma volta completa.
 
 **Exemplo 11.5 – Tabuada completa (de 1 a 3, para caber na página)**
 
@@ -289,7 +289,7 @@ Tabuada do 3: 3 6 9 12 15
 | `escreva(i * j, " ")` | Executa 3 × 5 = **15 vezes** no total. |
 | `escreva("\n")` | Depois do laço de dentro, ainda dentro do de fora: termina cada linha. |
 
-> **Dica:** em laços aninhados que desenham ou mostram tabelas, o laço de fora costuma cuidar das **linhas** e o de dentro, das **colunas**. O `"\n"` fica no laço de fora, logo depois do de dentro.
+> **Dica:** em laços aninhados que desenham ou mostram tabelas, o laço de fora costuma cuidar das linhas e o de dentro, das colunas. O `"\n"` fica no laço de fora, logo depois do de dentro.
 
 **Exemplo 11.6 – Tabuleiro de asteriscos e quadro de horários**
 
@@ -387,11 +387,11 @@ Na linha 1, o laço de dentro dá 1 volta; na linha 2, dá 2 voltas, e assim por
 
 Uma pergunta resolve a maioria das dúvidas:
 
-1. **Eu sei quantas voltas serão** (um número fixo, ou um valor lido antes do laço)? Use **`para`**.
-2. Não sei, e o bloco **precisa** executar pelo menos uma vez? Use **`faca-enquanto`**.
-3. Não sei, e pode ser que o bloco **não** deva executar? Use **`enquanto`**.
+1. **Eu sei quantas voltas serão** (um número fixo, ou um valor lido antes do laço)? Use `para`.
+2. Não sei, e o bloco precisa executar pelo menos uma vez? Use `faca-enquanto`.
+3. Não sei, e pode ser que o bloco não deva executar? Use `enquanto`.
 
-> **Curiosidade:** os três laços são equivalentes em poder: qualquer programa escrito com um pode ser reescrito com qualquer outro. A escolha é sobre **clareza**. Um `para` diz logo na primeira linha "isto vai repetir N vezes", e quem lê o código entende sem procurar o `i++` lá embaixo.
+> **Curiosidade:** os três laços são equivalentes em poder: qualquer programa escrito com um pode ser reescrito com qualquer outro. A escolha é sobre clareza. Um `para` diz logo na primeira linha "isto vai repetir N vezes", e quem lê o código entende sem procurar o `i++` lá embaixo.
 
 ---
 
@@ -409,7 +409,7 @@ Entradas: `6.5`, `9.0`, `4.5`, `8.0`.
 | 4 | 4 | V | 8.0 | F (nenhuma troca) | 9.0 | 4.5 | 28.0 |
 | 5 | 5 | F: sai | | | 9.0 | 4.5 | 28.0 |
 
-Saída: média geral 28.0 / 4 = 7.0, maior 9.0, menor 4.5. Repare no passo 5: o `i` chega a 5, a condição é testada, dá falso, e o bloco não executa. O `i++` sempre acontece **uma vez a mais** que o número de voltas.
+Saída: média geral 28.0 / 4 = 7.0, maior 9.0, menor 4.5. Repare no passo 5: o `i` chega a 5, a condição é testada, dá falso, e o bloco não executa. O `i++` sempre acontece uma vez a mais que o número de voltas.
 
 ### Teste 2 – Triângulo de asteriscos
 
@@ -427,7 +427,7 @@ Saída: média geral 28.0 / 4 = 7.0, maior 9.0, menor 4.5. Repare no passo 5: o 
 | ... | 4 | 1 a 4 | | quatro `*` | `****` |
 | último | 5 | | | `i <= 4` é falso: fim | |
 
-Total de asteriscos: 1 + 2 + 3 + 4 = 10. A cada nova volta do laço de fora, o `j` **recomeça do 1**, porque a inicialização `inteiro j = 1` faz parte do laço de dentro e é executada de novo.
+Total de asteriscos: 1 + 2 + 3 + 4 = 10. A cada nova volta do laço de fora, o `j` recomeça do 1, porque a inicialização `inteiro j = 1` faz parte do laço de dentro e é executada de novo.
 
 ---
 
@@ -473,7 +473,7 @@ Dentro do laço de dentro, ele quebra a linha a cada caractere; fora dos dois la
 
 ## Para pensar
 
-Quantas vezes a palavra `oi` aparece na tela? Responda **sem** executar e sem desenhar o teste de mesa inteiro: descubra uma conta que dê a resposta.
+Quantas vezes a palavra `oi` aparece na tela? Responda sem executar e sem desenhar o teste de mesa inteiro: descubra uma conta que dê a resposta.
 
 ```portugol
 programa
@@ -533,7 +533,7 @@ programa
 
 **7.** Faça um programa que leia N e calcule o fatorial de N com `para` (compare com o "Para pensar" do capítulo 9).
 
-**8.** Faça um programa que leia as notas de 5 alunos e mostre quantos tiraram nota acima da média da turma. Atenção: para isso, é preciso saber a média **antes** de comparar. Por enquanto, leia as notas duas vezes (no capítulo 12, os vetores vão resolver isso de um jeito bem melhor).
+**8.** Faça um programa que leia as notas de 5 alunos e mostre quantos tiraram nota acima da média da turma. Atenção: para isso, é preciso saber a média antes de comparar. Por enquanto, leia as notas duas vezes (no capítulo 12, os vetores vão resolver isso de um jeito bem melhor).
 
 **9.** Faça um programa que leia a temperatura de cada dia da semana (7 dias) e mostre a maior, a menor e a diferença entre elas (amplitude térmica).
 
@@ -552,7 +552,7 @@ programa
 
 **11.** Faça um programa que mostre a tabuada completa de 1 a 10 em formato de tabela, com 10 linhas e 10 colunas, separando os números por tabulação (`\t`, capítulo 2).
 
-**12.** Faça um programa que leia a quantidade de alunos e, para cada aluno, a quantidade de notas e as notas. Para cada aluno, mostre a média. No fim, mostre qual **número** de aluno teve a maior média.
+**12.** Faça um programa que leia a quantidade de alunos e, para cada aluno, a quantidade de notas e as notas. Para cada aluno, mostre a média. No fim, mostre qual número de aluno teve a maior média.
 
 **13.** O Caio quer mostrar todas as combinações de lanche da cantina: 3 salgados (numerados de 1 a 3) com 4 sucos (1 a 4). Escreva o programa com laços aninhados, mostrando `salgado X + suco Y` em cada linha. Quantas linhas aparecem? E se a cantina tivesse 3 salgados, 4 sucos e 2 sobremesas?
 
@@ -562,7 +562,7 @@ programa
 
 ### Problema 1 – Número primo
 
-Na olimpíada de Matemática, um dos desafios era descobrir se um número é **primo**: um inteiro maior que 1 que só é divisível por 1 e por ele mesmo.
+Na olimpíada de Matemática, um dos desafios era descobrir se um número é primo: um inteiro maior que 1 que só é divisível por 1 e por ele mesmo.
 
 - **Tarefa:** dizer se N é primo.
 - **Entrada:** uma linha com o inteiro N.
@@ -595,7 +595,7 @@ O clube de xadrez quer imprimir tabuleiros de vários tamanhos para treinar aber
 
 ### Problema 3 – Maior sequência crescente
 
-A professora Helena anotou as notas do Caio em todas as provas do ano, na ordem em que foram feitas. Ela quer elogiar o esforço dele: qual foi a maior sequência de provas **seguidas** em que a nota **sempre subiu**?
+A professora Helena anotou as notas do Caio em todas as provas do ano, na ordem em que foram feitas. Ela quer elogiar o esforço dele: qual foi a maior sequência de provas seguidas em que a nota sempre subiu?
 
 - **Tarefa:** encontrar o tamanho da maior sequência de notas consecutivas estritamente crescente.
 - **Entrada:** a primeira linha contém o inteiro N, o número de provas. Cada uma das N linhas seguintes contém um inteiro, a nota de uma prova, na ordem.
@@ -608,7 +608,7 @@ A professora Helena anotou as notas do Caio em todas as provas do ano, na ordem 
 | 2 | `5`<br>`90`<br>`80`<br>`70`<br>`60`<br>`50` | `1` |
 | 3 | `7`<br>`30`<br>`40`<br>`40`<br>`50`<br>`60`<br>`70`<br>`20` | `4` |
 
-> **Dica:** no exemplo 3, a nota repetida (40, 40) **quebra** a sequência: "sempre subiu" exige que cada nota seja **maior** que a anterior.
+> **Dica:** no exemplo 3, a nota repetida (40, 40) quebra a sequência: "sempre subiu" exige que cada nota seja maior que a anterior.
 
 ---
 
@@ -618,6 +618,6 @@ A professora Helena anotou as notas do Caio em todas as provas do ano, na ordem 
 - A inicialização executa uma vez; a condição, antes de cada volta; a atualização, depois de cada volta.
 - Uma variável declarada no `para` só existe dentro dele.
 - O `para` conta para cima (`i++`), para baixo (`i--`) e com qualquer passo (`i += 2`, `i -= 10`).
-- Para achar o maior e o menor de uma série, use o **primeiro valor** como ponto de partida e compare os seguintes.
-- Em **laços aninhados**, o de dentro faz todas as suas voltas para cada volta do de fora. O número total de execuções do bloco de dentro é o produto das voltas (quando os limites são fixos).
+- Para achar o maior e o menor de uma série, use o primeiro valor como ponto de partida e compare os seguintes.
+- Em laços aninhados, o de dentro faz todas as suas voltas para cada volta do de fora. O número total de execuções do bloco de dentro é o produto das voltas (quando os limites são fixos).
 - Use `para` quando o número de voltas é conhecido; `enquanto` quando pode ser zero e não se sabe quantas; `faca-enquanto` quando é pelo menos uma.

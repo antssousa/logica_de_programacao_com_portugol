@@ -1,6 +1,6 @@
 # Gabarito comentado – Capítulo 1 – Algoritmos e pensamento computacional
 
-**Para pensar.** A tela mostra **8 e 5**. Teste de mesa:
+**Para pensar.** A tela mostra 8 e 5. Teste de mesa:
 
 | Passo | Instrução | a | b |
 | --- | --- | --- | --- |
@@ -10,9 +10,9 @@
 | 4 | `b <- a - b` | 8 | 5 |
 | 5 | `escreva a, b` | 8 | 5 |
 
-Quem respondeu "8 e 2" usou o valor antigo de `a` (5) no passo 4. Mas no passo 3 o `a` já passou a valer 8. Um nome guarda **só o último valor** que recebeu. Repare também que os valores de `a` e `b` foram **trocados** (5 e 3 viraram 8 e 5, e um passo `a <- a - b` completaria a troca: `a` voltaria a 3). Guarde essa ideia: ela volta quando você estudar variáveis, no capítulo 3.
+Quem respondeu "8 e 2" usou o valor antigo de `a` (5) no passo 4. Mas no passo 3 o `a` já passou a valer 8. Um nome guarda só o último valor que recebeu. Repare também que os valores de `a` e `b` foram trocados (5 e 3 viraram 8 e 5, e um passo `a <- a - b` completaria a troca: `a` voltaria a 3). Guarde essa ideia: ela volta quando você estudar variáveis, no capítulo 3.
 
-**1.** a) **Sim**: passos finitos, bem definidos e com resultado (o miojo pronto). b) **Não**: não diz quais passos seguir; não é bem definido. c) **Sim**: passos ordenados com um resultado (o móvel montado). d) **Não**: os números naturais não acabam, então o algoritmo nunca terminaria; não é finito.
+**1.** a) Sim: passos finitos, bem definidos e com resultado (o miojo pronto). b) Não: não diz quais passos seguir; não é bem definido. c) Sim: passos ordenados com um resultado (o móvel montado). d) Não: os números naturais não acabam, então o algoritmo nunca terminaria; não é finito.
 
 **2.**
 
@@ -24,7 +24,7 @@ Quem respondeu "8 e 2" usou o valor antigo de `a` (5) no passo 4. Mas no passo 3
 
 **3.** a) Início ou fim. b) Receber ou mostrar um dado. c) Calcular ou guardar um valor. d) Fazer uma pergunta de sim ou não.
 
-**4.** O dedo sai pela seta **Sim**, porque 7.0 é maior **ou igual** a 7. A tela mostra **Aprovada**.
+**4.** O dedo sai pela seta Sim, porque 7.0 é maior ou igual a 7. A tela mostra Aprovada.
 
 | Passo | Símbolo do fluxograma | media | media >= 7? | Saída na tela |
 | --- | --- | --- | --- | --- |
@@ -34,7 +34,7 @@ Quem respondeu "8 e 2" usou o valor antigo de `a` (5) no passo 4. Mas no passo 3
 | 4 | Mostrar 'Aprovada' | 7.0 | | Aprovada |
 | 5 | Fim | | | |
 
-Comentário: 7.0 é o **valor de fronteira**. Se o fluxograma tivesse `media > 7` por engano, a Bia com 7.0 iria para a recuperação. Esse tipo de erro só aparece quando se testa exatamente o limite.
+Comentário: 7.0 é o valor de fronteira. Se o fluxograma tivesse `media > 7` por engano, a Bia com 7.0 iria para a recuperação. Esse tipo de erro só aparece quando se testa exatamente o limite.
 
 **5.** Resposta possível:
 1. Entrar no fim da fila.
@@ -110,9 +110,9 @@ fim
 | 4 | `pontos <- 3 * vitorias + empates` | 5 | 2 | 1 | 17 | |
 | 5 | `escreva pontos` | 5 | 2 | 1 | 17 | 17 |
 
-Comentário: `derrotas` é lido mas não entra na conta, porque derrota vale 0. Isso é **abstração** (seção 1.2): o dado existe, mas não muda o resultado.
+Comentário: `derrotas` é lido mas não entra na conta, porque derrota vale 0. Isso é abstração (seção 1.2): o dado existe, mas não muda o resultado.
 
-**10.** Os dois erros: (1) a média é calculada **antes** de ler `p2`, então `p2` ainda está vazio no cálculo; (2) o algoritmo **nunca mostra** a média (falta a saída). No teste de mesa, ao chegar em `media <- (p1 + p2) / 2`, a coluna `p2` está em branco. Versão corrigida:
+**10.** Os dois erros: (1) a média é calculada antes de ler `p2`, então `p2` ainda está vazio no cálculo; (2) o algoritmo nunca mostra a média (falta a saída). No teste de mesa, ao chegar em `media <- (p1 + p2) / 2`, a coluna `p2` está em branco. Versão corrigida:
 
 ```text
 algoritmo MediaDuasProvas
@@ -153,7 +153,7 @@ flowchart TD
 
 Conferência: com 2 fases, a saída é 2; com 3 fases, é 13. Comentário: o `se ... entao ... fimse` aqui é só pseudocódigo. A forma exata no Portugol Studio aparece no capítulo 6.
 
-**12.** Resposta esperada: discordar. Um **algoritmo** é a sequência de passos que resolve o problema, e pode ser escrito em português, em pseudocódigo ou em fluxograma. Um **programa** é esse algoritmo escrito em uma **linguagem de programação**, seguindo a **sintaxe** dela, para que o computador consiga executá-lo. O mesmo algoritmo pode virar programas diferentes em Portugol ou em JavaScript. E um programa pode estar com a sintaxe certa e a **semântica** errada, quando o algoritmo por trás dele está errado (como a média de 17.67 do Caio).
+**12.** Resposta esperada: discordar. Um algoritmo é a sequência de passos que resolve o problema, e pode ser escrito em português, em pseudocódigo ou em fluxograma. Um programa é esse algoritmo escrito em uma linguagem de programação, seguindo a sintaxe dela, para que o computador consiga executá-lo. O mesmo algoritmo pode virar programas diferentes em Portugol ou em JavaScript. E um programa pode estar com a sintaxe certa e a semântica errada, quando o algoritmo por trás dele está errado (como a média de 17.67 do Caio).
 
 **13.**
 
@@ -186,7 +186,7 @@ Sem os parênteses, o algoritmo calcularia `2 * p1 + (3 * p2 / 5)` = 10 + 6 = 16
 
 ### Treino olímpico
 
-**Problema 1.** São necessárias **7 travessias**:
+**Problema 1.** São necessárias 7 travessias:
 
 ```text
 leva galinha
@@ -211,9 +211,9 @@ Teste de mesa (C = cachorro, G = galinha, M = milho):
 | 6 | `volta sozinho` | Caio, G | C, M | Não |
 | 7 | `leva galinha` | | Caio, C, G, M | Não |
 
-Comentário: a galinha é o item problemático, porque não pode ficar sozinha com nenhum dos outros. Por isso ela vai primeiro e volta no passo 4. Por que não dá com menos? São pelo menos 3 idas com item e 2 voltas entre elas, ou seja, 5 travessias. Mas a primeira ida tem que levar a galinha (qualquer outra escolha deixa um par perigoso sozinho), e a segunda ida, com o cachorro ou com o milho, deixa esse item com a galinha na margem de destino assim que o Caio voltar. Por isso o Caio precisa **trazer** a galinha de volta, o que soma mais 2 travessias: 7 ao todo. A ideia de "desfazer um passo para conseguir avançar" volta em vários problemas de olimpíada.
+Comentário: a galinha é o item problemático, porque não pode ficar sozinha com nenhum dos outros. Por isso ela vai primeiro e volta no passo 4. Por que não dá com menos? São pelo menos 3 idas com item e 2 voltas entre elas, ou seja, 5 travessias. Mas a primeira ida tem que levar a galinha (qualquer outra escolha deixa um par perigoso sozinho), e a segunda ida, com o cachorro ou com o milho, deixa esse item com a galinha na margem de destino assim que o Caio voltar. Por isso o Caio precisa trazer a galinha de volta, o que soma mais 2 travessias: 7 ao todo. A ideia de "desfazer um passo para conseguir avançar" volta em vários problemas de olimpíada.
 
-**Problema 2.** A ordem é **`Eva Ana Davi Bia Caio`**.
+**Problema 2.** A ordem é `Eva Ana Davi Bia Caio`.
 
 Teste de mesa (posição 1 = primeiro da fila):
 
@@ -249,4 +249,4 @@ Teste de mesa do exemplo 1:
 | 3 | `total <- F + 5 * P` | 12 | 3 | 27 | |
 | 4 | `escreva total` | 12 | 3 | 27 | 27 |
 
-Os exemplos 2 e 3 dão 0 e 200. O exemplo 2 testa o caso de **limite** (nada a somar), um tipo de exemplo muito comum nas olimpíadas. Repare que a multiplicação é feita antes da soma, como na matemática. Quando você aprender `leia` no capítulo 5, vai transformar este pseudocódigo num programa que pode ser enviado a um juiz de olimpíada.
+Os exemplos 2 e 3 dão 0 e 200. O exemplo 2 testa o caso de limite (nada a somar), um tipo de exemplo muito comum nas olimpíadas. Repare que a multiplicação é feita antes da soma, como na matemática. Quando você aprender `leia` no capítulo 5, vai transformar este pseudocódigo num programa que pode ser enviado a um juiz de olimpíada.

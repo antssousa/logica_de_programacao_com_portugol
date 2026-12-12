@@ -308,7 +308,7 @@ programa
 
 Comentário: `faces = 0` antes do `escolha` funciona como um aviso: se continuar 0, o dado era desconhecido, e o programa não pede o resultado.
 
-**11.** No desempate, as perguntas comparam **duas variáveis** entre si (`P1 > P2`, `S1 > S2`) e usam `>`: não há um único valor sendo comparado por igualdade com constantes. Já no Problema 1 deste capítulo, há um único valor (o operador) comparado com quatro caracteres fixos, que é exatamente o que o `escolha` faz.
+**11.** No desempate, as perguntas comparam duas variáveis entre si (`P1 > P2`, `S1 > S2`) e usam `>`: não há um único valor sendo comparado por igualdade com constantes. Já no Problema 1 deste capítulo, há um único valor (o operador) comparado com quatro caracteres fixos, que é exatamente o que o `escolha` faz.
 
 **12.** A ideia: entrar no caso do mês e "vazar" até o fim, escrevendo um `*` em cada caso pelo caminho. O programa do Caio só tem os casos de 10 a 12. Faltam os casos de 1 a 9, e o `caso 12` precisa também escrever o seu `*` (em dezembro, falta 1 mês: o próprio dezembro).
 
@@ -363,7 +363,7 @@ programa
 | 5 | vaza para o caso 12: `escreva("*")` | 10 | `***` |
 | 6 | `escreva("\n")` e `pare` | 10 | `***` |
 
-Comentário: aqui o vazamento é **intencional**, e o efeito é contar "do mês até dezembro". É um truque curioso, mas difícil de ler; com a repetição (capítulo 9), o mesmo resultado sai em três linhas.
+Comentário: aqui o vazamento é intencional, e o efeito é contar "do mês até dezembro". É um truque curioso, mas difícil de ler; com a repetição (capítulo 9), o mesmo resultado sai em três linhas.
 
 **13.**
 
@@ -483,7 +483,7 @@ Teste de mesa com os quatro exemplos:
 | 3 | 3 | 8 | `/` | 0 | `caso '/'` | verdadeiro | `erro` |
 | 4 | 4 | -6 | `*` | 4 | `caso '*'` | (não testa) | `-24` |
 
-Comentário: o enunciado garante que o operador é um dos quatro, então o `caso contrario` não é necessário. A verificação de B == 0 fica **dentro** do caso da divisão: é o único lugar onde ela importa. Como A e B são inteiros, `7 / 2` dá 3, exatamente o quociente inteiro pedido.
+Comentário: o enunciado garante que o operador é um dos quatro, então o `caso contrario` não é necessário. A verificação de B == 0 fica dentro do caso da divisão: é o único lugar onde ela importa. Como A e B são inteiros, `7 / 2` dá 3, exatamente o quociente inteiro pedido.
 
 **Problema 2.**
 

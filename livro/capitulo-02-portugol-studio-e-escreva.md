@@ -16,7 +16,7 @@ Ao final deste capítulo, você será capaz de:
 
 No capítulo 1, a turma 1A aprendeu a escrever o algoritmo da média no papel. Hoje a professora Helena chegou com uma novidade:
 
-> — A partir de agora, o algoritmo de vocês vai virar programa de verdade. E o primeiro pedido é simples: quero que o computador mostre na tela o **cabeçalho do boletim** da turma, assim:
+> — A partir de agora, o algoritmo de vocês vai virar programa de verdade. E o primeiro pedido é simples: quero que o computador mostre na tela o cabeçalho do boletim da turma, assim:
 
 ```text
 ==============================
@@ -31,7 +31,7 @@ A Bia abriu o computador do laboratório e perguntou:
 
 > — Professora, onde eu escrevo isso? No Word?
 
-> — No Word, o computador só guarda o texto. Eu quero que ele **execute** instruções que **mostram** esse texto. Para isso, vamos usar o **Portugol Studio**.
+> — No Word, o computador só guarda o texto. Eu quero que ele execute instruções que mostram esse texto. Para isso, vamos usar o Portugol Studio.
 
 O Caio, do lado, já digitou tudo numa linha só e clicou em vários botões. Apareceu uma mensagem vermelha. Ele olhou para a Bia:
 
@@ -43,33 +43,33 @@ Não quebrou. Neste capítulo, você vai aprender a instalar e usar o Portugol S
 
 ## 2.1 Instalando o Portugol Studio
 
-O **Portugol Studio** é um ambiente de programação gratuito, feito na Universidade do Vale do Itajaí (Univali) para quem está aprendendo. Ele junta, num só programa, um **editor** (onde você escreve), um **interpretador** (que executa o que você escreveu) e um **console** (onde aparece o resultado).
+O Portugol Studio é um ambiente de programação gratuito, feito na Universidade do Vale do Itajaí (Univali) para quem está aprendendo. Ele junta, num só programa, um editor (onde você escreve), um interpretador (que executa o que você escreveu) e um console (onde aparece o resultado).
 
 Você tem duas opções.
 
 ### Opção 1: instalar no computador
 
 1. Acesse o site oficial: <https://univali-lite.github.io/Portugol-Studio/>.
-2. Clique em **Download** e escolha o instalador do seu sistema (Windows, Linux ou macOS). A página de versões fica em <https://github.com/UNIVALI-LITE/Portugol-Studio/releases>; use a versão mais recente.
-3. **Windows:** execute o arquivo `.exe` e clique em **Avançar** até terminar.
+2. Clique em Download e escolha o instalador do seu sistema (Windows, Linux ou macOS). A página de versões fica em <https://github.com/UNIVALI-LITE/Portugol-Studio/releases>; use a versão mais recente.
+3. **Windows:** execute o arquivo `.exe` e clique em Avançar até terminar.
 4. **Linux:** baixe o pacote do seu sistema (por exemplo, `.deb` no Ubuntu e no Linux Mint) e abra-o com dois cliques, ou siga as instruções da página de download.
 5. Abra o Portugol Studio pelo menu de programas.
 
-> **Atenção:** o Portugol Studio precisa do **Java** para funcionar. Os instaladores atuais já trazem o que é necessário. Se aparecer um aviso sobre o Java, peça ajuda ao professor ou ao técnico do laboratório.
+> **Atenção:** o Portugol Studio precisa do Java para funcionar. Os instaladores atuais já trazem o que é necessário. Se aparecer um aviso sobre o Java, peça ajuda ao professor ou ao técnico do laboratório.
 
 ### Opção 2: usar no navegador
 
 Se você não pode instalar programas (no celular, num computador da biblioteca ou num Chromebook), use a versão web: <https://portugol.dev/>. Ela usa a mesma linguagem, roda no navegador e não precisa de instalação.
 
-> **Dica:** na versão web, os programas ficam no navegador. Para não perder o que você fez, use a opção de **salvar** ou **baixar** o arquivo no fim de cada aula.
+> **Dica:** na versão web, os programas ficam no navegador. Para não perder o que você fez, use a opção de salvar ou baixar o arquivo no fim de cada aula.
 
-> **Curiosidade:** os arquivos do Portugol Studio terminam em **`.por`**. Neste repositório você encontra dezenas deles, um para cada exemplo do livro.
+> **Curiosidade:** os arquivos do Portugol Studio terminam em `.por`. Neste repositório você encontra dezenas deles, um para cada exemplo do livro.
 
 ---
 
 ## 2.2 Tour pela interface
 
-Ao abrir o Portugol Studio, você vê a **tela inicial**, com botões para criar um programa novo, abrir um arquivo salvo, ver exemplos e pedir ajuda. Clique em **Programar** (ou no **+** de nova aba) e o editor aparece com um programa pronto.
+Ao abrir o Portugol Studio, você vê a tela inicial, com botões para criar um programa novo, abrir um arquivo salvo, ver exemplos e pedir ajuda. Clique em Programar (ou no + de nova aba) e o editor aparece com um programa pronto.
 
 > **[Figura 2.1 – Tela do editor do Portugol Studio, com as quatro áreas numeradas]**
 
@@ -84,10 +84,10 @@ A tela de programação tem quatro áreas principais:
 
 Mais dois detalhes que ajudam no dia a dia:
 
-- Cada programa aberto fica numa **aba**, como num navegador. Se aparecer um `*` no nome da aba, o programa tem alterações **não salvas**.
-- Abaixo do console existe uma área de **mensagens**, onde o Portugol Studio avisa sobre erros no código (seção 2.7).
+- Cada programa aberto fica numa aba, como num navegador. Se aparecer um `*` no nome da aba, o programa tem alterações não salvas.
+- Abaixo do console existe uma área de mensagens, onde o Portugol Studio avisa sobre erros no código (seção 2.7).
 
-> **Dica:** salve o programa logo no início (botão **Salvar**) com um nome sem espaço e sem acento, como `cabecalho_boletim.por`. Depois, salve de novo a cada alteração importante.
+> **Dica:** salve o programa logo no início (botão Salvar) com um nome sem espaço e sem acento, como `cabecalho_boletim.por`. Depois, salve de novo a cada alteração importante.
 
 ---
 
@@ -105,10 +105,10 @@ programa
 }
 ```
 
-Pense numa **escola**:
+Pense numa escola:
 
-- `programa { ... }` é o **prédio** inteiro. Tudo que faz parte do programa fica dentro dessas chaves.
-- `funcao inicio() { ... }` é a **sala** onde a aula começa. Quando você clica em Executar, o computador vai direto para essa sala e executa, de cima para baixo, os comandos que estão dentro dela.
+- `programa { ... }` é o prédio inteiro. Tudo que faz parte do programa fica dentro dessas chaves.
+- `funcao inicio() { ... }` é a sala onde a aula começa. Quando você clica em Executar, o computador vai direto para essa sala e executa, de cima para baixo, os comandos que estão dentro dela.
 
 | Parte | O que significa | Pode faltar? |
 | --- | --- | --- |
@@ -120,13 +120,13 @@ Pense numa **escola**:
 | `{` depois de `inicio()` | Abre o bloco da função. | Não |
 | `}` e `}` | Fecham, nessa ordem, a função e o programa. | Não |
 
-> **Atenção:** toda chave que abre `{` precisa de uma chave que fecha `}`. Repare na **indentação** (o recuo para a direita): o que está dentro de um bloco fica um passo mais para dentro. O computador não exige isso, mas a indentação mostra, só de olhar, onde cada bloco começa e termina.
+> **Atenção:** toda chave que abre `{` precisa de uma chave que fecha `}`. Repare na indentação (o recuo para a direita): o que está dentro de um bloco fica um passo mais para dentro. O computador não exige isso, mas a indentação mostra, só de olhar, onde cada bloco começa e termina.
 
 ---
 
 ## 2.4 Seu primeiro programa: escreva
 
-O comando **`escreva`** mostra um texto no console. O texto vai entre **aspas duplas**, e as aspas vão entre **parênteses**.
+O comando `escreva` mostra um texto no console. O texto vai entre aspas duplas, e as aspas vão entre parênteses.
 
 **Exemplo 2.1 – Olá, mundo!**
 
@@ -140,7 +140,7 @@ programa
 }
 ```
 
-Ao clicar em **Executar**, o console mostra:
+Ao clicar em Executar, o console mostra:
 
 ```text
 Olá, mundo!
@@ -158,13 +158,13 @@ Olá, mundo!
 | `}` | Fecha a função `inicio`. Quando a execução chega aqui, o programa termina. |
 | `}` | Fecha o programa. |
 
-O texto entre aspas tem um nome: **cadeia de caracteres** (ou só **cadeia**). O `escreva` mostra a cadeia **letra por letra, exatamente como está**: com acentos, espaços, maiúsculas e minúsculas.
+O texto entre aspas tem um nome: cadeia de caracteres (ou só cadeia). O `escreva` mostra a cadeia letra por letra, exatamente como está: com acentos, espaços, maiúsculas e minúsculas.
 
 > **Curiosidade:** mostrar "Olá, mundo!" é uma tradição. Desde os anos 1970, quase todo livro de programação começa assim, em qualquer linguagem.
 
 ### Vários comandos escreva
 
-Um programa pode ter quantos `escreva` você quiser. Eles são executados **de cima para baixo**, um depois do outro.
+Um programa pode ter quantos `escreva` você quiser. Eles são executados de cima para baixo, um depois do outro.
 
 **Exemplo 2.2 – Três comandos escreva**
 
@@ -186,7 +186,7 @@ O que você espera ver? Três linhas? Execute e veja:
 Turma 1ALógica de ProgramaçãoProfessora Helena
 ```
 
-Saiu tudo grudado numa linha só. O `escreva` mostra o texto e **deixa o cursor parado logo depois da última letra**. O próximo `escreva` continua escrevendo dali. Para pular de linha, você precisa pedir. É o assunto da próxima seção.
+Saiu tudo grudado numa linha só. O `escreva` mostra o texto e deixa o cursor parado logo depois da última letra. O próximo `escreva` continua escrevendo dali. Para pular de linha, você precisa pedir. É o assunto da próxima seção.
 
 > **Dica:** o `escreva` também aceita vários textos separados por vírgula: `escreva("Turma ", "1A")` mostra `Turma 1A`. Isso vai ser muito útil a partir do capítulo 3, quando você quiser misturar textos com valores guardados na memória.
 
@@ -194,7 +194,7 @@ Saiu tudo grudado numa linha só. O `escreva` mostra o texto e **deixa o cursor 
 
 ## 2.5 Quebra de linha `\n` e tabulação `\t`
 
-Dentro das aspas, a barra invertida `\` seguida de uma letra forma um **código especial**. Ela não aparece na tela: ela dá uma **ordem** ao console.
+Dentro das aspas, a barra invertida `\` seguida de uma letra forma um código especial. Ela não aparece na tela: ela dá uma ordem ao console.
 
 | Código | Nome | O que faz |
 | --- | --- | --- |
@@ -235,7 +235,7 @@ programa
 }
 ```
 
-E dois `\n` seguidos (`\n\n`) deixam uma **linha em branco**.
+E dois `\n` seguidos (`\n\n`) deixam uma linha em branco.
 
 ### Alinhando com `\t`
 
@@ -287,13 +287,13 @@ Bimestre:       1º
 | `escreva("Disciplina:\tLógica de Programação\n")` | Mostra `Disciplina:`, salta até a próxima coluna de tabulação, mostra o nome da disciplina e pula de linha. |
 | `escreva("Bimestre:\t1º\n")` | `Bimestre:` é mais curto que `Disciplina:`, mas o `\t` salta para a **mesma coluna**. Por isso o `1º` fica alinhado com `Helena`. |
 
-> **Atenção:** o tamanho do salto do `\t` depende do console (normalmente 4 ou 8 posições). Se um rótulo for maior que o salto, ele empurra o valor para a coluna seguinte e o alinhamento se perde. Quando a saída tem que ser **exata**, letra por letra (como nas olimpíadas), prefira espaços.
+> **Atenção:** o tamanho do salto do `\t` depende do console (normalmente 4 ou 8 posições). Se um rótulo for maior que o salto, ele empurra o valor para a coluna seguinte e o alinhamento se perde. Quando a saída tem que ser exata, letra por letra (como nas olimpíadas), prefira espaços.
 
 ---
 
 ## 2.6 Comentários
 
-**Comentários** são anotações para quem lê o código. O computador ignora tudo que está num comentário.
+Comentários são anotações para quem lê o código. O computador ignora tudo que está num comentário.
 
 | Tipo | Como escrever | Até onde vale |
 | --- | --- | --- |
@@ -302,7 +302,7 @@ Bimestre:       1º
 
 Para que servem:
 
-- dizer **o que** o programa faz e **quem** escreveu (no topo do arquivo);
+- dizer o que o programa faz e quem escreveu (no topo do arquivo);
 - separar o código em partes ("moldura", "dados do aluno");
 - explicar um trecho difícil;
 - "desligar" um comando para testar sem ele, sem precisar apagar.
@@ -324,20 +324,20 @@ Esta linha aparece.
 Esta também aparece.
 ```
 
-> **Dica:** comente o **porquê**, não o óbvio. `// mostra o texto` em cima de um `escreva` não ajuda ninguém. `// três espaços para centralizar na moldura` ajuda.
+> **Dica:** comente o porquê, não o óbvio. `// mostra o texto` em cima de um `escreva` não ajuda ninguém. `// três espaços para centralizar na moldura` ajuda.
 
 ---
 
 ## 2.7 Lendo mensagens de erro de sintaxe
 
-Lembra da **sintaxe** (capítulo 1)? São as regras de escrita da linguagem. Quando você quebra uma regra, o Portugol Studio **não executa** o programa: ele mostra uma mensagem na área de mensagens, abaixo do console, e marca a linha do problema no editor.
+Lembra da sintaxe (capítulo 1)? São as regras de escrita da linguagem. Quando você quebra uma regra, o Portugol Studio não executa o programa: ele mostra uma mensagem na área de mensagens, abaixo do console, e marca a linha do problema no editor.
 
 Toda mensagem de erro traz duas informações:
 
-1. **Onde:** o número da **linha** (e às vezes a coluna) em que o Portugol Studio percebeu o problema.
+1. **Onde:** o número da linha (e às vezes a coluna) em que o Portugol Studio percebeu o problema.
 2. **O quê:** uma descrição curta, como "era esperado um `)`" ou "a cadeia não foi fechada".
 
-> **Atenção:** a linha da mensagem é onde o Portugol Studio **percebeu** o erro, e não necessariamente onde ele está. Se você esqueceu de fechar uma chave na linha 5, o aviso pode aparecer só na última linha do arquivo. Se a linha indicada parece certa, olhe a linha **de cima**.
+> **Atenção:** a linha da mensagem é onde o Portugol Studio percebeu o erro, e não necessariamente onde ele está. Se você esqueceu de fechar uma chave na linha 5, o aviso pode aparecer só na última linha do arquivo. Se a linha indicada parece certa, olhe a linha de cima.
 
 Veja o programa que o Caio digitou:
 
@@ -361,20 +361,20 @@ Ele tem dois erros:
 
 O Portugol Studio mostra um erro por vez, na ordem em que encontra. Corrija o primeiro, execute de novo e veja se aparece outro.
 
-> **Dica:** o editor do Portugol Studio pinta as cadeias de uma cor diferente. Se, a partir de certo ponto, **todo o resto** do código ficou da cor de texto, você esqueceu de fechar aspas.
+> **Dica:** o editor do Portugol Studio pinta as cadeias de uma cor diferente. Se, a partir de certo ponto, todo o resto do código ficou da cor de texto, você esqueceu de fechar aspas.
 
 ### Roteiro para corrigir um erro
 
 1. Leia a mensagem inteira, devagar. Anote a linha.
-2. Vá até a linha indicada e confira: aspas abertas **e** fechadas? Parênteses abertos **e** fechados? Nome do comando escrito certo?
+2. Vá até a linha indicada e confira: aspas abertas e fechadas? Parênteses abertos e fechados? Nome do comando escrito certo?
 3. Se a linha estiver certa, confira a linha de cima e as chaves do bloco.
-4. Corrija **um** erro e execute de novo.
+4. Corrija um erro e execute de novo.
 
 ---
 
 ## Testes de mesa
 
-Nos programas deste capítulo não há contas nem valores guardados. O que muda a cada comando é **o que está no console** e **onde está o cursor**. Por isso, o teste de mesa acompanha o console. Nas tabelas, o símbolo `▌` marca a posição do cursor, e `<br>` separa as linhas da tela.
+Nos programas deste capítulo não há contas nem valores guardados. O que muda a cada comando é o que está no console e onde está o cursor. Por isso, o teste de mesa acompanha o console. Nas tabelas, o símbolo `▌` marca a posição do cursor, e `<br>` separa as linhas da tela.
 
 ### Teste 1 – Cabeçalho com `\n`
 
@@ -398,7 +398,7 @@ programa
 | 3 | `escreva("1A\n")` | `BOLETIM`<br>`Turma: 1A`<br>`▌` | Linha 3, início |
 | 4 | `escreva("Fim")` | `BOLETIM`<br>`Turma: 1A`<br>`Fim▌` | Linha 3, depois de `Fim` |
 
-O passo 2 é o mais importante: como `"Turma: "` não termina com `\n`, o cursor fica na mesma linha, e o `1A` do passo 3 aparece **ao lado** de `Turma:`. Esse é o truque para montar uma linha com vários `escreva`.
+O passo 2 é o mais importante: como `"Turma: "` não termina com `\n`, o cursor fica na mesma linha, e o `1A` do passo 3 aparece ao lado de `Turma:`. Esse é o truque para montar uma linha com vários `escreva`.
 
 ### Teste 2 – O cabeçalho do Caio
 
@@ -444,7 +444,7 @@ programa
 | 1 | `escreva("Nome:\tBia\n\n")` | `Nome:   Bia`<br>(linha em branco)<br>`▌` | Linha 3, início |
 | 2 | `escreva("Nota:\t9.5\n")` | `Nome:   Bia`<br>(linha em branco)<br>`Nota:   9.5`<br>`▌` | Linha 4, início |
 
-O `\n\n` do passo 1 pulou **duas** vezes: a primeira termina a linha de `Bia`; a segunda deixa a linha 2 vazia. O `\t` levou `Bia` e `9.5` para a mesma coluna.
+O `\n\n` do passo 1 pulou duas vezes: a primeira termina a linha de `Bia`; a segunda deixa a linha 2 vazia. O `\t` levou `Bia` e `9.5` para a mesma coluna.
 
 > **Dica:** quando a saída do seu programa não bate com o esperado, faça este teste de mesa comando por comando. Quase sempre o problema é um `\n` a mais ou a menos.
 
@@ -454,7 +454,7 @@ O `\n\n` do passo 1 pulou **duas** vezes: a primeira termina a linha de `Bia`; a
 
 **1. Esquecer as aspas, ou fechar só uma.**
 `escreva(Olá)` ou `escreva("Olá)`. Sem aspas, o Portugol Studio acha que `Olá` é um nome de algo que ele não conhece. Com uma aspa só, a cadeia nunca termina.
-**Como corrigir:** toda cadeia começa **e** termina com aspas duplas: `escreva("Olá")`.
+**Como corrigir:** toda cadeia começa e termina com aspas duplas: `escreva("Olá")`.
 
 **2. Esquecer o parêntese ou colocá-lo dentro das aspas.**
 `escreva("Olá"` ou `escreva("Olá)`.
@@ -466,18 +466,18 @@ O Caio escreveu `Escreva`, `escreve`, `escrever` e até `escreval` (que é de ou
 
 **4. Colocar acento nas palavras da linguagem.**
 `função início()` não funciona.
-**Como corrigir:** as palavras da linguagem são sem acento: `funcao inicio()`. Acento só **dentro das aspas**, no texto que aparece na tela.
+**Como corrigir:** as palavras da linguagem são sem acento: `funcao inicio()`. Acento só dentro das aspas, no texto que aparece na tela.
 
 **5. Usar a barra errada.**
 `"Olá/n"` mostra `Olá/n` na tela, literalmente.
-**Como corrigir:** os códigos especiais usam a **barra invertida**: `\n` e `\t`.
+**Como corrigir:** os códigos especiais usam a barra invertida: `\n` e `\t`.
 
 **6. Esquecer de fechar uma chave.**
 O programa fica com `{` a mais, e o erro aparece lá no fim do arquivo.
 **Como corrigir:** conte as chaves: o número de `{` precisa ser igual ao de `}`. A indentação ajuda a ver qual bloco ficou aberto.
 
 **7. Escrever comandos fora da função inicio.**
-O Caio colocou o `escreva` entre `programa {` e `funcao inicio()`. O Portugol Studio reclama, porque comandos só podem ficar **dentro** de uma função.
+O Caio colocou o `escreva` entre `programa {` e `funcao inicio()`. O Portugol Studio reclama, porque comandos só podem ficar dentro de uma função.
 **Como corrigir:** todo `escreva` deste capítulo vai entre as chaves de `funcao inicio()`.
 
 **8. Esperar que cada escreva pule de linha sozinho.**
@@ -488,7 +488,7 @@ O Caio colocou o `escreva` entre `programa {` e `funcao inicio()`. O Portugol St
 
 ## Para pensar
 
-Sem executar, escreva no caderno **exatamente** o que este programa mostra, incluindo linhas em branco. Use um quadradinho para cada espaço, se precisar.
+Sem executar, escreva no caderno exatamente o que este programa mostra, incluindo linhas em branco. Use um quadradinho para cada espaço, se precisar.
 
 ```portugol
 programa
@@ -526,14 +526,14 @@ ___
 
 **2.** Explique, com suas palavras, o que fazem os códigos `\n` e `\t`. Dê um exemplo de uso de cada um.
 
-**3.** Quais destas linhas **aparecem** no console e quais são comentários? Justifique.
+**3.** Quais destas linhas aparecem no console e quais são comentários? Justifique.
 
 a) `escreva("Bom dia!\n")`
 b) `// escreva("Boa tarde!\n")`
 c) `/* escreva("Boa noite!\n") */`
 d) `escreva("// isso não é comentário\n")`
 
-**4.** Para cada linha, diga se está **correta** ou **errada**. Se estiver errada, corrija.
+**4.** Para cada linha, diga se está correta ou errada. Se estiver errada, corrija.
 
 a) `escreva("Olá, turma!")`
 b) `Escreva("Olá, turma!")`
@@ -554,7 +554,7 @@ Suco            R$ 4,00
 Pão de queijo   R$ 3,50
 ```
 
-**7.** Reescreva o programa abaixo usando **um único** comando `escreva`, sem mudar o que aparece na tela.
+**7.** Reescreva o programa abaixo usando um único comando `escreva`, sem mudar o que aparece na tela.
 
 ```portugol
 programa
@@ -574,7 +574,7 @@ programa
 
 ### Desafio
 
-**10.** Faça um programa que mostre uma **carteirinha de estudante** com moldura, exatamente assim:
+**10.** Faça um programa que mostre uma carteirinha de estudante com moldura, exatamente assim:
 
 ```text
 +--------------------------+
@@ -584,7 +584,7 @@ programa
 +--------------------------+
 ```
 
-**11.** O programa do Caio abaixo tem **três** erros de sintaxe. Encontre os três, explique cada um e escreva o programa corrigido.
+**11.** O programa do Caio abaixo tem três erros de sintaxe. Encontre os três, explique cada um e escreva o programa corrigido.
 
 ```portugol erro
 programa
@@ -613,19 +613,19 @@ programa
 }
 ```
 
-**13.** Desenhe uma **casa** com caracteres no console, usando só `escreva` e `\n`. A casa precisa ter telhado, paredes e uma porta.
+**13.** Desenhe uma casa com caracteres no console, usando só `escreva` e `\n`. A casa precisa ter telhado, paredes e uma porta.
 
-> **Dica:** para o telhado você vai querer a barra invertida `\`. Como ela começa os códigos especiais, para mostrar **uma** barra invertida na tela é preciso escrever **duas** dentro das aspas: `escreva("\\")` mostra `\`. Se a barra invertida for o último caractere da linha, coloque o `\n` como outro item: `escreva("/\\", "\n")`.
+> **Dica:** para o telhado você vai querer a barra invertida `\`. Como ela começa os códigos especiais, para mostrar uma barra invertida na tela é preciso escrever duas dentro das aspas: `escreva("\\")` mostra `\`. Se a barra invertida for o último caractere da linha, coloque o `\n` como outro item: `escreva("/\\", "\n")`.
 
 ---
 
 ## Treino olímpico
 
-Muitos problemas de olimpíada são corrigidos por um **juiz automático**: um programa que compara a saída do seu programa com a saída esperada, **caractere por caractere**. Uma letra maiúscula no lugar de minúscula, um espaço a mais no fim da linha ou um `\n` faltando bastam para a resposta ser considerada errada. Estes dois problemas treinam exatamente isso. Como você ainda não sabe ler dados do teclado, eles não têm entrada: a saída é sempre a mesma.
+Muitos problemas de olimpíada são corrigidos por um juiz automático: um programa que compara a saída do seu programa com a saída esperada, caractere por caractere. Uma letra maiúscula no lugar de minúscula, um espaço a mais no fim da linha ou um `\n` faltando bastam para a resposta ser considerada errada. Estes dois problemas treinam exatamente isso. Como você ainda não sabe ler dados do teclado, eles não têm entrada: a saída é sempre a mesma.
 
 ### Problema 1 – Placar eletrônico
 
-O ginásio da escola ganhou um placar eletrônico que mostra o resultado do jogo numa moldura. A final do interclasse terminou com a turma **1A** vencendo a **1B** por **3 a 2**, e o professor de Educação Física pediu à Bia um programa que mostre o placar exatamente como no modelo.
+O ginásio da escola ganhou um placar eletrônico que mostra o resultado do jogo numa moldura. A final do interclasse terminou com a turma 1A vencendo a 1B por 3 a 2, e o professor de Educação Física pediu à Bia um programa que mostre o placar exatamente como no modelo.
 
 - **Tarefa:** escrever um programa que mostre o placar abaixo.
 - **Entrada:** não há.
@@ -640,12 +640,12 @@ O ginásio da escola ganhou um placar eletrônico que mostra o resultado do jogo
 
 ### Problema 2 – Troféu em ASCII
 
-Para comemorar o título, a turma quer imprimir um troféu feito só com caracteres do teclado (esse tipo de desenho se chama **arte ASCII**).
+Para comemorar o título, a turma quer imprimir um troféu feito só com caracteres do teclado (esse tipo de desenho se chama arte ASCII).
 
 - **Tarefa:** escrever um programa que mostre o troféu abaixo.
 - **Entrada:** não há.
 - **Saída:** exatamente as 7 linhas do exemplo, cada uma terminada com quebra de linha. Os espaços do começo de cada linha fazem parte da saída; não pode haver espaço no fim das linhas.
-- **Restrições:** use apenas o comando `escreva`, com **no máximo 3** comandos no programa.
+- **Restrições:** use apenas o comando `escreva`, com no máximo 3 comandos no programa.
 
 | Exemplo | Entrada | Saída |
 | --- | --- | --- |
@@ -657,12 +657,12 @@ Para comemorar o título, a turma quer imprimir um troféu feito só com caracte
 
 ## Resumo do capítulo
 
-- O **Portugol Studio** junta editor, interpretador e console. Pode ser instalado (Windows, Linux, macOS) ou usado no navegador em <https://portugol.dev/>. Os arquivos terminam em `.por`.
-- A interface tem **editor**, **barra de botões** (executar, parar, salvar), **console** e **árvore de símbolos**. Um `*` na aba indica alterações não salvas.
+- O Portugol Studio junta editor, interpretador e console. Pode ser instalado (Windows, Linux, macOS) ou usado no navegador em <https://portugol.dev/>. Os arquivos terminam em `.por`.
+- A interface tem editor, barra de botões (executar, parar, salvar), console e árvore de símbolos. Um `*` na aba indica alterações não salvas.
 - Todo programa tem a estrutura `programa { funcao inicio() { ... } }`. A execução começa em `inicio` e segue de cima para baixo.
 - `escreva("texto")` mostra o texto entre aspas no console, exatamente como está, e deixa o cursor logo depois do último caractere.
 - `\n` pula para a linha de baixo; `\n\n` deixa uma linha em branco; `\t` salta para a próxima coluna de tabulação.
 - Comentários (`//` para uma linha, `/* */` para várias) são ignorados pelo computador e servem para explicar o código.
-- Uma **mensagem de erro** informa a linha onde o problema foi percebido e uma descrição. Se a linha parecer certa, olhe a de cima. Corrija um erro por vez.
-- No teste de mesa de um programa só com `escreva`, acompanhe **o console e a posição do cursor** a cada comando.
-- Em olimpíadas, a saída é conferida **caractere por caractere**: espaços, maiúsculas e quebras de linha contam.
+- Uma mensagem de erro informa a linha onde o problema foi percebido e uma descrição. Se a linha parecer certa, olhe a de cima. Corrija um erro por vez.
+- No teste de mesa de um programa só com `escreva`, acompanhe o console e a posição do cursor a cada comando.
+- Em olimpíadas, a saída é conferida caractere por caractere: espaços, maiúsculas e quebras de linha contam.

@@ -8,7 +8,7 @@
 | 2 | 2 | 3 | 8 | V: repete |
 | 3 | 3 | 0 | 8 | F: sai |
 
-O truque só funciona porque somar o sentinela 0 é inofensivo. Se o sentinela fosse -1, ou se o programa **contasse** os valores, o `faca-enquanto` processaria o sentinela, e o resultado estaria errado. Por isso, com sentinela, o `enquanto` com leitura antes do laço continua sendo o padrão mais seguro.
+O truque só funciona porque somar o sentinela 0 é inofensivo. Se o sentinela fosse -1, ou se o programa contasse os valores, o `faca-enquanto` processaria o sentinela, e o resultado estaria errado. Por isso, com sentinela, o `enquanto` com leitura antes do laço continua sendo o padrão mais seguro.
 
 **1.** a) 4 vezes (x vale 1, 2, 3, 4 no início de cada volta) b) 1 vez c) 0 vezes
 
@@ -308,7 +308,7 @@ programa
 }
 ```
 
-Comentário: para desfazer a última venda, é preciso guardar o valor dela (`ultima`). Depois de desfazer, `ultima` volta a 0, para que a mesma venda não seja desfeita duas vezes. Desfazer **várias** vendas seguidas exigiria guardar todas, o que só fica fácil com vetores (capítulo 12).
+Comentário: para desfazer a última venda, é preciso guardar o valor dela (`ultima`). Depois de desfazer, `ultima` volta a 0, para que a mesma venda não seja desfeita duas vezes. Desfazer várias vendas seguidas exigiria guardar todas, o que só fica fácil com vetores (capítulo 12).
 
 **13.**
 
@@ -353,7 +353,7 @@ programa
 | 3 | 45 | 5 | 455 | 4 |
 | 4 | 4 | 4 | 4554 | 0 |
 
-Comentário: o laço trabalha numa **cópia**, porque ele destrói o número dígito a dígito, e o original é necessário na comparação final.
+Comentário: o laço trabalha numa cópia, porque ele destrói o número dígito a dígito, e o original é necessário na comparação final.
 
 ### Treino olímpico
 
@@ -444,4 +444,4 @@ Teste de mesa com o exemplo 1:
 | 4 | 4 | 15 | 10 | 5 | 4 | V |
 | 5 | 5 | 5 | 5 | 0 | 5 | F: sai |
 
-Saída: `5`. Para 40, o laço entrega 20 e 20: `2`. Comentário: como V é pelo menos 5, sempre há pelo menos uma cédula, e o `faca-enquanto` cabe certinho. A estratégia de "sempre a maior cédula possível" se chama **algoritmo guloso**. Ela funciona para as cédulas do real, mas não para qualquer conjunto: com cédulas de 1, 3 e 4, o guloso entregaria 4 + 1 + 1 para o valor 6, quando 3 + 3 seria melhor.
+Saída: `5`. Para 40, o laço entrega 20 e 20: `2`. Comentário: como V é pelo menos 5, sempre há pelo menos uma cédula, e o `faca-enquanto` cabe certinho. A estratégia de "sempre a maior cédula possível" se chama algoritmo guloso. Ela funciona para as cédulas do real, mas não para qualquer conjunto: com cédulas de 1, 3 e 4, o guloso entregaria 4 + 1 + 1 para o valor 6, quando 3 + 3 seria melhor.

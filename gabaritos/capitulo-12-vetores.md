@@ -1,6 +1,6 @@
 # Gabarito comentado – Capítulo 12 – Vetores
 
-**Para pensar.** O programa **inverte** o vetor no lugar. A saída é `5 4 3 2 1`.
+**Para pensar.** O programa inverte o vetor no lugar. A saída é `5 4 3 2 1`.
 
 | Passo | i | N - 1 - i | Troca | Vetor depois da volta |
 | --- | --- | --- | --- | --- |
@@ -9,7 +9,7 @@
 | 3 | 1 | 3 | v[1] ↔ v[3] | 5 4 3 2 1 |
 | 4 | 2 | – | `2 < 5 / 2` é falso (5 / 2 = 2): sai | 5 4 3 2 1 |
 
-O laço vai só até a metade porque cada volta troca **dois** elementos, um do começo e um do fim. Se fosse até o fim, a segunda metade das trocas "desfaria" a primeira, e o vetor voltaria ao original. O elemento do meio (o 3) fica onde está. As três linhas com `aux` são a troca com variável auxiliar do capítulo 3.
+O laço vai só até a metade porque cada volta troca dois elementos, um do começo e um do fim. Se fosse até o fim, a segunda metade das trocas "desfaria" a primeira, e o vetor voltaria ao original. O elemento do meio (o 3) fica onde está. As três linhas com `aux` são a troca com variável auxiliar do capítulo 3.
 
 **1.** a) 4 b) 42 c) 31 d) `v[4]` = 23 e) não existe: erro de execução (índices de 0 a 5)
 
@@ -65,7 +65,7 @@ programa
 }
 ```
 
-Comentário: repare na diferença entre "números pares" (`v[i] % 2 == 0`, olha o **valor**) e "índices pares" (`i += 2`, olha a **posição**).
+Comentário: repare na diferença entre "números pares" (`v[i] % 2 == 0`, olha o valor) e "índices pares" (`i += 2`, olha a posição).
 
 **6.**
 
@@ -99,7 +99,7 @@ programa
 }
 ```
 
-Comentário: a soma pode ser feita no mesmo laço da leitura. O que **não** pode é a comparação com a média, que só existe depois de ler tudo.
+Comentário: a soma pode ser feita no mesmo laço da leitura. O que não pode é a comparação com a média, que só existe depois de ler tudo.
 
 **7.**
 
@@ -202,7 +202,7 @@ programa
 }
 ```
 
-Comentário: o vetor não muda; só a ordem em que é **percorrido**. O laço começa no último índice (`N - 1`) e desce até 0.
+Comentário: o vetor não muda; só a ordem em que é percorrido. O laço começa no último índice (`N - 1`) e desce até 0.
 
 **10.**
 
@@ -244,7 +244,7 @@ programa
 }
 ```
 
-Comentário: cada número é contado só na sua **primeira** aparição. O laço de dentro olha só as posições **anteriores** a `i` (`j < i`). Laços aninhados (capítulo 11) com vetores são muito comuns.
+Comentário: cada número é contado só na sua primeira aparição. O laço de dentro olha só as posições anteriores a `i` (`j < i`). Laços aninhados (capítulo 11) com vetores são muito comuns.
 
 **11.**
 
@@ -425,7 +425,7 @@ Teste de mesa com o exemplo 1 (C = 3; votos 2, 1, 2, 3, 2, 9, 1):
 | 6 | 9 | F (nulo) | 1 | 3 | 1 |
 | 7 | 1 | V | 2 | 3 | 1 |
 
-Depois, a busca do maior: começa com o candidato 1 (2 votos); o 2 tem 3 > 2 e assume; o 3 tem 1. Saída: `2 3`. Comentário: o vetor é declarado com o tamanho **máximo** permitido pelas restrições (10 candidatos, mais a posição 0, que não é usada), porque o tamanho precisa ser constante. No exemplo 2, os dois empatam com 2 votos; como a comparação é `>` (e não `>=`), o candidato 2 não toma o lugar do 1, e o desempate pelo menor número sai de graça.
+Depois, a busca do maior: começa com o candidato 1 (2 votos); o 2 tem 3 > 2 e assume; o 3 tem 1. Saída: `2 3`. Comentário: o vetor é declarado com o tamanho máximo permitido pelas restrições (10 candidatos, mais a posição 0, que não é usada), porque o tamanho precisa ser constante. No exemplo 2, os dois empatam com 2 votos; como a comparação é `>` (e não `>=`), o candidato 2 não toma o lugar do 1, e o desempate pelo menor número sai de graça.
 
 **Problema 2.**
 

@@ -165,9 +165,9 @@ for (let i = 0; i < N; i++) {
 }
 ```
 
-Com 3, a saída é `#.#`, `.#.` e `#.#`. Comentário: a variável `linha` é declarada **dentro** do laço de fora, então começa vazia a cada linha, como o `soma = 0.0` do capítulo 11.
+Com 3, a saída é `#.#`, `.#.` e `#.#`. Comentário: a variável `linha` é declarada dentro do laço de fora, então começa vazia a cada linha, como o `soma = 0.0` do capítulo 11.
 
-**12.** Em JavaScript, `nota = 10` dentro do `if` é uma **atribuição**: guarda 10 em `nota` e o valor da expressão é 10, que conta como verdadeiro. Então o `if` sempre entra, e ainda estraga a nota original. O Portugol Studio recusava `se (x = 5)`; o JavaScript aceita em silêncio. Correção: `if (nota === 10)`.
+**12.** Em JavaScript, `nota = 10` dentro do `if` é uma atribuição: guarda 10 em `nota` e o valor da expressão é 10, que conta como verdadeiro. Então o `if` sempre entra, e ainda estraga a nota original. O Portugol Studio recusava `se (x = 5)`; o JavaScript aceita em silêncio. Correção: `if (nota === 10)`.
 
 **13.**
 
@@ -272,4 +272,4 @@ Teste de mesa com o exemplo 2 (N = 91), mostrando só os divisores testados até
 | 7 | 8 a 9 | true | ≠ 0 | false |
 | 8 | 10 | false: sai | | false |
 
-Saída: `N`. Comentário: a última linha usa o **operador ternário** `condição ? valorSeVerdadeiro : valorSeFalso`, um `if/else` em forma de expressão, muito comum em JavaScript. `primo ? "S" : "N"` lê-se "se primo, então S, senão N". O mesmo resultado sai com um `if/else` comum.
+Saída: `N`. Comentário: a última linha usa o operador ternário `condição ? valorSeVerdadeiro : valorSeFalso`, um `if/else` em forma de expressão, muito comum em JavaScript. `primo ? "S" : "N"` lê-se "se primo, então S, senão N". O mesmo resultado sai com um `if/else` comum.

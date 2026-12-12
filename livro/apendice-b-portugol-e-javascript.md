@@ -61,7 +61,7 @@ Os blocos de JavaScript foram executados no Node.js 22, com `prompt()` simulado,
 | `tp.cadeia_para_inteiro("42", 10)` | `parseInt("42")` | `parseInt("42")` | `42` |
 | `tp.cadeia_para_real("7.5")` | `Number("7.5")` | `Number("7.5")` | `7.5` |
 
-> **Curiosidade:** em JavaScript, uma `string` aceita `c[i]` para **ler** um caractere, coisa que o Portugol Studio recusa. Mas não dá para **trocar** um caractere assim: `c[0] = "X"` não muda nada.
+> **Curiosidade:** em JavaScript, uma `string` aceita `c[i]` para ler um caractere, coisa que o Portugol Studio recusa. Mas não dá para trocar um caractere assim: `c[0] = "X"` não muda nada.
 
 ---
 

@@ -13,7 +13,7 @@ Ao final deste capítulo, você será capaz de:
 
 ## Situação-problema: o boletim no navegador
 
-No capítulo 16, o boletim foi para o JavaScript, mas só calculava a média. Falta a parte mais importante, a que os pais leem primeiro: **aprovado, recuperação ou reprovado**, com a regra da frequência do capítulo 7. E falta o menu do capítulo 10, que repete até a professora escolher sair.
+No capítulo 16, o boletim foi para o JavaScript, mas só calculava a média. Falta a parte mais importante, a que os pais leem primeiro: aprovado, recuperação ou reprovado, com a regra da frequência do capítulo 7. E falta o menu do capítulo 10, que repete até a professora escolher sair.
 
 A Bia abriu o capítulo 7 ao lado do editor:
 
@@ -86,7 +86,7 @@ O `escolha` do capítulo 8 se chama `switch`:
 | `pare` | `break;` |
 | `caso contrario:` | `default:` |
 
-O "vazamento" sem `break` é idêntico ao do Portugol. A diferença importante é **outra**: o `switch` compara com `===` (seção 17.2), e o `prompt` devolve **texto**. Por isso, o valor lido precisa ser convertido antes do `switch`.
+O "vazamento" sem `break` é idêntico ao do Portugol. A diferença importante é outra: o `switch` compara com `===` (seção 17.2), e o `prompt` devolve texto. Por isso, o valor lido precisa ser convertido antes do `switch`.
 
 **Exemplo 17.2 – Dia da semana com switch**
 
@@ -114,7 +114,7 @@ switch (n) {
 
 Com `1`, a saída é `domingo`; com `4`, `dia útil`; com `9`, `invalido`. Os casos empilhados (2 a 6) funcionam como no capítulo 8.
 
-> **Atenção:** no JavaScript, o `switch` aceita qualquer tipo, inclusive textos (`case "S":`) e números com casas decimais. As restrições do Portugol Studio (só `inteiro` e `caracter`) não existem aqui. Mas o tipo do valor e o do `case` precisam ser **iguais**: `case 1:` não pega o texto `"1"`.
+> **Atenção:** no JavaScript, o `switch` aceita qualquer tipo, inclusive textos (`case "S":`) e números com casas decimais. As restrições do Portugol Studio (só `inteiro` e `caracter`) não existem aqui. Mas o tipo do valor e o do `case` precisam ser iguais: `case 1:` não pega o texto `"1"`.
 
 ---
 
@@ -141,7 +141,7 @@ O `==` parece mais "amigável", mas as conversões automáticas que ele faz prod
 
 Repare nas três primeiras linhas: 0 é "igual" a `""` e a `"0"`, mas `""` e `"0"` não são iguais entre si. Com regras assim, é impossível ter certeza do que um programa faz.
 
-> **Dica:** use **sempre** `===` e `!==`. Converta os valores para o tipo certo **antes** de comparar (`Number(...)` logo na leitura, capítulo 16). Assim, a comparação estrita funciona como o `==` do Portugol, que nunca misturava tipos.
+> **Dica:** use sempre `===` e `!==`. Converta os valores para o tipo certo antes de comparar (`Number(...)` logo na leitura, capítulo 16). Assim, a comparação estrita funciona como o `==` do Portugol, que nunca misturava tipos.
 
 > **Curiosidade:** o `==` existe desde a primeira versão do JavaScript, de 1995, escrita em apenas dez dias. O `===` foi acrescentado depois, justamente para corrigir as surpresas do `==`. Como milhões de páginas já usavam o `==`, ele nunca pôde ser removido.
 
@@ -158,7 +158,7 @@ Repare nas três primeiras linhas: 0 é "igual" a `""` e a `"0"`, mas `""` e `"0
 As três funcionam exatamente como no Portugol: o `while` testa antes, o `do...while` testa depois (executa pelo menos uma vez) e o `for` junta inicialização, condição e atualização. Os detalhes de escrita:
 
 - No `do...while`, o `;` depois do `while (...)` é permitido (e comum). No Portugol, era erro.
-- No `for`, a variável de controle é declarada com **`let`** (não com `const`, porque ela muda a cada volta). Como no Portugol, ela só existe dentro do laço.
+- No `for`, a variável de controle é declarada com `let` (não com `const`, porque ela muda a cada volta). Como no Portugol, ela só existe dentro do laço.
 
 **Exemplo 17.3 – Soma de 1 a N com for**
 
@@ -231,7 +231,7 @@ Até logo, professora!
 | `do { ... } while (nota < 0 \|\| nota > 10);` | A validação do capítulo 10, com `\|\|` no lugar do `ou`. |
 | `} while (opcao !== 0);` | Repete o menu enquanto a opção não for 0. Comparação estrita, número com número. |
 
-> **Atenção:** no navegador, um laço infinito **trava a aba**: a página para de responder, e o navegador acaba oferecendo "Sair da página". Feche a aba e corrija o código. Antes de executar um laço novo, pergunte-se, como no capítulo 9: "o que faz esta condição ficar falsa um dia?".
+> **Atenção:** no navegador, um laço infinito trava a aba: a página para de responder, e o navegador acaba oferecendo "Sair da página". Feche a aba e corrija o código. Antes de executar um laço novo, pergunte-se, como no capítulo 9: "o que faz esta condição ficar falsa um dia?".
 
 ---
 
@@ -295,7 +295,7 @@ O Teste 2.
 **Como corrigir:** converta com `Number` antes do `switch`, ou use `case "1":`.
 
 **3. Escrever a comparação dupla.**
-`if (5 <= media < 7)`. Em JavaScript, isso **não dá erro**: `5 <= media` vira `true` ou `false`, que é convertido em 1 ou 0 e comparado com 7. Como 1 e 0 são sempre menores que 7, a condição é **sempre verdadeira**.
+`if (5 <= media < 7)`. Em JavaScript, isso não dá erro: `5 <= media` vira `true` ou `false`, que é convertido em 1 ou 0 e comparado com 7. Como 1 e 0 são sempre menores que 7, a condição é sempre verdadeira.
 **Como corrigir:** `if (media >= 5 && media < 7)`.
 
 **4. Usar & ou | sozinhos.**
@@ -307,7 +307,7 @@ O Teste 2.
 **Como corrigir:** `else if`, com espaço.
 
 **6. Ponto e vírgula depois da condição.**
-`if (media >= 7); { ... }` não dá erro em JavaScript: o `;` vira um comando vazio, e o bloco executa **sempre**. É pior que no Portugol, que pelo menos recusava.
+`if (media >= 7); { ... }` não dá erro em JavaScript: o `;` vira um comando vazio, e o bloco executa sempre. É pior que no Portugol, que pelo menos recusava.
 **Como corrigir:** nunca coloque `;` logo depois do `)` de `if`, `while` ou `for`.
 
 **7. Declarar a variável do for com const.**
@@ -438,6 +438,6 @@ Três problemas já resolvidos em Portugol, agora em JavaScript. Os enunciados c
 
 - `se`/`senao se`/`senao` viram `if`/`else if`/`else`; `e`, `ou`, `nao` viram `&&`, `||`, `!`.
 - `escolha`/`caso`/`pare`/`caso contrario` viram `switch`/`case`/`break`/`default`. O `switch` compara com `===`: converta o `prompt` antes.
-- Use **sempre `===` e `!==`**. O `==` converte tipos e produz surpresas como `0 == ""`.
+- Use sempre `===` e `!==`. O `==` converte tipos e produz surpresas como `0 == ""`.
 - `enquanto` → `while`; `faca...enquanto` → `do...while`; `para` → `for (let i = ...; ...; ...)`.
-- Erros que eram de compilação no Portugol (`5 <= x < 7`, `if (x = 10)`, `;` depois da condição) **não dão erro** em JavaScript: o programa roda e erra em silêncio. Testes de mesa ficam ainda mais importantes.
+- Erros que eram de compilação no Portugol (`5 <= x < 7`, `if (x = 10)`, `;` depois da condição) não dão erro em JavaScript: o programa roda e erra em silêncio. Testes de mesa ficam ainda mais importantes.

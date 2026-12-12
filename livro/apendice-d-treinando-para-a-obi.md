@@ -1,6 +1,6 @@
 # Apêndice D – Como treinar para olimpíadas de programação
 
-Desde o capítulo 1, todo capítulo terminou com uma seção de **Treino olímpico**, com problemas que trazem uma história, uma tarefa, a entrada, a saída, as restrições e exemplos. Este apêndice explica de onde vem esse formato, como funciona a principal olimpíada de programação do Brasil e como usar os problemas do livro para treinar.
+Desde o capítulo 1, todo capítulo terminou com uma seção de Treino olímpico, com problemas que trazem uma história, uma tarefa, a entrada, a saída, as restrições e exemplos. Este apêndice explica de onde vem esse formato, como funciona a principal olimpíada de programação do Brasil e como usar os problemas do livro para treinar.
 
 > **Atenção:** as regras de uma olimpíada mudam de um ano para outro. As informações abaixo foram conferidas no site oficial da OBI em dezembro de 2026. Antes de se inscrever, leia o regulamento do ano no site oficial.
 
@@ -8,7 +8,7 @@ Desde o capítulo 1, todo capítulo terminou com uma seção de **Treino olímpi
 
 ## D.1 A OBI
 
-A **Olimpíada Brasileira de Informática (OBI)** é promovida pela Sociedade Brasileira de Computação e organizada pelo Instituto de Computação da Unicamp. O site oficial é `olimpiada.ic.unicamp.br`. A inscrição é feita pela escola, que indica um professor como coordenador local.
+A Olimpíada Brasileira de Informática (OBI) é promovida pela Sociedade Brasileira de Computação e organizada pelo Instituto de Computação da Unicamp. O site oficial é `olimpiada.ic.unicamp.br`. A inscrição é feita pela escola, que indica um professor como coordenador local.
 
 Ela tem duas modalidades:
 
@@ -19,7 +19,7 @@ Ela tem duas modalidades:
 
 Cada estudante participa de uma só modalidade e um só nível. A competição tem várias fases, da escola até a fase nacional, e as melhores pontuações recebem medalhas. Os melhores colocados podem ser convidados para os treinamentos e as seletivas das olimpíadas internacionais de informática.
 
-Os problemas dos capítulos 1 a 4 (os "desafios de lógica", resolvidos no papel) treinam para a **Iniciação**. A partir do capítulo 5, quando o `leia` entrou, os problemas treinam para a **Programação**.
+Os problemas dos capítulos 1 a 4 (os "desafios de lógica", resolvidos no papel) treinam para a Iniciação. A partir do capítulo 5, quando o `leia` entrou, os problemas treinam para a Programação.
 
 ---
 
@@ -37,7 +37,7 @@ Na prova de 2026 do Nível Júnior, por exemplo, foram 2 horas para 3 tarefas, c
 | **Subtarefas** | A tarefa é dividida em partes, cada uma com restrições menores. Resolver só os casos pequenos já garante parte dos pontos. |
 | **Várias submissões** | Você pode enviar até 50 vezes por tarefa. Vale a melhor nota de cada subtarefa. |
 
-> **Dica:** leia as **restrições** antes de começar. Elas dizem o tamanho das entradas e, portanto, quão rápido o programa precisa ser. Com N até 100, quase qualquer solução serve. Com N até 1 000 000, dois laços aninhados de 1 até N (capítulo 11) são lentos demais.
+> **Dica:** leia as restrições antes de começar. Elas dizem o tamanho das entradas e, portanto, quão rápido o programa precisa ser. Com N até 100, quase qualquer solução serve. Com N até 1 000 000, dois laços aninhados de 1 até N (capítulo 11) são lentos demais.
 
 ---
 
@@ -100,12 +100,12 @@ Com a entrada `90` e `40`, as três versões mostram `3`. Para testar a versão 
 
 ## D.4 Antes de enviar: lista de conferência
 
-1. O programa mostra **só** o que a seção "Saída" pede? Nada de "Digite", "Resultado:" ou espaços a mais.
-2. Rodou com **todos** os exemplos do enunciado, comparando a saída caractere por caractere?
-3. Testou os **casos extremos** das restrições? O menor valor (N = 1, uma lista com um só elemento, zero) e o maior.
-4. As variáveis comportam o **maior valor** possível? Em Portugol, `inteiro` vai até pouco mais de 2 bilhões. Em JavaScript, `number` é exato até cerca de 9 quatrilhões (2^53).
-5. O programa é **rápido o bastante** para o maior N? Conte quantas voltas os laços dão no pior caso. Como regra prática, algumas dezenas de milhões de operações por segundo é um bom limite para JavaScript.
-6. Se não conseguiu a solução completa, envie uma que resolva **pelo menos as subtarefas menores**. Ponto parcial é ponto.
+1. O programa mostra só o que a seção "Saída" pede? Nada de "Digite", "Resultado:" ou espaços a mais.
+2. Rodou com todos os exemplos do enunciado, comparando a saída caractere por caractere?
+3. Testou os casos extremos das restrições? O menor valor (N = 1, uma lista com um só elemento, zero) e o maior.
+4. As variáveis comportam o maior valor possível? Em Portugol, `inteiro` vai até pouco mais de 2 bilhões. Em JavaScript, `number` é exato até cerca de 9 quatrilhões (2^53).
+5. O programa é rápido o bastante para o maior N? Conte quantas voltas os laços dão no pior caso. Como regra prática, algumas dezenas de milhões de operações por segundo é um bom limite para JavaScript.
+6. Se não conseguiu a solução completa, envie uma que resolva pelo menos as subtarefas menores. Ponto parcial é ponto.
 
 ---
 

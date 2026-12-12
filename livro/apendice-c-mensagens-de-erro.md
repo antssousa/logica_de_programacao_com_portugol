@@ -1,10 +1,10 @@
 # Apêndice C – Mensagens de erro mais comuns do Portugol Studio
 
-Toda pessoa que programa vê mensagens de erro todos os dias. A diferença entre quem trava e quem segue em frente é saber **ler** a mensagem: ela diz o que o Portugol Studio não entendeu e em que linha ele percebeu o problema.
+Toda pessoa que programa vê mensagens de erro todos os dias. A diferença entre quem trava e quem segue em frente é saber ler a mensagem: ela diz o que o Portugol Studio não entendeu e em que linha ele percebeu o problema.
 
 Este apêndice reúne as mensagens que mais aparecem para quem está começando. Cada uma vem com um programa curto que a provoca, o texto exato que o Portugol Studio mostra e a correção. Todas as mensagens foram copiadas da execução real no núcleo oficial do Portugol Studio.
 
-> **Dica:** a linha que aparece na mensagem é onde o Portugol Studio **percebeu** o erro, que nem sempre é onde o erro **está**. Se a linha indicada parece certa, olhe a linha de cima.
+> **Dica:** a linha que aparece na mensagem é onde o Portugol Studio percebeu o erro, que nem sempre é onde o erro está. Se a linha indicada parece certa, olhe a linha de cima.
 
 Há dois tipos de erro:
 
@@ -13,7 +13,7 @@ Há dois tipos de erro:
 | **Erro de compilação** | antes de o programa começar | O programa nem roda. A mensagem aparece na aba de mensagens, com linha e coluna. |
 | **Erro de execução** | no meio da execução | O programa começa, mostra o que já tinha mostrado e para na linha do problema. |
 
-Há ainda os **avisos**: o programa roda, mas o Portugol Studio desconfia de algo.
+Há ainda os avisos: o programa roda, mas o Portugol Studio desconfia de algo.
 
 ---
 
@@ -116,10 +116,10 @@ programa
 
 > A expressão não foi finalizada corretamente. Insira o caracter ')' para corrigir o problema.
 
-**Causa:** aqui o parêntese **não** está faltando. O erro é o `=` sozinho: dentro do `se`, comparação é `==` (capítulo 6). O Portugol Studio leu `n`, não esperava um `=` ali e sugeriu fechar o parêntese. A mesma mensagem aparece quando o `)` realmente falta, como em `se (n > 2`.
+**Causa:** aqui o parêntese não está faltando. O erro é o `=` sozinho: dentro do `se`, comparação é `==` (capítulo 6). O Portugol Studio leu `n`, não esperava um `=` ali e sugeriu fechar o parêntese. A mesma mensagem aparece quando o `)` realmente falta, como em `se (n > 2`.
 **Correção:** troque `=` por `==` ou feche o parêntese.
 
-> **Atenção:** este é o melhor exemplo de que a mensagem diz **onde** o Portugol Studio se perdeu, e não necessariamente **o que** você errou. Leia a linha inteira com calma.
+> **Atenção:** este é o melhor exemplo de que a mensagem diz onde o Portugol Studio se perdeu, e não necessariamente o que você errou. Leia a linha inteira com calma.
 
 ### "A expressão ';' não era esperada neste local"
 
@@ -176,7 +176,7 @@ programa
 > O token 'senao' não faz sentido neste local. O comando 'senao' deve ser utilizado com o comando 'se' [...]
 
 **Causa:** um `senao` sem `se` logo antes. Costuma acontecer quando sobra uma `}` a mais, ou quando há um comando entre a `}` do `se` e o `senao`.
-**Correção:** o `senao` vem **imediatamente** depois da `}` do bloco do `se`.
+**Correção:** o `senao` vem imediatamente depois da `}` do bloco do `se`.
 
 ### "O caracter ':' é necessário após o caso"
 
@@ -318,7 +318,7 @@ programa
 
 ## C.2 Erros de execução
 
-Estes programas **compilam**: o erro só aparece quando a linha problemática é executada.
+Estes programas compilam: o erro só aparece quando a linha problemática é executada.
 
 ### "Você tentou acessar um índice ... inválido"
 
@@ -388,5 +388,5 @@ O programa roda e mostra `7`: a parte decimal foi jogada fora, sem arredondar (c
 2. **Vá até a linha indicada** e olhe também a linha de cima.
 3. **Confira os pares**: parênteses, chaves e aspas.
 4. **Confira os nomes**, letra por letra, maiúsculas incluídas.
-5. Se o erro é de execução, **faça um teste de mesa** até a linha que parou. O valor que causou o problema vai aparecer na tabela.
-6. Se nada disso resolver, **comente** pedaços do código (`//`) até o erro sumir. O último pedaço comentado é onde ele está.
+5. Se o erro é de execução, faça um teste de mesa até a linha que parou. O valor que causou o problema vai aparecer na tabela.
+6. Se nada disso resolver, comente pedaços do código (`//`) até o erro sumir. O último pedaço comentado é onde ele está.

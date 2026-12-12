@@ -29,7 +29,7 @@ O Caio, que já tinha apagado muito código ao longo do ano, concordou com a cab
 
 ## 20.1 Requisitos
 
-Um **requisito** é uma frase que descreve algo que o sistema **deve fazer**, de um jeito que dê para conferir depois. A professora e a turma chegaram a esta lista:
+Um requisito é uma frase que descreve algo que o sistema deve fazer, de um jeito que dê para conferir depois. A professora e a turma chegaram a esta lista:
 
 | Código | Requisito |
 | --- | --- |
@@ -43,7 +43,7 @@ Um **requisito** é uma frase que descreve algo que o sistema **deve fazer**, de
 
 > **Dica:** um bom requisito responde "como eu confiro que isso está funcionando?". "O sistema deve ser fácil de usar" não é conferível; "o sistema deve recusar nota 11 com uma mensagem" é.
 
-Repare no que **não** está na lista: editar um aluno, guardar os dados depois de fechar a página, imprimir. Ficam como melhorias (seção 20.4 e exercícios). Saber o que fica de fora é parte do planejamento.
+Repare no que não está na lista: editar um aluno, guardar os dados depois de fechar a página, imprimir. Ficam como melhorias (seção 20.4 e exercícios). Saber o que fica de fora é parte do planejamento.
 
 ---
 
@@ -126,7 +126,7 @@ Com a lógica testada, o plano da página é uma tabela de "de → para":
 | `media(notas[i][0], notas[i][1], notas[i][2])` | Passa as três notas da linha `i`. |
 | `mat.arredondar(m, 1)` | Uma casa decimal, como pede o R5. |
 
-> **Atenção:** os quatro alunos foram escolhidos **de propósito**: um de cada situação, e o Davi testa a regra mais traiçoeira (nota boa, frequência baixa). Escolher os dados de teste é tão importante quanto escrever o código.
+> **Atenção:** os quatro alunos foram escolhidos de propósito: um de cada situação, e o Davi testa a regra mais traiçoeira (nota boa, frequência baixa). Escolher os dados de teste é tão importante quanto escrever o código.
 
 ---
 
@@ -341,13 +341,13 @@ Para cada requisito, pelo menos um caso de teste:
 | T6 | notas 5, 5 e 5, frequência 74 | R4, limites | `Reprovado por falta` |
 | T7 | notas 0, 0 e 0, frequência 100 | R1, limite | `Reprovado por nota`; nota 0 é válida |
 
-Os casos T5 a T7 testam **limites**: os valores exatos onde a regra muda. É lá que moram os erros de `>` no lugar de `>=`.
+Os casos T5 a T7 testam limites: os valores exatos onde a regra muda. É lá que moram os erros de `>` no lugar de `>=`.
 
 > **Atenção:** o T7 pegou um erro na primeira versão do Caio, que testava `if (!n1)` para saber se a nota era inválida. Como 0 conta como falso (capítulo 17), a nota 0 era recusada. Por isso o sistema usa `NaN` e `Number.isNaN`.
 
 ### Melhorias possíveis
 
-1. **Objetos.** Os três arrays paralelos podem virar um array de **objetos**, `{ nome: "Ana", media: 8, situacao: "Aprovado" }`, em que cada aluno é uma "ficha" com campos nomeados. É o próximo passo natural depois deste livro.
+1. **Objetos.** Os três arrays paralelos podem virar um array de objetos, `{ nome: "Ana", media: 8, situacao: "Aprovado" }`, em que cada aluno é uma "ficha" com campos nomeados. É o próximo passo natural depois deste livro.
 2. **Guardar os dados.** Ao fechar a página, tudo se perde. O navegador oferece o `localStorage`, que guarda textos entre uma visita e outra.
 3. **Tabela de verdade.** O `<pre>` pode virar uma `<table>` montada com `document.createElement`.
 4. **Ordenar o boletim** por média ou por nome (Problema 3).
@@ -417,7 +417,7 @@ Testar apenas alunos válidos e aprovados.
 
 ## Para pensar
 
-O resumo calcula a média da turma como a média das **médias** dos alunos. A professora poderia, em vez disso, somar **todas as notas** de todos os alunos e dividir pelo total de notas. Com três notas por aluno, os dois cálculos dão sempre o mesmo resultado? E se alguns alunos tivessem duas notas e outros, três?
+O resumo calcula a média da turma como a média das médias dos alunos. A professora poderia, em vez disso, somar todas as notas de todos os alunos e dividir pelo total de notas. Com três notas por aluno, os dois cálculos dão sempre o mesmo resultado? E se alguns alunos tivessem duas notas e outros, três?
 
 ---
 
@@ -429,7 +429,7 @@ O resumo calcula a média da turma como a média das **médias** dos alunos. A p
 
 **2.** Para a regra "média a partir de 7 é Aprovado", quais valores de média você escolheria para testar o limite?
 
-**3.** No Teste 1, o que aconteceria no passo 4 se o `push` de `nomes` estivesse **antes** das validações?
+**3.** No Teste 1, o que aconteceria no passo 4 se o `push` de `nomes` estivesse antes das validações?
 
 **4.** Por que `boletim()` e `resumo()` devolvem texto em vez de escrever direto na página?
 
@@ -437,9 +437,9 @@ O resumo calcula a média da turma como a média das **médias** dos alunos. A p
 
 **5.** Acrescente ao sistema o requisito R8: "Depois de um lançamento válido, os cinco campos ficam vazios e o cursor volta ao nome."
 
-**6.** Acrescente um botão **Desfazer** que remove o último aluno lançado. Pesquise o método `pop()` dos arrays.
+**6.** Acrescente um botão Desfazer que remove o último aluno lançado. Pesquise o método `pop()` dos arrays.
 
-**7.** Faça o resumo mostrar também a **menor** média e o nome de quem a teve.
+**7.** Faça o resumo mostrar também a menor média e o nome de quem a teve.
 
 **8.** Escreva, em JavaScript para o console, o teste automático das funções `media` e `situacao`: um programa que chama as funções com os casos T1 e T5 a T7 e mostra `OK` ou `FALHOU` para cada um.
 
@@ -451,7 +451,7 @@ O resumo calcula a média da turma como a média das **médias** dos alunos. A p
 
 **11.** Faça os dados sobreviverem ao recarregar a página com `localStorage` (melhoria 2). Pesquise `localStorage.setItem`, `getItem` e `JSON.stringify`.
 
-**12.** Acrescente ao sistema um botão **Ordenar por média**, usando a função do Problema 3.
+**12.** Acrescente ao sistema um botão Ordenar por média, usando a função do Problema 3.
 
 **13.** Escreva o seu próprio projeto integrador: escolha um sistema pequeno da sua escola (biblioteca, cantina, campeonato), escreva de 5 a 7 requisitos, o plano de testes e construa-o em etapas.
 
@@ -503,18 +503,18 @@ As partes do sistema, no formato de juiz automático. Resolva em JavaScript para
 
 ## Resumo do capítulo
 
-- Um sistema começa pelos **requisitos**: frases conferíveis sobre o que ele deve fazer, e sobre o que fica de fora.
+- Um sistema começa pelos requisitos: frases conferíveis sobre o que ele deve fazer, e sobre o que fica de fora.
 - A lógica (cálculos e regras) pode ser escrita e testada primeiro em Portugol; a tradução para JavaScript é quase linha a linha.
-- Construa em **etapas** pequenas: lógica, dados, exibição, eventos. Teste ao fim de cada uma.
-- Separe funções que **calculam** (devolvem valores) de funções que **mostram** (mexem no DOM).
+- Construa em etapas pequenas: lógica, dados, exibição, eventos. Teste ao fim de cada uma.
+- Separe funções que calculam (devolvem valores) de funções que mostram (mexem no DOM).
 - Valide tudo antes de alterar os dados; use `Number.isNaN` para testar `NaN`.
-- Um plano de testes tem um caso por requisito e casos nos **limites** de cada regra.
+- Um plano de testes tem um caso por requisito e casos nos limites de cada regra.
 
 ---
 
 ## Palavras finais
 
-Você começou este livro escrevendo receitas de bolo e terminou com um sistema que roda no navegador de qualquer pessoa. No caminho, aprendeu o que não muda de uma linguagem para outra: variáveis, decisões, repetições, vetores, funções e, principalmente, o hábito de **testar à mão** antes de confiar no computador.
+Você começou este livro escrevendo receitas de bolo e terminou com um sistema que roda no navegador de qualquer pessoa. No caminho, aprendeu o que não muda de uma linguagem para outra: variáveis, decisões, repetições, vetores, funções e, principalmente, o hábito de testar à mão antes de confiar no computador.
 
 A Bia já está pensando no próximo sistema. O Caio, que errou em quase todos os capítulos, descobriu que errar, achar o erro e entender por que ele aconteceu é boa parte do trabalho de quem programa. E a professora Helena deixou um último recado no quadro:
 

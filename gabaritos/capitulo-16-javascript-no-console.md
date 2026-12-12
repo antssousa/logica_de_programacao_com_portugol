@@ -9,7 +9,7 @@
 | 3 | `Number(a) + Number(b)` | soma de números | `14` |
 | 4 | `a * 2 + b` | `"10" * 2` = 20 (número); `20 + "4"` = `"204"` (texto!) | `204` |
 
-A linha 4 é a mais traiçoeira: a multiplicação converte para número, mas o `+` seguinte encontra um texto e volta a concatenar. A regra prática: converta **logo na leitura** e não dependa das conversões automáticas.
+A linha 4 é a mais traiçoeira: a multiplicação converte para número, mas o `+` seguinte encontra um texto e volta a concatenar. A regra prática: converta logo na leitura e não dependa das conversões automáticas.
 
 **1.** a) `let idade = 15;` b) `const PI = 3.14;` c) `let pagou = false;` d) `console.log("Idade:", idade);` e) `idade = Number(prompt("Idade:"));`
 
@@ -72,7 +72,7 @@ console.log("Média:", media.toFixed(1));
 
 Com 7, 8 e 8, a saída é `Média: 7.7`.
 
-**10.** `parseInt("08")` dá 8 (o zero à esquerda é ignorado). `Number("")` dá **0**: o texto vazio vira zero. `Number(" 7 ")` dá 7: espaços nas pontas são ignorados. `Number(null)` dá 0. Por isso, se o usuário clicar em OK sem digitar (texto vazio) ou em Cancelar (`null`), `Number(prompt(...))` dá 0, e o programa segue como se ele tivesse digitado 0. Para detectar isso, é preciso testar o texto antes de converter, com as decisões do capítulo 17.
+**10.** `parseInt("08")` dá 8 (o zero à esquerda é ignorado). `Number("")` dá 0: o texto vazio vira zero. `Number(" 7 ")` dá 7: espaços nas pontas são ignorados. `Number(null)` dá 0. Por isso, se o usuário clicar em OK sem digitar (texto vazio) ou em Cancelar (`null`), `Number(prompt(...))` dá 0, e o programa segue como se ele tivesse digitado 0. Para detectar isso, é preciso testar o texto antes de converter, com as decisões do capítulo 17.
 
 **11.**
 
@@ -89,9 +89,9 @@ console.log(a, b);
 
 A saída é `9 5` e depois `5 9` (a segunda troca desfaz a primeira).
 
-**12.** Com 6 e 8, o resultado é 6 + 8 / 2 = 6 + 4 = **10**, porque a divisão tem prioridade sobre a soma (capítulo 4), em JavaScript também. Correção: `(Number(prompt("N1:")) + Number(prompt("N2:"))) / 2`, que dá 7.
+**12.** Com 6 e 8, o resultado é 6 + 8 / 2 = 6 + 4 = 10, porque a divisão tem prioridade sobre a soma (capítulo 4), em JavaScript também. Correção: `(Number(prompt("N1:")) + Number(prompt("N2:"))) / 2`, que dá 7.
 
-**13.** Resposta pessoal. Em geral, o **processamento** quase não muda (as contas são escritas do mesmo jeito); a **entrada** muda mais (`leia` vira `Number(prompt(...))`); a **saída** muda na forma (`escreva` vira `console.log`), mas não na ideia.
+**13.** Resposta pessoal. Em geral, o processamento quase não muda (as contas são escritas do mesmo jeito); a entrada muda mais (`leia` vira `Number(prompt(...))`); a saída muda na forma (`escreva` vira `console.log`), mas não na ideia.
 
 ### Treino olímpico
 

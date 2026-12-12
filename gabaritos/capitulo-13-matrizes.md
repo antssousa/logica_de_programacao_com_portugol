@@ -1,6 +1,6 @@
 # Gabarito comentado – Capítulo 13 – Matrizes
 
-**Para pensar.** O programa calcula a **transposta** de `m`: as linhas de `m` viram colunas de `t`. A saída é:
+**Para pensar.** O programa calcula a transposta de `m`: as linhas de `m` viram colunas de `t`. A saída é:
 
 ```text
 1 4
@@ -254,7 +254,7 @@ programa
 }
 ```
 
-Comentário: o laço de dentro começa em `i + 1`: basta comparar os elementos **acima** da diagonal com os de baixo. A diagonal não precisa ser comparada consigo mesma, e cada par só precisa ser comparado uma vez.
+Comentário: o laço de dentro começa em `i + 1`: basta comparar os elementos acima da diagonal com os de baixo. A diagonal não precisa ser comparada consigo mesma, e cada par só precisa ser comparado uma vez.
 
 **11.**
 
@@ -372,7 +372,7 @@ programa
 }
 ```
 
-Comentário: no mesmo laço, `t[i][j]` percorre a **linha** `i` e `t[j][i]` percorre a **coluna** `i`. As diagonais, só três casas cada, são testadas diretamente.
+Comentário: no mesmo laço, `t[i][j]` percorre a linha `i` e `t[j][i]` percorre a coluna `i`. As diagonais, só três casas cada, são testadas diretamente.
 
 **13.**
 
@@ -411,7 +411,7 @@ programa
 }
 ```
 
-Comentário: é o artilheiro do capítulo 12 (guardar a **posição** do maior), aplicado a cada coluna da matriz.
+Comentário: é o artilheiro do capítulo 12 (guardar a posição do maior), aplicado a cada coluna da matriz.
 
 ### Treino olímpico
 

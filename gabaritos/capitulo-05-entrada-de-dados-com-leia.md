@@ -1,6 +1,6 @@
 # Gabarito comentado – Capítulo 5 – Entrada de dados com leia
 
-**Para pensar.** Com `3` e `5`, a saída é `5 3`: o programa **troca** os valores digitados, sem usar variável auxiliar. É a troca com somas e subtrações do exercício 12 do capítulo 3.
+**Para pensar.** Com `3` e `5`, a saída é `5 3`: o programa troca os valores digitados, sem usar variável auxiliar. É a troca com somas e subtrações do exercício 12 do capítulo 3.
 
 | Passo | Comando | Entrada digitada | x | y | Saída |
 | --- | --- | --- | --- | --- | --- |
@@ -36,9 +36,9 @@ programa
 }
 ```
 
-**3.** O programa é corrigido por um juiz automático que compara **toda** a saída com a resposta esperada. A mensagem "Digite um número" seria considerada parte da saída, e a resposta não bateria, mesmo com o cálculo certo.
+**3.** O programa é corrigido por um juiz automático que compara toda a saída com a resposta esperada. A mensagem "Digite um número" seria considerada parte da saída, e a resposta não bateria, mesmo com o cálculo certo.
 
-**4.** a) Funciona. b) Não funciona: `4.2` tem parte decimal. c) Funciona: a variável guarda `42.0`. d) Funciona: a variável guarda o **texto** `42`, com o qual não dá para fazer contas. e) Não funciona como esperado: `caracter` guarda um único caractere. f) Funciona.
+**4.** a) Funciona. b) Não funciona: `4.2` tem parte decimal. c) Funciona: a variável guarda `42.0`. d) Funciona: a variável guarda o texto `42`, com o qual não dá para fazer contas. e) Não funciona como esperado: `caracter` guarda um único caractere. f) Funciona.
 
 **5.**
 
@@ -177,7 +177,7 @@ programa
 }
 ```
 
-O que mudou: o valor de `total` agora vem do `leia`, e não de uma atribuição fixa. **Todo** o processamento ficou igual. É por isso que resolver primeiro com valores fixos (capítulos 3 e 4) é uma boa estratégia: depois, só a entrada muda.
+O que mudou: o valor de `total` agora vem do `leia`, e não de uma atribuição fixa. Todo o processamento ficou igual. É por isso que resolver primeiro com valores fixos (capítulos 3 e 4) é uma boa estratégia: depois, só a entrada muda.
 
 **11.**
 
@@ -214,7 +214,7 @@ No passo 3, os parênteses fazem `8 * 22 = 176` primeiro; depois, `1760.0 / 176 
 **12.** Os três problemas:
 
 1. `leia("b")` não roda: o `leia` precisa de uma variável, e `"b"` é um texto. Correção: `leia(b)`.
-2. `soma = a + b` está **antes** das leituras: soma gavetas que ainda não receberam valor. O Portugol Studio não executa e avisa que as variáveis `a` e `b` não foram inicializadas. Correção: mover a linha para depois dos `leia`.
+2. `soma = a + b` está antes das leituras: soma gavetas que ainda não receberam valor. O Portugol Studio não executa e avisa que as variáveis `a` e `b` não foram inicializadas. Correção: mover a linha para depois dos `leia`.
 3. `media = soma / 2` é uma divisão entre inteiros: com 7 e 8, a média sairia `7.0` em vez de `7.5`. Correção: `media = soma / 2.0`.
 
 ```portugol
@@ -335,4 +335,4 @@ Teste de mesa com o exemplo 1:
 | 10 | `m5 = V / 5` | | 2 | 2 | 1 | 1 | 1 | 0 | |
 | 11 | `m1 = V % 5` | | 2 | 2 | 1 | 1 | 1 | 0 | 2 |
 
-Saída: `2 1 1 1 0 2`. Conta de volta: 200 + 50 + 25 + 10 + 0 + 2 = 287. Comentário: em vez de criar uma variável `resto`, a solução **reaproveita** `V`, que vai diminuindo a cada moeda. Isso só é possível porque o valor original de V não é mais necessário depois. Com o exemplo 2 (99): 0 de 100, 1 de 50 (sobram 49), 1 de 25 (sobram 24), 2 de 10 (sobram 4), 0 de 5 e 4 de 1.
+Saída: `2 1 1 1 0 2`. Conta de volta: 200 + 50 + 25 + 10 + 0 + 2 = 287. Comentário: em vez de criar uma variável `resto`, a solução reaproveita `V`, que vai diminuindo a cada moeda. Isso só é possível porque o valor original de V não é mais necessário depois. Com o exemplo 2 (99): 0 de 100, 1 de 50 (sobram 49), 1 de 25 (sobram 24), 2 de 10 (sobram 4), 0 de 5 e 4 de 1.

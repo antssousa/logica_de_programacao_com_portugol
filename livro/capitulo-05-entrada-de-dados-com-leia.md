@@ -36,20 +36,20 @@ programa
 
 > — Ou seja, quem usa o programa precisaria saber programar — disse a professora. — Imagina se, para usar o aplicativo do banco, você tivesse que editar o código dele!
 
-O que falta é o programa **perguntar** as notas a quem está usando. Até agora, os valores vinham **de dentro** do código. Neste capítulo, eles vão vir **de fora**, do teclado. É a parte que faltava no esquema **entrada, processamento e saída** do capítulo 1.
+O que falta é o programa perguntar as notas a quem está usando. Até agora, os valores vinham de dentro do código. Neste capítulo, eles vão vir de fora, do teclado. É a parte que faltava no esquema entrada, processamento e saída do capítulo 1.
 
 ---
 
 ## 5.1 O programa conversando com o usuário
 
-Pense num caixa eletrônico. Ele **mostra** uma mensagem ("Digite sua senha"), **espera** você digitar e **usa** o que você digitou. Um programa interativo funciona igual:
+Pense num caixa eletrônico. Ele mostra uma mensagem ("Digite sua senha"), espera você digitar e usa o que você digitou. Um programa interativo funciona igual:
 
 ```mermaid
 flowchart LR
     A["escreva<br/>pergunta ao usuário"] --> B["leia<br/>espera a resposta e guarda numa variável"] --> C["processamento<br/>usa o valor guardado"] --> D["escreva<br/>mostra o resultado"]
 ```
 
-O comando **`leia`** faz o programa **parar e esperar** até o usuário digitar um valor no console e apertar **Enter**. O valor digitado é guardado na variável que está entre os parênteses.
+O comando `leia` faz o programa parar e esperar até o usuário digitar um valor no console e apertar Enter. O valor digitado é guardado na variável que está entre os parênteses.
 
 **Exemplo 5.1 – Primeira leitura**
 
@@ -67,14 +67,14 @@ programa
 }
 ```
 
-Ao executar, o console fica **vazio**, com o cursor piscando. O programa está parado no `leia`, esperando. Se o usuário digitar `32` e apertar Enter:
+Ao executar, o console fica vazio, com o cursor piscando. O programa está parado no `leia`, esperando. Se o usuário digitar `32` e apertar Enter:
 
 ```text
 32
 Hoje vieram 32 alunos.
 ```
 
-A primeira linha é o que o **usuário** digitou (o próprio console mostra enquanto ele digita). A segunda é o que o **programa** mostrou.
+A primeira linha é o que o usuário digitou (o próprio console mostra enquanto ele digita). A segunda é o que o programa mostrou.
 
 **Explicação linha a linha:**
 
@@ -84,7 +84,7 @@ A primeira linha é o que o **usuário** digitou (o próprio console mostra enqu
 | `leia(presentes)` | Para a execução, espera o usuário digitar e apertar Enter, e guarda o valor em `presentes`. É como uma atribuição, só que o valor vem do teclado. |
 | `escreva(...)` | Usa o valor que foi lido. |
 
-> **Atenção:** o `leia` só funciona com **variáveis**. `leia(32)` ou `leia("nome")` não fazem sentido: não dá para guardar algo dentro de um número ou de um texto fixo. E constantes também não podem ser lidas, porque o valor delas não muda.
+> **Atenção:** o `leia` só funciona com variáveis. `leia(32)` ou `leia("nome")` não fazem sentido: não dá para guardar algo dentro de um número ou de um texto fixo. E constantes também não podem ser lidas, porque o valor delas não muda.
 
 ---
 
@@ -140,10 +140,10 @@ Turno: M
 
 Repare em dois detalhes:
 
-- Cada `leia` espera **um Enter**. Neste livro, cada valor é digitado numa linha.
-- Na digitação, o texto vai **sem aspas**. As aspas são só para escrever cadeias **dentro do código**.
+- Cada `leia` espera um Enter. Neste livro, cada valor é digitado numa linha.
+- Na digitação, o texto vai sem aspas. As aspas são só para escrever cadeias dentro do código.
 
-> **Atenção:** se o tipo do valor digitado não combina com a variável (por exemplo, `quinze` numa variável `inteiro`), o Portugol Studio mostra um erro. E, para números reais, digite com **ponto**: `8.5`, e não `8,5`.
+> **Atenção:** se o tipo do valor digitado não combina com a variável (por exemplo, `quinze` numa variável `inteiro`), o Portugol Studio mostra um erro. E, para números reais, digite com ponto: `8.5`, e não `8,5`.
 
 > **Dica:** um `real` aceita um número digitado sem parte decimal: se o usuário digitar `8` numa variável `real`, ela guarda `8.0`.
 
@@ -153,7 +153,7 @@ Repare em dois detalhes:
 
 O Exemplo 5.2 funciona, mas imagine a cena: o usuário executa e vê o console vazio, com o cursor piscando. O que ele deve digitar? O nome? A idade? Em que ordem?
 
-Um bom programa sempre **avisa** o que espera antes de cada leitura. Por isso, quase todo `leia` vem logo depois de um `escreva` com uma pergunta:
+Um bom programa sempre avisa o que espera antes de cada leitura. Por isso, quase todo `leia` vem logo depois de um `escreva` com uma pergunta:
 
 ```portugol
 programa
@@ -181,9 +181,9 @@ Olá, Bia! Você tem 15 anos.
 
 Três cuidados que fazem diferença:
 
-1. **Termine a pergunta com um espaço e sem `\n`.** Assim, o usuário digita na **mesma linha** da pergunta, logo depois do espaço, como na saída acima. Com `\n`, ele digitaria na linha de baixo, o que também funciona, mas fica menos natural.
+1. **Termine a pergunta com um espaço e sem `\n`.** Assim, o usuário digita na mesma linha da pergunta, logo depois do espaço, como na saída acima. Com `\n`, ele digitaria na linha de baixo, o que também funciona, mas fica menos natural.
 2. **Seja específico.** "Digite a 1ª nota (0 a 10): " é melhor que "Digite um valor: ".
-3. **Respeite a ordem.** A pergunta vem **antes** do `leia`. Se vier depois, o usuário só vê a pergunta quando já respondeu.
+3. **Respeite a ordem.** A pergunta vem antes do `leia`. Se vier depois, o usuário só vê a pergunta quando já respondeu.
 
 > **Curiosidade:** a mensagem que pede um dado ao usuário se chama, em inglês, *prompt*. É a mesma palavra usada para o texto que você digita para pedir algo a um assistente de inteligência artificial.
 
@@ -259,13 +259,13 @@ Média mínima para aprovação: 7.0
 
 > **Atenção:** com outras notas, a média pode ter muitas casas decimais. Com 7.0, 8.0 e 8.0, por exemplo, ela vale 7.666..., e o Portugol Studio mostra algo como `7.666666666666667`. Arredondar para uma ou duas casas fica para o capítulo 14, com a biblioteca `Matematica`.
 
-> **Dica:** separar o código em **entrada**, **processamento** e **saída** com comentários é um hábito que facilita muito encontrar erros. Se a média saiu errada, você sabe que o problema está no bloco do processamento (ou nos dados que entraram).
+> **Dica:** separar o código em entrada, processamento e saída com comentários é um hábito que facilita muito encontrar erros. Se a média saiu errada, você sabe que o problema está no bloco do processamento (ou nos dados que entraram).
 
 ---
 
 ## 5.5 Entrada e saída no estilo olimpíada
 
-Nas olimpíadas de programação, quem "usa" o seu programa não é uma pessoa: é o **juiz automático** (capítulo 2). Ele digita a entrada do teste no lugar do usuário e compara a saída do programa com a resposta esperada, **caractere por caractere**. Isso muda duas regras:
+Nas olimpíadas de programação, quem "usa" o seu programa não é uma pessoa: é o juiz automático (capítulo 2). Ele digita a entrada do teste no lugar do usuário e compara a saída do programa com a resposta esperada, caractere por caractere. Isso muda duas regras:
 
 1. **Não escreva mensagens antes da leitura.** O juiz não lê o `"Nome do aluno: "`. Para ele, esse texto é saída, e saída que não estava na resposta esperada. Resultado: resposta errada.
 2. **Mostre só o que o enunciado pede**, no formato exato. Nada de "A média é", a não ser que o enunciado peça.
@@ -305,15 +305,15 @@ programa
 | `media = ...` | Processamento idêntico ao do Exemplo 5.3. A lógica não mudou. |
 | `escreva(media, "\n")` | Só o número pedido, seguido de quebra de linha. Sem rótulo, sem enfeite. |
 
-Compare os dois exemplos: o **processamento é o mesmo**. O que muda é a "conversa" com quem usa o programa. Para uma pessoa, mensagens claras; para um juiz, só os dados.
+Compare os dois exemplos: o processamento é o mesmo. O que muda é a "conversa" com quem usa o programa. Para uma pessoa, mensagens claras; para um juiz, só os dados.
 
-> **Atenção:** neste livro, a entrada dos problemas de olimpíada sempre traz **um valor por linha**, porque cada `leia` do Portugol Studio espera um Enter. Em olimpíadas reais, é comum vários valores virem na mesma linha, separados por espaço. Quando você estiver programando em outras linguagens, como o JavaScript da Parte V, vai aprender a separar esses valores.
+> **Atenção:** neste livro, a entrada dos problemas de olimpíada sempre traz um valor por linha, porque cada `leia` do Portugol Studio espera um Enter. Em olimpíadas reais, é comum vários valores virem na mesma linha, separados por espaço. Quando você estiver programando em outras linguagens, como o JavaScript da Parte V, vai aprender a separar esses valores.
 
 ---
 
 ## Testes de mesa
 
-Num programa com `leia`, o teste de mesa ganha uma coluna nova: **Entrada digitada**. Antes de começar, escolha os valores que o "usuário" vai digitar, de preferência valores cujo resultado você sabe de cabeça.
+Num programa com `leia`, o teste de mesa ganha uma coluna nova: Entrada digitada. Antes de começar, escolha os valores que o "usuário" vai digitar, de preferência valores cujo resultado você sabe de cabeça.
 
 ### Teste 1 – Leitura das três notas e cálculo da média
 
@@ -332,11 +332,11 @@ O programa do Exemplo 5.3, com as entradas `Caio`, `5.0`, `7.0` e `9.0` (média 
 | 9 | `media = (nota1 + nota2 + nota3) / 3` | | Caio | 5.0 | 7.0 | 9.0 | 7.0 | |
 | 10 | os `escreva` do boletim | | Caio | 5.0 | 7.0 | 9.0 | 7.0 | boletim com `Média: 7.0` |
 
-Os passos 2, 4, 6 e 8 são os únicos em que uma variável recebe valor **de fora**. Repare que, entre um `leia` e outro, a tabela não muda: o `escreva` não mexe na memória.
+Os passos 2, 4, 6 e 8 são os únicos em que uma variável recebe valor de fora. Repare que, entre um `leia` e outro, a tabela não muda: o `escreva` não mexe na memória.
 
 ### Teste 2 – A ordem errada do Caio
 
-O Caio escreveu a pergunta **depois** da leitura:
+O Caio escreveu a pergunta depois da leitura:
 
 ```portugol
 programa
@@ -357,7 +357,7 @@ programa
 | 2 | `escreva("Digite sua idade: ")` | | 15 | `Digite sua idade: ` (tarde demais!) |
 | 3 | `escreva("Você tem ", idade, " anos.\n")` | | 15 | `Digite sua idade: Você tem 15 anos.` |
 
-O programa não tem erro de sintaxe e até mostra a idade certa, mas é confuso de usar: o usuário só sabe o que digitar **se adivinhar**. A correção é trocar a ordem dos passos 1 e 2.
+O programa não tem erro de sintaxe e até mostra a idade certa, mas é confuso de usar: o usuário só sabe o que digitar se adivinhar. A correção é trocar a ordem dos passos 1 e 2.
 
 ---
 
@@ -384,7 +384,7 @@ O usuário digita `8,5`.
 **Como corrigir:** avise na própria pergunta: `escreva("Nota (use ponto, ex.: 8.5): ")`.
 
 **6. Calcular antes de ler.**
-`media = (n1 + n2 + n3) / 3` escrito **antes** dos `leia`. A conta usaria gavetas ainda vazias. O Portugol Studio percebe e nem executa: "A variável \"n1\" não foi inicializada".
+`media = (n1 + n2 + n3) / 3` escrito antes dos `leia`. A conta usaria gavetas ainda vazias. O Portugol Studio percebe e nem executa: "A variável \"n1\" não foi inicializada".
 **Como corrigir:** siga a ordem entrada, processamento, saída. O processamento só pode usar valores que já entraram.
 
 **7. Mensagens no formato de olimpíada.**
@@ -438,7 +438,7 @@ dobro = numero * 2
 escreva("Digite um número: ")
 ```
 
-**3.** Explique, com suas palavras, por que um programa para olimpíada **não** deve ter mensagens como "Digite um número".
+**3.** Explique, com suas palavras, por que um programa para olimpíada não deve ter mensagens como "Digite um número".
 
 **4.** Para cada par (tipo da variável, valor digitado), diga se a leitura funciona:
 
@@ -458,11 +458,11 @@ a) `inteiro`, `42` b) `inteiro`, `4.2` c) `real`, `42` d) `cadeia`, `42` e) `car
 
 ### Desafio
 
-**10.** Faça um programa que leia uma quantia em **segundos** e mostre quantas horas, minutos e segundos ela representa, no formato `h:m:s`. Reaproveite a solução do problema *Relógio da escola* do capítulo 4. O que mudou em relação àquela versão?
+**10.** Faça um programa que leia uma quantia em segundos e mostre quantas horas, minutos e segundos ela representa, no formato `h:m:s`. Reaproveite a solução do problema *Relógio da escola* do capítulo 4. O que mudou em relação àquela versão?
 
 **11.** Faça um programa que leia o salário mensal de uma pessoa e quantas horas ela trabalha por dia, e mostre quanto ela ganha por hora, considerando um mês de 22 dias úteis. Faça o teste de mesa com salário 1760.00 e 8 horas por dia.
 
-**12.** O programa abaixo deveria ler dois números inteiros e mostrar a soma e a média deles, mas tem **três** problemas: dois impedem o programa de rodar e um faz a média sair errada. Encontre e corrija.
+**12.** O programa abaixo deveria ler dois números inteiros e mostrar a soma e a média deles, mas tem três problemas: dois impedem o programa de rodar e um faz a média sair errada. Encontre e corrija.
 
 ```portugol erro
 programa
@@ -482,17 +482,17 @@ programa
 }
 ```
 
-**13.** Transforme o programa do exercício 8 em uma versão **para olimpíada**: a entrada tem dois valores, um por linha (a quantidade de coxinhas, inteiro, e o dinheiro entregue, real), e a saída é uma única linha com o troco.
+**13.** Transforme o programa do exercício 8 em uma versão para olimpíada: a entrada tem dois valores, um por linha (a quantidade de coxinhas, inteiro, e o dinheiro entregue, real), e a saída é uma única linha com o troco.
 
 ---
 
 ## Treino olímpico
 
-A partir deste capítulo, os problemas têm **entrada de verdade**: o seu programa lê os valores com `leia`, sem mensagens, e mostra só o que é pedido. Teste cada exemplo digitando a entrada no console.
+A partir deste capítulo, os problemas têm entrada de verdade: o seu programa lê os valores com `leia`, sem mensagens, e mostra só o que é pedido. Teste cada exemplo digitando a entrada no console.
 
 ### Problema 1 – Ônibus da excursão
 
-A escola vai levar **N** alunos para uma excursão. Cada ônibus fretado leva no máximo **C** alunos sentados, e ninguém pode viajar em pé. A diretora quer saber quantos ônibus precisa contratar.
+A escola vai levar N alunos para uma excursão. Cada ônibus fretado leva no máximo C alunos sentados, e ninguém pode viajar em pé. A diretora quer saber quantos ônibus precisa contratar.
 
 - **Tarefa:** calcular o menor número de ônibus que leva todos os alunos.
 - **Entrada:** duas linhas. A primeira contém o inteiro N, o número de alunos. A segunda contém o inteiro C, a capacidade de cada ônibus.
@@ -505,11 +505,11 @@ A escola vai levar **N** alunos para uma excursão. Cada ônibus fretado leva no
 | 2 | `80`<br>`40` | `2` |
 | 3 | `1`<br>`50` | `1` |
 
-> **Dica:** `N / C` dá o número de ônibus **cheios**. Se sobrar aluno, é preciso mais um ônibus. Para arredondar a divisão para cima sem usar decisões, some `C - 1` a `N` antes de dividir.
+> **Dica:** `N / C` dá o número de ônibus cheios. Se sobrar aluno, é preciso mais um ônibus. Para arredondar a divisão para cima sem usar decisões, some `C - 1` a `N` antes de dividir.
 
 ### Problema 2 – Troco na cantina
 
-A máquina de troco da cantina só tem moedas de 1 real (100 centavos), 50, 25, 10, 5 e 1 centavo, em quantidade suficiente. Ela sempre devolve o troco com o **menor número possível de moedas**, usando o máximo possível das moedas maiores primeiro.
+A máquina de troco da cantina só tem moedas de 1 real (100 centavos), 50, 25, 10, 5 e 1 centavo, em quantidade suficiente. Ela sempre devolve o troco com o menor número possível de moedas, usando o máximo possível das moedas maiores primeiro.
 
 - **Tarefa:** dado o troco em centavos, calcular quantas moedas de cada valor a máquina devolve.
 - **Entrada:** uma linha com o inteiro V, o valor do troco em centavos.
@@ -529,9 +529,9 @@ A máquina de troco da cantina só tem moedas de 1 real (100 centavos), 50, 25, 
 ## Resumo do capítulo
 
 - O comando `leia(variavel)` para o programa, espera o usuário digitar um valor e apertar Enter, e guarda o valor na variável.
-- O `leia` funciona com os cinco tipos. Na digitação, cadeias vão sem aspas, e números reais usam **ponto**.
+- O `leia` funciona com os cinco tipos. Na digitação, cadeias vão sem aspas, e números reais usam ponto.
 - A variável precisa estar declarada antes do `leia`. Constantes e textos fixos não podem ser lidos.
 - Para pessoas, todo `leia` vem depois de um `escreva` com uma pergunta clara, terminada com espaço e sem `\n`.
-- Um programa completo segue as etapas **entrada**, **processamento** e **saída**, nessa ordem. Comentários ajudam a separar as três.
-- No formato de **olimpíada**, o programa lê sem mensagens e mostra só o que o enunciado pede, no formato exato. O processamento não muda.
-- No teste de mesa de um programa com leitura, a coluna **Entrada digitada** registra o que o usuário digitou em cada `leia`.
+- Um programa completo segue as etapas entrada, processamento e saída, nessa ordem. Comentários ajudam a separar as três.
+- No formato de olimpíada, o programa lê sem mensagens e mostra só o que o enunciado pede, no formato exato. O processamento não muda.
+- No teste de mesa de um programa com leitura, a coluna Entrada digitada registra o que o usuário digitou em cada `leia`.

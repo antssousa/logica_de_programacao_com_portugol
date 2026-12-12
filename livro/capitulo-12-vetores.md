@@ -14,11 +14,11 @@ Ao final deste capítulo, você será capaz de:
 
 ## Situação-problema: quem ficou acima da média?
 
-No capítulo 11, o exercício 8 pedia para mostrar quantos alunos tiraram nota acima da média da turma. A solução obrigava o usuário a digitar as notas **duas vezes**: uma para calcular a média, outra para comparar. A professora Helena reclamou:
+No capítulo 11, o exercício 8 pedia para mostrar quantos alunos tiraram nota acima da média da turma. A solução obrigava o usuário a digitar as notas duas vezes: uma para calcular a média, outra para comparar. A professora Helena reclamou:
 
-> — Digitar 35 notas duas vezes? E se eu errar uma na segunda rodada? Eu quero digitar uma vez só e ver a **lista** dos alunos acima da média, com o nome de cada um.
+> — Digitar 35 notas duas vezes? E se eu errar uma na segunda rodada? Eu quero digitar uma vez só e ver a lista dos alunos acima da média, com o nome de cada um.
 
-O problema é de **memória**. Com uma variável `nota`, cada leitura apaga a anterior: quando o laço termina e a média fica pronta, só sobrou a última nota. O Caio teve uma ideia:
+O problema é de memória. Com uma variável `nota`, cada leitura apaga a anterior: quando o laço termina e a média fica pronta, só sobrou a última nota. O Caio teve uma ideia:
 
 ```text
 real nota1, nota2, nota3, nota4, ..., nota35
@@ -26,7 +26,7 @@ real nota1, nota2, nota3, nota4, ..., nota35
 
 > — E aí, para comparar cada uma com a média, são 35 `se` — calculou a Bia. — E não dá para usar o `para`, porque o `i` não entra no nome da variável: `notai` não é `nota1`.
 
-O que falta é uma variável que guarde **muitos valores** e cujos valores possam ser acessados por um **número**. É o vetor.
+O que falta é uma variável que guarde muitos valores e cujos valores possam ser acessados por um número. É o vetor.
 
 ---
 
@@ -34,7 +34,7 @@ O que falta é uma variável que guarde **muitos valores** e cujos valores possa
 
 Imagine um armário de escaninhos na sala dos professores: uma única peça, com várias portinhas numeradas. Para guardar a prova do aluno 7, você abre o escaninho 7. Para olhar todas, você percorre do primeiro ao último.
 
-Um **vetor** é isso: um conjunto de variáveis do **mesmo tipo**, com **um nome só**, em que cada elemento é identificado por um número chamado **índice**.
+Um vetor é isso: um conjunto de variáveis do mesmo tipo, com um nome só, em que cada elemento é identificado por um número chamado índice.
 
 | Variáveis soltas | Vetor |
 | --- | --- |
@@ -42,7 +42,7 @@ Um **vetor** é isso: um conjunto de variáveis do **mesmo tipo**, com **um nome
 | O número faz parte do **nome** | O número é um **valor**, e pode ser uma variável: `notas[i]` |
 | 35 declarações | 1 declaração |
 
-A última linha da tabela é a mais importante: como o índice pode ser uma variável, **um `para` percorre o vetor inteiro**.
+A última linha da tabela é a mais importante: como o índice pode ser uma variável, um `para` percorre o vetor inteiro.
 
 ---
 
@@ -97,10 +97,10 @@ Visualmente, o vetor `notas` fica assim na memória:
 Três regras fundamentais:
 
 1. **O índice começa em 0.** Num vetor de tamanho N, os índices vão de 0 a N − 1. A primeira posição é `[0]`; a última é `[N - 1]`.
-2. **O tamanho é fixo** e precisa ser um número ou uma **constante** (`const inteiro`). `inteiro v[n]` com `n` variável não é aceito.
+2. **O tamanho é fixo** e precisa ser um número ou uma constante (`const inteiro`). `inteiro v[n]` com `n` variável não é aceito.
 3. **Acessar um índice fora do vetor é erro de execução.** Com `real notas[4]`, `notas[4]` não existe, e o programa para com "Você tentou acessar um índice de vetor ou matriz inválido".
 
-> **Atenção:** o índice 4 num vetor de tamanho 4 é o erro mais comum com vetores. Ele vem do hábito de contar de 1 a N. Repita até virar reflexo: **tamanho 4, índices 0, 1, 2, 3**.
+> **Atenção:** o índice 4 num vetor de tamanho 4 é o erro mais comum com vetores. Ele vem do hábito de contar de 1 a N. Repita até virar reflexo: tamanho 4, índices 0, 1, 2, 3.
 
 ### Inicializando na declaração
 
@@ -251,7 +251,7 @@ Total acima da média: 2
 | Laço 3 | Percorre o vetor **de novo**, agora que a média é conhecida. As notas continuam lá: o vetor "lembrou" todas. |
 | `i + 1` na saída | Traduz o índice para o número do aluno. |
 
-Os três laços são independentes e seguem o mesmo esqueleto. Esse é o padrão de quase todo programa com vetores: **ler tudo, depois processar**.
+Os três laços são independentes e seguem o mesmo esqueleto. Esse é o padrão de quase todo programa com vetores: ler tudo, depois processar.
 
 ### Busca
 
@@ -294,13 +294,13 @@ programa
 
 Saída: `Primeiro 10.0 encontrado: aluno 2`.
 
-O truque é o valor **`-1`**, um índice impossível: se `posicao` continuar −1 depois do laço, o valor não foi encontrado. A condição `posicao == -1` dentro do `se` garante que só a **primeira** ocorrência é guardada (o 10.0 do aluno 5 não substitui o do aluno 2).
+O truque é o valor `-1`, um índice impossível: se `posicao` continuar −1 depois do laço, o valor não foi encontrado. A condição `posicao == -1` dentro do `se` garante que só a primeira ocorrência é guardada (o 10.0 do aluno 5 não substitui o do aluno 2).
 
 ---
 
 ## 12.5 Vetores paralelos
 
-Um vetor só guarda valores de **um tipo**. Para guardar o nome **e** a nota de cada aluno, usamos dois vetores do mesmo tamanho, em que a **mesma posição** se refere ao **mesmo aluno**: `nomes[2]` e `notas[2]` são do terceiro aluno. São os **vetores paralelos**.
+Um vetor só guarda valores de um tipo. Para guardar o nome e a nota de cada aluno, usamos dois vetores do mesmo tamanho, em que a mesma posição se refere ao mesmo aluno: `nomes[2]` e `notas[2]` são do terceiro aluno. São os vetores paralelos.
 
 | Índice | 0 | 1 | 2 | 3 |
 | --- | --- | --- | --- | --- |
@@ -354,13 +354,13 @@ Com `Bia`, `7`, `Caio`, `3`, `Davi`, `9`, `Eva`, `5`, a saída final é `Artilhe
 | `gols[i] > gols[artilheiro]` | Compara com os gols de quem é o artilheiro até agora. |
 | `nomes[artilheiro]` | Com a posição em mãos, pegamos o nome no vetor paralelo. |
 
-> **Dica:** guardar a **posição** do maior (e não só o valor) é o que permite responder "**quem**". Com a posição, você acessa qualquer vetor paralelo.
+> **Dica:** guardar a posição do maior (e não só o valor) é o que permite responder "quem". Com a posição, você acessa qualquer vetor paralelo.
 
 ---
 
 ## 12.6 Vetor de contagem (frequência)
 
-Às vezes o índice do vetor **é o próprio dado**. Para contar quantos alunos tiraram cada nota inteira de 0 a 10, use um vetor de 11 contadores: `contagem[7]` guarda quantos tiraram 7.
+Às vezes o índice do vetor é o próprio dado. Para contar quantos alunos tiraram cada nota inteira de 0 a 10, use um vetor de 11 contadores: `contagem[7]` guarda quantos tiraram 7.
 
 **Exemplo 12.6 – Distribuição das notas da prova**
 
@@ -446,7 +446,7 @@ Entradas: `8.5`, `6.0`, `9.5`, `7.0`.
 | 5 | 3 | V | `leia(notas[3])` | 8.5 | 6.0 | 9.5 | **7.0** |
 | 6 | 4 | F: sai | | 8.5 | 6.0 | 9.5 | 7.0 |
 
-A cada volta, **uma** casa muda: aquela cujo índice é o valor atual de `i`. No passo 6, o `i` chega a 4, mas o laço termina antes de tentar usar `notas[4]`.
+A cada volta, uma casa muda: aquela cujo índice é o valor atual de `i`. No passo 6, o `i` chega a 4, mas o laço termina antes de tentar usar `notas[4]`.
 
 ### Teste 2 – Busca de um valor (Exemplo 12.4)
 
@@ -501,7 +501,7 @@ Os contadores precisam começar em 0, como qualquer contador.
 **Como corrigir:** um `para` zerando todas as posições antes de contar.
 
 **9. Confundir o índice com o valor guardado.**
-`notas[i]` é o **valor** (8.5); `i` é a **posição** (0). Em "qual aluno tirou a maior nota?", a resposta é a posição; em "qual foi a maior nota?", é o valor.
+`notas[i]` é o valor (8.5); `i` é a posição (0). Em "qual aluno tirou a maior nota?", a resposta é a posição; em "qual foi a maior nota?", é o valor.
 **Como corrigir:** dê nomes claros: `posicaoMaior` para índice, `maiorNota` para valor.
 
 ---
@@ -576,17 +576,17 @@ programa
 
 **5.** Faça um programa que leia 8 números inteiros, guarde-os num vetor e mostre: a) a soma; b) quantos são pares; c) os números de índice par (posições 0, 2, 4, 6).
 
-**6.** Faça um programa que leia as 7 temperaturas da semana num vetor e mostre os dias (1 a 7) em que a temperatura ficou **abaixo** da média da semana.
+**6.** Faça um programa que leia as 7 temperaturas da semana num vetor e mostre os dias (1 a 7) em que a temperatura ficou abaixo da média da semana.
 
 **7.** Faça um programa que leia 6 nomes num vetor e, depois, leia um nome para procurar. Mostre `Encontrado na posição X` ou `Não encontrado`.
 
 **8.** Faça um programa que leia o nome e a média de 5 alunos (vetores paralelos) e mostre o nome e a situação de cada um: `Aprovado` (≥ 7) ou `Recuperação`.
 
-**9.** Faça um programa que leia 10 números e mostre-os na **ordem inversa** à digitada.
+**9.** Faça um programa que leia 10 números e mostre-os na ordem inversa à digitada.
 
 ### Desafio
 
-**10.** Faça um programa que leia 10 números e conte quantos números **diferentes** foram digitados. Para `3 5 3 3 8 5 1 8 8 3`, a resposta é 4.
+**10.** Faça um programa que leia 10 números e conte quantos números diferentes foram digitados. Para `3 5 3 3 8 5 1 8 8 3`, a resposta é 4.
 
 **11.** Um dado foi lançado 20 vezes. Faça um programa que leia os 20 resultados (de 1 a 6) e mostre um gráfico de barras com `*`, uma linha por face:
 
@@ -598,7 +598,7 @@ programa
 
 **12.** Faça um programa que leia dois vetores de 5 inteiros, `a` e `b`, e crie um terceiro, `c`, em que `c[i] = a[i] + b[i]`. Mostre os três.
 
-**13.** Faça um programa que leia 8 notas e as mostre **em ordem crescente**. Use a seguinte ideia (chamada **ordenação por seleção**): para cada posição `i`, de 0 a 6, procure a menor nota entre as posições `i` e 7 e troque-a com a nota da posição `i`. Compare com o exercício 12 do capítulo 7, que ordenava só três números com seis `senao se`.
+**13.** Faça um programa que leia 8 notas e as mostre em ordem crescente. Use a seguinte ideia (chamada ordenação por seleção): para cada posição `i`, de 0 a 6, procure a menor nota entre as posições `i` e 7 e troque-a com a nota da posição `i`. Compare com o exercício 12 do capítulo 7, que ordenava só três números com seis `senao se`.
 
 ---
 
@@ -606,11 +606,11 @@ programa
 
 ### Problema 1 – Eleição do grêmio
 
-A eleição do grêmio estudantil teve C candidatos, numerados de 1 a C. Cada eleitor digitou o número do seu candidato na urna eletrônica improvisada. Votos com números fora de 1 a C são **nulos**.
+A eleição do grêmio estudantil teve C candidatos, numerados de 1 a C. Cada eleitor digitou o número do seu candidato na urna eletrônica improvisada. Votos com números fora de 1 a C são nulos.
 
 - **Tarefa:** dizer quem venceu a eleição e com quantos votos.
 - **Entrada:** a primeira linha contém o inteiro C, o número de candidatos. A segunda contém o inteiro V, o número de votos. Cada uma das V linhas seguintes contém um inteiro, um voto.
-- **Saída:** uma linha com dois inteiros separados por um espaço: o número do vencedor e a quantidade de votos que ele recebeu. Em caso de empate, vence o candidato de **menor** número.
+- **Saída:** uma linha com dois inteiros separados por um espaço: o número do vencedor e a quantidade de votos que ele recebeu. Em caso de empate, vence o candidato de menor número.
 - **Restrições:** 1 ≤ C ≤ 10; 1 ≤ V ≤ 1000; cada voto é um inteiro entre −100 e 100. Pelo menos um voto é válido.
 
 | Exemplo | Entrada | Saída |
@@ -634,11 +634,11 @@ Na hora da chamada, a professora Helena resolveu chamar os alunos de trás para 
 
 ### Problema 3 – Quem esperou mais na fila
 
-A cantina anotou, para cada aluno atendido no recreio, o nome e quantos minutos ele esperou na fila. A direção quer saber quem esperou **mais que a média**, para entender o que deu errado.
+A cantina anotou, para cada aluno atendido no recreio, o nome e quantos minutos ele esperou na fila. A direção quer saber quem esperou mais que a média, para entender o que deu errado.
 
 - **Tarefa:** listar os alunos que esperaram mais que a média.
 - **Entrada:** a primeira linha contém o inteiro N. Depois, para cada aluno, há duas linhas: o nome (uma palavra, sem espaços) e o tempo de espera em minutos (inteiro).
-- **Saída:** os nomes dos alunos que esperaram **estritamente mais** que a média, um por linha, na ordem da entrada. Se ninguém esperou mais que a média, a saída é uma linha com `ninguem`.
+- **Saída:** os nomes dos alunos que esperaram estritamente mais que a média, um por linha, na ordem da entrada. Se ninguém esperou mais que a média, a saída é uma linha com `ninguem`.
 - **Restrições:** 1 ≤ N ≤ 100; 0 ≤ tempo ≤ 60.
 
 | Exemplo | Entrada | Saída |
@@ -650,11 +650,11 @@ A cantina anotou, para cada aluno atendido no recreio, o nome e quantos minutos 
 
 ## Resumo do capítulo
 
-- Um **vetor** guarda vários valores do mesmo tipo sob um nome, acessados por um **índice**: `notas[i]`.
+- Um vetor guarda vários valores do mesmo tipo sob um nome, acessados por um índice: `notas[i]`.
 - Declaração: `tipo nome[TAMANHO]`, com TAMANHO número ou constante. Inicialização opcional: `{v1, v2, ...}`.
-- Os índices vão de **0 a TAMANHO − 1**. Acessar fora disso é erro de execução.
+- Os índices vão de 0 a TAMANHO − 1. Acessar fora disso é erro de execução.
 - O padrão para percorrer é `para (inteiro i = 0; i < TAMANHO; i++)`.
-- Vetores resolvem problemas em que é preciso **guardar tudo antes de processar**: ler, depois calcular, depois comparar.
+- Vetores resolvem problemas em que é preciso guardar tudo antes de processar: ler, depois calcular, depois comparar.
 - Busca: percorra comparando; use −1 como "não encontrado".
-- **Vetores paralelos**: a mesma posição em vários vetores se refere ao mesmo item. Guarde a **posição** do maior para saber **quem**.
+- **Vetores paralelos**: a mesma posição em vários vetores se refere ao mesmo item. Guarde a posição do maior para saber quem.
 - **Vetor de contagem**: o dado é o índice (`contagem[nota]++`). Valide o dado antes de usá-lo como índice.

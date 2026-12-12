@@ -16,13 +16,13 @@ Ao final deste capítulo, você será capaz de:
 
 O cabeçalho do boletim do capítulo 2 ficou bonito, mas a professora Helena apontou um problema:
 
-> — Bia, o seu programa só serve para a turma 1A, no 1º bimestre. Se eu quiser o boletim de outra turma, vou ter que caçar cada texto no meio do código e trocar. E ainda falta o principal: as **notas**.
+> — Bia, o seu programa só serve para a turma 1A, no 1º bimestre. Se eu quiser o boletim de outra turma, vou ter que caçar cada texto no meio do código e trocar. E ainda falta o principal: as notas.
 
 A Bia pensou um pouco:
 
-> — Então o programa precisa **guardar** as informações em algum lugar: o nome, a turma, as três notas. E aí o `escreva` mostra o que estiver guardado.
+> — Então o programa precisa guardar as informações em algum lugar: o nome, a turma, as três notas. E aí o `escreva` mostra o que estiver guardado.
 
-> — Exatamente. Esse "lugar" se chama **variável**.
+> — Exatamente. Esse "lugar" se chama variável.
 
 O Caio, que estava ouvindo, resolveu adiantar o serviço e escreveu:
 
@@ -38,19 +38,19 @@ programa
 }
 ```
 
-O Portugol Studio encheu a tela de erros. Neste capítulo você vai descobrir por que **nenhuma** dessas três linhas funciona e como guardar, de forma correta, os dados da ficha da Bia: nome, turma e três notas.
+O Portugol Studio encheu a tela de erros. Neste capítulo você vai descobrir por que nenhuma dessas três linhas funciona e como guardar, de forma correta, os dados da ficha da Bia: nome, turma e três notas.
 
 ---
 
 ## 3.1 Memória como um armário de gavetas
 
-Quando um programa roda, ele usa a **memória** do computador para guardar os dados com que está trabalhando. Imagine a memória como um **armário cheio de gavetas**:
+Quando um programa roda, ele usa a memória do computador para guardar os dados com que está trabalhando. Imagine a memória como um armário cheio de gavetas:
 
-- cada gaveta tem uma **etiqueta** com um nome, como `nome` ou `nota1`;
-- cada gaveta só aceita um **tipo** de coisa: uma gaveta de meias não guarda livros;
-- cada gaveta guarda **um valor por vez**. Se você colocar algo novo, o que estava lá antes é jogado fora.
+- cada gaveta tem uma etiqueta com um nome, como `nome` ou `nota1`;
+- cada gaveta só aceita um tipo de coisa: uma gaveta de meias não guarda livros;
+- cada gaveta guarda um valor por vez. Se você colocar algo novo, o que estava lá antes é jogado fora.
 
-Uma **variável** é exatamente isso: uma gaveta da memória, com **nome**, **tipo** e **valor**.
+Uma variável é exatamente isso: uma gaveta da memória, com nome, tipo e valor.
 
 | Gaveta (variável) | Tipo | Valor guardado |
 | --- | --- | --- |
@@ -58,15 +58,15 @@ Uma **variável** é exatamente isso: uma gaveta da memória, com **nome**, **ti
 | `idade` | inteiro | `15` |
 | `nota1` | real | `6.5` |
 
-O nome "variável" vem do fato de que o valor **pode variar** durante a execução: a gaveta `nota1` pode começar com `6.5` e, mais adiante, receber `7.0`.
+O nome "variável" vem do fato de que o valor pode variar durante a execução: a gaveta `nota1` pode começar com `6.5` e, mais adiante, receber `7.0`.
 
-> **Atenção:** a gaveta guarda **só o último valor**. Você já viu isso no "Para pensar" do capítulo 1: depois de `a <- a + b`, o valor antigo de `a` não existe mais.
+> **Atenção:** a gaveta guarda só o último valor. Você já viu isso no "Para pensar" do capítulo 1: depois de `a <- a + b`, o valor antigo de `a` não existe mais.
 
 ---
 
 ## 3.2 Os cinco tipos do Portugol
 
-Cada variável tem um **tipo**, que diz que espécie de valor ela pode guardar. O Portugol Studio tem cinco tipos básicos:
+Cada variável tem um tipo, que diz que espécie de valor ela pode guardar. O Portugol Studio tem cinco tipos básicos:
 
 | Tipo | O que guarda | Exemplos de valores | Usado para |
 | --- | --- | --- | --- |
@@ -78,17 +78,17 @@ Cada variável tem um **tipo**, que diz que espécie de valor ela pode guardar. 
 
 Três detalhes que confundem no começo:
 
-- **O separador decimal é o ponto**, e não a vírgula: `6.5`, e não `6,5`. A vírgula, na programação, serve para **separar** coisas (como no `escreva("a", "b")`).
+- **O separador decimal é o ponto**, e não a vírgula: `6.5`, e não `6,5`. A vírgula, na programação, serve para separar coisas (como no `escreva("a", "b")`).
 - **`'A'` e `"A"` são diferentes:** com aspas simples é um `caracter`; com aspas duplas é uma `cadeia` que, por acaso, tem uma letra só.
 - **`"15"` não é número:** entre aspas, `15` é um texto formado pelos caracteres `1` e `5`. Você não consegue fazer contas com ele.
 
-> **Dica:** para escolher o tipo, faça duas perguntas. **"Vou fazer conta com isso?"** Se não, provavelmente é `cadeia` (o número de telefone, por exemplo, é `cadeia`!). **"Pode ter vírgula?"** Se sim, é `real`; se nunca, é `inteiro`.
+> **Dica:** para escolher o tipo, faça duas perguntas. "Vou fazer conta com isso?" Se não, provavelmente é `cadeia` (o número de telefone, por exemplo, é `cadeia`!). "Pode ter vírgula?" Se sim, é `real`; se nunca, é `inteiro`.
 
 ---
 
 ## 3.3 Declarando variáveis e escolhendo nomes
 
-Antes de usar uma gaveta, você precisa **criá-la**. Isso se chama **declarar** a variável: escrever o tipo e, depois, o nome.
+Antes de usar uma gaveta, você precisa criá-la. Isso se chama declarar a variável: escrever o tipo e, depois, o nome.
 
 ```portugol
 programa
@@ -121,7 +121,7 @@ Os dois programas fazem a mesma coisa: criam cinco gavetas vazias. Ainda não ap
 
 ### Regras para os nomes
 
-O nome de uma variável é um **identificador**. As regras do Portugol Studio são:
+O nome de uma variável é um identificador. As regras do Portugol Studio são:
 
 | Regra | Válido | Inválido |
 | --- | --- | --- |
@@ -131,27 +131,27 @@ O nome de uma variável é um **identificador**. As regras do Portugol Studio s�
 | Sem acento nem `ç` | `media`, `opcao` | `média`, `opção` |
 | Não pode ser palavra da linguagem | `valor` | `inteiro`, `real`, `programa`, `funcao`, `se` |
 
-Além das regras, há **boas práticas**:
+Além das regras, há boas práticas:
 
 - **Nomes que dizem o que guardam.** `nota1` é melhor que `n1`; `anoNascimento` é muito melhor que `x`.
 - **camelCase** para nomes compostos: a primeira palavra em minúscula e as seguintes começando com maiúscula, como uma "corcova de camelo": `anoNascimento`, `nomeDoAluno`, `precoDaCoxinha`.
-- O Portugol Studio **diferencia maiúsculas de minúsculas**: `nota`, `Nota` e `NOTA` seriam três variáveis diferentes. Escolha um jeito e mantenha.
+- O Portugol Studio diferencia maiúsculas de minúsculas: `nota`, `Nota` e `NOTA` seriam três variáveis diferentes. Escolha um jeito e mantenha.
 
-> **Atenção:** declare cada variável **uma vez só**. Declarar `real nota1` duas vezes na mesma função é erro: seria como pregar duas etiquetas iguais em gavetas diferentes.
+> **Atenção:** declare cada variável uma vez só. Declarar `real nota1` duas vezes na mesma função é erro: seria como pregar duas etiquetas iguais em gavetas diferentes.
 
 ---
 
 ## 3.4 Atribuição: colocando valores nas gavetas
 
-Para guardar um valor numa variável, usamos a **atribuição**, com o sinal `=`:
+Para guardar um valor numa variável, usamos a atribuição, com o sinal `=`:
 
 ```text
 nomeDaVariavel = valor
 ```
 
-Leia o `=` como **"recebe"**: `nota1 = 6.5` se lê "**nota1 recebe 6.5**". É o mesmo que a seta `<-` do pseudocódigo do capítulo 1.
+Leia o `=` como "recebe": `nota1 = 6.5` se lê "nota1 recebe 6.5". É o mesmo que a seta `<-` do pseudocódigo do capítulo 1.
 
-> **Atenção:** o `=` da programação **não** é o "igual" da matemática. Na matemática, `x = x + 1` é impossível. Na programação, significa "calcule `x + 1` e guarde o resultado em `x`". O lado **direito** é calculado primeiro; o resultado vai para a variável do lado **esquerdo**.
+> **Atenção:** o `=` da programação não é o "igual" da matemática. Na matemática, `x = x + 1` é impossível. Na programação, significa "calcule `x + 1` e guarde o resultado em `x`". O lado direito é calculado primeiro; o resultado vai para a variável do lado esquerdo.
 
 ### Atribuindo um valor fixo
 
@@ -171,7 +171,7 @@ programa
 
 ### Declarando e atribuindo de uma vez
 
-É muito comum declarar a variável já com um **valor inicial**:
+É muito comum declarar a variável já com um valor inicial:
 
 ```portugol
 programa
@@ -186,7 +186,7 @@ programa
 
 ### Atribuindo o valor de outra variável
 
-O lado direito também pode ser **outra variável**. Nesse caso, o valor é **copiado**: as duas gavetas passam a ter o mesmo conteúdo, e cada uma continua independente.
+O lado direito também pode ser outra variável. Nesse caso, o valor é copiado: as duas gavetas passam a ter o mesmo conteúdo, e cada uma continua independente.
 
 ```portugol
 programa
@@ -221,7 +221,7 @@ O valor precisa combinar com o tipo da gaveta:
 
 ## 3.5 Constantes com const
 
-Alguns valores **nunca mudam** durante o programa. Na escola da Bia, a média para aprovação é sempre 7.0, e cada bimestre tem sempre 3 provas. Para esses casos existem as **constantes**: gavetas trancadas com cadeado, cujo valor é definido uma vez e não pode mais ser alterado.
+Alguns valores nunca mudam durante o programa. Na escola da Bia, a média para aprovação é sempre 7.0, e cada bimestre tem sempre 3 provas. Para esses casos existem as constantes: gavetas trancadas com cadeado, cujo valor é definido uma vez e não pode mais ser alterado.
 
 Declara-se uma constante com a palavra `const` antes do tipo, e o valor é obrigatório na declaração:
 
@@ -244,12 +244,12 @@ Para ser aprovado, é preciso média 7.0
 O bimestre tem 3 provas
 ```
 
-Por convenção, nomes de constantes são escritos **em maiúsculas**, com as palavras separadas por `_`. Assim, só de olhar, você sabe que aquele valor não muda.
+Por convenção, nomes de constantes são escritos em maiúsculas, com as palavras separadas por `_`. Assim, só de olhar, você sabe que aquele valor não muda.
 
 Vantagens de usar constantes:
 
 - **Clareza:** `MEDIA_MINIMA` diz o que o número significa; um `7.0` solto no código, não.
-- **Manutenção:** se a escola mudar a média para 6.0, você troca **uma** linha, e não cada `7.0` espalhado pelo programa.
+- **Manutenção:** se a escola mudar a média para 6.0, você troca uma linha, e não cada `7.0` espalhado pelo programa.
 - **Segurança:** se, por engano, o código tentar fazer `MEDIA_MINIMA = 5.0`, o Portugol Studio mostra um erro em vez de aceitar.
 
 > **Curiosidade:** as constantes também podem ser declaradas fora da função `inicio`, logo depois de `programa {`. Assim, elas valem para o programa inteiro. Você vai usar isso quando o programa tiver várias funções, no capítulo 15.
@@ -258,7 +258,7 @@ Vantagens de usar constantes:
 
 ## 3.6 Mostrando variáveis com escreva
 
-Para mostrar o **valor** de uma variável, escreva o nome dela no `escreva`, **sem aspas**:
+Para mostrar o valor de uma variável, escreva o nome dela no `escreva`, sem aspas:
 
 ```portugol
 programa
@@ -278,7 +278,7 @@ Beatriz
 nome
 ```
 
-A diferença é toda das aspas: `nome` (sem aspas) é a **gaveta**, e o `escreva` mostra o que está dentro dela; `"nome"` (com aspas) é o **texto** n-o-m-e.
+A diferença é toda das aspas: `nome` (sem aspas) é a gaveta, e o `escreva` mostra o que está dentro dela; `"nome"` (com aspas) é o texto n-o-m-e.
 
 Como você viu no capítulo 2, o `escreva` aceita vários itens separados por vírgula. Agora eles podem misturar textos e variáveis:
 
@@ -374,7 +374,7 @@ Quem nasceu em 2011 faz 15 anos em 2026.
 | `idade = anoAtual - anoNascimento` | O lado direito é calculado primeiro (2026 − 2011 = 15) e o resultado vai para `idade`. |
 | `escreva(...)` | Mostra textos e três variáveis na mesma frase. |
 
-> **Dica:** "faz 15 anos **em** 2026" está certo, mas a pessoa pode ainda não ter feito aniversário. Para saber a idade exata, o programa precisaria do mês e do dia. Perceber esse tipo de detalhe é **abstração** (capítulo 1): decidir o que importa para o problema.
+> **Dica:** "faz 15 anos em 2026" está certo, mas a pessoa pode ainda não ter feito aniversário. Para saber a idade exata, o programa precisaria do mês e do dia. Perceber esse tipo de detalhe é abstração (capítulo 1): decidir o que importa para o problema.
 
 ---
 
@@ -410,8 +410,8 @@ programa
 
 Dois momentos importantes:
 
-- **Passo 4:** `a` mudou para 10, mas `b` **continuou** 4. O passo 3 copiou o valor; ele não "amarrou" uma variável à outra.
-- **Passo 5:** o lado direito (`b + a`) usa os valores **daquele momento**: 4 + 10 = 14.
+- **Passo 4:** `a` mudou para 10, mas `b` continuou 4. O passo 3 copiou o valor; ele não "amarrou" uma variável à outra.
+- **Passo 5:** o lado direito (`b + a`) usa os valores daquele momento: 4 + 10 = 14.
 
 ### Teste 2 – Trocando o valor de duas variáveis
 
@@ -439,7 +439,7 @@ programa
 | 4 | `nota2 = nota1` | 6.0 | 6.0 | |
 | 5 | `escreva(...)` | 6.0 | 6.0 | `6.0 6.0` |
 
-O 9.0 **sumiu**! No passo 3, ele foi substituído por 6.0, e não há mais nenhuma gaveta que se lembre dele. A Bia resolveu com uma **variável auxiliar**, que guarda uma cópia antes de o valor ser perdido. É como trocar o conteúdo de dois copos: você precisa de um terceiro copo vazio.
+O 9.0 sumiu! No passo 3, ele foi substituído por 6.0, e não há mais nenhuma gaveta que se lembre dele. A Bia resolveu com uma variável auxiliar, que guarda uma cópia antes de o valor ser perdido. É como trocar o conteúdo de dois copos: você precisa de um terceiro copo vazio.
 
 ```portugol
 programa
@@ -468,7 +468,7 @@ programa
 | 6 | `nota2 = aux` | 6.0 | 9.0 | 9.0 | |
 | 7 | `escreva(...)` | 6.0 | 9.0 | 9.0 | `6.0 9.0` |
 
-Agora sim: as notas foram trocadas. A **troca com auxiliar** é uma das técnicas mais usadas da programação. Ela volta nos problemas de olimpíada deste capítulo e, mais tarde, na ordenação de vetores.
+Agora sim: as notas foram trocadas. A troca com auxiliar é uma das técnicas mais usadas da programação. Ela volta nos problemas de olimpíada deste capítulo e, mais tarde, na ordenação de vetores.
 
 ---
 
@@ -494,7 +494,7 @@ Mesmo com o nome certo, `nomeDaAluna = "Beatriz"` sozinho é erro: a gaveta não
 
 **5. Colocar aspas no nome da variável.**
 `escreva("nome")` mostra a palavra `nome`, e não `Beatriz`.
-**Como corrigir:** variável vai **sem** aspas: `escreva(nome)`. Texto fixo vai **com** aspas.
+**Como corrigir:** variável vai sem aspas: `escreva(nome)`. Texto fixo vai com aspas.
 
 **6. Tipo errado para o valor.**
 `inteiro altura = 1.65`, `caracter turma = "1A"`, `cadeia idade = 15`. O primeiro é o mais traiçoeiro: o programa roda, só com um aviso, e a altura vira `1`.
@@ -510,7 +510,7 @@ Mesmo com o nome certo, `nomeDaAluna = "Beatriz"` sozinho é erro: a gaveta não
 
 **9. Tentar mudar uma constante.**
 `MEDIA_MINIMA = 6.0` mais abaixo no código dá erro.
-**Como corrigir:** se o valor precisa mudar durante o programa, ele é uma variável, e não uma constante. Se ele mudou só porque a regra da escola mudou, altere o valor **na declaração** da constante.
+**Como corrigir:** se o valor precisa mudar durante o programa, ele é uma variável, e não uma constante. Se ele mudou só porque a regra da escola mudou, altere o valor na declaração da constante.
 
 **10. Escrever acento em nome de variável.**
 `real média`.
@@ -555,7 +555,7 @@ f) tamanho de uma camiseta (P, M ou G)
 g) temperatura da cidade
 h) CEP
 
-**2.** Quais destes nomes de variável são **válidos** no Portugol Studio? Para os inválidos, explique o problema e sugira um nome válido.
+**2.** Quais destes nomes de variável são válidos no Portugol Studio? Para os inválidos, explique o problema e sugira um nome válido.
 
 a) `notaFinal` b) `2nota` c) `nota final` d) `média` e) `nota_2` f) `real` g) `totalDeGols` h) `preço-lanche`
 
@@ -571,7 +571,7 @@ e) `logico aprovado = "falso"`
 
 ### Aplicação
 
-**5.** Faça um programa que declare variáveis para o seu **nome**, sua **idade**, sua **altura** e a resposta para "gosta de jogos?", atribua valores a elas e mostre tudo numa ficha, uma informação por linha.
+**5.** Faça um programa que declare variáveis para o seu nome, sua idade, sua altura e a resposta para "gosta de jogos?", atribua valores a elas e mostre tudo numa ficha, uma informação por linha.
 
 **6.** A cantina quer um programa com as informações de um produto. Declare variáveis para o nome (`"Coxinha"`), o preço (`5.50`), o código do produto (`17`) e se ele está disponível (`verdadeiro`), e mostre:
 
@@ -603,11 +603,11 @@ programa
 
 ### Desafio
 
-**10.** O Caio diz que **constantes não servem para nada**, porque "é só escrever o número direto no código". Escreva um pequeno programa que mostre a média para aprovação em três frases diferentes e use-o para explicar ao Caio duas vantagens de usar `const`.
+**10.** O Caio diz que constantes não servem para nada, porque "é só escrever o número direto no código". Escreva um pequeno programa que mostre a média para aprovação em três frases diferentes e use-o para explicar ao Caio duas vantagens de usar `const`.
 
-**11.** Três amigos, Ana, Bia e Caio, estão numa fila, guardados nas variáveis `primeiro`, `segundo` e `terceiro`. Escreva um programa que **inverta** a fila (o primeiro vira o terceiro e vice-versa; o segundo fica onde está) usando uma variável auxiliar. Faça o teste de mesa.
+**11.** Três amigos, Ana, Bia e Caio, estão numa fila, guardados nas variáveis `primeiro`, `segundo` e `terceiro`. Escreva um programa que inverta a fila (o primeiro vira o terceiro e vice-versa; o segundo fica onde está) usando uma variável auxiliar. Faça o teste de mesa.
 
-**12.** É possível trocar os valores de duas variáveis **inteiras** sem usar auxiliar, só com somas e subtrações. Faça o teste de mesa com `a = 5` e `b = 3` e diga se a troca funciona:
+**12.** É possível trocar os valores de duas variáveis inteiras sem usar auxiliar, só com somas e subtrações. Faça o teste de mesa com `a = 5` e `b = 3` e diga se a troca funciona:
 
 ```text
 a = a + b
@@ -615,7 +615,7 @@ b = a - b
 a = a - b
 ```
 
-**13.** O programa abaixo deveria mostrar `Bia tem 15 anos e média 8.0`, mas tem **quatro** erros. Encontre-os e corrija.
+**13.** O programa abaixo deveria mostrar `Bia tem 15 anos e média 8.0`, mas tem quatro erros. Encontre-os e corrija.
 
 ```portugol erro
 programa
@@ -634,7 +634,7 @@ programa
 
 ## Treino olímpico
 
-Como você ainda não sabe ler dados do teclado (isso fica para o capítulo 5), os problemas deste capítulo usam **valores fixos no código**: o enunciado diz quais valores as variáveis começam guardando, e o seu programa deve funcionar **para qualquer valor** que estivesse ali. Para conferir, troque os valores iniciais pelos de cada exemplo e execute de novo.
+Como você ainda não sabe ler dados do teclado (isso fica para o capítulo 5), os problemas deste capítulo usam valores fixos no código: o enunciado diz quais valores as variáveis começam guardando, e o seu programa deve funcionar para qualquer valor que estivesse ali. Para conferir, troque os valores iniciais pelos de cada exemplo e execute de novo.
 
 ### Problema 1 – Troca de lugares
 
@@ -643,7 +643,7 @@ No ensaio da apresentação de fim de ano, a professora Helena guardou a posiç�
 - **Tarefa:** escrever um programa que troque os valores das variáveis `esquerda` e `direita` e depois mostre os dois nomes.
 - **Entrada:** não há leitura. O programa começa com `cadeia esquerda` e `cadeia direita` já com os nomes do exemplo.
 - **Saída:** uma linha com o novo valor de `esquerda`, um espaço e o novo valor de `direita`, terminada com quebra de linha.
-- **Restrições:** os nomes têm de 1 a 20 letras, sem espaço; o programa precisa usar **atribuições** para trocar os valores (não vale só inverter a ordem no `escreva`).
+- **Restrições:** os nomes têm de 1 a 20 letras, sem espaço; o programa precisa usar atribuições para trocar os valores (não vale só inverter a ordem no `escreva`).
 
 | Exemplo | Entrada (valores iniciais) | Saída |
 | --- | --- | --- |
@@ -655,12 +655,12 @@ No ensaio da apresentação de fim de ano, a professora Helena guardou a posiç�
 
 ### Problema 2 – Rodízio das cadeiras
 
-Na aula de Educação Física, três alunos estão sentados em três cadeiras, guardados nas variáveis `c1`, `c2` e `c3`. Ao apito, cada um vai para a cadeira **da esquerda**: quem estava na `c2` vai para a `c1`, quem estava na `c3` vai para a `c2`, e quem estava na `c1` dá a volta e vai para a `c3`.
+Na aula de Educação Física, três alunos estão sentados em três cadeiras, guardados nas variáveis `c1`, `c2` e `c3`. Ao apito, cada um vai para a cadeira da esquerda: quem estava na `c2` vai para a `c1`, quem estava na `c3` vai para a `c2`, e quem estava na `c1` dá a volta e vai para a `c3`.
 
 - **Tarefa:** fazer o rodízio nas variáveis e mostrar quem ficou em cada cadeira.
 - **Entrada:** não há leitura. O programa começa com `cadeia c1`, `cadeia c2` e `cadeia c3` com os nomes do exemplo.
 - **Saída:** uma linha com os valores de `c1`, `c2` e `c3` depois do rodízio, separados por um espaço, terminada com quebra de linha.
-- **Restrições:** os nomes têm de 1 a 20 letras, sem espaço; use **no máximo uma** variável auxiliar.
+- **Restrições:** os nomes têm de 1 a 20 letras, sem espaço; use no máximo uma variável auxiliar.
 
 | Exemplo | Entrada (valores iniciais) | Saída |
 | --- | --- | --- |
@@ -673,12 +673,12 @@ Na aula de Educação Física, três alunos estão sentados em três cadeiras, g
 
 ## Resumo do capítulo
 
-- Uma **variável** é uma gaveta da memória com **nome**, **tipo** e **valor**. Ela guarda só o último valor recebido.
+- Uma variável é uma gaveta da memória com nome, tipo e valor. Ela guarda só o último valor recebido.
 - Os tipos básicos são `inteiro`, `real` (ponto decimal), `caracter` (aspas simples, um caractere), `cadeia` (aspas duplas, texto) e `logico` (`verdadeiro` ou `falso`).
 - **Declarar** é criar a gaveta: tipo seguido do nome. Variáveis do mesmo tipo podem ser declaradas juntas, separadas por vírgula.
-- Nomes começam com letra, não têm espaço nem acento, não podem ser palavras da linguagem e devem dizer o que guardam. Use **camelCase** para nomes compostos.
-- **Atribuição** (`=`, lido "recebe") calcula o lado direito e guarda o resultado na variável da esquerda. Atribuir uma variável a outra **copia** o valor.
+- Nomes começam com letra, não têm espaço nem acento, não podem ser palavras da linguagem e devem dizer o que guardam. Use camelCase para nomes compostos.
+- **Atribuição** (`=`, lido "recebe") calcula o lado direito e guarda o resultado na variável da esquerda. Atribuir uma variável a outra copia o valor.
 - **Constantes** (`const`) têm valor fixo, definido na declaração, e por convenção são escritas em MAIÚSCULAS.
-- No `escreva`, variáveis vão **sem aspas** e podem ser misturadas com textos, separadas por vírgula. Os espaços entre os itens precisam estar dentro das aspas.
-- Para **trocar** os valores de duas variáveis, use uma **variável auxiliar**.
+- No `escreva`, variáveis vão sem aspas e podem ser misturadas com textos, separadas por vírgula. Os espaços entre os itens precisam estar dentro das aspas.
+- Para trocar os valores de duas variáveis, use uma variável auxiliar.
 - No teste de mesa, uma coluna por variável e uma linha por comando mostram a memória mudando passo a passo.

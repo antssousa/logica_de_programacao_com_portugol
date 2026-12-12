@@ -14,7 +14,7 @@ Ao final deste capítulo, você será capaz de:
 
 ## Situação-problema: o programa gigante
 
-O Sistema de Notas da Turma 1A cresceu. O menu do capítulo 10, as validações, os vetores do capítulo 12, a busca com nomes em maiúsculas do capítulo 14: tudo dentro de uma única `funcao inicio()`, com mais de 150 linhas. A professora Helena pediu uma mudança pequena, "aceitar notas com meio ponto, mas não com 7.3", e o Caio passou uma tarde inteira procurando **todos** os lugares em que uma nota era lida e validada.
+O Sistema de Notas da Turma 1A cresceu. O menu do capítulo 10, as validações, os vetores do capítulo 12, a busca com nomes em maiúsculas do capítulo 14: tudo dentro de uma única `funcao inicio()`, com mais de 150 linhas. A professora Helena pediu uma mudança pequena, "aceitar notas com meio ponto, mas não com 7.3", e o Caio passou uma tarde inteira procurando todos os lugares em que uma nota era lida e validada.
 
 > — Eram quatro — contou ele. — Eu achei três. A quarta só apareceu quando a professora testou.
 
@@ -22,13 +22,13 @@ A Bia lembrou do capítulo 1:
 
 > — Na receita do bolo, a gente escreve "faça a cobertura (veja a receita na página 12)". Não copia a receita da cobertura dentro de cada receita de bolo. Se a cobertura mudar, muda num lugar só.
 
-Um programa também pode ter "receitas dentro de receitas". No Portugol Studio, elas se chamam **funções**, e você já escreve uma desde o capítulo 2: a `inicio`.
+Um programa também pode ter "receitas dentro de receitas". No Portugol Studio, elas se chamam funções, e você já escreve uma desde o capítulo 2: a `inicio`.
 
 ---
 
 ## 15.1 Por que dividir o programa em funções
 
-Uma **função** é um bloco de comandos com um **nome**, que pode ser executado (**chamado**) de qualquer lugar do programa, quantas vezes for preciso. Você já usou muitas: `escreva`, `leia`, `mat.arredondar`, `tx.caixa_alta`. Agora vai criar as suas.
+Uma função é um bloco de comandos com um nome, que pode ser executado (chamado) de qualquer lugar do programa, quantas vezes for preciso. Você já usou muitas: `escreva`, `leia`, `mat.arredondar`, `tx.caixa_alta`. Agora vai criar as suas.
 
 Dividir o programa em funções traz quatro vantagens:
 
@@ -93,7 +93,7 @@ Relatório de frequência
 
 O programa sempre começa pela `inicio`. As outras funções só executam quando são chamadas, na ordem das chamadas, e não na ordem em que aparecem no arquivo.
 
-> **Dica:** dê às funções nomes que começam com um **verbo** e dizem o que elas fazem: `mostrarCabecalho`, `lerNota`, `calcularMedia`. Use o mesmo padrão camelCase das variáveis (capítulo 3).
+> **Dica:** dê às funções nomes que começam com um verbo e dizem o que elas fazem: `mostrarCabecalho`, `lerNota`, `calcularMedia`. Use o mesmo padrão camelCase das variáveis (capítulo 3).
 
 > **Curiosidade:** também se pode escrever `funcao vazio mostrarCabecalho()`. A palavra `vazio` diz, explicitamente, que a função não devolve nenhum valor. Sem tipo nenhum, o Portugol Studio entende a mesma coisa.
 
@@ -101,7 +101,7 @@ O programa sempre começa pela `inicio`. As outras funções só executam quando
 
 ## 15.3 Função com parâmetros
 
-Uma função fica muito mais útil quando recebe **valores** para trabalhar. Esses valores são os **parâmetros**: variáveis declaradas entre os parênteses, que recebem os valores passados na chamada.
+Uma função fica muito mais útil quando recebe valores para trabalhar. Esses valores são os parâmetros: variáveis declaradas entre os parênteses, que recebem os valores passados na chamada.
 
 **Exemplo 15.2 – Uma linha de qualquer tamanho**
 
@@ -141,13 +141,13 @@ Boletim
 | `desenharLinha(20, '-')` | Na segunda chamada, os mesmos parâmetros recebem outros valores. |
 | `i <= tamanho` | Dentro da função, os parâmetros são variáveis comuns. |
 
-> **Atenção:** a chamada precisa ter **a mesma quantidade** de argumentos que a função tem de parâmetros, **na mesma ordem** e com tipos compatíveis. `desenharLinha('*', 10)` troca a ordem e não funciona; `desenharLinha(10)` falta um argumento.
+> **Atenção:** a chamada precisa ter a mesma quantidade de argumentos que a função tem de parâmetros, na mesma ordem e com tipos compatíveis. `desenharLinha('*', 10)` troca a ordem e não funciona; `desenharLinha(10)` falta um argumento.
 
 ---
 
 ## 15.4 Função com retorno (retorne)
 
-Algumas funções **calculam** um resultado e o **devolvem** para quem chamou, como `mat.arredondar`. Para isso, a função declara o **tipo** do valor que devolve e usa o comando **`retorne`**.
+Algumas funções calculam um resultado e o devolvem para quem chamou, como `mat.arredondar`. Para isso, a função declara o tipo do valor que devolve e usa o comando `retorne`.
 
 ```text
 funcao tipo nomeDaFuncao(parâmetros)
@@ -232,12 +232,12 @@ Aprovado
 | `retorne (a + b + c) / 3` | O `retorne` aceita uma expressão inteira. |
 | `funcao mostrarSituacao(real media)` | Sem tipo: não devolve nada, só mostra. |
 
-Agora, a `inicio` lê como um resumo do programa: lê três notas válidas, calcula a média, mostra a situação. Os detalhes ficam nas funções. E a mudança do meio ponto que custou uma tarde ao Caio? Seria em **uma** linha, a condição do `enquanto` dentro de `lerNotaValida`.
+Agora, a `inicio` lê como um resumo do programa: lê três notas válidas, calcula a média, mostra a situação. Os detalhes ficam nas funções. E a mudança do meio ponto que custou uma tarde ao Caio? Seria em uma linha, a condição do `enquanto` dentro de `lerNotaValida`.
 
 ### Regras do retorne
 
-- Uma função com tipo **precisa** retornar um valor **em todos os caminhos**. Se um `se` retorna e o `senao` não, o Portugol Studio recusa: "A função possui situações que não retornam nenhum valor".
-- O `retorne` **encerra a função**. Comandos depois dele, no mesmo bloco, nunca executam (e o Portugol Studio avisa que há "trechos de código que não são alcançáveis").
+- Uma função com tipo precisa retornar um valor em todos os caminhos. Se um `se` retorna e o `senao` não, o Portugol Studio recusa: "A função possui situações que não retornam nenhum valor".
+- O `retorne` encerra a função. Comandos depois dele, no mesmo bloco, nunca executam (e o Portugol Studio avisa que há "trechos de código que não são alcançáveis").
 - Uma função sem tipo não pode ser usada como valor: `escreva(mostrarSituacao(8.0))` é erro.
 
 **Exemplo 15.4 – Função lógica**
@@ -269,7 +269,7 @@ Saída: `2024 é bissexto` e `2028 é bissexto`. A condição do Problema 1 do c
 
 ## 15.5 Escopo: variáveis locais e globais
 
-O **escopo** de uma variável é o trecho do programa em que ela existe.
+O escopo de uma variável é o trecho do programa em que ela existe.
 
 | Tipo | Onde é declarada | Onde pode ser usada |
 | --- | --- | --- |
@@ -310,9 +310,9 @@ Total de notas lançadas: 3
 
 A variável `notasLancadas` é global: a `lancarNota` a altera, e a `inicio` vê o valor alterado.
 
-> **Atenção:** variáveis globais são práticas, mas perigosas. Qualquer função pode mudá-las, e, num programa grande, descobrir **quem** mudou um valor errado vira uma caça ao tesouro. Prefira variáveis locais e passe os valores por parâmetro e retorno. Use globais para **constantes** (`const`) e, com moderação, para dados que o programa inteiro realmente compartilha.
+> **Atenção:** variáveis globais são práticas, mas perigosas. Qualquer função pode mudá-las, e, num programa grande, descobrir quem mudou um valor errado vira uma caça ao tesouro. Prefira variáveis locais e passe os valores por parâmetro e retorno. Use globais para constantes (`const`) e, com moderação, para dados que o programa inteiro realmente compartilha.
 
-> **Dica:** duas funções podem ter variáveis locais com o **mesmo nome** sem conflito: o `i` do `para` de uma função não tem nada a ver com o `i` de outra. É como duas famílias que têm, cada uma, um filho chamado Pedro.
+> **Dica:** duas funções podem ter variáveis locais com o mesmo nome sem conflito: o `i` do `para` de uma função não tem nada a ver com o `i` de outra. É como duas famílias que têm, cada uma, um filho chamado Pedro.
 
 ---
 
@@ -320,11 +320,11 @@ A variável `notasLancadas` é global: a `lancarNota` a altera, e a `inicio` vê
 
 ### Por valor: a função recebe uma cópia
 
-Até agora, todos os parâmetros foram passados **por valor**: a função recebe uma **cópia** do argumento. Mudar o parâmetro dentro da função **não muda** a variável original.
+Até agora, todos os parâmetros foram passados por valor: a função recebe uma cópia do argumento. Mudar o parâmetro dentro da função não muda a variável original.
 
 ### Por referência: a função recebe a própria variável
 
-Com um **`&`** antes do nome do parâmetro, a passagem é **por referência**: o parâmetro passa a ser um **outro nome** para a variável original. Mudar o parâmetro **muda** a variável de quem chamou.
+Com um `&` antes do nome do parâmetro, a passagem é por referência: o parâmetro passa a ser um outro nome para a variável original. Mudar o parâmetro muda a variável de quem chamou.
 
 **Exemplo 15.6 – O pote de biscoitos, por valor e por referência**
 
@@ -384,7 +384,7 @@ Quando usar cada uma:
 | **Retorno** | a função produz **um** resultado | `media = calcularMedia(...)` |
 | **Por referência** (`&`) | a função precisa **alterar** variáveis de quem chamou, ou devolver **mais de um** resultado | `trocar(a, b)`, `lerIntervalo(min, max)` |
 
-> **Atenção:** num parâmetro por referência, o argumento precisa ser uma **variável**. `comerPorReferencia(10)` é erro: não há pote nenhum para alterar. O Portugol Studio avisa: "Não é possível passar uma expressão constante para o parâmetro, pois este parâmetro espera uma referência".
+> **Atenção:** num parâmetro por referência, o argumento precisa ser uma variável. `comerPorReferencia(10)` é erro: não há pote nenhum para alterar. O Portugol Studio avisa: "Não é possível passar uma expressão constante para o parâmetro, pois este parâmetro espera uma referência".
 
 ---
 
@@ -457,7 +457,7 @@ Saída: `Média: 7.0`, `Maior: 9.0` e `8.0 5.0 9.0 6.0 7.0`.
 | `funcao real maiorDoVetor` | A técnica do capítulo 11 (o primeiro como referência), agora reaproveitável para qualquer vetor de reais. |
 | `v[i] = mat.arredondar(v[i], 0)` | Uma função pode **alterar** as posições do vetor recebido. |
 
-> **Atenção:** no Portugol Studio, **vetores são sempre passados por referência**, mesmo sem o `&`. Se a função mudar `v[i]`, o vetor original muda. Isso evita copiar vetores enormes a cada chamada, mas exige cuidado: uma função que só deveria **ler** o vetor não deve alterá-lo.
+> **Atenção:** no Portugol Studio, vetores são sempre passados por referência, mesmo sem o `&`. Se a função mudar `v[i]`, o vetor original muda. Isso evita copiar vetores enormes a cada chamada, mas exige cuidado: uma função que só deveria ler o vetor não deve alterá-lo.
 
 ---
 
@@ -465,7 +465,7 @@ Saída: `Média: 7.0`, `Maior: 9.0` e `8.0 5.0 9.0 6.0 7.0`.
 
 ### Teste 1 – A pilha de chamadas (Exemplo 15.3)
 
-Quando uma função chama outra, o computador "empilha" a chamada: guarda onde estava, executa a função chamada e, quando ela termina, "desempilha" e volta. O teste de mesa mostra a **pilha de chamadas** (a função mais recente fica por último) e as variáveis locais de cada uma.
+Quando uma função chama outra, o computador "empilha" a chamada: guarda onde estava, executa a função chamada e, quando ela termina, "desempilha" e volta. O teste de mesa mostra a pilha de chamadas (a função mais recente fica por último) e as variáveis locais de cada uma.
 
 Entradas: `8.0`, `11`, `9.0`, `7.0`.
 
@@ -484,7 +484,7 @@ Entradas: `8.0`, `11`, `9.0`, `7.0`.
 | 11 | inicio → mostrarSituacao | `escreva(...)`, `se (media >= 7.0)` | media = 8.0 (cópia) | |
 | 12 | inicio | fim | | |
 
-Repare em três coisas: cada chamada de `lerNotaValida` tem o **seu** `nota`, que nasce na chamada e some no retorno; os parâmetros `a`, `b` e `c` são cópias de `n1`, `n2` e `n3`; e o `media` de `mostrarSituacao` é **outra** variável, apesar do mesmo nome da `media` da `inicio`.
+Repare em três coisas: cada chamada de `lerNotaValida` tem o seu `nota`, que nasce na chamada e some no retorno; os parâmetros `a`, `b` e `c` são cópias de `n1`, `n2` e `n3`; e o `media` de `mostrarSituacao` é outra variável, apesar do mesmo nome da `media` da `inicio`.
 
 ### Teste 2 – Antes e depois da passagem por referência
 
@@ -507,7 +507,7 @@ funcao trocar(inteiro &a, inteiro &b)
 | 4 | `b = aux` | 2 | 5 | 5 | 2 | **5** |
 | 5 | depois da chamada | – | – | – | 2 | 5 |
 
-As colunas `a` e `x` andam **juntas**: são a mesma variável. Sem o `&`, as colunas da `inicio` ficariam com 5 e 2 até o fim, e a troca aconteceria só nas cópias.
+As colunas `a` e `x` andam juntas: são a mesma variável. Sem o `&`, as colunas da `inicio` ficariam com 5 e 2 até o fim, e a troca aconteceria só nas cópias.
 
 ---
 
@@ -616,7 +616,7 @@ programa
 }
 ```
 
-**4.** No Exemplo 15.6, o que seria mostrado se a `inicio` chamasse `comerPorReferencia(pote)` **duas vezes** seguidas, com `pote = 10` antes?
+**4.** No Exemplo 15.6, o que seria mostrado se a `inicio` chamasse `comerPorReferencia(pote)` duas vezes seguidas, com `pote = 10` antes?
 
 ### Aplicação
 
@@ -646,7 +646,7 @@ programa
 
 ### Problema 1 – MDC pelo algoritmo de Euclides
 
-Há mais de 2300 anos, o matemático grego Euclides descreveu um jeito rápido de calcular o **máximo divisor comum** (MDC) de dois números: enquanto o segundo número não for zero, substitua o par (A, B) por (B, resto de A por B). Quando B chegar a zero, A é o MDC.
+Há mais de 2300 anos, o matemático grego Euclides descreveu um jeito rápido de calcular o máximo divisor comum (MDC) de dois números: enquanto o segundo número não for zero, substitua o par (A, B) por (B, resto de A por B). Quando B chegar a zero, A é o MDC.
 
 - **Tarefa:** calcular o MDC de dois números.
 - **Entrada:** duas linhas, com os inteiros A e B.
@@ -661,7 +661,7 @@ Há mais de 2300 anos, o matemático grego Euclides descreveu um jeito rápido d
 
 ### Problema 2 – Primos gêmeos
 
-**Primos gêmeos** são pares de números primos que diferem de 2, como (3, 5), (5, 7) e (11, 13). Ninguém sabe se existem infinitos pares assim: é um dos problemas em aberto mais famosos da Matemática.
+Primos gêmeos são pares de números primos que diferem de 2, como (3, 5), (5, 7) e (11, 13). Ninguém sabe se existem infinitos pares assim: é um dos problemas em aberto mais famosos da Matemática.
 
 - **Tarefa:** listar todos os pares de primos gêmeos (P, P + 2) com P + 2 ≤ N.
 - **Entrada:** uma linha com o inteiro N.
@@ -678,7 +678,7 @@ Há mais de 2300 anos, o matemático grego Euclides descreveu um jeito rápido d
 
 ### Problema 3 – Ordenar três números
 
-O Caio já ordenou três números no capítulo 7, com seis `senao se`. Agora, com funções, há um jeito mais elegante: comparar os números dois a dois e **trocar** os que estiverem fora de ordem.
+O Caio já ordenou três números no capítulo 7, com seis `senao se`. Agora, com funções, há um jeito mais elegante: comparar os números dois a dois e trocar os que estiverem fora de ordem.
 
 - **Tarefa:** mostrar três números em ordem crescente.
 - **Entrada:** três linhas, com os inteiros A, B e C.
@@ -697,10 +697,10 @@ O Caio já ordenou três números no capítulo 7, com seis `senao se`. Agora, co
 
 ## Resumo do capítulo
 
-- Uma **função** é um bloco com nome, chamado de qualquer lugar: `nome(argumentos)`. O programa começa pela `inicio`.
+- Uma função é um bloco com nome, chamado de qualquer lugar: `nome(argumentos)`. O programa começa pela `inicio`.
 - Declaração: `funcao [tipo] nome(tipo param1, tipo param2) { ... }`. Sem tipo (ou com `vazio`), não retorna nada.
 - **`retorne valor`** devolve o resultado e encerra a função. Toda função com tipo precisa retornar em todos os caminhos.
-- **Variáveis locais** existem só dentro da sua função; **globais** (declaradas em `programa`, fora das funções) são vistas por todas. Prefira locais.
+- **Variáveis locais** existem só dentro da sua função; globais (declaradas em `programa`, fora das funções) são vistas por todas. Prefira locais.
 - **Por valor** (padrão): a função recebe uma cópia. **Por referência** (`&`): a função recebe a própria variável e pode alterá-la.
 - **Vetores** são declarados como parâmetro com `[]`, acompanhados do tamanho, e são sempre passados por referência.
-- No teste de mesa, acompanhe a **pilha de chamadas**: cada chamada tem suas próprias variáveis locais.
+- No teste de mesa, acompanhe a pilha de chamadas: cada chamada tem suas próprias variáveis locais.

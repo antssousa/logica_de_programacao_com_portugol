@@ -14,9 +14,9 @@ Ao final deste capítulo, você será capaz de:
 
 ## Situação-problema: a média da turma inteira
 
-Até agora, o Sistema de Notas trabalha com **um** aluno de cada vez. A professora Helena quer mais:
+Até agora, o Sistema de Notas trabalha com um aluno de cada vez. A professora Helena quer mais:
 
-> — No fim do bimestre, preciso da **média da turma**. Eu digito a média de cada aluno, e o programa calcula a média geral. O problema é que o número de alunos muda: a 1A tem 35, a 1B tem 32, e às vezes chega aluno transferido.
+> — No fim do bimestre, preciso da média da turma. Eu digito a média de cada aluno, e o programa calcula a média geral. O problema é que o número de alunos muda: a 1A tem 35, a 1B tem 32, e às vezes chega aluno transferido.
 
 O Caio começou a escrever, com o que já sabia:
 
@@ -31,15 +31,15 @@ soma = media1 + media2 + media3 + ... + media35
 
 > — Trinta e cinco variáveis e trinta e cinco `leia`? — espantou-se a Bia. — E se a turma tiver 36 alunos, tem que mudar o programa?
 
-O que o Caio está fazendo à mão, o computador sabe fazer sozinho: **repetir** os mesmos comandos quantas vezes for preciso. Mas, para isso, o programa precisa saber **quando parar**. A professora não sabe quantos alunos virão; ela só sabe que, quando acabar, vai avisar. Neste capítulo você vai ver como o programa repete os comandos e percebe esse aviso.
+O que o Caio está fazendo à mão, o computador sabe fazer sozinho: repetir os mesmos comandos quantas vezes for preciso. Mas, para isso, o programa precisa saber quando parar. A professora não sabe quantos alunos virão; ela só sabe que, quando acabar, vai avisar. Neste capítulo você vai ver como o programa repete os comandos e percebe esse aviso.
 
 ---
 
 ## 9.1 Por que repetir
 
-Repare no que se repete no programa do Caio: a cada aluno, ele **lê uma média** e **soma** ao total. São sempre os mesmos dois passos. Em vez de escrevê-los 35 vezes, vamos escrevê-los **uma vez** e pedir ao computador: "faça isso de novo enquanto ainda houver alunos".
+Repare no que se repete no programa do Caio: a cada aluno, ele lê uma média e soma ao total. São sempre os mesmos dois passos. Em vez de escrevê-los 35 vezes, vamos escrevê-los uma vez e pedir ao computador: "faça isso de novo enquanto ainda houver alunos".
 
-Você faz isso no dia a dia sem perceber, por exemplo ao lavar a louça: "**enquanto** houver louça suja, pegue um prato, lave, enxágue e coloque no escorredor". Uma estrutura que repete comandos se chama **laço** (ou **loop**, em inglês), e cada execução dos comandos repetidos é uma **volta** (ou **iteração**).
+Você faz isso no dia a dia sem perceber, por exemplo ao lavar a louça: "enquanto houver louça suja, pegue um prato, lave, enxágue e coloque no escorredor". Uma estrutura que repete comandos se chama laço (ou loop, em inglês), e cada execução dos comandos repetidos é uma volta (ou iteração).
 
 O Portugol Studio tem três estruturas de repetição: `enquanto` (este capítulo), `faca ... enquanto` (capítulo 10) e `para` (capítulo 11).
 
@@ -57,8 +57,8 @@ enquanto (condição)
 Funciona assim:
 
 1. O programa testa a condição.
-2. Se for **verdadeira**, executa o bloco inteiro e **volta ao passo 1**.
-3. Se for **falsa**, pula o bloco e continua depois dele.
+2. Se for verdadeira, executa o bloco inteiro e volta ao passo 1.
+3. Se for falsa, pula o bloco e continua depois dele.
 
 ```mermaid
 flowchart TD
@@ -68,7 +68,7 @@ flowchart TD
     B -- falso --> D[Comandos depois]
 ```
 
-Compare com o fluxograma do `se` (capítulo 6): a única diferença é a seta que **volta** do bloco para a condição. É ela que faz a repetição.
+Compare com o fluxograma do `se` (capítulo 6): a única diferença é a seta que volta do bloco para a condição. É ela que faz a repetição.
 
 **Exemplo 9.1 – Contagem regressiva**
 
@@ -104,9 +104,9 @@ programa
 | `contador = contador - 1` | A **atualização**: muda a variável da condição. Sem essa linha, o contador seria 5 para sempre, e o laço não terminaria. |
 | `escreva("Fogo!\n")` | Fora do laço: executa uma vez, depois que a condição fica falsa. |
 
-Todo laço controlado por uma variável tem essas três partes: **inicialização**, **condição** e **atualização**. Esqueça uma, e o laço não funciona.
+Todo laço controlado por uma variável tem essas três partes: inicialização, condição e atualização. Esqueça uma, e o laço não funciona.
 
-> **Dica:** o `enquanto` testa **antes** de entrar. Se a condição já começar falsa (por exemplo, `contador = 0`), o bloco não executa **nenhuma** vez, e o programa vai direto para "Fogo!".
+> **Dica:** o `enquanto` testa antes de entrar. Se a condição já começar falsa (por exemplo, `contador = 0`), o bloco não executa nenhuma vez, e o programa vai direto para "Fogo!".
 
 ---
 
@@ -119,7 +119,7 @@ Dois tipos de variável aparecem em quase todo laço:
 | **Contador** | Conta **quantas vezes** algo aconteceu | `quantidade = quantidade + 1` ou `quantidade++` | 0 |
 | **Acumulador** | **Soma** valores que vão chegando | `soma = soma + valor` | 0 |
 
-O contador aumenta sempre **de 1 em 1**. O acumulador aumenta **de valor em valor**. Os dois **precisam começar em zero antes do laço**. Lembre do capítulo 3: uma variável sem valor nem pode ser usada (o Portugol Studio recusa), e, se fosse inicializada **dentro** do laço, voltaria a zero a cada volta.
+O contador aumenta sempre de 1 em 1. O acumulador aumenta de valor em valor. Os dois precisam começar em zero antes do laço. Lembre do capítulo 3: uma variável sem valor nem pode ser usada (o Portugol Studio recusa), e, se fosse inicializada dentro do laço, voltaria a zero a cada volta.
 
 **Exemplo 9.2 – Notas de 5 alunos (repetição por contagem)**
 
@@ -171,7 +171,7 @@ Média: 7.2
 | `alunosLidos = alunosLidos + 1` | O contador anda: é a atualização que leva o laço ao fim. |
 | `soma / 5` | Depois do laço, a média. |
 
-Este programa resolve o caso de **uma turma de 5**. Para 35 alunos, basta trocar o 5 (melhor ainda: usar uma constante ou ler a quantidade). Mas a professora disse que **não sabe** quantos alunos virão. Para isso, há outra técnica.
+Este programa resolve o caso de uma turma de 5. Para 35 alunos, basta trocar o 5 (melhor ainda: usar uma constante ou ler a quantidade). Mas a professora disse que não sabe quantos alunos virão. Para isso, há outra técnica.
 
 ---
 
@@ -179,7 +179,7 @@ Este programa resolve o caso de **uma turma de 5**. Para 35 alunos, basta trocar
 
 ### Sentinela
 
-Um **valor sentinela** é um valor "impossível" que o usuário digita para avisar que acabou. Nenhuma média é negativa, então a professora pode digitar `-1` para encerrar. O programa repete **enquanto** o valor lido não for o sentinela.
+Um valor sentinela é um valor "impossível" que o usuário digita para avisar que acabou. Nenhuma média é negativa, então a professora pode digitar `-1` para encerrar. O programa repete enquanto o valor lido não for o sentinela.
 
 **Exemplo 9.3 – Média da turma com sentinela**
 
@@ -242,15 +242,15 @@ Média da turma: 7.0
 | Segundo `leia(media)`, **no fim** do bloco | Lê o **próximo** valor, que será testado na condição. É a atualização deste laço. |
 | `se (quantidade > 0)` | Protege contra divisão por zero, caso a professora digite `-1` logo de cara. |
 
-> **Atenção:** o sentinela **não** pode entrar na soma nem na contagem. Por isso o padrão é "ler antes do laço; dentro do laço, primeiro processar, depois ler o próximo". Se você inverter a ordem (ler e somar logo em seguida), o `-1` acaba somado. O Teste 2 mostra isso.
+> **Atenção:** o sentinela não pode entrar na soma nem na contagem. Por isso o padrão é "ler antes do laço; dentro do laço, primeiro processar, depois ler o próximo". Se você inverter a ordem (ler e somar logo em seguida), o `-1` acaba somado. O Teste 2 mostra isso.
 
 ### Flag
 
-Uma **flag** (bandeira) é uma variável `logico` que guarda se algo **já aconteceu**. Ela começa com um valor e "vira" quando o evento acontece. Pode ser usada na condição do laço.
+Uma flag (bandeira) é uma variável `logico` que guarda se algo já aconteceu. Ela começa com um valor e "vira" quando o evento acontece. Pode ser usada na condição do laço.
 
 **Exemplo 9.4 – O radar da avenida**
 
-O radar da avenida da escola registra a velocidade dos carros. O limite é 60 km/h. O programa lê as velocidades (até o sentinela `0`), conta quantos carros foram multados e avisa se **algum** passou acima de 100 km/h (infração gravíssima).
+O radar da avenida da escola registra a velocidade dos carros. O limite é 60 km/h. O programa lê as velocidades (até o sentinela `0`), conta quantos carros foram multados e avisa se algum passou acima de 100 km/h (infração gravíssima).
 
 ```portugol
 programa
@@ -309,7 +309,7 @@ Atenção: houve infração gravíssima!
 | `houveGravissima = verdadeiro` | A flag "levanta" e nunca mais abaixa, mesmo que os próximos carros sejam lentos. |
 | `se (houveGravissima)` | Depois do laço, a flag responde: "aconteceu pelo menos uma vez?". Como ela é `logico`, não precisa de `== verdadeiro`. |
 
-Uma flag também pode **controlar** o laço. Por exemplo, para procurar o primeiro carro acima de 100 km/h e parar ali:
+Uma flag também pode controlar o laço. Por exemplo, para procurar o primeiro carro acima de 100 km/h e parar ali:
 
 ```portugol
 programa
@@ -345,7 +345,7 @@ Com `80`, `95`, `120`, o programa para na terceira leitura e mostra `O carro nú
 
 ## 9.5 Laço infinito: como acontece e como sair
 
-Um **laço infinito** é um laço cuja condição **nunca** fica falsa. O programa fica preso, repetindo para sempre. As causas mais comuns:
+Um laço infinito é um laço cuja condição nunca fica falsa. O programa fica preso, repetindo para sempre. As causas mais comuns:
 
 | Causa | Exemplo | Por quê |
 | --- | --- | --- |
@@ -355,15 +355,15 @@ Um **laço infinito** é um laço cuja condição **nunca** fica falsa. O progra
 | Atualização fora das chaves | `enquanto (i <= 3)` sem chaves, com `i++` na linha de baixo | só o primeiro comando é repetido (capítulo 6). |
 | Condição que nunca pode ser falsa | `enquanto (x > 0 ou x <= 0)` | todo número cumpre uma das partes. |
 
-**Como sair:** no Portugol Studio, clique no botão **Parar** (o quadrado vermelho, ao lado do botão de executar). Depois, encontre a causa com um teste de mesa: escreva o valor da variável da condição a cada volta e veja se ela está, de fato, caminhando para tornar a condição falsa.
+**Como sair:** no Portugol Studio, clique no botão Parar (o quadrado vermelho, ao lado do botão de executar). Depois, encontre a causa com um teste de mesa: escreva o valor da variável da condição a cada volta e veja se ela está, de fato, caminhando para tornar a condição falsa.
 
-> **Dica:** antes de executar um laço novo, pergunte-se: "**o que, dentro deste bloco, faz a condição ficar falsa um dia?**". Se você não souber apontar a linha, o laço provavelmente é infinito.
+> **Dica:** antes de executar um laço novo, pergunte-se: "o que, dentro deste bloco, faz a condição ficar falsa um dia?". Se você não souber apontar a linha, o laço provavelmente é infinito.
 
 ---
 
 ## Testes de mesa
 
-Em laços, o teste de mesa ganha uma coluna para a **volta** e mostra o valor das variáveis **ao final de cada volta**.
+Em laços, o teste de mesa ganha uma coluna para a volta e mostra o valor das variáveis ao final de cada volta.
 
 ### Teste 1 – Acumulador volta a volta (Exemplo 9.3)
 
@@ -385,7 +385,7 @@ Entradas: `8.0`, `6.0`, `7.0`, `-1`.
 | 12 | – | teste da condição | -1.0 | F: sai do laço | 21.0 | 3 |
 | 13 | – | `soma / quantidade` | | | 21.0 | 3 |
 
-Saída: `Alunos: 3` e `Média da turma: 7.0`. Repare que o `-1` foi lido no passo 11, mas **nunca** foi somado: a condição foi testada antes.
+Saída: `Alunos: 3` e `Média da turma: 7.0`. Repare que o `-1` foi lido no passo 11, mas nunca foi somado: a condição foi testada antes.
 
 ### Teste 2 – A versão do Caio, que soma o sentinela
 
@@ -423,7 +423,7 @@ Com as mesmas entradas:
 | 5 | 4 | -1.0 | | **20.0** | **4** |
 | 6 | – | -1.0 | F: sai | 20.0 | 4 |
 
-Saída: `Média da turma: 5.0`. Errado! O `-1` foi somado e contado como se fosse um aluno. O teste de mesa mostra exatamente onde: na volta 4, o valor é lido e processado **antes** de a condição ter a chance de barrá-lo.
+Saída: `Média da turma: 5.0`. Errado! O `-1` foi somado e contado como se fosse um aluno. O teste de mesa mostra exatamente onde: na volta 4, o valor é lido e processado antes de a condição ter a chance de barrá-lo.
 
 ### Teste 3 – O laço que nunca termina
 
@@ -454,7 +454,7 @@ programa
 | 4 | 4 | 1 | V | 4 |
 | ... | ... | 1 | V | ... |
 
-A coluna `i` nunca muda. O `i++` está **fora** das chaves, depois do laço, e nunca chega a ser executado. A correção é mover o `i++` para dentro do bloco; aí o laço dá 3 voltas e a soma é 6.
+A coluna `i` nunca muda. O `i++` está fora das chaves, depois do laço, e nunca chega a ser executado. A correção é mover o `i++` para dentro do bloco; aí o laço dá 3 voltas e a soma é 6.
 
 ---
 
@@ -462,11 +462,11 @@ A coluna `i` nunca muda. O `i++` está **fora** das chaves, depois do laço, e n
 
 **1. Não inicializar o contador ou o acumulador.**
 O Portugol Studio recusa com "A variável não foi inicializada".
-**Como corrigir:** `contador = 0` e `soma = 0` **antes** do laço.
+**Como corrigir:** `contador = 0` e `soma = 0` antes do laço.
 
 **2. Inicializar dentro do laço.**
 `soma = 0` dentro do bloco zera a soma a cada volta; no final, ela tem só o último valor.
-**Como corrigir:** a inicialização fica **fora** e **antes** do laço.
+**Como corrigir:** a inicialização fica fora e antes do laço.
 
 **3. Esquecer a atualização.**
 A variável da condição nunca muda, e o laço é infinito (seção 9.5).
@@ -481,7 +481,7 @@ Se o usuário digitar o sentinela logo de cara, `soma / quantidade` é uma divis
 **Como corrigir:** `se (quantidade > 0)` antes de dividir.
 
 **6. Errar o número de voltas por um.**
-`enquanto (i <= 5)` começando em 0 dá **6** voltas (0, 1, 2, 3, 4, 5).
+`enquanto (i <= 5)` começando em 0 dá 6 voltas (0, 1, 2, 3, 4, 5).
 **Como corrigir:** faça o teste de mesa da primeira e da última volta. Começando em 0, use `< 5`; começando em 1, use `<= 5`.
 
 **7. Ponto e vírgula depois da condição.**
@@ -576,7 +576,7 @@ programa
 
 **5.** Faça um programa que mostre a tabuada de um número lido do teclado, de 1 a 10, no formato `7 x 3 = 21`.
 
-**6.** Faça um programa que leia números inteiros até o usuário digitar `0` e mostre quantos eram **pares** e quantos eram **ímpares** (o 0 não conta).
+**6.** Faça um programa que leia números inteiros até o usuário digitar `0` e mostre quantos eram pares e quantos eram ímpares (o 0 não conta).
 
 **7.** A cantina quer fechar o caixa do dia. Faça um programa que leia o valor de cada venda (sentinela: `0`) e mostre o total vendido, o número de vendas e o valor médio por venda.
 
@@ -586,13 +586,13 @@ programa
 
 ### Desafio
 
-**10.** Faça um programa que leia as notas de uma prova (sentinela: `-1`) e mostre a **maior** nota digitada. Dica: guarde a primeira nota como "maior até agora" e compare as seguintes com ela, como no exercício 10 do capítulo 6.
+**10.** Faça um programa que leia as notas de uma prova (sentinela: `-1`) e mostre a maior nota digitada. Dica: guarde a primeira nota como "maior até agora" e compare as seguintes com ela, como no exercício 10 do capítulo 6.
 
-**11.** Uma aplicação rende 1% ao mês. Faça um programa que leia o valor inicial e o valor desejado e mostre **quantos meses** são necessários para atingir o valor desejado. Para R$ 1000.00 e R$ 1100.00, a resposta é 10 meses.
+**11.** Uma aplicação rende 1% ao mês. Faça um programa que leia o valor inicial e o valor desejado e mostre quantos meses são necessários para atingir o valor desejado. Para R$ 1000.00 e R$ 1100.00, a resposta é 10 meses.
 
-**12.** A professora quer saber se a turma **inteira** passou. Faça um programa que leia as médias (sentinela: `-1`) e, no final, mostre `Todos aprovados` ou `Há alunos abaixo da média`. Use uma flag. Depois, explique por que **não** dá para sair do laço assim que aparecer a primeira média baixa sem mudar a condição.
+**12.** A professora quer saber se a turma inteira passou. Faça um programa que leia as médias (sentinela: `-1`) e, no final, mostre `Todos aprovados` ou `Há alunos abaixo da média`. Use uma flag. Depois, explique por que não dá para sair do laço assim que aparecer a primeira média baixa sem mudar a condição.
 
-**13.** Faça um programa que leia um número inteiro positivo e mostre seus dígitos **de trás para frente**, um por linha. Para 3071, a saída é 1, 7, 0, 3. Dica: `n % 10` é o último dígito, e `n / 10` remove o último dígito (capítulo 4).
+**13.** Faça um programa que leia um número inteiro positivo e mostre seus dígitos de trás para frente, um por linha. Para 3071, a saída é 1, 7, 0, 3. Dica: `n % 10` é o último dígito, e `n / 10` remove o último dígito (capítulo 4).
 
 ---
 
@@ -615,7 +615,7 @@ A tesouraria do grêmio anota as entradas e saídas de dinheiro da festa: valore
 
 ### Problema 2 – Sequência de Collatz
 
-Na aula de Matemática, a professora mostrou uma brincadeira: escolha um número inteiro positivo N. Se ele for **par**, divida por 2; se for **ímpar**, multiplique por 3 e some 1. Repita com o novo número. Ninguém conseguiu provar, até hoje, que a sequência sempre chega a 1, mas nunca se encontrou um número que não chegasse.
+Na aula de Matemática, a professora mostrou uma brincadeira: escolha um número inteiro positivo N. Se ele for par, divida por 2; se for ímpar, multiplique por 3 e some 1. Repita com o novo número. Ninguém conseguiu provar, até hoje, que a sequência sempre chega a 1, mas nunca se encontrou um número que não chegasse.
 
 - **Tarefa:** contar quantos passos são necessários para chegar a 1.
 - **Entrada:** uma linha com o inteiro N.
@@ -632,7 +632,7 @@ Na aula de Matemática, a professora mostrou uma brincadeira: escolha um número
 
 ### Problema 3 – Dígitos
 
-O sistema de matrículas precisa conferir os números de identificação. Uma das conferências usa a **quantidade** de dígitos e a **soma** dos dígitos do número.
+O sistema de matrículas precisa conferir os números de identificação. Uma das conferências usa a quantidade de dígitos e a soma dos dígitos do número.
 
 - **Tarefa:** dada um número inteiro não negativo, dizer quantos dígitos ele tem e qual é a soma deles.
 - **Entrada:** uma linha com o inteiro N.
@@ -650,10 +650,10 @@ O sistema de matrículas precisa conferir os números de identificação. Uma da
 
 ## Resumo do capítulo
 
-- Um **laço** repete comandos. O `enquanto` testa a condição **antes** de cada volta: se ela começar falsa, o bloco não executa nenhuma vez.
-- Todo laço controlado por variável tem **inicialização**, **condição** e **atualização**.
-- **Contador**: `c = c + 1`. **Acumulador**: `s = s + valor`. Os dois começam em zero, **antes** do laço.
+- Um laço repete comandos. O `enquanto` testa a condição antes de cada volta: se ela começar falsa, o bloco não executa nenhuma vez.
+- Todo laço controlado por variável tem inicialização, condição e atualização.
+- **Contador**: `c = c + 1`. **Acumulador**: `s = s + valor`. Os dois começam em zero, antes do laço.
 - **Sentinela**: um valor impossível que indica o fim. Padrão: ler antes do laço; dentro, processar e depois ler o próximo.
 - **Flag**: uma variável `logico` que registra se algo já aconteceu. Pode ser testada depois do laço ou usada na condição (`enquanto (nao achou)`).
 - **Laço infinito** acontece quando a condição nunca fica falsa. Para sair, use o botão Parar; para corrigir, encontre a linha que deveria mudar a condição.
-- No teste de mesa de um laço, acompanhe as variáveis **volta a volta**.
+- No teste de mesa de um laço, acompanhe as variáveis volta a volta.

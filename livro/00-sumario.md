@@ -5,8 +5,8 @@
 > **Status:** proposta. Depois da sua aprovação, os capítulos serão escritos um por vez.
 
 **Público:** 1º ano do Técnico em Informática, sem experiência com programação.
-**Extensão estimada:** 20 capítulos, **300 páginas** (cerca de 75% dos capítulos em Portugol e 25% em JavaScript).
-**Problema recorrente:** o **Sistema de Notas da Turma 1A**, que nasce no capítulo 3 como três variáveis e termina no capítulo 20 como uma página web. Personagens fixos: **Bia** (estudante que programa o sistema), **Caio** (colega que comete os "erros comuns") e **professora Helena** (que pede cada nova funcionalidade).
+**Extensão estimada:** 20 capítulos, 300 páginas (cerca de 75% dos capítulos em Portugol e 25% em JavaScript).
+**Problema recorrente:** o Sistema de Notas da Turma 1A, que nasce no capítulo 3 como três variáveis e termina no capítulo 20 como uma página web. Personagens fixos: Bia (estudante que programa o sistema), Caio (colega que comete os "erros comuns") e professora Helena (que pede cada nova funcionalidade).
 
 ---
 
@@ -52,7 +52,7 @@ Nos capítulos 1 a 4, que ainda não têm `leia`, os desafios são de lógica ou
 - Apresentação: para quem é este livro e como usá-lo
 - Como cada capítulo está organizado
 - Como ler um problema de olimpíada (entrada, saída, restrições, exemplos)
-- Convenções: caixas **Dica**, **Atenção**, **Curiosidade**; blocos `portugol` e `javascript`
+- Convenções: caixas Dica, Atenção, Curiosidade; blocos `portugol` e `javascript`
 - Conheça a Bia, o Caio e a professora Helena
 
 ---
@@ -70,7 +70,7 @@ Nos capítulos 1 a 4, que ainda não têm `leia`, os desafios são de lógica ou
 - **Situação-problema:** explicar, passo a passo, como calcular a média do bimestre.
 - **Testes de mesa:** fluxograma da média; fluxograma "aprovado ou não".
 - **Desafios de lógica (estilo OBI Iniciação):** *Travessia do rio* (levar três itens sem deixar dois incompatíveis sozinhos); *A fila da cantina* (descobrir a ordem dos alunos a partir de pistas).
-- **Material de apoio:** Aula01 – Algoritmos. Exemplos e exercícios **novos**.
+- **Material de apoio:** Aula01 – Algoritmos. Exemplos e exercícios novos.
 
 ### Capítulo 2 – Conhecendo o Portugol Studio e o comando escreva (14 p.)
 2.1 Instalando o Portugol Studio (Windows, Linux) e a versão web
@@ -97,7 +97,7 @@ Nos capítulos 1 a 4, que ainda não têm `leia`, os desafios são de lógica ou
 - **Códigos explicados:** ficha do aluno; cálculo da idade pelo ano de nascimento.
 - **Testes de mesa:** sequência de atribuições; troca de valores entre duas variáveis.
 - **Desafio com valores fixos:** *Troca de lugares* (trocar os valores de duas variáveis usando uma auxiliar).
-- **Material de apoio:** Ex 9 a Ex 18; Exerc 5 a 7. Constantes: **novo**.
+- **Material de apoio:** Ex 9 a Ex 18; Exerc 5 a 7. Constantes: novo.
 
 ### Capítulo 4 – Operadores aritméticos e expressões (10 p.)
 4.1 `+ - * / %` e a divisão entre inteiros
@@ -198,7 +198,7 @@ Nos capítulos 1 a 4, que ainda não têm `leia`, os desafios são de lógica ou
 - **Códigos explicados:** tabuada; maior e menor média; tabuleiro com laços aninhados.
 - **Testes de mesa:** variável `i` a cada volta; laço aninhado com `i` e `j`.
 - **Treino olímpico:** *Número primo*; *Tabuleiro de xadrez* (desenhar um tabuleiro N×N com `#` e `.`); *Maior sequência crescente* (tamanho da maior sequência de notas que só sobem).
-- **Material de apoio:** Ex 49 a Ex 54; Exerc 32 a 36; Exercícios05 – Repetições; Aula04.5 – Revisão. Laços aninhados: **novo**.
+- **Material de apoio:** Ex 49 a Ex 54; Exerc 32 a 36; Exercícios05 – Repetições; Aula04.5 – Revisão. Laços aninhados: novo.
 
 ---
 
@@ -238,7 +238,7 @@ Nos capítulos 1 a 4, que ainda não têm `leia`, os desafios são de lógica ou
 - **Códigos explicados:** nomes em maiúsculas; jogo de adivinhação com número sorteado.
 - **Testes de mesa:** percorrendo uma cadeia caractere por caractere.
 - **Treino olímpico:** *Palíndromo*; *Cifra de César*; *Contando vogais*.
-- **Material de apoio:** Ex 73. Restante **novo**.
+- **Material de apoio:** Ex 73. Restante novo.
 
 ### Capítulo 15 – Funções e passagem de parâmetros (18 p.)
 15.1 Por que dividir o programa em funções (receita dentro de receita)
@@ -278,7 +278,7 @@ Cada capítulo desta parte retoma problemas olímpicos já resolvidos em Portugo
 - **Códigos explicados:** situação final do aluno; menu com `do…while`.
 - **Testes de mesa:** `for` com acumulador.
 - **Problemas retomados:** *Ano bissexto*; *Sequência de Collatz*; *Número primo*.
-- **Material de apoio:** Aula07A. Restante **novo**.
+- **Material de apoio:** Aula07A. Restante novo.
 
 ### Capítulo 18 – Arrays e funções em JavaScript (14 p.)
 18.1 Arrays: o vetor do JavaScript (tamanho variável, `push`, `length`)
@@ -289,7 +289,7 @@ Cada capítulo desta parte retoma problemas olímpicos já resolvidos em Portugo
 - **Códigos explicados:** notas acima da média; funções do sistema de notas.
 - **Testes de mesa:** `push` e `length` volta a volta.
 - **Problemas retomados:** *Eleição do grêmio*; *Campo minado*; *MDC*.
-- **Material de apoio:** **novo** (aproveitar exemplos das aulas 07A).
+- **Material de apoio:** novo (aproveitar exemplos das aulas 07A).
 
 ### Capítulo 19 – JavaScript na página: DOM e eventos (12 p.)
 19.1 HTML mínimo: `input`, `button` e `div` de resultado

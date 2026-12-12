@@ -9,7 +9,7 @@
 | 3 | 80 e 40 | 2 | `3 ônibus; 2 ônibus; ` |
 | 4 | 1 e 50 | 1 | `3 ônibus; 2 ônibus; 1 ônibus; ` |
 
-É o padrão do **acumulador** (capítulo 9), aplicado a texto: o novo valor é o valor antigo mais um pedaço. Para cada cálculo ficar numa linha, uma forma simples é usar um elemento `<ul>` e acrescentar `<li>`, assunto que você encontra no MDN ao pesquisar `createElement`.
+É o padrão do acumulador (capítulo 9), aplicado a texto: o novo valor é o valor antigo mais um pedaço. Para cada cálculo ficar numa linha, uma forma simples é usar um elemento `<ul>` e acrescentar `<li>`, assunto que você encontra no MDN ao pesquisar `createElement`.
 
 **1.** a) HTML b) CSS c) JavaScript d) HTML e) CSS
 
@@ -134,7 +134,7 @@ Com 8, 6.5 e 9, a `div` mostra `Média 7.8: Aprovado`, em verde. Comentário: o 
 </body>
 ```
 
-Com 100 e **Para Fahrenheit**, a `div` mostra `100 °C = 212 °F`. Comentário: os parênteses em volta das contas são obrigatórios: sem eles, o `+` juntaria textos antes de fazer a soma.
+Com 100 e Para Fahrenheit, a `div` mostra `100 °C = 212 °F`. Comentário: os parênteses em volta das contas são obrigatórios: sem eles, o `+` juntaria textos antes de fazer a soma.
 
 **9.** É o Problema 2 com outro formato de saída: troque a linha que escreve o placar por `placar.textContent = "A " + golsA + " x " + golsB + " B";`.
 
@@ -167,7 +167,7 @@ Com 100 e **Para Fahrenheit**, a `div` mostra `100 °C = 212 °F`. Comentário: 
 </body>
 ```
 
-Comentário: o sorteio fica **fora** da função, para acontecer uma vez só; dentro, cada clique sortearia outro número. Compare com o capítulo 17: não há `do...while`, porque quem repete agora é o usuário, clicando.
+Comentário: o sorteio fica fora da função, para acontecer uma vez só; dentro, cada clique sortearia outro número. Compare com o capítulo 17: não há `do...while`, porque quem repete agora é o usuário, clicando.
 
 **11.**
 
@@ -214,7 +214,7 @@ Com `pão` e depois `leite`, a `div` mostra `2 item(ns): pão, leite`.
 </body>
 ```
 
-Digitando `2` e depois `1` (o campo fica com `21`), a `div` mostra `Dobro: 4` e depois `Dobro: 42`. Comentário: o evento é do **campo**, não de um botão.
+Digitando `2` e depois `1` (o campo fica com `21`), a `div` mostra `Dobro: 4` e depois `Dobro: 42`. Comentário: o evento é do campo, não de um botão.
 
 **13.** Acrescente ao fim da função `calcular`, depois de mostrar o resultado:
 
@@ -311,7 +311,7 @@ Teste de mesa com o exemplo 2:
 | 3 | zerar | 0 | 0 | `0 x 0` |
 | 4 | golB | 0 | 1 | `0 x 1` |
 
-Comentário: as funções curtas de cada botão foram escritas como **funções de seta** direto no `addEventListener` (capítulo 18). A função `mostrar` evita repetir a montagem do placar três vezes. Os gols ficam fora das funções para durar entre os cliques.
+Comentário: as funções curtas de cada botão foram escritas como funções de seta direto no `addEventListener` (capítulo 18). A função `mostrar` evita repetir a montagem do placar três vezes. Os gols ficam fora das funções para durar entre os cliques.
 
 **Problema 3.**
 
@@ -346,4 +346,4 @@ Teste de mesa com o exemplo 2:
 | 2 | digita Caio e clica | `"Caio"` | ["Caio"] | `1 aluno(s): Caio` | `""` |
 | 3 | clica com o campo vazio | `""` | ["Caio"] | `1 aluno(s): Caio` | `""` |
 
-Comentário: o array `nomes` é `const`, mas cresce com `push`: o `const` impede trocar o array, não alterar o conteúdo (capítulo 18). O `join(", ")` só põe a vírgula **entre** os nomes, então não sobra vírgula no fim.
+Comentário: o array `nomes` é `const`, mas cresce com `push`: o `const` impede trocar o array, não alterar o conteúdo (capítulo 18). O `join(", ")` só põe a vírgula entre os nomes, então não sobra vírgula no fim.

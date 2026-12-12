@@ -81,7 +81,7 @@ Saída: `Bia (1A): verdadeiro, faltas = 3`.
 | Relacionais | `==  !=  <  <=  >  >=` | Comparação é `==` (dois sinais). Um só `=` é atribuição. |
 | Lógicos | `e  ou  nao` | Escritos por extenso, sem acento. |
 
-**Precedência**, da mais forte para a mais fraca: parênteses; `nao`; `*  /  %`; `+  -`; relacionais; `e`; `ou`. Na dúvida, use parênteses.
+Precedência, da mais forte para a mais fraca: parênteses; `nao`; `*  /  %`; `+  -`; relacionais; `e`; `ou`. Na dúvida, use parênteses.
 
 ```portugol
 programa

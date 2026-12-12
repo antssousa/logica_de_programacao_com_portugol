@@ -12,7 +12,7 @@
 
 Três variáveis diferentes se chamam `x`, uma em cada função. O `x = x + 1` dentro de `f` muda a cópia de `f`, não o `x` da `inicio`, que continua 3.
 
-**1.** a) retorna `real`; parâmetros `base` e `altura` por valor; não altera nada. b) sem retorno; sem parâmetros; não altera variáveis de quem chama (só mostra). c) sem retorno; `n` por referência; **altera** a variável passada. d) retorna `logico`; `n` por valor; não altera nada.
+**1.** a) retorna `real`; parâmetros `base` e `altura` por valor; não altera nada. b) sem retorno; sem parâmetros; não altera variáveis de quem chama (só mostra). c) sem retorno; `n` por referência; altera a variável passada. d) retorna `logico`; `n` por valor; não altera nada.
 
 **2.** a) A função diz que retorna `inteiro`, mas não tem `retorne`: o Portugol Studio recusa. Correção: `retorne n * n`. b) Falta um argumento: `area` espera dois. c) O `escreva` vem depois do `retorne` e nunca executaria: trecho inalcançável, erro.
 
@@ -185,7 +185,7 @@ programa
 }
 ```
 
-Comentário: uma função só pode `retorne` **um** valor. Para "devolver" dois, usam-se parâmetros por referência. As variáveis `a` e `b` são inicializadas com 0.0 porque o Portugol Studio não sabe que `lerDuasNotas` vai preenchê-las.
+Comentário: uma função só pode `retorne` um valor. Para "devolver" dois, usam-se parâmetros por referência. As variáveis `a` e `b` são inicializadas com 0.0 porque o Portugol Studio não sabe que `lerDuasNotas` vai preenchê-las.
 
 **10.**
 
@@ -269,7 +269,7 @@ programa
 }
 ```
 
-Saída: `1 2 3 5 6 7 8 9`. Comentário: por que não usar a função `trocar(inteiro &a, inteiro &b)` do Problema 3, chamando `trocar(v[i], v[posMenor])`? Porque o Portugol Studio não aceita uma **posição de vetor** num parâmetro por referência: ele responde "Não é possível passar uma expressão constante para o parâmetro". A saída é passar o **vetor inteiro** (que já vai por referência) e os dois índices.
+Saída: `1 2 3 5 6 7 8 9`. Comentário: por que não usar a função `trocar(inteiro &a, inteiro &b)` do Problema 3, chamando `trocar(v[i], v[posMenor])`? Porque o Portugol Studio não aceita uma posição de vetor num parâmetro por referência: ele responde "Não é possível passar uma expressão constante para o parâmetro". A saída é passar o vetor inteiro (que já vai por referência) e os dois índices.
 
 **12.**
 
@@ -372,7 +372,7 @@ programa
 }
 ```
 
-Saída: `mmc(12, 18) = 36`. Comentário: a conta foi escrita como `a / mdc(a, b) * b` (dividindo **antes** de multiplicar) para não estourar o limite do `inteiro` com números grandes. Como `a` é divisível pelo MDC, a divisão é exata.
+Saída: `mmc(12, 18) = 36`. Comentário: a conta foi escrita como `a / mdc(a, b) * b` (dividindo antes de multiplicar) para não estourar o limite do `inteiro` com números grandes. Como `a` é divisível pelo MDC, a divisão é exata.
 
 ### Treino olímpico
 
@@ -472,7 +472,7 @@ Teste de mesa com o exemplo 3 (N = 7):
 | 4 | 5 | V | V | V (7) | `5 7` |
 | 5 | 6 | F: sai | | | |
 
-Comentário: com a função `ehPrimo`, a condição do laço principal se lê como a definição do problema: "p é primo **e** p + 2 é primo". No passo 3, o curto-circuito do `e` evita até a segunda chamada.
+Comentário: com a função `ehPrimo`, a condição do laço principal se lê como a definição do problema: "p é primo e p + 2 é primo". No passo 3, o curto-circuito do `e` evita até a segunda chamada.
 
 **Problema 3.**
 
@@ -521,4 +521,4 @@ Teste de mesa com o exemplo 1:
 | 3 | B > C (9 > 5) | sim | 2 | 5 | 9 |
 | 4 | A > B (2 > 5) | não | 2 | 5 | 9 |
 
-Saída: `2 5 9`. Comentário: depois dos passos 2 e 3, o maior número com certeza está em C (ele "afundou" como uma bolha). O passo 4 só precisa acertar A e B. Essa ideia, repetida para vetores maiores, é o algoritmo de ordenação conhecido como **método da bolha** (*bubble sort*).
+Saída: `2 5 9`. Comentário: depois dos passos 2 e 3, o maior número com certeza está em C (ele "afundou" como uma bolha). O passo 4 só precisa acertar A e B. Essa ideia, repetida para vetores maiores, é o algoritmo de ordenação conhecido como método da bolha (*bubble sort*).

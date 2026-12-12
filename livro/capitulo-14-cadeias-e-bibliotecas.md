@@ -16,7 +16,7 @@ Ao final deste capítulo, você será capaz de:
 
 O boletim do capítulo 13 mostrou a média do Caio como `6.625`, e a média da turma no 1º bimestre como `6.666666666666667`. A professora Helena torceu o nariz:
 
-> — Ninguém escreve média com quinze casas decimais. No boletim, é **uma** casa: 6.6, 6.7.
+> — Ninguém escreve média com quinze casas decimais. No boletim, é uma casa: 6.6, 6.7.
 
 E tinha mais. Cada professor digitou os nomes de um jeito: `maria clara`, `MARIA CLARA`, `Maria clara`. Na hora de procurar um aluno (capítulo 12), `"maria clara" == "Maria Clara"` dá falso, e o sistema diz que a aluna não existe.
 
@@ -24,13 +24,13 @@ E tinha mais. Cada professor digitou os nomes de um jeito: `maria clara`, `MARIA
 
 > — E para passar para maiúsculas, uma tabela com as 26 letras e um `escolha` com 26 casos? — riu a Bia. — Alguém já deve ter feito isso.
 
-Alguém já fez. O Portugol Studio vem com **bibliotecas**: coleções de funções prontas, testadas, que você só precisa chamar.
+Alguém já fez. O Portugol Studio vem com bibliotecas: coleções de funções prontas, testadas, que você só precisa chamar.
 
 ---
 
 ## 14.1 O que é uma biblioteca e como usá-la
 
-Uma **biblioteca** é um conjunto de funções prontas, agrupadas por assunto. Você já usa funções desde o capítulo 2: `escreva` e `leia` são funções que já vêm na linguagem. As das bibliotecas precisam ser **incluídas** antes do uso.
+Uma biblioteca é um conjunto de funções prontas, agrupadas por assunto. Você já usa funções desde o capítulo 2: `escreva` e `leia` são funções que já vêm na linguagem. As das bibliotecas precisam ser incluídas antes do uso.
 
 ```text
 programa
@@ -77,9 +77,9 @@ Média no boletim: 6.6
 
 > **Dica:** o apelido é escolhido por você. `mat`, `m`, `matematica` funcionam. Escolha algo curto, já que ele vai aparecer em toda chamada. Neste livro, usamos sempre `mat`, `tx`, `u` e `tp`.
 
-> **Atenção:** os nomes das bibliotecas começam com **maiúscula** e não têm acento: `Matematica`, `Texto`, `Util`, `Tipos`. Os nomes das funções são em **minúsculas**, com palavras separadas por `_`: `numero_caracteres`, `caixa_alta`.
+> **Atenção:** os nomes das bibliotecas começam com maiúscula e não têm acento: `Matematica`, `Texto`, `Util`, `Tipos`. Os nomes das funções são em minúsculas, com palavras separadas por `_`: `numero_caracteres`, `caixa_alta`.
 
-Para descobrir todas as funções de uma biblioteca, use a **Ajuda** do Portugol Studio (menu de ajuda, seção "Bibliotecas"). Lá, cada função tem descrição, parâmetros e exemplo.
+Para descobrir todas as funções de uma biblioteca, use a Ajuda do Portugol Studio (menu de ajuda, seção "Bibliotecas"). Lá, cada função tem descrição, parâmetros e exemplo.
 
 ---
 
@@ -124,7 +124,7 @@ programa
 
 Com os pontos (0, 0) e (3, 4), a saída é `Distância: 5.0 m`. Com (1, 1) e (4, 3), é `Distância: 3.61 m`.
 
-Repare que uma chamada pode estar **dentro** de outra: `mat.raiz(mat.potencia(...) + mat.potencia(...), 2.0)`. O Portugol Studio calcula primeiro as de dentro, como nos parênteses da matemática.
+Repare que uma chamada pode estar dentro de outra: `mat.raiz(mat.potencia(...) + mat.potencia(...), 2.0)`. O Portugol Studio calcula primeiro as de dentro, como nos parênteses da matemática.
 
 ---
 
@@ -140,7 +140,7 @@ Repare que uma chamada pode estar **dentro** de outra: `mat.raiz(mat.potencia(..
 | `posicao_texto(busca, cad, ini)` | onde `busca` aparece em `cad`, a partir de ini (−1 se não aparece) | `tx.posicao_texto("tu", "Portugol", 0)` | 3 |
 | `substituir(cad, de, para)` | troca todas as ocorrências | `tx.substituir("1A-2025", "2025", "2026")` | `"1A-2026"` |
 
-Uma cadeia funciona como um **vetor de caracteres**: as posições começam em 0 e vão até o tamanho − 1. A diferença é que não se escreve `nome[0]` (o Portugol Studio recusa); usa-se `tx.obter_caracter(nome, 0)`.
+Uma cadeia funciona como um vetor de caracteres: as posições começam em 0 e vão até o tamanho − 1. A diferença é que não se escreve `nome[0]` (o Portugol Studio recusa); usa-se `tx.obter_caracter(nome, 0)`.
 
 | Posição | 0 | 1 | 2 | 3 |
 | --- | --- | --- | --- | --- |
@@ -310,9 +310,9 @@ programa
 
 A cada execução, o número secreto é outro. A única mudança em relação ao capítulo 10 é a linha `secreto = u.sorteia(1, 100)`.
 
-> **Curiosidade:** computadores não sorteiam "de verdade": eles calculam sequências de números que **parecem** aleatórias, a partir de uma semente (geralmente o relógio). Por isso esses números se chamam **pseudoaleatórios**. Para jogos e simulações, é mais que suficiente.
+> **Curiosidade:** computadores não sorteiam "de verdade": eles calculam sequências de números que parecem aleatórias, a partir de uma semente (geralmente o relógio). Por isso esses números se chamam pseudoaleatórios. Para jogos e simulações, é mais que suficiente.
 
-> **Dica:** com uma estratégia esperta (sempre chutar o meio do intervalo que sobrou: 50, depois 25 ou 75...), você acerta qualquer número de 1 a 100 em, no máximo, **7** tentativas. Essa estratégia se chama **busca binária**.
+> **Dica:** com uma estratégia esperta (sempre chutar o meio do intervalo que sobrou: 50, depois 25 ou 75...), você acerta qualquer número de 1 a 100 em, no máximo, 7 tentativas. Essa estratégia se chama busca binária.
 
 ---
 
@@ -328,7 +328,7 @@ A cada execução, o número secreto é outro. A única mudança em relação ao
 | `caracter_para_inteiro(c)` | converte um dígito em número | `tp.caracter_para_inteiro('7')` | 7 |
 | `inteiro_para_cadeia(n, 10)` | converte inteiro em cadeia | `tp.inteiro_para_cadeia(2026, 10)` | `"2026"` |
 
-O `10` nas funções de inteiro é a **base** de numeração (decimal). Com 2, a cadeia seria lida em binário.
+O `10` nas funções de inteiro é a base de numeração (decimal). Com 2, a cadeia seria lida em binário.
 
 **Exemplo 14.6 – Somando os dígitos da matrícula**
 
@@ -493,17 +493,17 @@ a) `mat.potencia(3.0, 2.0)` b) `mat.raiz(27.0, 3.0)` c) `mat.arredondar(7.85, 1)
 
 **6.** Faça um programa que leia as três notas de um aluno e mostre a média arredondada para 1 casa decimal.
 
-**7.** Faça um programa que leia uma palavra e a mostre **soletrada**, uma letra por linha, e depois mostre quantas letras ela tem.
+**7.** Faça um programa que leia uma palavra e a mostre soletrada, uma letra por linha, e depois mostre quantas letras ela tem.
 
 **8.** Faça um programa que simule o lançamento de dois dados 10 vezes e mostre, para cada lançamento, os dois valores e a soma.
 
-**9.** Faça um programa que leia um nome completo e mostre só o **primeiro nome**. Dica: encontre a posição do primeiro espaço com `tx.posicao_texto(" ", nome, 0)` e use `tx.extrair_subtexto`.
+**9.** Faça um programa que leia um nome completo e mostre só o primeiro nome. Dica: encontre a posição do primeiro espaço com `tx.posicao_texto(" ", nome, 0)` e use `tx.extrair_subtexto`.
 
 ### Desafio
 
-**10.** Faça um programa que leia uma frase e a mostre **invertida**: `Bom dia` vira `aid moB`.
+**10.** Faça um programa que leia uma frase e a mostre invertida: `Bom dia` vira `aid moB`.
 
-**11.** Faça um programa que leia uma frase e conte quantas **palavras** ela tem (palavras separadas por um ou mais espaços).
+**11.** Faça um programa que leia uma frase e conte quantas palavras ela tem (palavras separadas por um ou mais espaços).
 
 **12.** A senha do Wi-Fi da escola precisa ter pelo menos 8 caracteres, pelo menos um dígito e pelo menos uma letra maiúscula. Faça um programa que leia uma senha e diga se ela é forte ou o que está faltando. Dica: para saber se um caractere é maiúsculo, compare com `'A'` e `'Z'`, como no Exemplo 14.6.
 
@@ -565,10 +565,10 @@ A professora de Português pediu à turma que escrevesse frases com muitas vogai
 
 ## Resumo do capítulo
 
-- Uma **biblioteca** é um conjunto de funções prontas. Inclua com `inclua biblioteca Nome --> apelido`, logo depois de `programa {`, e chame com `apelido.funcao(parâmetros)`.
+- Uma biblioteca é um conjunto de funções prontas. Inclua com `inclua biblioteca Nome --> apelido`, logo depois de `programa {`, e chame com `apelido.funcao(parâmetros)`.
 - **Matematica**: `potencia`, `raiz`, `arredondar`, `valor_absoluto`, `maior_numero`, `menor_numero` e a constante `PI`.
 - **Texto**: `numero_caracteres`, `caixa_alta`, `caixa_baixa`, `obter_caracter`, `extrair_subtexto`, `posicao_texto`, `substituir`.
 - **Util**: `sorteia(min, max)` (inclui os dois extremos) e `aguarde(ms)`.
 - **Tipos**: conversões como `cadeia_para_inteiro(cad, 10)`, `cadeia_para_real`, `caracter_para_inteiro`.
-- As funções **devolvem** um valor novo; para mudar a variável, guarde o resultado nela.
+- As funções devolvem um valor novo; para mudar a variável, guarde o resultado nela.
 - Uma cadeia se percorre como um vetor: `para (inteiro i = 0; i < tx.numero_caracteres(s); i++)` com `tx.obter_caracter(s, i)`.

@@ -21,17 +21,17 @@ O ano letivo tem quatro bimestres, e cada aluno tem uma nota por bimestre. A pro
 | Caio | 5.0 | 6.5 | 7.0 | 8.0 | ? |
 | Davi | 7.0 | 7.0 | 8.0 | 6.0 | ? |
 
-> — Com vetor, eu guardaria as notas de **um** bimestre para todos os alunos — pensou a Bia. — Ou as de **um** aluno em todos os bimestres. Mas eu preciso das duas coisas ao mesmo tempo.
+> — Com vetor, eu guardaria as notas de um bimestre para todos os alunos — pensou a Bia. — Ou as de um aluno em todos os bimestres. Mas eu preciso das duas coisas ao mesmo tempo.
 
 O Caio sugeriu quatro vetores paralelos: `bim1`, `bim2`, `bim3` e `bim4`. Funciona, mas a média de um aluno vira `(bim1[i] + bim2[i] + bim3[i] + bim4[i]) / 4`, e não dá para percorrer os bimestres com um `para`, pela mesma razão que não dava para percorrer `nota1`, `nota2`... no capítulo 12.
 
-A tabela da professora tem **duas** dimensões: linhas (alunos) e colunas (bimestres). Precisamos de uma estrutura com dois índices.
+A tabela da professora tem duas dimensões: linhas (alunos) e colunas (bimestres). Precisamos de uma estrutura com dois índices.
 
 ---
 
 ## 13.1 Linhas e colunas
 
-Uma **matriz** é um vetor de duas dimensões: uma tabela em que cada elemento é identificado por **dois** índices, o da **linha** e o da **coluna**. Assim como no vetor, todos os elementos são do mesmo tipo, e os índices começam em 0.
+Uma matriz é um vetor de duas dimensões: uma tabela em que cada elemento é identificado por dois índices, o da linha e o da coluna. Assim como no vetor, todos os elementos são do mesmo tipo, e os índices começam em 0.
 
 O boletim, como matriz `notas`, fica assim:
 
@@ -92,15 +92,15 @@ Caio, 1º bimestre (corrigida): 6.0
 | `notas[1][2]` | Primeiro o índice da **linha**, depois o da **coluna**. Cada par de colchetes separado. |
 | `notas[1][0] = 6.0` | Cada elemento se comporta como uma variável comum. |
 
-> **Atenção:** a ordem é sempre **[linha][coluna]**. Trocar a ordem (`notas[2][1]` quando queria `notas[1][2]`) não dá erro se os dois índices forem válidos: o programa simplesmente pega o valor errado. E, numa matriz 3 × 4, `notas[3][1]` é erro de execução (a linha 3 não existe).
+> **Atenção:** a ordem é sempre [linha][coluna]. Trocar a ordem (`notas[2][1]` quando queria `notas[1][2]`) não dá erro se os dois índices forem válidos: o programa simplesmente pega o valor errado. E, numa matriz 3 × 4, `notas[3][1]` é erro de execução (a linha 3 não existe).
 
-> **Dica:** um jeito de lembrar: "**L**inha vem antes de **C**oluna, como no alfabeto". Ou pense na batalha naval: primeiro a letra da linha, depois o número da coluna.
+> **Dica:** um jeito de lembrar: "Linha vem antes de Coluna, como no alfabeto". Ou pense na batalha naval: primeiro a letra da linha, depois o número da coluna.
 
 ---
 
 ## 13.3 Percorrendo com dois para
 
-Para visitar todos os elementos, usamos dois `para` aninhados (capítulo 11): o de fora percorre as **linhas**, o de dentro percorre as **colunas** de cada linha.
+Para visitar todos os elementos, usamos dois `para` aninhados (capítulo 11): o de fora percorre as linhas, o de dentro percorre as colunas de cada linha.
 
 **Exemplo 13.2 – Boletim completo com média final**
 
@@ -169,7 +169,7 @@ Davi	7.0	7.0	8.0	6.0	7.0
 
 ### Por linha e por coluna
 
-O Exemplo 13.2 somou cada **linha** (a média de cada aluno). Para somar cada **coluna** (a média da turma em cada bimestre), basta **inverter os laços**: o de fora percorre as colunas, e o de dentro, as linhas.
+O Exemplo 13.2 somou cada linha (a média de cada aluno). Para somar cada coluna (a média da turma em cada bimestre), basta inverter os laços: o de fora percorre as colunas, e o de dentro, as linhas.
 
 **Exemplo 13.3 – Média da turma por bimestre**
 
@@ -207,7 +207,7 @@ Média da turma no 3º bimestre: 7.5
 Média da turma no 4º bimestre: 7.833333333333333
 ```
 
-Repare que o acesso continua sendo `notas[a][b]`, com a linha primeiro. O que mudou foi só **a ordem dos laços**, ou seja, a ordem em que os elementos são visitados.
+Repare que o acesso continua sendo `notas[a][b]`, com a linha primeiro. O que mudou foi só a ordem dos laços, ou seja, a ordem em que os elementos são visitados.
 
 | Para somar... | Laço de fora | Laço de dentro | Zerar a soma |
 | --- | --- | --- | --- |
@@ -217,14 +217,14 @@ Repare que o acesso continua sendo `notas[a][b]`, com a linha primeiro. O que mu
 
 ### Diagonais
 
-Numa matriz **quadrada** (mesmo número de linhas e colunas), há duas diagonais:
+Numa matriz quadrada (mesmo número de linhas e colunas), há duas diagonais:
 
 | Diagonal | Elementos (matriz 3 × 3) | Regra |
 | --- | --- | --- |
 | **Principal** | `[0][0]`, `[1][1]`, `[2][2]` | linha **==** coluna |
 | **Secundária** | `[0][2]`, `[1][1]`, `[2][0]` | linha **+** coluna **==** N − 1 |
 
-Para percorrer uma diagonal, **um** laço basta: na principal, o elemento da volta `i` é `m[i][i]`; na secundária, `m[i][N - 1 - i]`.
+Para percorrer uma diagonal, um laço basta: na principal, o elemento da volta `i` é `m[i][i]`; na secundária, `m[i][N - 1 - i]`.
 
 **Exemplo 13.4 – O mapa de poltronas do teatro**
 
@@ -330,7 +330,7 @@ E a secundária, com `m[i][2 - i]`: m[0][2] = 6, m[1][1] = 5, m[2][0] = 4, soma 
 
 **2. Trocar os limites dos laços.**
 `para (inteiro a = 0; a < BIMESTRES; a++)` no laço das linhas.
-**Como corrigir:** o laço que percorre o primeiro índice vai até o número de **linhas**; o do segundo, até o número de **colunas**.
+**Como corrigir:** o laço que percorre o primeiro índice vai até o número de linhas; o do segundo, até o número de colunas.
 
 **3. Zerar a soma no lugar errado.**
 Antes de tudo, quando se quer a soma de cada linha; ou dentro do laço de dentro, o que zera a cada elemento.
@@ -414,19 +414,19 @@ a) `m[0][0]` b) `m[2][1]` c) `m[1][2]` d) `m[1][1] + m[2][2]` e) `m[3][0]`
 
 **7.** Uma loja registra as vendas de 3 vendedores (linhas) nos 5 dias úteis (colunas). Faça um programa que leia a matriz e mostre o total de cada vendedor e o total de cada dia.
 
-**8.** Faça um programa que crie a **matriz identidade** 5 × 5 (1 na diagonal principal, 0 no resto) e a mostre.
+**8.** Faça um programa que crie a matriz identidade 5 × 5 (1 na diagonal principal, 0 no resto) e a mostre.
 
 **9.** Faça um programa que leia uma matriz 3 × 4 e mostre quantos elementos são negativos e em que posições (linha e coluna, começando em 1) eles estão.
 
 ### Desafio
 
-**10.** Faça um programa que leia uma matriz 4 × 4 e diga se ela é **simétrica**, isto é, se `m[i][j] == m[j][i]` para todos os `i` e `j`.
+**10.** Faça um programa que leia uma matriz 4 × 4 e diga se ela é simétrica, isto é, se `m[i][j] == m[j][i]` para todos os `i` e `j`.
 
 **11.** No teatro do Exemplo 13.4, faça um programa que leia uma fileira e uma poltrona (numeradas a partir de 1) e reserve a poltrona: se estiver livre, marque com `'X'` e mostre o mapa atualizado; se estiver ocupada, avise. Valide a fileira e a poltrona.
 
 **12.** O jogo da velha pode ser representado por uma matriz 3 × 3 de caracteres (`'X'`, `'O'` ou `'.'` para vazio). Faça um programa que leia um tabuleiro (9 caracteres, linha por linha) e diga se o `X` venceu (três `X` numa linha, coluna ou diagonal).
 
-**13.** Faça um programa que leia uma matriz 3 × 4 com as notas do boletim e mostre, para cada bimestre, o **nome** do aluno com a maior nota (use o vetor `nomes` paralelo às linhas, como no Exemplo 13.2).
+**13.** Faça um programa que leia uma matriz 3 × 4 com as notas do boletim e mostre, para cada bimestre, o nome do aluno com a maior nota (use o vetor `nomes` paralelo às linhas, como no Exemplo 13.2).
 
 ---
 
@@ -450,7 +450,7 @@ No campo minado, cada casa livre mostra quantas minas existem nas casas vizinhas
 
 ### Problema 2 – Quadrado mágico
 
-Um **quadrado mágico** é uma matriz N × N em que todas as linhas, todas as colunas e as duas diagonais têm a **mesma soma**. O quadrado do Teste 2 é um exemplo famoso: tudo soma 15.
+Um quadrado mágico é uma matriz N × N em que todas as linhas, todas as colunas e as duas diagonais têm a mesma soma. O quadrado do Teste 2 é um exemplo famoso: tudo soma 15.
 
 - **Tarefa:** dizer se uma matriz é um quadrado mágico.
 - **Entrada:** a primeira linha contém o inteiro N. Depois vêm N × N linhas, cada uma com um inteiro, na ordem das linhas da matriz.
@@ -468,7 +468,7 @@ Um **quadrado mágico** é uma matriz N × N em que todas as linhas, todas as co
 
 ## Resumo do capítulo
 
-- Uma **matriz** organiza dados do mesmo tipo em **linhas e colunas**: `tipo nome[LINHAS][COLUNAS]`.
+- Uma matriz organiza dados do mesmo tipo em linhas e colunas: `tipo nome[LINHAS][COLUNAS]`.
 - O acesso é `m[linha][coluna]`, sempre nessa ordem, com índices começando em 0.
 - A inicialização é uma lista de linhas: `{ {...}, {...} }`.
 - Dois `para` aninhados percorrem a matriz: o de fora, as linhas; o de dentro, as colunas.
