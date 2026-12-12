@@ -409,7 +409,7 @@ Quem nasceu em 2011 faz 15 anos em 2026.
 
 ## 3.7 Tipagem em outras linguagens
 
-O Caio tem um primo que programa em Python. Ao ver a ficha da Bia, ele estranhou:
+O primo do Caio, aquele que faz faculdade e programa em Python (capítulo 1), viu a ficha da Bia e estranhou:
 
 > — Para que escrever `inteiro`, `real`, `cadeia`? Em Python eu escrevo `idade = 15` e pronto.
 
