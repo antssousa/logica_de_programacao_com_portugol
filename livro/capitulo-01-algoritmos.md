@@ -8,7 +8,7 @@ Ao final deste capítulo, você será capaz de:
 2. Aplicar as quatro etapas do pensamento computacional (decomposição, reconhecimento de padrões, abstração e algoritmo) a um problema simples.
 3. Identificar a entrada, o processamento e a saída de um problema.
 4. Escrever um mesmo algoritmo em descrição narrativa, em pseudocódigo e em fluxograma.
-5. Explicar a diferença entre um algoritmo e um programa, e para que serve uma linguagem de programação.
+5. Explicar a diferença entre um algoritmo e um programa, diferenciar linguagens de baixo e de alto nível e dizer o que fazem um compilador e um interpretador.
 
 ---
 
@@ -289,6 +289,104 @@ Compare com o pseudocódigo do Exemplo 2: a ideia é a mesma, só mudou a forma 
 
 ---
 
+## 1.8 Linguagens de programação
+
+Na aula seguinte, o Caio chega com uma dúvida:
+
+> — Professora, meu primo faz faculdade e disse que programa em Python. Meu tio trabalha num banco e usa Java. Por que existem tantas linguagens? Não seria mais fácil ter uma só?
+
+> — Pelo mesmo motivo que existem martelo, chave de fenda e alicate — responde a professora Helena. — Cada linguagem foi criada para resolver bem um tipo de problema. Mas, no fim, todas fazem o mesmo serviço: transformam as ideias de uma pessoa em instruções que o computador executa.
+
+Uma linguagem de programação é um conjunto de palavras, símbolos e regras para escrever instruções que, depois de traduzidas, o computador consegue executar. O texto que a pessoa escreve nessa linguagem se chama código-fonte.
+
+### Linguagem de máquina e níveis
+
+A peça do computador que executa as instruções é o processador (a CPU). Ele só entende linguagem de máquina: sequências de 0 e 1 em que cada padrão significa uma operação bem pequena, como "some estes dois números" ou "copie este valor para aquele lugar da memória". E cada família de processador tem a sua própria linguagem de máquina: o processador de um celular não entende as mesmas sequências que o de um notebook comum.
+
+Escrever programas inteiros em 0 e 1 é lento e fácil de errar. Por isso surgiu a linguagem de montagem, o Assembly, que troca cada sequência de bits por uma abreviação, como `MOV` (mover) ou `ADD` (somar). Mesmo assim, cada linha de Assembly corresponde a uma única instrução do processador. Linguagem de máquina e Assembly são chamadas de linguagens de baixo nível: ficam perto da máquina e longe do jeito como as pessoas pensam.
+
+As linguagens de alto nível ficam do outro lado. Elas usam palavras parecidas com as nossas e contas escritas como na matemática, e uma única linha delas pode virar dezenas de instruções de máquina.
+
+| Nível | Exemplo | Quem lê com facilidade |
+| --- | --- | --- |
+| Linguagem de máquina | `10110000 01100001` | Só o processador |
+| Assembly (baixo nível) | `MOV AL, 61h` | Quem conhece o processador a fundo |
+| Python (alto nível) | `total = preco * quantidade` | Quem estudou um pouco da linguagem |
+
+As duas primeiras linhas da tabela são a mesma instrução, para os processadores da maioria dos computadores de mesa: guardar o número 97 (61 em hexadecimal) numa pequena memória interna do processador chamada AL. A terceira faz algo bem mais útil e se lê quase como português: o total é o preço vezes a quantidade.
+
+As linguagens também se diferenciam pelo estilo de organizar o programa, o que se chama paradigma. No estilo imperativo, o programa é uma sequência de comandos executados em ordem, exatamente como os algoritmos deste capítulo. É o estilo que você vai usar no livro todo. Mais adiante no curso você vai ouvir falar de outros, como a orientação a objetos (muito usada em Java e C#) e a programação funcional. Quase todas as linguagens modernas misturam mais de um estilo.
+
+### Compilação e interpretação
+
+O processador só executa linguagem de máquina. Então, quem transforma o código-fonte em 0 e 1? Um programa tradutor. Existem dois jeitos principais de fazer essa tradução.
+
+Pense num livro escrito em inglês. Uma editora pode contratar um tradutor que traduz o livro inteiro de uma vez e imprime a versão em português. Depois disso, qualquer pessoa lê o livro traduzido sem precisar do tradutor. Esse é o jeito do compilador: ele lê o código-fonte inteiro, confere se tudo está escrito certo e gera um arquivo executável, já em linguagem de máquina. Se houver um erro de escrita em qualquer linha, o compilador avisa e não gera nada.
+
+Agora pense numa palestra em inglês com um intérprete ao lado do palestrante. O intérprete traduz frase por frase, na hora, e precisa estar presente toda vez que a palestra acontece. Esse é o jeito do interpretador: ele lê uma instrução, traduz, executa, e só então passa para a próxima. Nenhum arquivo executável é gerado, e o interpretador precisa estar instalado sempre que o programa rodar.
+
+**Exemplo 5 – Os dois caminhos da tradução**
+
+```mermaid
+flowchart TD
+    A[Código-fonte] --> B[[Compilador]]
+    B --> C[Arquivo executável em linguagem de máquina]
+    C --> D([Processador executa])
+    E[Código-fonte] --> F[[Interpretador]]
+    F -- traduz e executa uma instrução por vez --> G([Resultado na tela])
+```
+
+| Pergunta | Compilação | Interpretação |
+| --- | --- | --- |
+| Quando a tradução acontece? | Toda de uma vez, antes de executar | Durante a execução, instrução por instrução |
+| O que é gerado? | Um arquivo executável | Nada: o código é executado direto |
+| E para executar de novo? | Basta abrir o executável | O interpretador traduz tudo de novo |
+| Um erro de escrita na última linha... | Impede o programa inteiro de rodar | Só aparece quando a execução chega lá |
+| Velocidade | Costuma ser maior | Costuma ser menor |
+| Exemplos | C, C++ | Python, JavaScript |
+
+> **Curiosidade:** hoje a fronteira entre os dois jeitos é menos nítida. O Java compila o código-fonte para bytecode, uma linguagem intermediária que não é de nenhum processador real, e a Máquina Virtual Java (JVM) executa esse bytecode em qualquer computador que tenha a JVM. O C# faz algo parecido na plataforma .NET. E os navegadores, que interpretam JavaScript, compilam na hora os trechos que mais se repetem para ganhar velocidade.
+
+### Linguagens que você vai encontrar
+
+Existem centenas de linguagens, mas algumas aparecem em quase todo lugar. Em dezembro de 2026, o índice TIOBE, que mede a popularidade das linguagens pelas buscas na internet, trazia nesta ordem Python, C, Java, C++, C# e JavaScript nas seis primeiras posições. Conheça cada uma em poucas linhas:
+
+- **Python** (1991): sintaxe enxuta, quase sem símbolos, e por isso muito usada para ensinar. Domina a ciência de dados, a inteligência artificial e a automação de tarefas. É mantida pela Python Software Foundation e costuma ser interpretada.
+- **C** (1972): criada por Dennis Ritchie nos Laboratórios Bell, nos Estados Unidos. É compilada, muito rápida e fica perto da máquina. Está no núcleo de sistemas operacionais, como o Linux, e em aparelhos eletrônicos.
+- **Java** (1995): criada na Sun Microsystems e hoje mantida pela Oracle. Roda em qualquer computador que tenha a JVM. É comum em sistemas de bancos e de grandes empresas e em muitos aplicativos Android.
+- **C++** (1985): criada por Bjarne Stroustrup como uma extensão do C. É compilada e muito usada em jogos, navegadores e programas que precisam de desempenho máximo.
+- **C#** (2000): criada pela Microsoft e lida como "cê sharp". Roda na plataforma .NET, que é gratuita e de código aberto. Aparece em sistemas web, programas para Windows e jogos feitos com o Unity.
+- **JavaScript** (1995): a linguagem dos navegadores, presente em praticamente toda página web interativa. A especificação oficial da linguagem se chama ECMAScript e é mantida pela Ecma International. Na pesquisa anual de 2025 do Stack Overflow, foi a linguagem mais usada pelos desenvolvedores que responderam. Você vai programar nela a partir do capítulo 16.
+
+Veja como cada uma mostra uma mensagem na tela. O comando muda, mas a ideia é a mesma:
+
+| Linguagem | Mostrar "Olá" na tela |
+| --- | --- |
+| Portugol | `escreva("Olá")` |
+| Python | `print("Olá")` |
+| JavaScript | `console.log("Olá")` |
+| C | `printf("Olá");` |
+| Java | `System.out.println("Olá");` |
+| C# | `Console.WriteLine("Olá");` |
+
+> **Atenção:** HTML e CSS, que você vai ver no capítulo 19, não são linguagens de programação. O HTML é uma linguagem de marcação: diz o que é título, parágrafo ou botão numa página. O CSS é uma linguagem de estilo: diz cores, tamanhos e posições. Nenhum dos dois tem decisões ou repetições. Quem dá comportamento à página é o JavaScript.
+
+### Onde entra o Portugol
+
+O Portugol não aparece em nenhuma das listas acima, e isso é de propósito. Ele é uma pseudolinguagem: um pseudocódigo em português, como o da seção 1.4, mas com regras rígidas o bastante para um programa conseguir executá-lo. Ninguém escreve o sistema de um banco em Portugol. Ele existe para ensinar.
+
+A vantagem é que você aprende a lógica sem brigar ao mesmo tempo com o inglês e com uma sintaxe cheia de detalhes. Os comandos se chamam `escreva`, `leia`, `se` e `enquanto`, e as mensagens de erro vêm em português.
+
+O Portugol Studio, que você vai instalar no próximo capítulo, usa um caminho misto de tradução. Antes de começar, ele confere o programa inteiro, como um compilador. Por isso, ao longo do livro, você vai ver o nome erro de compilação para um erro de escrita que impede o programa de começar. Se estiver tudo certo, ele executa o programa comando por comando, como um interpretador, sem gerar um arquivo executável.
+
+> — Então eu vou aprender uma linguagem que ninguém usa no trabalho? — pergunta o Caio.
+
+> — Você vai aprender a parte que todas usam — responde a Bia, antes da professora. — Variável, decisão, repetição, vetor, função... Muda o nome do comando, mas a lógica é a mesma. Foi o que a gente viu com o programa da média.
+
+A Bia tem razão. Tudo o que você aprender em Portugol existe em Python, Java, C, C# e JavaScript. No capítulo 16, você vai reescrever em JavaScript os mesmos algoritmos que fez em Portugol e vai perceber que já sabe programar. Só falta aprender o vocabulário novo.
+
+---
+
 ## Testes de mesa
 
 ### Teste 1 – Fluxograma da média (Exemplo 3)
@@ -442,21 +540,31 @@ c) Descobrir quantos gols um time fez no campeonato, sabendo os gols de cada jog
 
 **4.** Faça o teste de mesa do fluxograma do Exemplo 4 com média 7.0. Por qual seta o dedo sai do losango? O que aparece na tela? Explique por que esse valor é importante de testar.
 
+**5.** Para cada frase, diga se ela descreve a compilação (C) ou a interpretação (I):
+
+a) Gera um arquivo executável, que depois roda sem o tradutor.
+b) Traduz e executa uma instrução por vez.
+c) Se a última linha tiver um erro de escrita, as primeiras linhas chegam a ser executadas.
+d) Toda vez que o programa roda, o tradutor precisa estar presente.
+e) Se houver um erro de escrita em qualquer linha, nada é executado.
+
+**6.** Explique, com suas palavras, por que o Portugol é chamado de pseudolinguagem. Depois, cite uma vantagem de aprender com ele e uma coisa que ele não oferece e que Python ou JavaScript oferecem.
+
 ### Aplicação
 
-**5.** Escreva, em descrição narrativa, um algoritmo para comprar um salgado na cantina, desde chegar na fila até sair com o salgado. Use pelo menos 6 passos e suponha que você tem dinheiro suficiente.
+**7.** Escreva, em descrição narrativa, um algoritmo para comprar um salgado na cantina, desde chegar na fila até sair com o salgado. Use pelo menos 6 passos e suponha que você tem dinheiro suficiente.
 
-**6.** Aplique as quatro etapas do pensamento computacional (decomposição, padrões, abstração e algoritmo) ao problema: "organizar a escalação de um time de futsal para o interclasse". Responda em uma tabela como a da seção 1.2.
+**8.** Aplique as quatro etapas do pensamento computacional (decomposição, padrões, abstração e algoritmo) ao problema: "organizar a escalação de um time de futsal para o interclasse". Responda em uma tabela como a da seção 1.2.
 
-**7.** Escreva em pseudocódigo um algoritmo que recebe o preço de um lanche e a quantia que o cliente entregou, calcula o troco e o mostra. Depois faça o teste de mesa com preço 7.50 e quantia entregue 10.00.
+**9.** Escreva em pseudocódigo um algoritmo que recebe o preço de um lanche e a quantia que o cliente entregou, calcula o troco e o mostra. Depois faça o teste de mesa com preço 7.50 e quantia entregue 10.00.
 
-**8.** Desenhe o fluxograma do algoritmo do exercício 7. Você pode desenhar no caderno, usar uma ferramenta on-line de fluxogramas ou escrever no formato Mermaid usado neste capítulo.
+**10.** Desenhe o fluxograma do algoritmo do exercício 9. Você pode desenhar no caderno, usar uma ferramenta on-line de fluxogramas ou escrever no formato Mermaid usado neste capítulo.
 
-**9.** No interclasse de futsal, cada vitória vale 3 pontos, cada empate vale 1 ponto e cada derrota vale 0 ponto. Escreva em pseudocódigo um algoritmo que recebe as vitórias, os empates e as derrotas da turma 1A e mostra o total de pontos. Faça o teste de mesa com 5 vitórias, 2 empates e 1 derrota.
+**11.** No interclasse de futsal, cada vitória vale 3 pontos, cada empate vale 1 ponto e cada derrota vale 0 ponto. Escreva em pseudocódigo um algoritmo que recebe as vitórias, os empates e as derrotas da turma 1A e mostra o total de pontos. Faça o teste de mesa com 5 vitórias, 2 empates e 1 derrota.
 
 ### Desafio
 
-**10.** O pseudocódigo abaixo deveria calcular a média de duas provas e mostrar o resultado, mas tem dois erros. Encontre-os usando um teste de mesa com as notas 6.0 e 8.0, e reescreva o algoritmo corrigido.
+**12.** O pseudocódigo abaixo deveria calcular a média de duas provas e mostrar o resultado, mas tem dois erros. Encontre-os usando um teste de mesa com as notas 6.0 e 8.0, e reescreva o algoritmo corrigido.
 
 ```text
 algoritmo MediaDuasProvas
@@ -467,11 +575,11 @@ inicio
 fim
 ```
 
-**11.** Um jogo de celular dá uma estrela para cada fase concluída e um bônus de 10 estrelas quando o jogador termina as 3 fases de um mundo. Escreva um algoritmo em pseudocódigo que recebe quantas fases o jogador concluiu em um mundo (de 0 a 3) e mostra o total de estrelas. Desenhe também o fluxograma. (Dica: você vai precisar de um losango.)
+**13.** Um jogo de celular dá uma estrela para cada fase concluída e um bônus de 10 estrelas quando o jogador termina as 3 fases de um mundo. Escreva um algoritmo em pseudocódigo que recebe quantas fases o jogador concluiu em um mundo (de 0 a 3) e mostra o total de estrelas. Desenhe também o fluxograma. (Dica: você vai precisar de um losango.)
 
-**12.** O Caio diz que "algoritmo e programa são a mesma coisa". Escreva um parágrafo de 4 a 6 linhas concordando ou discordando dele, usando os termos algoritmo, linguagem de programação, sintaxe e semântica.
+**14.** O Caio diz que "algoritmo e programa são a mesma coisa". Escreva um parágrafo de 4 a 6 linhas concordando ou discordando dele, usando os termos algoritmo, linguagem de programação, sintaxe e semântica.
 
-**13.** A professora Helena decidiu que a segunda prova vale mais: a nota final usa peso 2 para a primeira prova e peso 3 para a segunda, ou seja, (2 × P1 + 3 × P2) dividido por 5. Escreva o pseudocódigo e o fluxograma desse cálculo e faça o teste de mesa com P1 = 5.0 e P2 = 10.0. Depois responda: o que aconteceria se você esquecesse os parênteses?
+**15.** A professora Helena decidiu que a segunda prova vale mais: a nota final usa peso 2 para a primeira prova e peso 3 para a segunda, ou seja, (2 × P1 + 3 × P2) dividido por 5. Escreva o pseudocódigo e o fluxograma desse cálculo e faça o teste de mesa com P1 = 5.0 e P2 = 10.0. Depois responda: o que aconteceria se você esquecesse os parênteses?
 
 ---
 
@@ -547,5 +655,8 @@ A Bia coleciona figurinhas da Copa. Ela já tem algumas figurinhas soltas e vai 
 - O teste de mesa executa o algoritmo no papel, passo a passo, e encontra erros antes de existir um programa.
 - Uma linguagem de programação tem vocabulário (comandos), sintaxe (regras de escrita) e semântica (significado). Neste livro, você vai usar Portugol e depois JavaScript.
 - **A lógica vem antes da linguagem:** o mesmo algoritmo pode ser escrito em qualquer linguagem.
+- O processador só entende linguagem de máquina (0 e 1). Linguagem de máquina e Assembly são de baixo nível; Python, Java, C# e JavaScript são de alto nível.
+- O compilador traduz o programa inteiro antes de executar e gera um arquivo executável. O interpretador traduz e executa uma instrução por vez, sem gerar arquivo.
+- O Portugol é uma pseudolinguagem em português, feita para aprender. O Portugol Studio confere o programa inteiro antes de começar e depois o executa comando por comando.
 - No teste de mesa de um fluxograma com decisão, teste um valor para cada caminho e o valor de fronteira.
 - Problemas de olimpíada descrevem com exatidão a tarefa, a entrada, a saída, as restrições e os exemplos. Uma solução só está certa se acertar todos os exemplos.
