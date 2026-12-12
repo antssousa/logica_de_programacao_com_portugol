@@ -48,8 +48,7 @@ O Portugol Studio tem três estruturas de repetição: `enquanto` (este capítul
 ## 9.2 enquanto (condição): teste antes de entrar
 
 ```text
-enquanto (condição)
-{
+enquanto (condição) {
 	comandos que se repetem
 }
 ```
@@ -73,15 +72,12 @@ Compare com o fluxograma do `se` (capítulo 6): a única diferença é a seta qu
 **Exemplo 9.1 – Contagem regressiva**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		inteiro contador
 
 		contador = 5
-		enquanto (contador >= 1)
-		{
+		enquanto (contador >= 1) {
 			escreva(contador, "... ")
 			contador = contador - 1
 		}
@@ -124,18 +120,15 @@ O contador aumenta sempre de 1 em 1. O acumulador aumenta de valor em valor. Os 
 **Exemplo 9.2 – Notas de 5 alunos (repetição por contagem)**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		inteiro alunosLidos
 		real nota, soma
 
 		alunosLidos = 0
 		soma = 0.0
 
-		enquanto (alunosLidos < 5)
-		{
+		enquanto (alunosLidos < 5) {
 			escreva("Nota do aluno ", alunosLidos + 1, ": ")
 			leia(nota)
 			soma = soma + nota
@@ -184,10 +177,8 @@ Um valor sentinela é um valor "impossível" que o usuário digita para avisar q
 **Exemplo 9.3 – Média da turma com sentinela**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		const real FIM = -1.0
 		inteiro quantidade
 		real media, soma
@@ -198,8 +189,7 @@ programa
 		escreva("Média do aluno (-1 para encerrar): ")
 		leia(media)
 
-		enquanto (media != FIM)
-		{
+		enquanto (media != FIM) {
 			soma = soma + media
 			quantidade = quantidade + 1
 
@@ -207,13 +197,11 @@ programa
 			leia(media)
 		}
 
-		se (quantidade > 0)
-		{
+		se (quantidade > 0) {
 			escreva("Alunos: ", quantidade, "\n")
 			escreva("Média da turma: ", soma / quantidade, "\n")
 		}
-		senao
-		{
+		senao {
 			escreva("Nenhuma média foi digitada.\n")
 		}
 	}
@@ -253,10 +241,8 @@ Uma flag (bandeira) é uma variável `logico` que guarda se algo já aconteceu. 
 O radar da avenida da escola registra a velocidade dos carros. O limite é 60 km/h. O programa lê as velocidades (até o sentinela `0`), conta quantos carros foram multados e avisa se algum passou acima de 100 km/h (infração gravíssima).
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		const inteiro LIMITE = 60
 		const inteiro GRAVISSIMA = 100
 		inteiro velocidade, carros, multados
@@ -267,15 +253,12 @@ programa
 		houveGravissima = falso
 
 		leia(velocidade)
-		enquanto (velocidade != 0)
-		{
+		enquanto (velocidade != 0) {
 			carros++
-			se (velocidade > LIMITE)
-			{
+			se (velocidade > LIMITE) {
 				multados++
 			}
-			se (velocidade > GRAVISSIMA)
-			{
+			se (velocidade > GRAVISSIMA) {
 				houveGravissima = verdadeiro
 			}
 			leia(velocidade)
@@ -283,8 +266,7 @@ programa
 
 		escreva("Carros: ", carros, "\n")
 		escreva("Multados: ", multados, "\n")
-		se (houveGravissima)
-		{
+		se (houveGravissima) {
 			escreva("Atenção: houve infração gravíssima!\n")
 		}
 	}
@@ -312,22 +294,18 @@ Atenção: houve infração gravíssima!
 Uma flag também pode controlar o laço. Por exemplo, para procurar o primeiro carro acima de 100 km/h e parar ali:
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		inteiro velocidade, posicao
 		logico achou
 
 		achou = falso
 		posicao = 0
 
-		enquanto (nao achou)
-		{
+		enquanto (nao achou) {
 			leia(velocidade)
 			posicao++
-			se (velocidade > 100)
-			{
+			se (velocidade > 100) {
 				achou = verdadeiro
 			}
 		}
@@ -392,16 +370,13 @@ Saída: `Alunos: 3` e `Média da turma: 7.0`. Repare que o `-1` foi lido no pass
 O Caio achou estranho ter dois `leia` e "simplificou":
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		inteiro quantidade = 0
 		real media = 0.0
 		real soma = 0.0
 
-		enquanto (media != -1)
-		{
+		enquanto (media != -1) {
 			leia(media)
 			soma = soma + media
 			quantidade++
@@ -428,15 +403,12 @@ Saída: `Média da turma: 5.0`. Errado! O `-1` foi somado e contado como se foss
 ### Teste 3 – O laço que nunca termina
 
 ```portugol infinito
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		inteiro i = 1
 		inteiro soma = 0
 
-		enquanto (i <= 3)
-		{
+		enquanto (i <= 3) {
 			soma = soma + i
 		}
 		i++
@@ -503,17 +475,14 @@ Usar `0` como fim numa lista de notas: um aluno que tirou 0 encerra a digitaçã
 Sem executar, descubra o que o programa abaixo mostra. Depois, descubra o que ele calcula, em português.
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		inteiro n, resultado
 
 		n = 4
 		resultado = 1
 
-		enquanto (n > 1)
-		{
+		enquanto (n > 1) {
 			resultado = resultado * n
 			n--
 		}
@@ -540,13 +509,10 @@ a) `totalPago = totalPago + preco` b) `aprovados++` c) `encontrou = verdadeiro` 
 **3.** Faça o teste de mesa e diga a saída:
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		inteiro x = 1
-		enquanto (x < 50)
-		{
+		enquanto (x < 50) {
 			escreva(x, " ")
 			x = x * 3
 		}
@@ -558,13 +524,10 @@ programa
 **4.** O programa abaixo deveria mostrar os números de 1 a 5, mas nunca termina. Encontre o erro sem executar.
 
 ```portugol infinito
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		inteiro i = 1
-		enquanto (i <= 5)
-		{
+		enquanto (i <= 5) {
 			escreva(i, "\n")
 			i = i - 1
 		}

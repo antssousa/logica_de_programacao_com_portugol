@@ -21,10 +21,8 @@ O Sistema de Notas da Turma 1A já calcula a média da Bia corretamente. A profe
 A Bia olhou para o código:
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		real nota1 = 6.5, nota2 = 8.0, nota3 = 9.5
 		real media = (nota1 + nota2 + nota3) / 3
 		escreva("Média: ", media, "\n")
@@ -54,10 +52,8 @@ O comando `leia` faz o programa parar e esperar até o usuário digitar um valor
 **Exemplo 5.1 – Primeira leitura**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		inteiro presentes
 
 		leia(presentes)
@@ -103,10 +99,8 @@ O `leia` funciona com os cinco tipos do capítulo 3. O que o usuário precisa di
 **Exemplo 5.2 – Ficha com leitura**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		cadeia nome
 		inteiro idade
 		real altura
@@ -156,10 +150,8 @@ O Exemplo 5.2 funciona, mas imagine a cena: o usuário executa e vê o console v
 Um bom programa sempre avisa o que espera antes de cada leitura. Por isso, quase todo `leia` vem logo depois de um `escreva` com uma pergunta:
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		cadeia nome
 		inteiro idade
 
@@ -196,10 +188,8 @@ Agora o Sistema de Notas pode funcionar para qualquer aluno. Veja como a Bia org
 **Exemplo 5.3 – Boletim com leitura**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		const real MEDIA_MINIMA = 7.0
 
 		cadeia nome
@@ -275,10 +265,8 @@ Veja o boletim reescrito para um problema que diz: *"A entrada tem três número
 **Exemplo 5.4 – Média no formato de olimpíada**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		real nota1, nota2, nota3, media
 
 		leia(nota1)
@@ -339,10 +327,8 @@ Os passos 2, 4, 6 e 8 são os únicos em que uma variável recebe valor de fora.
 O Caio escreveu a pergunta depois da leitura:
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		inteiro idade
 		leia(idade)
 		escreva("Digite sua idade: ")
@@ -402,10 +388,8 @@ O usuário digita `8,5`.
 Suponha que o usuário digite `3` e depois `5`. Sem executar, o que este programa mostra?
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		inteiro x, y
 		leia(x)
 		leia(y)
@@ -465,10 +449,8 @@ a) `inteiro`, `42` b) `inteiro`, `4.2` c) `real`, `42` d) `cadeia`, `42` e) `car
 **12.** O programa abaixo deveria ler dois números inteiros e mostrar a soma e a média deles, mas tem três problemas: dois impedem o programa de rodar e um faz a média sair errada. Encontre e corrija.
 
 ```portugol erro
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		inteiro a, b, soma
 		real media
 		soma = a + b

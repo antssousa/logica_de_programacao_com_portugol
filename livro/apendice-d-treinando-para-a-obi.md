@@ -54,10 +54,8 @@ Veja os três passos com o Problema 1 do capítulo 5, "Ônibus da excursão" (N 
 **Passo 1, em Portugol**, sem nenhuma mensagem antes do `leia`:
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		inteiro N, C
 
 		leia(N)

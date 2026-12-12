@@ -17,10 +17,8 @@ Ao final deste capítulo, você será capaz de:
 Chegou a hora de o Sistema de Notas da Turma 1A fazer a primeira conta de verdade: a média da Bia. Ela tirou 7, 8 e 9. O Caio, que já tinha aprendido variáveis, se ofereceu para escrever o programa:
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		real nota1 = 7.0, nota2 = 8.0, nota3 = 9.0
 		real media
 
@@ -67,10 +65,8 @@ Aqui está a primeira surpresa. Execute este programa:
 **Exemplo 4.1 – Dividindo pizzas**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		inteiro fatias = 7
 		inteiro pessoas = 2
 		inteiro porPessoa
@@ -159,10 +155,8 @@ Para que a soma aconteça antes da divisão, ela precisa estar entre parênteses
 **Exemplo 4.2 – Média com e sem parênteses**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		real nota1 = 7.0, nota2 = 8.0, nota3 = 9.0
 		real errada, certa
 
@@ -229,10 +223,8 @@ Lembre: o lado direito é calculado primeiro (com o valor atual de `gols`), e o 
 **Exemplo 4.3 – Placar do jogo**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		inteiro golsBia = 0
 		inteiro pontos = 0
 
@@ -261,10 +253,8 @@ Pontos do time: 6
 Com cadeias, o `+` não soma: ele junta (concatena) os textos, na ordem.
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		cadeia nome = "Beatriz"
 		cadeia sobrenome = "Souza"
 		cadeia nomeCompleto
@@ -285,10 +275,8 @@ Repare no `" "` no meio: sem ele, o resultado seria `BeatrizSouza`. O `+` não c
 Quando um dos lados é uma cadeia e o outro é um número, o Portugol Studio transforma o número em texto e junta os dois. Isso permite montar uma frase inteira numa variável:
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		cadeia turma = "1A"
 		inteiro alunos = 35
 		cadeia legenda
@@ -324,10 +312,8 @@ O raciocínio:
 **Exemplo 4.4 – Tempo da gincana**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		const inteiro SEGUNDOS_POR_HORA = 3600
 		const inteiro SEGUNDOS_POR_MINUTO = 60
 
@@ -402,10 +388,8 @@ Conferência: 2 × 3600 + 3 × 60 + 4 = 7200 + 180 + 4 = 7384. Bateu. Essa "cont
 ### Teste 3 – Atualizando uma variável
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		inteiro estoque = 20
 		estoque -= 6
 		estoque++
@@ -472,10 +456,8 @@ O Caio quis 10% de desconto e escreveu `desconto = preco % 10`. Isso dá o resto
 Antes de executar, anote o que você acha que aparece em cada linha.
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		inteiro a = 7, b = 2
 		real r1, r2, r3
 
@@ -534,10 +516,8 @@ a) `escreva("2" + "2")` b) `escreva(2 + 2)` c) `escreva("2 + 2")` d) `escreva("S
 **11.** O Caio fez um programa para converter graus Celsius em Fahrenheit e testou com 25 °C. Esperava 77, mas o programa mostrou 57. Encontre o erro, explique-o usando a precedência e corrija.
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		inteiro celsius = 25
 		inteiro fahrenheit
 		fahrenheit = celsius * (9 / 5) + 32
@@ -551,10 +531,8 @@ programa
 **12.** Sem executar, descubra o valor final de `x`:
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		inteiro x = 5
 		x += x * 2
 		x = x % 4 + x / 4

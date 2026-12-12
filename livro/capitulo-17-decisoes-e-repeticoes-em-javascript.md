@@ -43,10 +43,10 @@ As regras são as mesmas: parênteses obrigatórios na condição, chaves nos bl
 
 | Portugol (capítulo 7) | JavaScript |
 | --- | --- |
-| `se (frequencia < FREQUENCIA_MINIMA)` | `if (frequencia < FREQUENCIA_MINIMA) {` |
-| `senao se (media >= 7)` | `} else if (media >= 7) {` |
-| `senao se (media >= 5 e media < 7)` | `} else if (media >= 5 && media < 7) {` |
-| `senao` | `} else {` |
+| `se (frequencia < FREQUENCIA_MINIMA) {` | `if (frequencia < FREQUENCIA_MINIMA) {` |
+| `senao se (media >= 7) {` | `} else if (media >= 7) {` |
+| `senao se (media >= 5 e media < 7) {` | `} else if (media >= 5 && media < 7) {` |
+| `senao {` | `} else {` |
 
 ```javascript
 const FREQUENCIA_MINIMA = 75;
@@ -70,8 +70,8 @@ Com `8.5` e `95`, a saída é `Aprovado`; com `9.0` e `60`, `Reprovado por falta
 
 | Linha | O que faz |
 | --- | --- |
-| `if (frequencia < FREQUENCIA_MINIMA) {` | Igual ao `se`; a chave abre na mesma linha, que é o estilo mais comum em JavaScript. |
-| `} else if (media >= 7) {` | O `else` fica na mesma linha da chave que fecha o bloco anterior. É só estilo: o JavaScript aceita quebrar a linha. |
+| `if (frequencia < FREQUENCIA_MINIMA) {` | Igual ao `se`, com a chave aberta na mesma linha, como no Portugol deste livro. |
+| `} else if (media >= 7) {` | O `else` fica na mesma linha da chave que fecha o bloco anterior, que é o estilo mais comum em JavaScript. No Portugol do livro, o `senao` vai na linha de baixo do `}`. É só estilo: as duas linguagens aceitam as duas formas. |
 | `media >= 5 && media < 7` | O `e` virou `&&`. A comparação dupla `5 <= media < 7` também **não** funciona em JavaScript: ela não dá erro, mas dá um resultado errado (veja os erros comuns). |
 | Indentação de 2 espaços | Convenção comum em JavaScript; o Portugol Studio usa tabulação. Para o computador, tanto faz. |
 

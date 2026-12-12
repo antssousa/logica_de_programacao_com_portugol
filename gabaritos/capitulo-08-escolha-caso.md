@@ -16,14 +16,11 @@ Na execução 2, o `caso 4` não tem `pare`, e o programa desce até o `caso con
 **3.**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		inteiro turma
 		leia(turma)
-		escolha (turma)
-		{
+		escolha (turma) {
 			caso 1:
 				escreva("Turma 1A\n")
 				pare
@@ -42,17 +39,14 @@ programa
 **5.**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		inteiro mes
 
 		escreva("Número do mês: ")
 		leia(mes)
 
-		escolha (mes)
-		{
+		escolha (mes) {
 			caso 1:
 				escreva("Janeiro\n")
 				pare
@@ -101,17 +95,14 @@ Comentário: é longo, mas cada linha é óbvia. Quando você aprender vetores (
 **6.**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		inteiro dia
 
 		escreva("Dia (1 = domingo ... 7 = sábado): ")
 		leia(dia)
 
-		escolha (dia)
-		{
+		escolha (dia) {
 			caso 1:
 			caso 7:
 				escreva("Refeitório fechado\n")
@@ -141,17 +132,14 @@ programa
 **7.**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		caracter turno
 
 		escreva("Turno (M/T/N): ")
 		leia(turno)
 
-		escolha (turno)
-		{
+		escolha (turno) {
 			caso 'M':
 			caso 'm':
 				escreva("Entrada às 7:00\n")
@@ -174,10 +162,8 @@ programa
 **8.**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		inteiro opcao
 		real lado, base, altura
 
@@ -187,8 +173,7 @@ programa
 		escreva("Opção: ")
 		leia(opcao)
 
-		escolha (opcao)
-		{
+		escolha (opcao) {
 			caso 1:
 				escreva("Lado: ")
 				leia(lado)
@@ -218,17 +203,14 @@ programa
 **9.**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		inteiro nota
 
 		escreva("Nota (0 a 10): ")
 		leia(nota)
 
-		escolha (nota)
-		{
+		escolha (nota) {
 			caso 10:
 			caso 9:
 				escreva("A\n")
@@ -260,10 +242,8 @@ Comentário: funciona porque as notas são inteiras e poucas. Com notas reais (7
 **10.**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		caracter dado
 		inteiro faces, resultado
 
@@ -271,8 +251,7 @@ programa
 		leia(dado)
 
 		faces = 0
-		escolha (dado)
-		{
+		escolha (dado) {
 			caso 'a':
 				faces = 4
 				pare
@@ -289,16 +268,13 @@ programa
 				escreva("Dado desconhecido\n")
 		}
 
-		se (faces != 0)
-		{
+		se (faces != 0) {
 			escreva("Dado de ", faces, " faces. Resultado: ")
 			leia(resultado)
-			se (resultado >= 1 e resultado <= faces)
-			{
+			se (resultado >= 1 e resultado <= faces) {
 				escreva("Valor possível\n")
 			}
-			senao
-			{
+			senao {
 				escreva("Valor impossível neste dado\n")
 			}
 		}
@@ -313,14 +289,11 @@ Comentário: `faces = 0` antes do `escolha` funciona como um aviso: se continuar
 **12.** A ideia: entrar no caso do mês e "vazar" até o fim, escrevendo um `*` em cada caso pelo caminho. O programa do Caio só tem os casos de 10 a 12. Faltam os casos de 1 a 9, e o `caso 12` precisa também escrever o seu `*` (em dezembro, falta 1 mês: o próprio dezembro).
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		inteiro mes
 		leia(mes)
-		escolha (mes)
-		{
+		escolha (mes) {
 			caso 1:
 				escreva("*")
 			caso 2:
@@ -368,10 +341,8 @@ Comentário: aqui o vazamento é intencional, e o efeito é contar "do mês até
 **13.**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		caracter j1, j2
 
 		escreva("Jogador 1 (R/P/T): ")
@@ -379,47 +350,37 @@ programa
 		escreva("Jogador 2 (R/P/T): ")
 		leia(j2)
 
-		escolha (j1)
-		{
+		escolha (j1) {
 			caso 'R':
-				se (j2 == 'R')
-				{
+				se (j2 == 'R') {
 					escreva("Empate\n")
 				}
-				senao se (j2 == 'T')
-				{
+				senao se (j2 == 'T') {
 					escreva("Jogador 1 venceu\n")
 				}
-				senao
-				{
+				senao {
 					escreva("Jogador 2 venceu\n")
 				}
 				pare
 			caso 'P':
-				se (j2 == 'P')
-				{
+				se (j2 == 'P') {
 					escreva("Empate\n")
 				}
-				senao se (j2 == 'R')
-				{
+				senao se (j2 == 'R') {
 					escreva("Jogador 1 venceu\n")
 				}
-				senao
-				{
+				senao {
 					escreva("Jogador 2 venceu\n")
 				}
 				pare
 			caso 'T':
-				se (j2 == 'T')
-				{
+				se (j2 == 'T') {
 					escreva("Empate\n")
 				}
-				senao se (j2 == 'P')
-				{
+				senao se (j2 == 'P') {
 					escreva("Jogador 1 venceu\n")
 				}
-				senao
-				{
+				senao {
 					escreva("Jogador 2 venceu\n")
 				}
 				pare
@@ -437,10 +398,8 @@ Comentário: o programa supõe que o jogador 2 digitou uma letra válida. Valida
 **Problema 1.**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		inteiro A, B
 		caracter op
 
@@ -448,8 +407,7 @@ programa
 		leia(op)
 		leia(B)
 
-		escolha (op)
-		{
+		escolha (op) {
 			caso '+':
 				escreva(A + B, "\n")
 				pare
@@ -460,12 +418,10 @@ programa
 				escreva(A * B, "\n")
 				pare
 			caso '/':
-				se (B == 0)
-				{
+				se (B == 0) {
 					escreva("erro\n")
 				}
-				senao
-				{
+				senao {
 					escreva(A / B, "\n")
 				}
 				pare
@@ -488,16 +444,13 @@ Comentário: o enunciado garante que o operador é um dos quatro, então o `caso
 **Problema 2.**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		inteiro N
 
 		leia(N)
 
-		escolha (N)
-		{
+		escolha (N) {
 			caso 1:
 				escreva("domingo\n")
 				pare

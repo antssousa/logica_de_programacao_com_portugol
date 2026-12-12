@@ -20,21 +20,17 @@ A pegadinha está na execução 1: quem respondeu "grande" usou o valor antigo d
 **5.**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		inteiro numero
 
 		escreva("Número: ")
 		leia(numero)
 
-		se (numero % 2 == 0)
-		{
+		se (numero % 2 == 0) {
 			escreva(numero, " é par\n")
 		}
-		senao
-		{
+		senao {
 			escreva(numero, " é ímpar\n")
 		}
 	}
@@ -46,22 +42,18 @@ Comentário: na condição, o `%` é calculado primeiro (prioridade dos aritmét
 **6.**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		const inteiro IDADE_MINIMA = 18
 		inteiro idade
 
 		escreva("Idade: ")
 		leia(idade)
 
-		se (idade >= IDADE_MINIMA)
-		{
+		se (idade >= IDADE_MINIMA) {
 			escreva("Pode tirar a carteira.\n")
 		}
-		senao
-		{
+		senao {
 			escreva("Ainda não pode. Faltam ", IDADE_MINIMA - idade, " ano(s).\n")
 		}
 	}
@@ -71,18 +63,15 @@ programa
 **7.**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		real compra, aPagar
 
 		escreva("Valor da compra: R$ ")
 		leia(compra)
 
 		aPagar = compra
-		se (compra > 30.0)
-		{
+		se (compra > 30.0) {
 			aPagar = compra * 0.9
 		}
 
@@ -96,10 +85,8 @@ Comentário: aqui basta um `se` simples. O valor a pagar começa igual à compra
 **8.**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		inteiro faltas, totalAulas
 		real presenca
 
@@ -111,12 +98,10 @@ programa
 		presenca = (totalAulas - faltas) * 100.0 / totalAulas
 
 		escreva("Presença: ", presenca, "%\n")
-		se (presenca >= 75)
-		{
+		se (presenca >= 75) {
 			escreva("Frequência suficiente\n")
 		}
-		senao
-		{
+		senao {
 			escreva("Frequência insuficiente\n")
 		}
 	}
@@ -128,21 +113,17 @@ Comentário: o `100.0` faz a conta ser real (capítulo 4). Com 10 faltas em 40 a
 **9.**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		cadeia senha
 
 		escreva("Senha: ")
 		leia(senha)
 
-		se (senha == "ifpi2026")
-		{
+		se (senha == "ifpi2026") {
 			escreva("Acesso liberado\n")
 		}
-		senao
-		{
+		senao {
 			escreva("Senha incorreta\n")
 		}
 	}
@@ -152,10 +133,8 @@ programa
 **10.**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		inteiro a, b, c, maior
 
 		leia(a)
@@ -165,12 +144,10 @@ programa
 		// começa supondo que o maior é o primeiro
 		maior = a
 
-		se (b > maior)
-		{
+		se (b > maior) {
 			maior = b
 		}
-		se (c > maior)
-		{
+		se (c > maior) {
 			maior = c
 		}
 
@@ -195,17 +172,13 @@ Comentário: a ideia de "supor que o primeiro é o maior e corrigir se aparecer 
 O programa funciona, como o teste mostra. O problema é a indentação: ela faz parecer que `Boletim emitido` pertence ao `senao`, e o próximo programador (ou o próprio Caio daqui a uma semana) vai se confundir. Versão corrigida, com chaves e indentação honesta:
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		real media = 8.0
-		se (media < 7)
-		{
+		se (media < 7) {
 			escreva("Recuperação\n")
 		}
-		senao
-		{
+		senao {
 			escreva("Aprovado\n")
 		}
 		escreva("Boletim emitido\n")
@@ -218,10 +191,8 @@ Moral: o teste de mesa evita duas conclusões apressadas, a de que o programa es
 **12.**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		const real PRECO_COXINHA = 5.50
 		inteiro quantidade
 		real pago, total
@@ -233,12 +204,10 @@ programa
 
 		total = quantidade * PRECO_COXINHA
 
-		se (pago < total)
-		{
+		se (pago < total) {
 			escreva("Dinheiro insuficiente. Faltam R$ ", total - pago, "\n")
 		}
-		senao
-		{
+		senao {
 			escreva("Troco: R$ ", pago - total, "\n")
 		}
 	}
@@ -248,18 +217,15 @@ programa
 **13.**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		const inteiro FATIAS_POR_PIZZA = 8
 		inteiro alunos, pizzas
 
 		leia(alunos)
 
 		pizzas = alunos / FATIAS_POR_PIZZA
-		se (alunos % FATIAS_POR_PIZZA != 0)
-		{
+		se (alunos % FATIAS_POR_PIZZA != 0) {
 			pizzas++
 		}
 
@@ -280,10 +246,8 @@ Comentário: esta versão é mais fácil de entender que o truque `(alunos + 7) 
 **Problema 1.**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		inteiro L, P1, P2, P3, total
 
 		leia(L)
@@ -293,12 +257,10 @@ programa
 
 		total = P1 + P2 + P3
 
-		se (total <= L)
-		{
+		se (total <= L) {
 			escreva("S\n")
 		}
-		senao
-		{
+		senao {
 			escreva("N\n")
 		}
 	}
@@ -318,10 +280,8 @@ Comentário: quem escrevesse `total < L` acertaria os exemplos 1 e 2 e erraria o
 **Problema 2.**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		caracter escolhaBia, resultado
 		inteiro B, C
 
@@ -330,22 +290,18 @@ programa
 		leia(C)
 
 		// etapa 1: a soma é par ou ímpar?
-		se ((B + C) % 2 == 0)
-		{
+		se ((B + C) % 2 == 0) {
 			resultado = 'P'
 		}
-		senao
-		{
+		senao {
 			resultado = 'I'
 		}
 
 		// etapa 2: o resultado é o que a Bia escolheu?
-		se (resultado == escolhaBia)
-		{
+		se (resultado == escolhaBia) {
 			escreva("Bia\n")
 		}
-		senao
-		{
+		senao {
 			escreva("Caio\n")
 		}
 	}

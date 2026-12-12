@@ -23,10 +23,8 @@ No passo 4, `x` já vale 2 (recebeu o valor de `y` no passo 2), então `z` receb
 **5.** Resposta possível:
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		cadeia nome = "Beatriz"
 		inteiro idade = 15
 		real altura = 1.62
@@ -43,10 +41,8 @@ programa
 **6.**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		cadeia nomeProduto = "Coxinha"
 		real preco = 5.50
 		inteiro codigo = 17
@@ -64,10 +60,8 @@ Comentário: o preço aparece como `5.5`, e não `5.50`, porque o zero no fim n�
 **7.**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		const cadeia NOME_ESCOLA = "Escola Técnica Estadual"
 		const inteiro ANO_LETIVO = 2026
 
@@ -79,10 +73,8 @@ programa
 **8.**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		inteiro anoAtual = 2026
 		inteiro anoNascimento = 2011
 		inteiro idade
@@ -112,10 +104,8 @@ Saída com os valores acima: `Você faz 15 anos em 2026.` e `Faltam 3 anos para 
 **10.** Resposta possível:
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		const real MEDIA_MINIMA = 7.0
 
 		escreva("A média para aprovação é ", MEDIA_MINIMA, ".\n")
@@ -130,10 +120,8 @@ Vantagens: (1) se a escola mudar a média para 6.0, basta trocar uma linha, em v
 **11.**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		cadeia primeiro = "Ana", segundo = "Bia", terceiro = "Caio"
 		cadeia aux
 
@@ -168,10 +156,8 @@ No fim, `a = 3` e `b = 5`: trocados. O truque é que, no passo 1, `a` guarda a s
 **13.** Os quatro erros: (1) `Bia` sem aspas; (2) `"15"` com aspas numa variável `inteiro`; (3) `média` com acento e `8,0` com vírgula (o nome depois é usado sem acento, como `media`, o que também não bate com a declaração); (4) faltam os espaços dentro das aspas do `escreva`, e a saída ficaria `Biatem15anos e média8.0`. Programa corrigido:
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		cadeia nome = "Bia"
 		inteiro idade = 15
 		real media = 8.0
@@ -185,10 +171,8 @@ programa
 **Problema 1.**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		// valores do exemplo 1; troque para testar os outros
 		cadeia esquerda = "Bia"
 		cadeia direita = "Caio"
@@ -218,10 +202,8 @@ Com o exemplo 2 (`"Ana"` e `"Ana"`), cada passo copia `Ana` para algum lugar, e 
 **Problema 2.** O valor que se perderia primeiro é o de `c1` (ele vai ser sobrescrito pelo de `c2`). Ele vai para a auxiliar:
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		// valores do exemplo 1
 		cadeia c1 = "Ana", c2 = "Bia", c3 = "Caio"
 		cadeia aux

@@ -21,27 +21,21 @@ O boletim do capítulo 6 só conhece dois resultados: aprovado ou reprovado. Na 
 O Caio tentou resolver com o que já sabia:
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		real media = 6.0
 		real frequencia = 90.0
 
-		se (media >= 7)
-		{
+		se (media >= 7) {
 			escreva("Aprovado\n")
 		}
-		senao
-		{
+		senao {
 			escreva("Reprovado\n")
 		}
-		se (media >= 5)
-		{
+		se (media >= 5) {
 			escreva("Recuperação\n")
 		}
-		se (frequencia < 75)
-		{
+		se (frequencia < 75) {
 			escreva("Reprovado por falta\n")
 		}
 	}
@@ -61,16 +55,13 @@ Este capítulo traz três ferramentas para isso: o `senao se`, o `se` dentro de 
 Quando há mais de dois caminhos e só um deles pode acontecer, encadeamos as perguntas com `senao se`:
 
 ```text
-se (condição 1)
-{
+se (condição 1) {
 	caminho 1
 }
-senao se (condição 2)
-{
+senao se (condição 2) {
 	caminho 2
 }
-senao
-{
+senao {
 	caminho de quando nenhuma condição foi verdadeira
 }
 ```
@@ -91,25 +82,20 @@ flowchart TD
 **Exemplo 7.1 – Três faixas de média**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		real media
 
 		escreva("Média: ")
 		leia(media)
 
-		se (media >= 7)
-		{
+		se (media >= 7) {
 			escreva("Aprovado\n")
 		}
-		senao se (media >= 5)
-		{
+		senao se (media >= 5) {
 			escreva("Recuperação\n")
 		}
-		senao
-		{
+		senao {
 			escreva("Reprovado\n")
 		}
 	}
@@ -135,10 +121,8 @@ programa
 **Exemplo 7.2 – Situação final, versão aninhada**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		const real FREQUENCIA_MINIMA = 75.0
 		real media, frequencia
 
@@ -147,22 +131,17 @@ programa
 		escreva("Frequência (%): ")
 		leia(frequencia)
 
-		se (frequencia < FREQUENCIA_MINIMA)
-		{
+		se (frequencia < FREQUENCIA_MINIMA) {
 			escreva("Reprovado por falta\n")
 		}
-		senao
-		{
-			se (media >= 7)
-			{
+		senao {
+			se (media >= 7) {
 				escreva("Aprovado\n")
 			}
-			senao se (media >= 5)
-			{
+			senao se (media >= 5) {
 				escreva("Recuperação\n")
 			}
-			senao
-			{
+			senao {
 				escreva("Reprovado por nota\n")
 			}
 		}
@@ -199,10 +178,8 @@ Os operadores lógicos combinam condições, formando uma condição composta. O
 **Exemplo 7.3 – Situação final, versão com operadores lógicos**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		const real FREQUENCIA_MINIMA = 75.0
 		real media, frequencia
 
@@ -211,20 +188,16 @@ programa
 		escreva("Frequência (%): ")
 		leia(frequencia)
 
-		se (frequencia < FREQUENCIA_MINIMA)
-		{
+		se (frequencia < FREQUENCIA_MINIMA) {
 			escreva("Reprovado por falta\n")
 		}
-		senao se (media >= 7)
-		{
+		senao se (media >= 7) {
 			escreva("Aprovado\n")
 		}
-		senao se (media >= 5 e media < 7)
-		{
+		senao se (media >= 5 e media < 7) {
 			escreva("Recuperação\n")
 		}
-		senao
-		{
+		senao {
 			escreva("Reprovado por nota\n")
 		}
 	}
@@ -285,10 +258,8 @@ Um jeito de lembrar:
 O cinema dá meia-entrada para quem tem menos de 18 anos ou para quem é estudante. Mas na terça, dia de promoção, ninguém paga meia (todo mundo já paga o preço promocional).
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		inteiro idade
 		caracter estudante, terca
 
@@ -299,12 +270,10 @@ programa
 		escreva("Hoje é terça? (S/N) ")
 		leia(terca)
 
-		se ((idade < 18 ou estudante == 'S') e terca == 'N')
-		{
+		se ((idade < 18 ou estudante == 'S') e terca == 'N') {
 			escreva("Paga meia-entrada\n")
 		}
-		senao
-		{
+		senao {
 			escreva("Paga o preço do dia\n")
 		}
 	}
@@ -323,19 +292,15 @@ O Portugol Studio avalia `e` e `ou` da esquerda para a direita e para assim que 
 Isso permite proteger uma conta perigosa:
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		inteiro alunos = 0
 		inteiro pizzas = 3
 
-		se (alunos != 0 e pizzas * 8 / alunos >= 2)
-		{
+		se (alunos != 0 e pizzas * 8 / alunos >= 2) {
 			escreva("Cada aluno come pelo menos 2 fatias\n")
 		}
-		senao
-		{
+		senao {
 			escreva("Não dá para calcular ou não há fatias suficientes\n")
 		}
 	}
@@ -351,24 +316,19 @@ Com `alunos = 0`, a primeira condição é falsa, e a divisão por zero nunca ac
 Compare as duas formas de dizer "a média está entre 5 e 7":
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		real media = 6.0
 
 		// versão aninhada
-		se (media >= 5)
-		{
-			se (media < 7)
-			{
+		se (media >= 5) {
+			se (media < 7) {
 				escreva("Recuperação (aninhado)\n")
 			}
 		}
 
 		// versão com e
-		se (media >= 5 e media < 7)
-		{
+		se (media >= 5 e media < 7) {
 			escreva("Recuperação (com e)\n")
 		}
 	}
@@ -429,22 +389,17 @@ A coluna "(não testa)" é a parte mais importante: ela mostra que o `senao se` 
 O Caio montou a cadeia com as faixas fora de ordem:
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		real media = 9.0
 
-		se (media >= 5)
-		{
+		se (media >= 5) {
 			escreva("Recuperação\n")
 		}
-		senao se (media >= 7)
-		{
+		senao se (media >= 7) {
 			escreva("Aprovado\n")
 		}
-		senao
-		{
+		senao {
 			escreva("Reprovado\n")
 		}
 	}
@@ -540,22 +495,17 @@ a) a nota está entre 0 e 10, inclusive os extremos b) o turno é manhã (`'M'`)
 **4.** O programa abaixo classifica a temperatura. Diga o que ele mostra para: a) `35` b) `25` c) `15` d) `30`
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		inteiro t
 		leia(t)
-		se (t > 30)
-		{
+		se (t > 30) {
 			escreva("Quente\n")
 		}
-		senao se (t >= 20)
-		{
+		senao se (t >= 20) {
 			escreva("Agradável\n")
 		}
-		senao
-		{
+		senao {
 			escreva("Frio\n")
 		}
 	}

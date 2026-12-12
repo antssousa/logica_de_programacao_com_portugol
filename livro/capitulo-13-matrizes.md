@@ -56,10 +56,8 @@ tipo nome[LINHAS][COLUNAS]
 **Exemplo 13.1 – Declarando o boletim**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		const inteiro ALUNOS = 3
 		const inteiro BIMESTRES = 4
 		real notas[ALUNOS][BIMESTRES] = {
@@ -105,10 +103,8 @@ Para visitar todos os elementos, usamos dois `para` aninhados (capítulo 11): o 
 **Exemplo 13.2 – Boletim completo com média final**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		const inteiro ALUNOS = 3
 		const inteiro BIMESTRES = 4
 		cadeia nomes[ALUNOS] = {"Bia", "Caio", "Davi"}
@@ -116,23 +112,19 @@ programa
 		real soma
 
 		// leitura: linha por linha
-		para (inteiro a = 0; a < ALUNOS; a++)
-		{
+		para (inteiro a = 0; a < ALUNOS; a++) {
 			escreva("Notas de ", nomes[a], " (4 bimestres):\n")
-			para (inteiro b = 0; b < BIMESTRES; b++)
-			{
+			para (inteiro b = 0; b < BIMESTRES; b++) {
 				leia(notas[a][b])
 			}
 		}
 
 		// boletim
 		escreva("\nAluno\t1º\t2º\t3º\t4º\tMédia\n")
-		para (inteiro a = 0; a < ALUNOS; a++)
-		{
+		para (inteiro a = 0; a < ALUNOS; a++) {
 			escreva(nomes[a], "\t")
 			soma = 0.0
-			para (inteiro b = 0; b < BIMESTRES; b++)
-			{
+			para (inteiro b = 0; b < BIMESTRES; b++) {
 				escreva(notas[a][b], "\t")
 				soma = soma + notas[a][b]
 			}
@@ -174,10 +166,8 @@ O Exemplo 13.2 somou cada linha (a média de cada aluno). Para somar cada coluna
 **Exemplo 13.3 – Média da turma por bimestre**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		const inteiro ALUNOS = 3
 		const inteiro BIMESTRES = 4
 		real notas[ALUNOS][BIMESTRES] = {
@@ -187,11 +177,9 @@ programa
 		}
 		real soma
 
-		para (inteiro b = 0; b < BIMESTRES; b++)
-		{
+		para (inteiro b = 0; b < BIMESTRES; b++) {
 			soma = 0.0
-			para (inteiro a = 0; a < ALUNOS; a++)
-			{
+			para (inteiro a = 0; a < ALUNOS; a++) {
 				soma = soma + notas[a][b]
 			}
 			escreva("Média da turma no ", b + 1, "º bimestre: ", soma / ALUNOS, "\n")
@@ -231,10 +219,8 @@ Para percorrer uma diagonal, um laço basta: na principal, o elemento da volta `
 O teatro da escola tem 4 fileiras de 6 poltronas. O mapa usa `'L'` para livre e `'X'` para ocupada. O programa mostra o mapa e conta as poltronas livres em cada fileira.
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		const inteiro FILEIRAS = 4
 		const inteiro POLTRONAS = 6
 		caracter mapa[FILEIRAS][POLTRONAS] = {
@@ -246,15 +232,12 @@ programa
 		inteiro livres, totalLivres
 
 		totalLivres = 0
-		para (inteiro f = 0; f < FILEIRAS; f++)
-		{
+		para (inteiro f = 0; f < FILEIRAS; f++) {
 			escreva("Fileira ", f + 1, ": ")
 			livres = 0
-			para (inteiro p = 0; p < POLTRONAS; p++)
-			{
+			para (inteiro p = 0; p < POLTRONAS; p++) {
 				escreva(mapa[f][p], " ")
-				se (mapa[f][p] == 'L')
-				{
+				se (mapa[f][p] == 'L') {
 					livres++
 				}
 			}
@@ -363,25 +346,19 @@ Tudo sai numa linha só.
 O programa abaixo cria uma matriz nova a partir de `m`. O que ele faz? Desenhe a matriz `t` final.
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		inteiro m[2][3] = {{1, 2, 3}, {4, 5, 6}}
 		inteiro t[3][2]
 
-		para (inteiro i = 0; i < 2; i++)
-		{
-			para (inteiro j = 0; j < 3; j++)
-			{
+		para (inteiro i = 0; i < 2; i++) {
+			para (inteiro j = 0; j < 3; j++) {
 				t[j][i] = m[i][j]
 			}
 		}
 
-		para (inteiro i = 0; i < 3; i++)
-		{
-			para (inteiro j = 0; j < 2; j++)
-			{
+		para (inteiro i = 0; i < 3; i++) {
+			para (inteiro j = 0; j < 2; j++) {
 				escreva(t[i][j], " ")
 			}
 			escreva("\n")

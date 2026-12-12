@@ -52,42 +52,34 @@ Repare no que não está na lista: editar um aluno, guardar os dados depois de f
 A parte principal do sistema (R3 e R4) não depende da página: é só lógica. Por isso, a professora pediu que ele fosse escrito primeiro em Portugol, onde a turma já sabe testar tudo. Os dados estão fixos no código para que o teste seja sempre o mesmo.
 
 ```portugol
-programa
-{
+programa {
 	inclua biblioteca Matematica --> mat
 
 	const inteiro FREQUENCIA_MINIMA = 75
 
-	funcao real media(real n1, real n2, real n3)
-	{
+	funcao real media(real n1, real n2, real n3) {
 		retorne (n1 + n2 + n3) / 3
 	}
 
-	funcao cadeia situacao(real m, inteiro frequencia)
-	{
-		se (frequencia < FREQUENCIA_MINIMA)
-		{
+	funcao cadeia situacao(real m, inteiro frequencia) {
+		se (frequencia < FREQUENCIA_MINIMA) {
 			retorne "Reprovado por falta"
 		}
-		senao se (m >= 7)
-		{
+		senao se (m >= 7) {
 			retorne "Aprovado"
 		}
-		senao se (m >= 5)
-		{
+		senao se (m >= 5) {
 			retorne "Recuperação"
 		}
 		retorne "Reprovado por nota"
 	}
 
-	funcao inicio()
-	{
+	funcao inicio() {
 		cadeia nomes[4] = {"Ana", "Bia", "Caio", "Davi"}
 		real notas[4][3] = {{8.0, 7.0, 9.0}, {10.0, 9.5, 9.0}, {6.0, 5.0, 4.0}, {9.0, 9.0, 8.0}}
 		inteiro frequencias[4] = {90, 100, 80, 60}
 
-		para (inteiro i = 0; i < 4; i++)
-		{
+		para (inteiro i = 0; i < 4; i++) {
 			real m = media(notas[i][0], notas[i][1], notas[i][2])
 			escreva(nomes[i], " | ", mat.arredondar(m, 1), " | ", situacao(m, frequencias[i]), "\n")
 		}

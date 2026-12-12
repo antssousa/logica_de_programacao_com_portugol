@@ -22,8 +22,7 @@ O Caio fez com `enquanto`, como aprendeu:
 
 ```text
 i = 1
-enquanto (i <= 35)
-{
+enquanto (i <= 35) {
 	leia(media)
 	...
 	i++
@@ -41,8 +40,7 @@ Quando se sabe de antemão quantas voltas o laço vai dar, existe uma estrutura 
 ## 11.1 para: inicialização, condição, atualização
 
 ```text
-para (inicialização; condição; atualização)
-{
+para (inicialização; condição; atualização) {
 	comandos que se repetem
 }
 ```
@@ -50,12 +48,9 @@ para (inicialização; condição; atualização)
 **Exemplo 11.1 – Contando de 1 a 5**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
-		para (inteiro i = 1; i <= 5; i++)
-		{
+programa {
+	funcao inicio() {
+		para (inteiro i = 1; i <= 5; i++) {
 			escreva(i, " ")
 		}
 		escreva("\n")
@@ -88,10 +83,11 @@ O `para` é um `enquanto` com as três partes organizadas num só lugar. Este `p
 
 | Com `para` | Com `enquanto` |
 | --- | --- |
-| `para (inteiro i = 1; i <= 5; i++)` | `inteiro i = 1` |
-| `{` | `enquanto (i <= 5)` |
-| `escreva(i, " ")` | `{ escreva(i, " ")` |
-| `}` | `i++ }` |
+| `para (inteiro i = 1; i <= 5; i++) {` | `inteiro i = 1` |
+| `escreva(i, " ")` | `enquanto (i <= 5) {` |
+| `}` | `escreva(i, " ")` |
+| | `i++` |
+| | `}` |
 
 A variável do `para` (aqui, `i`) se chama variável de controle. Por tradição, usa-se `i` (de "índice"), e `j`, `k` para laços dentro de laços.
 
@@ -116,17 +112,14 @@ Mudando as três partes, o `para` conta de qualquer jeito:
 **Exemplo 11.2 – Tabuada**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		inteiro numero
 
 		escreva("Tabuada do: ")
 		leia(numero)
 
-		para (inteiro i = 1; i <= 10; i++)
-		{
+		para (inteiro i = 1; i <= 10; i++) {
 			escreva(numero, " x ", i, " = ", numero * i, "\n")
 		}
 	}
@@ -148,12 +141,9 @@ Compare com o exercício 5 do capítulo 9: a mesma tabuada com `enquanto` precis
 **Exemplo 11.3 – Contagem regressiva com passo**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
-		para (inteiro segundos = 30; segundos >= 0; segundos -= 10)
-		{
+programa {
+	funcao inicio() {
+		para (inteiro segundos = 30; segundos >= 0; segundos -= 10) {
 			escreva("Faltam ", segundos, " segundos\n")
 		}
 		escreva("Fim da prova!\n")
@@ -180,10 +170,8 @@ O cuidado é com o valor inicial. A técnica mais segura é usar o primeiro valo
 **Exemplo 11.4 – Maior e menor média da turma**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		const inteiro ALUNOS = 4
 		real media, maior, menor, soma
 
@@ -191,26 +179,21 @@ programa
 		maior = 0.0
 		menor = 0.0
 
-		para (inteiro i = 1; i <= ALUNOS; i++)
-		{
+		para (inteiro i = 1; i <= ALUNOS; i++) {
 			escreva("Média do aluno ", i, ": ")
 			leia(media)
 
 			soma = soma + media
 
-			se (i == 1)
-			{
+			se (i == 1) {
 				maior = media
 				menor = media
 			}
-			senao
-			{
-				se (media > maior)
-				{
+			senao {
+				se (media > maior) {
 					maior = media
 				}
-				se (media < menor)
-				{
+				se (media < menor) {
 					menor = media
 				}
 			}
@@ -256,15 +239,11 @@ Um laço pode ficar dentro de outro. Para cada volta do laço de fora, o laço d
 **Exemplo 11.5 – Tabuada completa (de 1 a 3, para caber na página)**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
-		para (inteiro i = 1; i <= 3; i++)
-		{
+programa {
+	funcao inicio() {
+		para (inteiro i = 1; i <= 3; i++) {
 			escreva("Tabuada do ", i, ": ")
-			para (inteiro j = 1; j <= 5; j++)
-			{
+			para (inteiro j = 1; j <= 5; j++) {
 				escreva(i * j, " ")
 			}
 			escreva("\n")
@@ -296,17 +275,13 @@ Tabuada do 3: 3 6 9 12 15
 Um quadro retangular de `*` com 3 linhas e 6 colunas:
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		const inteiro LINHAS = 3
 		const inteiro COLUNAS = 6
 
-		para (inteiro linha = 1; linha <= LINHAS; linha++)
-		{
-			para (inteiro coluna = 1; coluna <= COLUNAS; coluna++)
-			{
+		para (inteiro linha = 1; linha <= LINHAS; linha++) {
+			para (inteiro coluna = 1; coluna <= COLUNAS; coluna++) {
 				escreva("*")
 			}
 			escreva("\n")
@@ -324,15 +299,11 @@ programa
 O mesmo esquema monta o quadro de horários da turma: para cada dia (laço de fora), todas as aulas do dia (laço de dentro).
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
-		para (inteiro dia = 2; dia <= 6; dia++)
-		{
+programa {
+	funcao inicio() {
+		para (inteiro dia = 2; dia <= 6; dia++) {
 			escreva("Dia ", dia, ": ")
-			para (inteiro aula = 1; aula <= 4; aula++)
-			{
+			para (inteiro aula = 1; aula <= 4; aula++) {
 				escreva("[aula ", aula, "] ")
 			}
 			escreva("\n")
@@ -348,14 +319,10 @@ A primeira linha da saída é `Dia 2: [aula 1] [aula 2] [aula 3] [aula 4]`, e o 
 Se a condição do laço de dentro usar a variável do de fora, cada linha pode ter um tamanho diferente:
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
-		para (inteiro i = 1; i <= 4; i++)
-		{
-			para (inteiro j = 1; j <= i; j++)
-			{
+programa {
+	funcao inicio() {
+		para (inteiro i = 1; i <= 4; i++) {
+			para (inteiro j = 1; j <= i; j++) {
 				escreva("*")
 			}
 			escreva("\n")
@@ -476,14 +443,10 @@ Dentro do laço de dentro, ele quebra a linha a cada caractere; fora dos dois la
 Quantas vezes a palavra `oi` aparece na tela? Responda sem executar e sem desenhar o teste de mesa inteiro: descubra uma conta que dê a resposta.
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
-		para (inteiro i = 1; i <= 4; i++)
-		{
-			para (inteiro j = i; j <= 4; j++)
-			{
+programa {
+	funcao inicio() {
+		para (inteiro i = 1; i <= 4; i++) {
+			para (inteiro j = i; j <= 4; j++) {
 				escreva("oi ")
 			}
 		}
@@ -509,13 +472,10 @@ a) `para (inteiro i = 0; i < 20; i++)` b) `para (inteiro i = 5; i <= 15; i++)` c
 **3.** Reescreva com `para`:
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		inteiro k = 20
-		enquanto (k >= 0)
-		{
+		enquanto (k >= 0) {
 			escreva(k, " ")
 			k = k - 5
 		}

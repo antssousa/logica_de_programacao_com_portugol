@@ -22,10 +22,8 @@ O detalhe que engana: no passo 2, o `\n` vem antes do `B`. Como o cursor já est
 **1.**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		escreva("Oi")
 	}
 }
@@ -42,10 +40,8 @@ As lacunas são `programa`, `funcao`, `inicio` e a chave `}` que fecha o program
 **5.** Resposta possível:
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		escreva("Beatriz Souza\n")
 		escreva("Turma 1A\n")
 		escreva("Escola Técnica Estadual\n")
@@ -58,10 +54,8 @@ Comentário: sem os `\n`, as três informações sairiam grudadas numa linha só
 **6.**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		escreva("CARDÁPIO DA CANTINA\n")
 		escreva("Coxinha\t\tR$ 5,00\n")
 		escreva("Suco\t\tR$ 4,00\n")
@@ -75,10 +69,8 @@ Comentário: `Coxinha` e `Suco` são curtos, e um `\t` só os levaria para uma c
 **7.**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		escreva("Segunda: Matemática\nTerça: Português\nQuarta: Lógica de Programação\n")
 	}
 }
@@ -87,14 +79,12 @@ programa
 **8.** Resposta possível:
 
 ```portugol
-programa
-{
+programa {
 	/*
 	 * Mostra os dados de identificação de um aluno.
 	 * Autora: Bia, turma 1A
 	 */
-	funcao inicio()
-	{
+	funcao inicio() {
 		// nome completo do aluno
 		escreva("Beatriz Souza\n")
 		// turma
@@ -108,10 +98,8 @@ programa
 **9.** Resposta possível:
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		escreva("SEGUNDA-FEIRA - TURMA 1A\n\n")
 		escreva("07:00\tMatemática\n")
 		escreva("07:50\tPortuguês\n")
@@ -127,10 +115,8 @@ Comentário: os horários têm todos o mesmo tamanho (5 caracteres), então um �
 **10.**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		escreva("+--------------------------+\n")
 		escreva("| CARTEIRINHA ESTUDANTIL   |\n")
 		escreva("| Nome:  Bia               |\n")
@@ -153,10 +139,8 @@ Comentário: aqui não se usa `\t`, porque ele poderia desalinhar a borda da dir
 Programa corrigido:
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		escreva("Placar do interclasse\n")
 		escreva("1A 3 x 2 1B\n")
 		escreva("Fim de jogo\n")
@@ -187,10 +171,8 @@ As linhas são: 1 (em branco), 2 (`Bia` e `Caio`), 3 (em branco), 4 (`Helena`) e
 **13.** Resposta possível:
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		escreva("     /\\", "\n")
 		escreva("    /  \\", "\n")
 		escreva("   /    \\", "\n")
@@ -221,10 +203,8 @@ Comentário: para mostrar uma barra invertida, escreve-se duas dentro das aspas 
 **Problema 1.**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		escreva("+--------------------+\n")
 		escreva("|  INTERCLASSE 2026  |\n")
 		escreva("+--------------------+\n")
@@ -249,10 +229,8 @@ Comentário: a coluna "Caracteres na linha" é a conferência que um juiz autom�
 **Problema 2.** Uma solução com 3 comandos:
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		// taça
 		escreva(" [=======]\n  |     |\n  | 1A  |\n  |_____|\n")
 		// haste

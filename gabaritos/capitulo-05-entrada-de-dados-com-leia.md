@@ -23,10 +23,8 @@ d) `caracter tamanho`, `escreva("Tamanho (P, M ou G): ")`, `leia(tamanho)`
 **2.** A ordem correta é: pergunta, leitura, cálculo, resultado. Com as declarações:
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		inteiro numero, dobro
 		escreva("Digite um número: ")
 		leia(numero)
@@ -43,10 +41,8 @@ programa
 **5.**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		cadeia primeiroNome, sobrenome
 
 		escreva("Primeiro nome: ")
@@ -62,10 +58,8 @@ programa
 **6.**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		inteiro anoNascimento, anoAtual, idade
 
 		escreva("Ano de nascimento: ")
@@ -85,10 +79,8 @@ Comentário: ler o ano atual, em vez de deixá-lo fixo no código, faz o program
 **7.**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		real celsius, kelvin, fahrenheit
 
 		escreva("Temperatura em Celsius: ")
@@ -108,10 +100,8 @@ Com 28: `28 + 273.15 = 301.15` e `1.8 × 28 + 32 = 50.4 + 32 = 82.4`. Comentári
 **8.**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		const real PRECO_COXINHA = 5.50
 		inteiro quantidade
 		real pago, total, troco
@@ -135,10 +125,8 @@ Com 2 coxinhas e R$ 20.00: total `11.0` e troco `9.0`. Comentário: se o cliente
 **9.**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		const inteiro HORAS_DE_TRABALHO = 576   // 8 pedreiros x 72 horas
 		inteiro pedreiros
 		real horas
@@ -158,10 +146,8 @@ Com 2: `576 / 2.0 = 288.0`. Comentário: o `* 1.0` transforma o divisor em real,
 **10.**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		inteiro total, h, m, s, resto
 
 		escreva("Segundos: ")
@@ -182,10 +168,8 @@ O que mudou: o valor de `total` agora vem do `leia`, e não de uma atribuição 
 **11.**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		const inteiro DIAS_UTEIS = 22
 		real salario, valorHora
 		inteiro horasPorDia
@@ -218,10 +202,8 @@ No passo 3, os parênteses fazem `8 * 22 = 176` primeiro; depois, `1760.0 / 176 
 3. `media = soma / 2` é uma divisão entre inteiros: com 7 e 8, a média sairia `7.0` em vez de `7.5`. Correção: `media = soma / 2.0`.
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		inteiro a, b, soma
 		real media
 
@@ -241,10 +223,8 @@ programa
 **13.**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		inteiro quantidade
 		real pago, troco
 
@@ -265,10 +245,8 @@ Comentário: sem mensagens e sem rótulo na saída. A precedência garante que a
 **Problema 1.**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		inteiro N, C, onibus
 
 		leia(N)
@@ -295,10 +273,8 @@ No passo 3: `(90 + 39) / 40 = 129 / 40 = 3`. Exemplo 2: `(80 + 39) / 40 = 119 / 
 **Problema 2.**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		inteiro V, m100, m50, m25, m10, m5, m1
 
 		leia(V)

@@ -21,14 +21,11 @@ O truque só funciona porque somar o sentinela 0 é inofensivo. Se o sentinela f
 **5.**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		inteiro idade
 
-		faca
-		{
+		faca {
 			escreva("Idade (5 a 100): ")
 			leia(idade)
 		}
@@ -42,23 +39,19 @@ programa
 **6.**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		inteiro opcao
 		real a, b
 
-		faca
-		{
+		faca {
 			escreva("1 - Somar\n")
 			escreva("2 - Multiplicar\n")
 			escreva("0 - Sair\n")
 			escreva("Opção: ")
 			leia(opcao)
 
-			escolha (opcao)
-			{
+			escolha (opcao) {
 				caso 1:
 					leia(a)
 					leia(b)
@@ -84,26 +77,21 @@ programa
 **7.**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		const inteiro SECRETO = 42
 		inteiro palpite, tentativas
 
 		tentativas = 0
-		faca
-		{
+		faca {
 			escreva("Seu palpite: ")
 			leia(palpite)
 			tentativas++
 
-			se (palpite < SECRETO)
-			{
+			se (palpite < SECRETO) {
 				escreva("Mais alto\n")
 			}
-			senao se (palpite > SECRETO)
-			{
+			senao se (palpite > SECRETO) {
 				escreva("Mais baixo\n")
 			}
 		}
@@ -119,15 +107,12 @@ Com os palpites `50`, `25`, `42`: `Mais baixo`, `Mais alto` e `Acertou em 3 tent
 **8.**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		inteiro alunos, lidos
 		real nota, soma
 
-		faca
-		{
+		faca {
 			escreva("Número de alunos (1 a 50): ")
 			leia(alunos)
 		}
@@ -135,10 +120,8 @@ programa
 
 		soma = 0.0
 		lidos = 0
-		enquanto (lidos < alunos)
-		{
-			faca
-			{
+		enquanto (lidos < alunos) {
+			faca {
 				escreva("Nota do aluno ", lidos + 1, ": ")
 				leia(nota)
 			}
@@ -157,23 +140,19 @@ Comentário: os dois tipos de laço trabalham juntos: um `enquanto` por contagem
 **9.**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		real n1, n2
 		caracter resposta
 
-		faca
-		{
+		faca {
 			escreva("Nota 1: ")
 			leia(n1)
 			escreva("Nota 2: ")
 			leia(n2)
 			escreva("Média: ", (n1 + n2) / 2, "\n")
 
-			faca
-			{
+			faca {
 				escreva("Deseja calcular outra média? (S/N) ")
 				leia(resposta)
 			}
@@ -187,25 +166,20 @@ programa
 **10.**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		real nota
 		logico notaValida
 
 		nota = 0.0
 		notaValida = falso
-		enquanto (nao notaValida)
-		{
+		enquanto (nao notaValida) {
 			escreva("Nota (0 a 10): ")
 			leia(nota)
-			se (nota >= 0 e nota <= 10)
-			{
+			se (nota >= 0 e nota <= 10) {
 				notaValida = verdadeiro
 			}
-			senao
-			{
+			senao {
 				escreva("Nota inválida! Digite de novo.\n")
 			}
 		}
@@ -228,13 +202,10 @@ Comentário: a flag começando em `falso` garante a primeira volta, que é exata
 Com `ou`, a coluna é toda V: o laço repetiria para sempre, mesmo com `leia`. Com `e`, só repete para letras inválidas. Correção:
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		caracter r
-		faca
-		{
+		faca {
 			escreva("Continuar? (S/N) ")
 			leia(r)
 		}
@@ -247,10 +218,8 @@ programa
 **12.**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		inteiro opcao, vendas
 		real valor, total, ultima
 
@@ -258,8 +227,7 @@ programa
 		total = 0.0
 		ultima = 0.0
 
-		faca
-		{
+		faca {
 			escreva("1 - Registrar venda\n")
 			escreva("2 - Ver total\n")
 			escreva("3 - Desfazer última venda\n")
@@ -267,11 +235,9 @@ programa
 			escreva("Opção: ")
 			leia(opcao)
 
-			escolha (opcao)
-			{
+			escolha (opcao) {
 				caso 1:
-					faca
-					{
+					faca {
 						escreva("Valor: R$ ")
 						leia(valor)
 					}
@@ -284,15 +250,13 @@ programa
 					escreva("Total: R$ ", total, " em ", vendas, " venda(s)\n")
 					pare
 				caso 3:
-					se (ultima > 0)
-					{
+					se (ultima > 0) {
 						total = total - ultima
 						vendas--
 						escreva("Venda de R$ ", ultima, " desfeita.\n")
 						ultima = 0.0
 					}
-					senao
-					{
+					senao {
 						escreva("Nada para desfazer.\n")
 					}
 					pare
@@ -313,14 +277,11 @@ Comentário: para desfazer a última venda, é preciso guardar o valor dela (`ul
 **13.**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		inteiro numero, copia, invertido
 
-		faca
-		{
+		faca {
 			escreva("Número inteiro positivo: ")
 			leia(numero)
 		}
@@ -328,18 +289,15 @@ programa
 
 		copia = numero
 		invertido = 0
-		enquanto (copia > 0)
-		{
+		enquanto (copia > 0) {
 			invertido = invertido * 10 + copia % 10
 			copia = copia / 10
 		}
 
-		se (invertido == numero)
-		{
+		se (invertido == numero) {
 			escreva(numero, " é palíndromo\n")
 		}
-		senao
-		{
+		senao {
 			escreva(numero, " não é palíndromo\n")
 		}
 	}
@@ -360,17 +318,14 @@ Comentário: o laço trabalha numa cópia, porque ele destrói o número dígito
 **Problema 1.**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		inteiro S, T, tentativas
 
 		leia(S)
 
 		tentativas = 0
-		faca
-		{
+		faca {
 			leia(T)
 			tentativas++
 		}
@@ -394,35 +349,27 @@ Saída: `3`. O `faca-enquanto` é natural aqui: sempre há pelo menos uma tentat
 **Problema 2.**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		inteiro V, cedulas
 
 		leia(V)
 
 		cedulas = 0
-		faca
-		{
-			se (V >= 100)
-			{
+		faca {
+			se (V >= 100) {
 				V = V - 100
 			}
-			senao se (V >= 50)
-			{
+			senao se (V >= 50) {
 				V = V - 50
 			}
-			senao se (V >= 20)
-			{
+			senao se (V >= 20) {
 				V = V - 20
 			}
-			senao se (V >= 10)
-			{
+			senao se (V >= 10) {
 				V = V - 10
 			}
-			senao
-			{
+			senao {
 				V = V - 5
 			}
 			cedulas++

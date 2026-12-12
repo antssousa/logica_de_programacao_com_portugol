@@ -23,12 +23,10 @@ Sem a linha do `caixa_baixa`, `Arara` daria 2, porque `'A'` é diferente de `'a'
 **5.**
 
 ```portugol
-programa
-{
+programa {
 	inclua biblioteca Matematica --> mat
 
-	funcao inicio()
-	{
+	funcao inicio() {
 		real raio, area
 
 		escreva("Raio: ")
@@ -46,12 +44,10 @@ Com raio 3, a saída é `Área: 28.27`.
 **6.**
 
 ```portugol
-programa
-{
+programa {
 	inclua biblioteca Matematica --> mat
 
-	funcao inicio()
-	{
+	funcao inicio() {
 		real n1, n2, n3, media
 
 		leia(n1)
@@ -69,18 +65,15 @@ Com 7.0, 8.0 e 8.0 (média 7.666...), a saída é `Média: 7.7`.
 **7.**
 
 ```portugol
-programa
-{
+programa {
 	inclua biblioteca Texto --> tx
 
-	funcao inicio()
-	{
+	funcao inicio() {
 		cadeia palavra
 
 		leia(palavra)
 
-		para (inteiro i = 0; i < tx.numero_caracteres(palavra); i++)
-		{
+		para (inteiro i = 0; i < tx.numero_caracteres(palavra); i++) {
 			escreva(tx.obter_caracter(palavra, i), "\n")
 		}
 		escreva("Total: ", tx.numero_caracteres(palavra), " letras\n")
@@ -91,16 +84,13 @@ programa
 **8.**
 
 ```portugol
-programa
-{
+programa {
 	inclua biblioteca Util --> u
 
-	funcao inicio()
-	{
+	funcao inicio() {
 		inteiro d1, d2
 
-		para (inteiro lancamento = 1; lancamento <= 10; lancamento++)
-		{
+		para (inteiro lancamento = 1; lancamento <= 10; lancamento++) {
 			d1 = u.sorteia(1, 6)
 			d2 = u.sorteia(1, 6)
 			escreva("Lançamento ", lancamento, ": ", d1, " + ", d2, " = ", d1 + d2, "\n")
@@ -112,12 +102,10 @@ programa
 **9.**
 
 ```portugol
-programa
-{
+programa {
 	inclua biblioteca Texto --> tx
 
-	funcao inicio()
-	{
+	funcao inicio() {
 		cadeia nome
 		inteiro espaco
 
@@ -125,12 +113,10 @@ programa
 		leia(nome)
 
 		espaco = tx.posicao_texto(" ", nome, 0)
-		se (espaco == -1)
-		{
+		se (espaco == -1) {
 			escreva("Primeiro nome: ", nome, "\n")
 		}
-		senao
-		{
+		senao {
 			escreva("Primeiro nome: ", tx.extrair_subtexto(nome, 0, espaco), "\n")
 		}
 	}
@@ -142,19 +128,16 @@ Comentário: o `extrair_subtexto` vai da posição inicial até antes da final, 
 **10.**
 
 ```portugol
-programa
-{
+programa {
 	inclua biblioteca Texto --> tx
 
-	funcao inicio()
-	{
+	funcao inicio() {
 		cadeia frase, invertida
 
 		leia(frase)
 
 		invertida = ""
-		para (inteiro i = tx.numero_caracteres(frase) - 1; i >= 0; i--)
-		{
+		para (inteiro i = tx.numero_caracteres(frase) - 1; i >= 0; i--) {
 			invertida = invertida + tx.obter_caracter(frase, i)
 		}
 
@@ -166,12 +149,10 @@ programa
 **11.**
 
 ```portugol
-programa
-{
+programa {
 	inclua biblioteca Texto --> tx
 
-	funcao inicio()
-	{
+	funcao inicio() {
 		cadeia frase
 		caracter c, anterior
 		inteiro palavras
@@ -180,11 +161,9 @@ programa
 
 		palavras = 0
 		anterior = ' '
-		para (inteiro i = 0; i < tx.numero_caracteres(frase); i++)
-		{
+		para (inteiro i = 0; i < tx.numero_caracteres(frase); i++) {
 			c = tx.obter_caracter(frase, i)
-			se (anterior == ' ' e c != ' ')
-			{
+			se (anterior == ' ' e c != ' ') {
 				palavras++
 			}
 			anterior = c
@@ -200,12 +179,10 @@ Comentário: é o Exemplo 14.4 com um contador no lugar da cadeia de iniciais. C
 **12.**
 
 ```portugol
-programa
-{
+programa {
 	inclua biblioteca Texto --> tx
 
-	funcao inicio()
-	{
+	funcao inicio() {
 		cadeia senha
 		caracter c
 		logico temDigito, temMaiuscula
@@ -214,35 +191,27 @@ programa
 
 		temDigito = falso
 		temMaiuscula = falso
-		para (inteiro i = 0; i < tx.numero_caracteres(senha); i++)
-		{
+		para (inteiro i = 0; i < tx.numero_caracteres(senha); i++) {
 			c = tx.obter_caracter(senha, i)
-			se (c >= '0' e c <= '9')
-			{
+			se (c >= '0' e c <= '9') {
 				temDigito = verdadeiro
 			}
-			se (c >= 'A' e c <= 'Z')
-			{
+			se (c >= 'A' e c <= 'Z') {
 				temMaiuscula = verdadeiro
 			}
 		}
 
-		se (tx.numero_caracteres(senha) >= 8 e temDigito e temMaiuscula)
-		{
+		se (tx.numero_caracteres(senha) >= 8 e temDigito e temMaiuscula) {
 			escreva("Senha forte\n")
 		}
-		senao
-		{
-			se (tx.numero_caracteres(senha) < 8)
-			{
+		senao {
+			se (tx.numero_caracteres(senha) < 8) {
 				escreva("Falta: pelo menos 8 caracteres\n")
 			}
-			se (nao temDigito)
-			{
+			se (nao temDigito) {
 				escreva("Falta: pelo menos um dígito\n")
 			}
-			se (nao temMaiuscula)
-			{
+			se (nao temMaiuscula) {
 				escreva("Falta: pelo menos uma letra maiúscula\n")
 			}
 		}
@@ -253,32 +222,27 @@ programa
 **13.**
 
 ```portugol
-programa
-{
+programa {
 	inclua biblioteca Util --> u
 
-	funcao inicio()
-	{
+	funcao inicio() {
 		const inteiro N = 6
 		cadeia nomes[N]
 		cadeia aux
 		inteiro j
 
-		para (inteiro i = 0; i < N; i++)
-		{
+		para (inteiro i = 0; i < N; i++) {
 			leia(nomes[i])
 		}
 
-		para (inteiro i = 0; i < N; i++)
-		{
+		para (inteiro i = 0; i < N; i++) {
 			j = u.sorteia(0, N - 1)
 			aux = nomes[i]
 			nomes[i] = nomes[j]
 			nomes[j] = aux
 		}
 
-		para (inteiro i = 0; i < N; i += 2)
-		{
+		para (inteiro i = 0; i < N; i += 2) {
 			escreva("Dupla: ", nomes[i], " e ", nomes[i + 1], "\n")
 		}
 	}
@@ -292,12 +256,10 @@ Comentário: quando o sorteio dá `j == i`, a troca não muda nada, e está tudo
 **Problema 1.**
 
 ```portugol
-programa
-{
+programa {
 	inclua biblioteca Texto --> tx
 
-	funcao inicio()
-	{
+	funcao inicio() {
 		cadeia P
 		inteiro n
 		logico palindromo
@@ -306,20 +268,16 @@ programa
 		n = tx.numero_caracteres(P)
 
 		palindromo = verdadeiro
-		para (inteiro i = 0; i < n / 2; i++)
-		{
-			se (tx.obter_caracter(P, i) != tx.obter_caracter(P, n - 1 - i))
-			{
+		para (inteiro i = 0; i < n / 2; i++) {
+			se (tx.obter_caracter(P, i) != tx.obter_caracter(P, n - 1 - i)) {
 				palindromo = falso
 			}
 		}
 
-		se (palindromo)
-		{
+		se (palindromo) {
 			escreva("S\n")
 		}
-		senao
-		{
+		senao {
 			escreva("N\n")
 		}
 	}
@@ -340,12 +298,10 @@ Saída: `N`. Comentário: é a mesma ideia do "Para pensar" do capítulo 12 (inv
 **Problema 2.**
 
 ```portugol
-programa
-{
+programa {
 	inclua biblioteca Texto --> tx
 
-	funcao inicio()
-	{
+	funcao inicio() {
 		cadeia alfabeto = "abcdefghijklmnopqrstuvwxyz"
 		cadeia M, cifrada, letra
 		inteiro K, posicao
@@ -354,16 +310,13 @@ programa
 		leia(M)
 
 		cifrada = ""
-		para (inteiro i = 0; i < tx.numero_caracteres(M); i++)
-		{
+		para (inteiro i = 0; i < tx.numero_caracteres(M); i++) {
 			letra = tx.extrair_subtexto(M, i, i + 1)
 			posicao = tx.posicao_texto(letra, alfabeto, 0)
-			se (posicao == -1)
-			{
+			se (posicao == -1) {
 				cifrada = cifrada + letra
 			}
-			senao
-			{
+			senao {
 				cifrada = cifrada + tx.obter_caracter(alfabeto, (posicao + K) % 26)
 			}
 		}
@@ -386,12 +339,10 @@ Saída: `yza`. Comentário: o `% 26` faz a "volta" do fim do alfabeto para o com
 **Problema 3.**
 
 ```portugol
-programa
-{
+programa {
 	inclua biblioteca Texto --> tx
 
-	funcao inicio()
-	{
+	funcao inicio() {
 		cadeia F
 		caracter c
 		inteiro vogais
@@ -400,11 +351,9 @@ programa
 		F = tx.caixa_baixa(F)
 
 		vogais = 0
-		para (inteiro i = 0; i < tx.numero_caracteres(F); i++)
-		{
+		para (inteiro i = 0; i < tx.numero_caracteres(F); i++) {
 			c = tx.obter_caracter(F, i)
-			se (c == 'a' ou c == 'e' ou c == 'i' ou c == 'o' ou c == 'u')
-			{
+			se (c == 'a' ou c == 'e' ou c == 'i' ou c == 'o' ou c == 'u') {
 				vogais++
 			}
 		}

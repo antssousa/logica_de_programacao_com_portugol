@@ -72,25 +72,20 @@ O programa abaixo lê a quantidade de alunos e as notas, calcula a média da tur
 **Em Portugol:**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		inteiro n, acima = 0
 		real notas[50]
 		real m
 
 		leia(n)
-		para (inteiro i = 0; i < n; i++)
-		{
+		para (inteiro i = 0; i < n; i++) {
 			leia(notas[i])
 		}
 
 		m = media(notas, n)
-		para (inteiro i = 0; i < n; i++)
-		{
-			se (notas[i] > m)
-			{
+		para (inteiro i = 0; i < n; i++) {
+			se (notas[i] > m) {
 				acima++
 			}
 		}
@@ -98,11 +93,9 @@ programa
 		escreva("Acima da média: ", acima, "\n")
 	}
 
-	funcao real media(real v[], inteiro n)
-	{
+	funcao real media(real v[], inteiro n) {
 		real soma = 0.0
-		para (inteiro i = 0; i < n; i++)
-		{
+		para (inteiro i = 0; i < n; i++) {
 			soma = soma + v[i]
 		}
 		retorne soma / n

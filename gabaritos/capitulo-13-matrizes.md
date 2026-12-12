@@ -30,31 +30,24 @@ Repare que `t` tem as dimensões trocadas (3 × 2 em vez de 2 × 3).
 **5.**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		const inteiro N = 3
 		inteiro m[N][N]
 		inteiro soma, maior
 
-		para (inteiro i = 0; i < N; i++)
-		{
-			para (inteiro j = 0; j < N; j++)
-			{
+		para (inteiro i = 0; i < N; i++) {
+			para (inteiro j = 0; j < N; j++) {
 				leia(m[i][j])
 			}
 		}
 
 		soma = 0
 		maior = m[0][0]
-		para (inteiro i = 0; i < N; i++)
-		{
-			para (inteiro j = 0; j < N; j++)
-			{
+		para (inteiro i = 0; i < N; i++) {
+			para (inteiro j = 0; j < N; j++) {
 				soma = soma + m[i][j]
-				se (m[i][j] > maior)
-				{
+				se (m[i][j] > maior) {
 					maior = m[i][j]
 				}
 			}
@@ -71,26 +64,21 @@ Comentário: o `maior` começa com o primeiro elemento, `m[0][0]`, a mesma técn
 **6.**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		const inteiro N = 4
 		inteiro m[N][N]
 		inteiro principal, secundaria
 
-		para (inteiro i = 0; i < N; i++)
-		{
-			para (inteiro j = 0; j < N; j++)
-			{
+		para (inteiro i = 0; i < N; i++) {
+			para (inteiro j = 0; j < N; j++) {
 				leia(m[i][j])
 			}
 		}
 
 		principal = 0
 		secundaria = 0
-		para (inteiro i = 0; i < N; i++)
-		{
+		para (inteiro i = 0; i < N; i++) {
 			principal = principal + m[i][i]
 			secundaria = secundaria + m[i][N - 1 - i]
 		}
@@ -104,38 +92,30 @@ programa
 **7.**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		const inteiro VENDEDORES = 3
 		const inteiro DIAS = 5
 		real vendas[VENDEDORES][DIAS]
 		real total
 
-		para (inteiro v = 0; v < VENDEDORES; v++)
-		{
-			para (inteiro d = 0; d < DIAS; d++)
-			{
+		para (inteiro v = 0; v < VENDEDORES; v++) {
+			para (inteiro d = 0; d < DIAS; d++) {
 				leia(vendas[v][d])
 			}
 		}
 
-		para (inteiro v = 0; v < VENDEDORES; v++)
-		{
+		para (inteiro v = 0; v < VENDEDORES; v++) {
 			total = 0.0
-			para (inteiro d = 0; d < DIAS; d++)
-			{
+			para (inteiro d = 0; d < DIAS; d++) {
 				total = total + vendas[v][d]
 			}
 			escreva("Vendedor ", v + 1, ": R$ ", total, "\n")
 		}
 
-		para (inteiro d = 0; d < DIAS; d++)
-		{
+		para (inteiro d = 0; d < DIAS; d++) {
 			total = 0.0
-			para (inteiro v = 0; v < VENDEDORES; v++)
-			{
+			para (inteiro v = 0; v < VENDEDORES; v++) {
 				total = total + vendas[v][d]
 			}
 			escreva("Dia ", d + 1, ": R$ ", total, "\n")
@@ -147,23 +127,17 @@ programa
 **8.**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		const inteiro N = 5
 		inteiro m[N][N]
 
-		para (inteiro i = 0; i < N; i++)
-		{
-			para (inteiro j = 0; j < N; j++)
-			{
-				se (i == j)
-				{
+		para (inteiro i = 0; i < N; i++) {
+			para (inteiro j = 0; j < N; j++) {
+				se (i == j) {
 					m[i][j] = 1
 				}
-				senao
-				{
+				senao {
 					m[i][j] = 0
 				}
 				escreva(m[i][j], " ")
@@ -177,30 +151,23 @@ programa
 **9.**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		const inteiro L = 3
 		const inteiro C = 4
 		inteiro m[L][C]
 		inteiro negativos
 
-		para (inteiro i = 0; i < L; i++)
-		{
-			para (inteiro j = 0; j < C; j++)
-			{
+		para (inteiro i = 0; i < L; i++) {
+			para (inteiro j = 0; j < C; j++) {
 				leia(m[i][j])
 			}
 		}
 
 		negativos = 0
-		para (inteiro i = 0; i < L; i++)
-		{
-			para (inteiro j = 0; j < C; j++)
-			{
-				se (m[i][j] < 0)
-				{
+		para (inteiro i = 0; i < L; i++) {
+			para (inteiro j = 0; j < C; j++) {
+				se (m[i][j] < 0) {
 					negativos++
 					escreva("Negativo na linha ", i + 1, ", coluna ", j + 1, ": ", m[i][j], "\n")
 				}
@@ -214,40 +181,31 @@ programa
 **10.**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		const inteiro N = 4
 		inteiro m[N][N]
 		logico simetrica
 
-		para (inteiro i = 0; i < N; i++)
-		{
-			para (inteiro j = 0; j < N; j++)
-			{
+		para (inteiro i = 0; i < N; i++) {
+			para (inteiro j = 0; j < N; j++) {
 				leia(m[i][j])
 			}
 		}
 
 		simetrica = verdadeiro
-		para (inteiro i = 0; i < N; i++)
-		{
-			para (inteiro j = i + 1; j < N; j++)
-			{
-				se (m[i][j] != m[j][i])
-				{
+		para (inteiro i = 0; i < N; i++) {
+			para (inteiro j = i + 1; j < N; j++) {
+				se (m[i][j] != m[j][i]) {
 					simetrica = falso
 				}
 			}
 		}
 
-		se (simetrica)
-		{
+		se (simetrica) {
 			escreva("Simétrica\n")
 		}
-		senao
-		{
+		senao {
 			escreva("Não é simétrica\n")
 		}
 	}
@@ -259,10 +217,8 @@ Comentário: o laço de dentro começa em `i + 1`: basta comparar os elementos a
 **11.**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		const inteiro FILEIRAS = 4
 		const inteiro POLTRONAS = 6
 		caracter mapa[FILEIRAS][POLTRONAS] = {
@@ -273,32 +229,26 @@ programa
 		}
 		inteiro fileira, poltrona
 
-		faca
-		{
+		faca {
 			escreva("Fileira (1 a 4): ")
 			leia(fileira)
 		}
 		enquanto (fileira < 1 ou fileira > FILEIRAS)
 
-		faca
-		{
+		faca {
 			escreva("Poltrona (1 a 6): ")
 			leia(poltrona)
 		}
 		enquanto (poltrona < 1 ou poltrona > POLTRONAS)
 
-		se (mapa[fileira - 1][poltrona - 1] == 'X')
-		{
+		se (mapa[fileira - 1][poltrona - 1] == 'X') {
 			escreva("Poltrona ocupada!\n")
 		}
-		senao
-		{
+		senao {
 			mapa[fileira - 1][poltrona - 1] = 'X'
 			escreva("Reserva feita.\n")
-			para (inteiro f = 0; f < FILEIRAS; f++)
-			{
-				para (inteiro p = 0; p < POLTRONAS; p++)
-				{
+			para (inteiro f = 0; f < FILEIRAS; f++) {
+				para (inteiro p = 0; p < POLTRONAS; p++) {
 					escreva(mapa[f][p], " ")
 				}
 				escreva("\n")
@@ -313,59 +263,46 @@ Comentário: o usuário numera de 1 a 4 e de 1 a 6; a matriz, de 0 a 3 e de 0 a 
 **12.**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		caracter t[3][3]
 		logico venceu
 		inteiro naLinha, naColuna
 
-		para (inteiro i = 0; i < 3; i++)
-		{
-			para (inteiro j = 0; j < 3; j++)
-			{
+		para (inteiro i = 0; i < 3; i++) {
+			para (inteiro j = 0; j < 3; j++) {
 				leia(t[i][j])
 			}
 		}
 
 		venceu = falso
-		para (inteiro i = 0; i < 3; i++)
-		{
+		para (inteiro i = 0; i < 3; i++) {
 			naLinha = 0
 			naColuna = 0
-			para (inteiro j = 0; j < 3; j++)
-			{
-				se (t[i][j] == 'X')
-				{
+			para (inteiro j = 0; j < 3; j++) {
+				se (t[i][j] == 'X') {
 					naLinha++
 				}
-				se (t[j][i] == 'X')
-				{
+				se (t[j][i] == 'X') {
 					naColuna++
 				}
 			}
-			se (naLinha == 3 ou naColuna == 3)
-			{
+			se (naLinha == 3 ou naColuna == 3) {
 				venceu = verdadeiro
 			}
 		}
 
-		se (t[0][0] == 'X' e t[1][1] == 'X' e t[2][2] == 'X')
-		{
+		se (t[0][0] == 'X' e t[1][1] == 'X' e t[2][2] == 'X') {
 			venceu = verdadeiro
 		}
-		se (t[0][2] == 'X' e t[1][1] == 'X' e t[2][0] == 'X')
-		{
+		se (t[0][2] == 'X' e t[1][1] == 'X' e t[2][0] == 'X') {
 			venceu = verdadeiro
 		}
 
-		se (venceu)
-		{
+		se (venceu) {
 			escreva("X venceu\n")
 		}
-		senao
-		{
+		senao {
 			escreva("X não venceu\n")
 		}
 	}
@@ -377,31 +314,24 @@ Comentário: no mesmo laço, `t[i][j]` percorre a linha `i` e `t[j][i]` percorre
 **13.**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		const inteiro ALUNOS = 3
 		const inteiro BIMESTRES = 4
 		cadeia nomes[ALUNOS] = {"Bia", "Caio", "Davi"}
 		real notas[ALUNOS][BIMESTRES]
 		inteiro melhor
 
-		para (inteiro a = 0; a < ALUNOS; a++)
-		{
-			para (inteiro b = 0; b < BIMESTRES; b++)
-			{
+		para (inteiro a = 0; a < ALUNOS; a++) {
+			para (inteiro b = 0; b < BIMESTRES; b++) {
 				leia(notas[a][b])
 			}
 		}
 
-		para (inteiro b = 0; b < BIMESTRES; b++)
-		{
+		para (inteiro b = 0; b < BIMESTRES; b++) {
 			melhor = 0
-			para (inteiro a = 1; a < ALUNOS; a++)
-			{
-				se (notas[a][b] > notas[melhor][b])
-				{
+			para (inteiro a = 1; a < ALUNOS; a++) {
+				se (notas[a][b] > notas[melhor][b]) {
 					melhor = a
 				}
 			}
@@ -418,41 +348,30 @@ Comentário: é o artilheiro do capítulo 12 (guardar a posição do maior), apl
 **Problema 1.**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		const inteiro MAX = 20
 		inteiro campo[MAX][MAX]
 		inteiro L, C, minas
 
 		leia(L)
 		leia(C)
-		para (inteiro i = 0; i < L; i++)
-		{
-			para (inteiro j = 0; j < C; j++)
-			{
+		para (inteiro i = 0; i < L; i++) {
+			para (inteiro j = 0; j < C; j++) {
 				leia(campo[i][j])
 			}
 		}
 
-		para (inteiro i = 0; i < L; i++)
-		{
-			para (inteiro j = 0; j < C; j++)
-			{
-				se (campo[i][j] == 1)
-				{
+		para (inteiro i = 0; i < L; i++) {
+			para (inteiro j = 0; j < C; j++) {
+				se (campo[i][j] == 1) {
 					escreva("*")
 				}
-				senao
-				{
+				senao {
 					minas = 0
-					para (inteiro vi = i - 1; vi <= i + 1; vi++)
-					{
-						para (inteiro vj = j - 1; vj <= j + 1; vj++)
-						{
-							se (vi >= 0 e vi < L e vj >= 0 e vj < C)
-							{
+					para (inteiro vi = i - 1; vi <= i + 1; vi++) {
+						para (inteiro vj = j - 1; vj <= j + 1; vj++) {
+							se (vi >= 0 e vi < L e vj >= 0 e vj < C) {
 								minas = minas + campo[vi][vj]
 							}
 						}
@@ -485,65 +404,53 @@ Resultado: `2`, o primeiro caractere da linha `221`. Comentário: quatro laços 
 **Problema 2.**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		const inteiro MAX = 10
 		inteiro m[MAX][MAX]
 		inteiro N, alvo, soma, somaColuna, diag1, diag2
 		logico magico
 
 		leia(N)
-		para (inteiro i = 0; i < N; i++)
-		{
-			para (inteiro j = 0; j < N; j++)
-			{
+		para (inteiro i = 0; i < N; i++) {
+			para (inteiro j = 0; j < N; j++) {
 				leia(m[i][j])
 			}
 		}
 
 		// a soma da primeira linha é o alvo
 		alvo = 0
-		para (inteiro j = 0; j < N; j++)
-		{
+		para (inteiro j = 0; j < N; j++) {
 			alvo = alvo + m[0][j]
 		}
 
 		magico = verdadeiro
-		para (inteiro i = 0; i < N; i++)
-		{
+		para (inteiro i = 0; i < N; i++) {
 			soma = 0
 			somaColuna = 0
-			para (inteiro j = 0; j < N; j++)
-			{
+			para (inteiro j = 0; j < N; j++) {
 				soma = soma + m[i][j]
 				somaColuna = somaColuna + m[j][i]
 			}
-			se (soma != alvo ou somaColuna != alvo)
-			{
+			se (soma != alvo ou somaColuna != alvo) {
 				magico = falso
 			}
 		}
 
 		diag1 = 0
 		diag2 = 0
-		para (inteiro i = 0; i < N; i++)
-		{
+		para (inteiro i = 0; i < N; i++) {
 			diag1 = diag1 + m[i][i]
 			diag2 = diag2 + m[i][N - 1 - i]
 		}
-		se (diag1 != alvo ou diag2 != alvo)
-		{
+		se (diag1 != alvo ou diag2 != alvo) {
 			magico = falso
 		}
 
-		se (magico)
-		{
+		se (magico) {
 			escreva("S\n")
 		}
-		senao
-		{
+		senao {
 			escreva("N\n")
 		}
 	}
