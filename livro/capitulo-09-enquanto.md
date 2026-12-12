@@ -500,11 +500,18 @@ programa {
 
 **1.** Quantas vezes o bloco de cada laço é executado? Considere que o bloco tem só `i++` (ou `i--`, no item d).
 
-a) `i = 0` e `enquanto (i < 10)` b) `i = 1` e `enquanto (i <= 10)` c) `i = 10` e `enquanto (i < 10)` d) `i = 10` e `enquanto (i > 0)`, com `i--`
+a) `i = 0` e `enquanto (i < 10)`
+b) `i = 1` e `enquanto (i <= 10)`
+c) `i = 10` e `enquanto (i < 10)`
+d) `i = 10` e `enquanto (i > 0)`, com `i--`
 
 **2.** Diga se cada variável é contador, acumulador ou flag:
 
-a) `totalPago = totalPago + preco` b) `aprovados++` c) `encontrou = verdadeiro` d) `pontos = pontos + 3` e) `voltas = voltas + 1`
+a) `totalPago = totalPago + preco`
+b) `aprovados++`
+c) `encontrou = verdadeiro`
+d) `pontos = pontos + 3`
+e) `voltas = voltas + 1`
 
 **3.** Faça o teste de mesa e diga a saída:
 

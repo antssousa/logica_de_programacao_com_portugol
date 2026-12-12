@@ -546,11 +546,16 @@ programa {
 
 **1.** Para cada função, diga o tipo de retorno, os parâmetros e se ela altera alguma variável de quem chama:
 
-a) `funcao real area(real base, real altura)` b) `funcao mostrarMenu()` c) `funcao dobrar(inteiro &n)` d) `funcao logico ehPar(inteiro n)`
+a) `funcao real area(real base, real altura)`
+b) `funcao mostrarMenu()`
+c) `funcao dobrar(inteiro &n)`
+d) `funcao logico ehPar(inteiro n)`
 
 **2.** O que está errado em cada trecho?
 
-a) `funcao inteiro quadrado(inteiro n) { escreva(n * n) }` b) chamar `area(5.0)` para a função do item 1a c) `funcao real metade(real n) { retorne n / 2 escreva("ok") }`
+a) `funcao inteiro quadrado(inteiro n) { escreva(n * n) }`
+b) chamar `area(5.0)` para a função do item 1a
+c) `funcao real metade(real n) { retorne n / 2 escreva("ok") }`
 
 **3.** Diga o que é mostrado:
 

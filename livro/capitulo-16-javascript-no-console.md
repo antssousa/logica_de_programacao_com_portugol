@@ -361,15 +361,28 @@ console.log(a * 2 + b);
 
 **1.** Traduza para JavaScript:
 
-a) `inteiro idade = 15` b) `const real PI = 3.14` c) `logico pagou = falso` d) `escreva("Idade: ", idade, "\n")` e) `leia(idade)` (com mensagem `Idade:`)
+a) `inteiro idade = 15`
+b) `const real PI = 3.14`
+c) `logico pagou = falso`
+d) `escreva("Idade: ", idade, "\n")`
+e) `leia(idade)` (com mensagem `Idade:`)
 
 **2.** Diga o resultado e o tipo (`number`, `string` ou `boolean`):
 
-a) `7 / 2` b) `Math.floor(7 / 2)` c) `"7" + 2` d) `"7" * 2` e) `Number("3.5") + 1` f) `parseInt("3.5") + 1` g) `Number("três")` h) `10 > 9`
+a) `7 / 2`
+b) `Math.floor(7 / 2)`
+c) `"7" + 2`
+d) `"7" * 2`
+e) `Number("3.5") + 1`
+f) `parseInt("3.5") + 1`
+g) `Number("três")`
+h) `10 > 9`
 
 **3.** O que está errado em cada linha?
 
-a) `let nota = prompt("Nota:") + 1;` b) `const total = 0; total = total + 5;` c) `console.log("Média: ", media, "\n");`
+a) `let nota = prompt("Nota:") + 1;`
+b) `const total = 0; total = total + 5;`
+c) `console.log("Média: ", media, "\n");`
 
 **4.** Diga o que o programa abaixo mostra:
 

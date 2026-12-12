@@ -507,11 +507,17 @@ programa {
 
 **1.** Considere `inteiro v[6] = {4, 8, 15, 16, 23, 42}`. Diga o valor de:
 
-a) `v[0]` b) `v[5]` c) `v[2] + v[3]` d) `v[v[0]]` e) `v[6]`
+a) `v[0]`
+b) `v[5]`
+c) `v[2] + v[3]`
+d) `v[v[0]]`
+e) `v[6]`
 
 **2.** Escreva a declaração de:
 
-a) um vetor para as 35 médias da turma b) um vetor com os nomes dos 12 meses, já preenchido até "março" (complete a lista) c) um vetor de 7 posições para a temperatura de cada dia da semana
+a) um vetor para as 35 médias da turma
+b) um vetor com os nomes dos 12 meses, já preenchido até "março" (complete a lista)
+c) um vetor de 7 posições para a temperatura de cada dia da semana
 
 **3.** Faça o teste de mesa e mostre o vetor no final:
 
@@ -534,7 +540,11 @@ programa {
 
 ### Aplicação
 
-**5.** Faça um programa que leia 8 números inteiros, guarde-os num vetor e mostre: a) a soma; b) quantos são pares; c) os números de índice par (posições 0, 2, 4, 6).
+**5.** Faça um programa que leia 8 números inteiros, guarde-os num vetor e mostre:
+
+a) a soma;
+b) quantos são pares;
+c) os números de índice par (posições 0, 2, 4, 6).
 
 **6.** Faça um programa que leia as 7 temperaturas da semana num vetor e mostre os dias (1 a 7) em que a temperatura ficou abaixo da média da semana.
 

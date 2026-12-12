@@ -9,9 +9,24 @@
 
 A Versão 1 corresponde à regra: quem foi indicado pela professora participa, qualquer que seja a média. Na Versão 2, a indicação só vale para quem já tem média 8, o que não é o que a regra diz. Os parênteses mudaram o significado.
 
-**1.** a) V b) F c) F d) F (8 < 3 é falso) e) V f) V (`nao F` = V; `8 != 3` = V) g) V (`e` primeiro) h) F
+**1.**
 
-**2.** a) `nota >= 0 e nota <= 10` b) `turno == 'M' ou turno == 'T'` c) `idade < 13 ou idade > 17` (ou `nao (idade >= 13 e idade <= 17)`) d) `numero % 2 == 0 e numero > 0` e) `ano % 10 == 0 ou ano % 10 == 5` (ou simplesmente `ano % 5 == 0`)
+a) V
+b) F
+c) F
+d) F (8 < 3 é falso)
+e) V
+f) V (`nao F` = V; `8 != 3` = V)
+g) V (`e` primeiro)
+h) F
+
+**2.**
+
+a) `nota >= 0 e nota <= 10`
+b) `turno == 'M' ou turno == 'T'`
+c) `idade < 13 ou idade > 17` (ou `nao (idade >= 13 e idade <= 17)`)
+d) `numero % 2 == 0 e numero > 0`
+e) `ano % 10 == 0 ou ano % 10 == 5` (ou simplesmente `ano % 5 == 0`)
 
 **3.**
 
@@ -22,7 +37,12 @@ A Versão 1 corresponde à regra: quem foi indicado pela professora participa, q
 | F | V | F | F |
 | F | F | V | V |
 
-**4.** a) `Quente` b) `Agradável` c) `Frio` d) `Agradável` (30 > 30 é falso; 30 >= 20 é verdadeiro)
+**4.**
+
+a) `Quente`
+b) `Agradável`
+c) `Frio`
+d) `Agradável` (30 > 30 é falso; 30 >= 20 é verdadeiro)
 
 **5.**
 
@@ -224,7 +244,11 @@ programa {
 
 Comentário: com 3 números, são 6 ordens. Com 10 números, seriam mais de 3 milhões. Ordenar com `se` não escala: quando chegarem os vetores e a repetição (capítulos 11 e 12), você vai ver jeitos de ordenar que funcionam para qualquer quantidade.
 
-**13.** a) `idade < 18 ou possuiCarteira != 'S'` b) `turno != 'M' e turno != 'T'` c) `nota >= 0 e nota <= 10`
+**13.**
+
+a) `idade < 18 ou possuiCarteira != 'S'`
+b) `turno != 'M' e turno != 'T'`
+c) `nota >= 0 e nota <= 10`
 
 ### Treino olímpico
 

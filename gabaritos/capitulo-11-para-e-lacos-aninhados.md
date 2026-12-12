@@ -11,9 +11,19 @@
 
 É o triângulo de asteriscos "de cabeça para baixo". Para um N qualquer, o total é N + (N − 1) + ... + 1 = N × (N + 1) / 2, a fórmula de Gauss do capítulo 9.
 
-**1.** a) `para (inteiro i = 1; i <= 100; i++)` b) `para (inteiro i = 100; i >= 1; i--)` c) `para (inteiro i = 0; i <= 30; i += 3)` d) `para (inteiro i = 1; i <= 256; i = i * 2)`
+**1.**
 
-**2.** a) 20 b) 11 c) 5 (10, 8, 6, 4, 2) d) 0
+a) `para (inteiro i = 1; i <= 100; i++)`
+b) `para (inteiro i = 100; i >= 1; i--)`
+c) `para (inteiro i = 0; i <= 30; i += 3)`
+d) `para (inteiro i = 1; i <= 256; i = i * 2)`
+
+**2.**
+
+a) 20
+b) 11
+c) 5 (10, 8, 6, 4, 2)
+d) 0
 
 **3.**
 
@@ -29,7 +39,10 @@ programa {
 
 Saída: `20 15 10 5 0`.
 
-**4.** a) 6 vezes b) 6 × 8 = 48 vezes
+**4.**
+
+a) 6 vezes
+b) 6 × 8 = 48 vezes
 
 **5.**
 

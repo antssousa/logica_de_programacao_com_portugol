@@ -11,9 +11,19 @@
 
 É o padrão do acumulador (capítulo 9), aplicado a texto: o novo valor é o valor antigo mais um pedaço. Para cada cálculo ficar numa linha, uma forma simples é usar um elemento `<ul>` e acrescentar `<li>`, assunto que você encontra no MDN ao pesquisar `createElement`.
 
-**1.** a) HTML b) CSS c) JavaScript d) HTML e) CSS
+**1.**
 
-**2.** a) `"17"` (texto) b) `18` c) `"171"`
+a) HTML
+b) CSS
+c) JavaScript
+d) HTML
+e) CSS
+
+**2.**
+
+a) `"17"` (texto)
+b) `18`
+c) `"171"`
 
 **3.** Falta o `#` em `"saida"`; uma `div` usa `textContent`, não `value`; `mostrar()` com parênteses no `addEventListener`. Correção:
 

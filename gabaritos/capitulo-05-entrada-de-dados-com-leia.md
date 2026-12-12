@@ -36,7 +36,14 @@ programa {
 
 **3.** O programa é corrigido por um juiz automático que compara toda a saída com a resposta esperada. A mensagem "Digite um número" seria considerada parte da saída, e a resposta não bateria, mesmo com o cálculo certo.
 
-**4.** a) Funciona. b) Não funciona: `4.2` tem parte decimal. c) Funciona: a variável guarda `42.0`. d) Funciona: a variável guarda o texto `42`, com o qual não dá para fazer contas. e) Não funciona como esperado: `caracter` guarda um único caractere. f) Funciona.
+**4.**
+
+a) Funciona.
+b) Não funciona: `4.2` tem parte decimal.
+c) Funciona: a variável guarda `42.0`.
+d) Funciona: a variável guarda o texto `42`, com o qual não dá para fazer contas.
+e) Não funciona como esperado: `caracter` guarda um único caractere.
+f) Funciona.
 
 **5.**
 

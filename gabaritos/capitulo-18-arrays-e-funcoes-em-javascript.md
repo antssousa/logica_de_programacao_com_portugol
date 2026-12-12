@@ -13,9 +13,18 @@
 
 `b = a` não copia o array: dá um segundo nome ao mesmo array. Já `y = x` copia o número. É a mesma regra das funções: números são copiados, arrays são compartilhados. Para copiar um array de verdade, use `const b = [...a];` (o `...` "espalha" os elementos de `a` dentro de um array novo).
 
-**1.** a) `const v = [3, 1, 4, 1, 5];` b) `console.log(v[2]);` c) `for (const x of v) { console.log(x); }`
+**1.**
 
-**2.** a) 3 b) `undefined` c) 30 d) `"10-20-30"`
+a) `const v = [3, 1, 4, 1, 5];`
+b) `console.log(v[2]);`
+c) `for (const x of v) { console.log(x); }`
+
+**2.**
+
+a) 3
+b) `undefined`
+c) 30
+d) `"10-20-30"`
 
 **3.** `const quadrado = (n) => n * n;`
 

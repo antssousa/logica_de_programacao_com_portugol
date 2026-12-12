@@ -463,11 +463,17 @@ programa {
 
 **1.** Escreva o cabeçalho do `para` que faz `i` assumir os valores:
 
-a) 1, 2, 3, ..., 100 b) 100, 99, ..., 1 c) 0, 3, 6, ..., 30 d) 1, 2, 4, 8, ..., 256 (dica: a atualização pode ser `i = i * 2`)
+a) 1, 2, 3, ..., 100
+b) 100, 99, ..., 1
+c) 0, 3, 6, ..., 30
+d) 1, 2, 4, 8, ..., 256 (dica: a atualização pode ser `i = i * 2`)
 
 **2.** Quantas voltas dá cada laço?
 
-a) `para (inteiro i = 0; i < 20; i++)` b) `para (inteiro i = 5; i <= 15; i++)` c) `para (inteiro i = 10; i > 0; i -= 2)` d) `para (inteiro i = 1; i < 1; i++)`
+a) `para (inteiro i = 0; i < 20; i++)`
+b) `para (inteiro i = 5; i <= 15; i++)`
+c) `para (inteiro i = 10; i > 0; i -= 2)`
+d) `para (inteiro i = 1; i < 1; i++)`
 
 **3.** Reescreva com `para`:
 
@@ -483,7 +489,10 @@ programa {
 }
 ```
 
-**4.** Em dois laços aninhados, o de fora dá 6 voltas e o de dentro dá 8 voltas a cada volta do de fora. Quantas vezes executa um comando que está: a) só no laço de fora? b) dentro do laço de dentro?
+**4.** Em dois laços aninhados, o de fora dá 6 voltas e o de dentro dá 8 voltas a cada volta do de fora. Quantas vezes executa um comando que está:
+
+a) só no laço de fora?
+b) dentro do laço de dentro?
 
 ### Aplicação
 

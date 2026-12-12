@@ -414,15 +414,23 @@ programa {
 
 **1.** Quantas vezes o bloco é executado?
 
-a) `x = 1` e `faca { x++ } enquanto (x < 5)` b) `x = 10` e `faca { x++ } enquanto (x < 5)` c) `x = 10` e `enquanto (x < 5) { x++ }`
+a) `x = 1` e `faca { x++ } enquanto (x < 5)`
+b) `x = 10` e `faca { x++ } enquanto (x < 5)`
+c) `x = 10` e `enquanto (x < 5) { x++ }`
 
 **2.** Escreva a condição de dado inválido para:
 
-a) mês de 1 a 12 b) letra do turno `M`, `T` ou `N` c) quantidade de pizzas entre 1 e 20 d) senha com exatamente 4 dígitos (de 1000 a 9999)
+a) mês de 1 a 12
+b) letra do turno `M`, `T` ou `N`
+c) quantidade de pizzas entre 1 e 20
+d) senha com exatamente 4 dígitos (de 1000 a 9999)
 
 **3.** Diga se é melhor usar `enquanto` ou `faca-enquanto`, e por quê:
 
-a) mostrar o menu de um jogo b) somar as compras de um cliente, que pode não ter comprado nada c) pedir a idade até ela ser válida d) ler médias até o sentinela -1
+a) mostrar o menu de um jogo
+b) somar as compras de um cliente, que pode não ter comprado nada
+c) pedir a idade até ela ser válida
+d) ler médias até o sentinela -1
 
 **4.** O que está errado neste trecho? `faca { leia(opcao) } enquanto (opcao < 0 ou opcao > 3);`
 

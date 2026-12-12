@@ -11,9 +11,19 @@
 
 O laço vai só até a metade porque cada volta troca dois elementos, um do começo e um do fim. Se fosse até o fim, a segunda metade das trocas "desfaria" a primeira, e o vetor voltaria ao original. O elemento do meio (o 3) fica onde está. As três linhas com `aux` são a troca com variável auxiliar do capítulo 3.
 
-**1.** a) 4 b) 42 c) 31 d) `v[4]` = 23 e) não existe: erro de execução (índices de 0 a 5)
+**1.**
 
-**2.** a) `real medias[35]` b) `cadeia meses[12] = {"janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho", "agosto", "setembro", "outubro", "novembro", "dezembro"}` c) `real temperaturas[7]`
+a) 4
+b) 42
+c) 31
+d) `v[4]` = 23
+e) não existe: erro de execução (índices de 0 a 5)
+
+**2.**
+
+a) `real medias[35]`
+b) `cadeia meses[12] = {"janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho", "agosto", "setembro", "outubro", "novembro", "dezembro"}`
+c) `real temperaturas[7]`
 
 **3.** Saída: `1 2 4 8 16`. Cada posição é o dobro da anterior.
 

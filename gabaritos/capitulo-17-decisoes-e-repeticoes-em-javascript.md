@@ -11,11 +11,27 @@
 
 As linhas A e B juntas mostram o problema do `==`: o mesmo `x` é "verdadeiro" no `if (x)` e "igual a false" no `x == false`. Em JavaScript, valores usados como condição são convertidos: `0`, `""`, `null`, `undefined` e `NaN` contam como falso; todo o resto, como verdadeiro.
 
-**1.** a) `if (idade >= 18 && possuiCarteira === "S")` b) `while (!achou)` c) `for (let i = 10; i >= 0; i -= 2)` d) `do { n = Number(prompt()); } while (n < 0);`
+**1.**
 
-**2.** a) true b) false c) true d) true e) true (`&&` antes de `||`, como no Portugol) f) false
+a) `if (idade >= 18 && possuiCarteira === "S")`
+b) `while (!achou)`
+c) `for (let i = 10; i >= 0; i -= 2)`
+d) `do { n = Number(prompt()); } while (n < 0);`
 
-**3.** a) 4 b) 0 c) 1
+**2.**
+
+a) true
+b) false
+c) true
+d) true
+e) true (`&&` antes de `||`, como no Portugol)
+f) false
+
+**3.**
+
+a) 4
+b) 0
+c) 1
 
 **4.**
 

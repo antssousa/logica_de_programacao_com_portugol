@@ -375,9 +375,18 @@ programa {
 
 **1.** Considere `inteiro m[3][3] = {{1, 2, 3}, {4, 5, 6}, {7, 8, 9}}`. Diga o valor de:
 
-a) `m[0][0]` b) `m[2][1]` c) `m[1][2]` d) `m[1][1] + m[2][2]` e) `m[3][0]`
+a) `m[0][0]`
+b) `m[2][1]`
+c) `m[1][2]`
+d) `m[1][1] + m[2][2]`
+e) `m[3][0]`
 
-**2.** Para a matriz do exercício 1, liste os elementos: a) da linha 1; b) da coluna 2; c) da diagonal principal; d) da diagonal secundária.
+**2.** Para a matriz do exercício 1, liste os elementos:
+
+a) da linha 1;
+b) da coluna 2;
+c) da diagonal principal;
+d) da diagonal secundária.
 
 **3.** Quantos elementos tem uma matriz declarada como `real temperaturas[7][24]`? O que cada linha e cada coluna poderiam representar?
 

@@ -489,13 +489,29 @@ Dica: depois do primeiro `se`, o valor de `x` pode ter mudado.
 
 **1.** Com `a = 4`, `b = 7` e `c = 4`, diga se cada expressão vale `verdadeiro` ou `falso`:
 
-a) `a < b` b) `a == c` c) `a != c` d) `b <= a` e) `a >= c` f) `a + c > b` g) `b % 2 == 1` h) `a * 2 == b + 1`
+a) `a < b`
+b) `a == c`
+c) `a != c`
+d) `b <= a`
+e) `a >= c`
+f) `a + c > b`
+g) `b % 2 == 1`
+h) `a * 2 == b + 1`
 
 **2.** Traduza cada frase para uma expressão relacional:
 
-a) a idade é pelo menos 16 b) a nota é menor que 5 c) o turno não é `'N'` d) a turma é `"1A"` e) o total passou de 100 f) o número é par
+a) a idade é pelo menos 16
+b) a nota é menor que 5
+c) o turno não é `'N'`
+d) a turma é `"1A"`
+e) o total passou de 100
+f) o número é par
 
-**3.** Para o programa abaixo, diga o que aparece na tela para cada entrada: a) `12` b) `18` c) `17`
+**3.** Para o programa abaixo, diga o que aparece na tela para cada entrada:
+
+a) `12`
+b) `18`
+c) `17`
 
 ```portugol
 programa {

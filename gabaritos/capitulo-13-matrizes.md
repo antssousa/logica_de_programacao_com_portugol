@@ -19,9 +19,20 @@
 
 Repare que `t` tem as dimensões trocadas (3 × 2 em vez de 2 × 3).
 
-**1.** a) 1 b) 8 c) 6 d) 14 e) não existe: erro de execução
+**1.**
 
-**2.** a) 4, 5, 6 b) 3, 6, 9 c) 1, 5, 9 d) 3, 5, 7
+a) 1
+b) 8
+c) 6
+d) 14
+e) não existe: erro de execução
+
+**2.**
+
+a) 4, 5, 6
+b) 3, 6, 9
+c) 1, 5, 9
+d) 3, 5, 7
 
 **3.** 7 × 24 = 168 elementos. Por exemplo: cada linha é um dia da semana e cada coluna, uma hora do dia; `temperaturas[2][14]` seria a temperatura da quarta-feira (se a linha 0 for segunda) às 14h.
 

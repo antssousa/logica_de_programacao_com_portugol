@@ -9,11 +9,31 @@
 
 A pegadinha está na execução 1: quem respondeu "grande" usou o valor antigo de `x`. O segundo `se` testa o valor atual, que já foi alterado pelo primeiro. E `5 > 5` é falso.
 
-**1.** a) `verdadeiro` b) `verdadeiro` c) `falso` d) `falso` e) `verdadeiro` (4 >= 4) f) `verdadeiro` (8 > 7) g) `verdadeiro` (7 % 2 = 1) h) `verdadeiro` (8 == 8)
+**1.**
 
-**2.** a) `idade >= 16` b) `nota < 5` c) `turno != 'N'` d) `turma == "1A"` e) `total > 100` f) `numero % 2 == 0`
+a) `verdadeiro`
+b) `verdadeiro`
+c) `falso`
+d) `falso`
+e) `verdadeiro` (4 >= 4)
+f) `verdadeiro` (8 > 7)
+g) `verdadeiro` (7 % 2 = 1)
+h) `verdadeiro` (8 == 8)
 
-**3.** a) `Menor de idade` b) `Maior de idade` (fronteira: 18 >= 18 é verdadeiro) c) `Menor de idade`
+**2.**
+
+a) `idade >= 16`
+b) `nota < 5`
+c) `turno != 'N'`
+d) `turma == "1A"`
+e) `total > 100`
+f) `numero % 2 == 0`
+
+**3.**
+
+a) `Menor de idade`
+b) `Maior de idade` (fronteira: 18 >= 18 é verdadeiro)
+c) `Menor de idade`
 
 **4.** `nota = 10` é uma atribuição: guarda 10 na variável `nota`, e é usada como comando. `nota == 10` é uma comparação: pergunta se `nota` vale 10 e resulta em `verdadeiro` ou `falso`; é usada em condições de `se`.
 

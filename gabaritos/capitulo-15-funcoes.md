@@ -12,9 +12,18 @@
 
 Três variáveis diferentes se chamam `x`, uma em cada função. O `x = x + 1` dentro de `f` muda a cópia de `f`, não o `x` da `inicio`, que continua 3.
 
-**1.** a) retorna `real`; parâmetros `base` e `altura` por valor; não altera nada. b) sem retorno; sem parâmetros; não altera variáveis de quem chama (só mostra). c) sem retorno; `n` por referência; altera a variável passada. d) retorna `logico`; `n` por valor; não altera nada.
+**1.**
 
-**2.** a) A função diz que retorna `inteiro`, mas não tem `retorne`: o Portugol Studio recusa. Correção: `retorne n * n`. b) Falta um argumento: `area` espera dois. c) O `escreva` vem depois do `retorne` e nunca executaria: trecho inalcançável, erro.
+a) retorna `real`; parâmetros `base` e `altura` por valor; não altera nada.
+b) sem retorno; sem parâmetros; não altera variáveis de quem chama (só mostra).
+c) sem retorno; `n` por referência; altera a variável passada.
+d) retorna `logico`; `n` por valor; não altera nada.
+
+**2.**
+
+a) A função diz que retorna `inteiro`, mas não tem `retorne`: o Portugol Studio recusa. Correção: `retorne n * n`.
+b) Falta um argumento: `area` espera dois.
+c) O `escreva` vem depois do `retorne` e nunca executaria: trecho inalcançável, erro.
 
 **3.** `8`. A variável `total` é global; cada chamada de `somar` a altera.
 

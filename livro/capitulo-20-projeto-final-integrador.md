@@ -417,7 +417,12 @@ O resumo calcula a média da turma como a média das médias dos alunos. A profe
 
 ### Fixação
 
-**1.** Classifique cada frase como requisito conferível ou não: a) "O sistema deve ser bonito." b) "O sistema deve recusar frequência negativa." c) "O boletim deve mostrar a média com uma casa decimal." d) "O sistema deve ser rápido."
+**1.** Classifique cada frase como requisito conferível ou não:
+
+a) "O sistema deve ser bonito."
+b) "O sistema deve recusar frequência negativa."
+c) "O boletim deve mostrar a média com uma casa decimal."
+d) "O sistema deve ser rápido."
 
 **2.** Para a regra "média a partir de 7 é Aprovado", quais valores de média você escolheria para testar o limite?
 

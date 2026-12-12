@@ -477,11 +477,22 @@ Encontre um aluno (valores de `media`, `faltas` e `indicado`) para o qual as dua
 
 **1.** Com `a = 3`, `b = 8` e `c = 3`, diga se cada expressão vale `verdadeiro` ou `falso`:
 
-a) `a == c e b > a` b) `a > b ou c > b` c) `nao (a == c)` d) `a < b e b < c` e) `a == c ou b == 0` f) `nao (a > b) e b != c` g) `verdadeiro ou falso e falso` h) `(verdadeiro ou falso) e falso`
+a) `a == c e b > a`
+b) `a > b ou c > b`
+c) `nao (a == c)`
+d) `a < b e b < c`
+e) `a == c ou b == 0`
+f) `nao (a > b) e b != c`
+g) `verdadeiro ou falso e falso`
+h) `(verdadeiro ou falso) e falso`
 
 **2.** Escreva a condição em Portugol:
 
-a) a nota está entre 0 e 10, inclusive os extremos b) o turno é manhã (`'M'`) ou tarde (`'T'`) c) a idade não está entre 13 e 17 d) o número é par e positivo e) o ano termina em 0 ou em 5
+a) a nota está entre 0 e 10, inclusive os extremos
+b) o turno é manhã (`'M'`) ou tarde (`'T'`)
+c) a idade não está entre 13 e 17
+d) o número é par e positivo
+e) o ano termina em 0 ou em 5
 
 **3.** Complete a tabela-verdade de `A ou nao B`:
 
@@ -492,7 +503,12 @@ a) a nota está entre 0 e 10, inclusive os extremos b) o turno é manhã (`'M'`)
 | F | V | | |
 | F | F | | |
 
-**4.** O programa abaixo classifica a temperatura. Diga o que ele mostra para: a) `35` b) `25` c) `15` d) `30`
+**4.** O programa abaixo classifica a temperatura. Diga o que ele mostra para:
+
+a) `35`
+b) `25`
+c) `15`
+d) `30`
 
 ```portugol
 programa {
@@ -534,7 +550,9 @@ programa {
 
 **13.** Usando a lei de De Morgan, reescreva cada condição sem o `nao`:
 
-a) `nao (idade >= 18 e possuiCarteira == 'S')` b) `nao (turno == 'M' ou turno == 'T')` c) `nao (nota < 0 ou nota > 10)`
+a) `nao (idade >= 18 e possuiCarteira == 'S')`
+b) `nao (turno == 'M' ou turno == 'T')`
+c) `nao (nota < 0 ou nota > 10)`
 
 ---
 

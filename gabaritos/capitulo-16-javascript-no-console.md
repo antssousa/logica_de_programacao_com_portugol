@@ -11,11 +11,30 @@
 
 A linha 4 é a mais traiçoeira: a multiplicação converte para número, mas o `+` seguinte encontra um texto e volta a concatenar. A regra prática: converta logo na leitura e não dependa das conversões automáticas.
 
-**1.** a) `let idade = 15;` b) `const PI = 3.14;` c) `let pagou = false;` d) `console.log("Idade:", idade);` e) `idade = Number(prompt("Idade:"));`
+**1.**
 
-**2.** a) 3.5, number b) 3, number c) `"72"`, string d) 14, number e) 4.5, number f) 4, number g) `NaN`, number (sim, `NaN` é do tipo `number`!) h) `true`, boolean
+a) `let idade = 15;`
+b) `const PI = 3.14;`
+c) `let pagou = false;`
+d) `console.log("Idade:", idade);`
+e) `idade = Number(prompt("Idade:"));`
 
-**3.** a) Falta `Number`: com `7`, o resultado é `"71"`. Correção: `Number(prompt("Nota:")) + 1`. b) Uma `const` não pode mudar: use `let total = 0;`. c) O `console.log` já põe um espaço entre os valores (sairia `Média:  7`, com dois espaços) e já quebra a linha. Correção: `console.log("Média:", media);`.
+**2.**
+
+a) 3.5, number
+b) 3, number
+c) `"72"`, string
+d) 14, number
+e) 4.5, number
+f) 4, number
+g) `NaN`, number (sim, `NaN` é do tipo `number`!)
+h) `true`, boolean
+
+**3.**
+
+a) Falta `Number`: com `7`, o resultado é `"71"`. Correção: `Number(prompt("Nota:")) + 1`.
+b) Uma `const` não pode mudar: use `let total = 0;`.
+c) O `console.log` já põe um espaço entre os valores (sairia `Média:  7`, com dois espaços) e já quebra a linha. Correção: `console.log("Média:", media);`.
 
 **4.** `number`, depois `55 string` (o número 5 foi concatenado com o texto `"5"`), depois `11 number` (`"55"` vira 55, e 55 / 5 = 11).
 
