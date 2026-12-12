@@ -93,7 +93,7 @@ A saída é `9 5` e depois `5 9` (a segunda troca desfaz a primeira).
 
 **13.** Resposta pessoal. Em geral, o **processamento** quase não muda (as contas são escritas do mesmo jeito); a **entrada** muda mais (`leia` vira `Number(prompt(...))`); a **saída** muda na forma (`escreva` vira `console.log`), mas não na ideia.
 
-### Problemas estilo olimpíada
+### Treino olímpico
 
 **Problema 1.**
 

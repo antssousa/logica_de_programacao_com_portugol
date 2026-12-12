@@ -632,7 +632,7 @@ programa
 
 ---
 
-## Problemas estilo olimpíada
+## Treino olímpico
 
 Como você ainda não sabe ler dados do teclado (isso fica para o capítulo 5), os problemas deste capítulo usam **valores fixos no código**: o enunciado diz quais valores as variáveis começam guardando, e o seu programa deve funcionar **para qualquer valor** que estivesse ali. Para conferir, troque os valores iniciais pelos de cada exemplo e execute de novo.
 

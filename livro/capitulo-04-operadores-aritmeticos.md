@@ -568,7 +568,7 @@ programa
 
 ---
 
-## Problemas estilo olimpíada
+## Treino olímpico
 
 Assim como no capítulo 3, os valores começam fixos no código. Troque-os pelos valores de cada exemplo para testar. No capítulo 5, você vai transformar estas soluções em programas que leem a entrada, prontos para um juiz automático.
 

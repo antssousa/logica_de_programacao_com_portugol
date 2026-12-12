@@ -287,7 +287,7 @@ programa
 
 Comentário: quando o sorteio dá `j == i`, a troca não muda nada, e está tudo bem. O último laço anda de 2 em 2 para formar as duplas (0 e 1, 2 e 3, 4 e 5).
 
-### Problemas estilo olimpíada
+### Treino olímpico
 
 **Problema 1.**
 

@@ -355,7 +355,7 @@ programa
 
 Comentário: o laço trabalha numa **cópia**, porque ele destrói o número dígito a dígito, e o original é necessário na comparação final.
 
-### Problemas estilo olimpíada
+### Treino olímpico
 
 **Problema 1.**
 

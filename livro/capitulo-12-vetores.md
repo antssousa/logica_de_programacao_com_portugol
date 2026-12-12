@@ -602,7 +602,7 @@ programa
 
 ---
 
-## Problemas estilo olimpíada
+## Treino olímpico
 
 ### Problema 1 – Eleição do grêmio
 

@@ -216,7 +216,7 @@ Saída:
 
 Comentário: para mostrar **uma** barra invertida, escreve-se **duas** dentro das aspas (`\\`). Repare que a quebra de linha foi para um item separado do `escreva` (`"     /\\", "\n"`). Há um motivo: no Portugol Studio, uma `\\` encostada num `\n` dentro da mesma cadeia (`"/\\\n"`) é mal interpretada, e o console mostra os caracteres `\n` em vez de pular de linha. Separar os dois itens com vírgula resolve. Confira o desenho com um teste de mesa, linha por linha.
 
-### Problemas estilo olimpíada
+### Treino olímpico
 
 **Problema 1.**
 

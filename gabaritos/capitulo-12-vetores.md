@@ -369,7 +369,7 @@ Os quatro primeiros passos para as notas `7 3 9 1 8 2 6 5`:
 
 Comentário: o mesmo código ordena 8 ou 8000 notas; basta mudar `N`. Compare com os seis `senao se` para três números do capítulo 7.
 
-### Problemas estilo olimpíada
+### Treino olímpico
 
 **Problema 1.**
 

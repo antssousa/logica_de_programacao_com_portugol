@@ -187,7 +187,7 @@ if (resposta === "S") {
 
 Com `x` e depois `s`, a saída é `Trabalho registrado.` Comentário: a condição de inválido usa `&&`, pelo mesmo motivo do capítulo 10 (De Morgan). Se o usuário clicar em Cancelar, `prompt` devolve `null`, e `null.toUpperCase()` dá erro; tratar isso fica como melhoria.
 
-### Problemas estilo olimpíada
+### Treino olímpico
 
 **Problema 1.**
 

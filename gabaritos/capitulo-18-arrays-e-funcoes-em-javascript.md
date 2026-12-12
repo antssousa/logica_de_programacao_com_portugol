@@ -226,7 +226,7 @@ console.log(notas.join(" "));
 
 A saída é `0 0 0`.
 
-### Problemas estilo olimpíada
+### Treino olímpico
 
 **Problema 1.**
 

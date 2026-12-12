@@ -457,7 +457,7 @@ O resumo calcula a média da turma como a média das **médias** dos alunos. A p
 
 ---
 
-## Problemas estilo olimpíada
+## Treino olímpico
 
 As partes do sistema, no formato de juiz automático. Resolva em JavaScript para o console (com `prompt`) ou em Portugol (com `leia`).
 

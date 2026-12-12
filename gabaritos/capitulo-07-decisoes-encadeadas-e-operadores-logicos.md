@@ -266,7 +266,7 @@ Comentário: com 3 números, são 6 ordens. Com 10 números, seriam mais de 3 mi
 
 **13.** a) `idade < 18 ou possuiCarteira != 'S'` b) `turno != 'M' e turno != 'T'` c) `nota >= 0 e nota <= 10`
 
-### Problemas estilo olimpíada
+### Treino olímpico
 
 **Problema 1.**
 

@@ -542,7 +542,7 @@ programa
 
 ---
 
-## Problemas estilo olimpíada
+## Treino olímpico
 
 ### Problema 1 – Calculadora de bolso
 

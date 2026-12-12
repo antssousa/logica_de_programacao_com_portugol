@@ -430,7 +430,7 @@ a) `m[0][0]` b) `m[2][1]` c) `m[1][2]` d) `m[1][1] + m[2][2]` e) `m[3][0]`
 
 ---
 
-## Problemas estilo olimpíada
+## Treino olímpico
 
 ### Problema 1 – Campo minado
 

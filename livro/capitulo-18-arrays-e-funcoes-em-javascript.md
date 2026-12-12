@@ -405,7 +405,7 @@ function zerarTudo(v) {
 
 ---
 
-## Problemas estilo olimpíada
+## Treino olímpico
 
 Três problemas já resolvidos em Portugol, agora em JavaScript. Os enunciados completos estão nos capítulos de origem.
 

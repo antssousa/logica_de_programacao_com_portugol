@@ -223,7 +223,7 @@ programa
 
 Saída: `Soma dos dígitos de 2026: 10`. Comentário: no capítulo 9, com repetição, você vai fazer isso para números com **qualquer** quantidade de dígitos.
 
-### Problemas estilo olimpíada
+### Treino olímpico
 
 **Problema 1.**
 
