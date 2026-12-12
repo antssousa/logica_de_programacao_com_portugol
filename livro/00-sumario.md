@@ -67,6 +67,7 @@ Nos capítulos 1 a 4, que ainda não têm `leia`, os desafios são de lógica ou
 1.5 Fluxogramas: símbolos e como ler um
 1.6 Teste de mesa de um fluxograma
 1.7 Do algoritmo ao programa: o que é uma linguagem de programação
+1.8 Linguagens de programação: níveis, principais linguagens, compilação e interpretação, onde entra o Portugol
 - **Situação-problema:** explicar, passo a passo, como calcular a média do bimestre.
 - **Testes de mesa:** fluxograma da média; fluxograma "aprovado ou não".
 - **Desafios de lógica (estilo OBI Iniciação):** *Travessia do rio* (levar três itens sem deixar dois incompatíveis sozinhos); *A fila da cantina* (descobrir a ordem dos alunos a partir de pistas).
