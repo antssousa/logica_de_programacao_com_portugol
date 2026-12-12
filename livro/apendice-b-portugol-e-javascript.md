@@ -11,15 +11,15 @@ Os blocos de JavaScript foram executados no Node.js 22, com `prompt()` simulado,
 | Ideia | Portugol | JavaScript | Capítulo |
 | --- | --- | --- | --- |
 | Estrutura | `programa { funcao inicio() { ... } }` | comandos soltos no arquivo | 16 |
-| Fim de comando | fim da linha (`;` é erro) | fim da linha; neste livro, `;` | 16 |
+| Fim de comando | fim da linha (`;` é erro) | fim da linha (`;` opcional; neste livro, sem) | 16 |
 | Comentário | `//` e `/* */` | `//` e `/* */` | 16 |
-| Variável | `inteiro idade = 15` | `let idade = 15;` | 16 |
-| Constante | `const real MEDIA = 6.0` | `const MEDIA = 6.0;` | 16 |
+| Variável | `inteiro idade = 15` | `let idade = 15` | 16 |
+| Constante | `const real MEDIA = 6.0` | `const MEDIA = 6.0` | 16 |
 | Tipos numéricos | `inteiro`, `real` | `number` (um só) | 16 |
 | Texto | `cadeia`, `caracter` | `string` (um só) | 16 |
 | Lógico | `verdadeiro`, `falso` | `true`, `false` | 16 |
-| Saída | `escreva("Média: ", m, "\n")` | `console.log("Média:", m);` | 16 |
-| Entrada | `leia(nota)` | `nota = Number(prompt("Nota:"));` | 16 |
+| Saída | `escreva("Média: ", m, "\n")` | `console.log("Média:", m)` | 16 |
+| Entrada | `leia(nota)` | `nota = Number(prompt("Nota:"))` | 16 |
 | Divisão | `7 / 2` é `3` entre inteiros | `7 / 2` é `3.5`; inteira: `Math.floor(7 / 2)` | 16 |
 | Resto | `%` | `%` | 16 |
 | Igualdade | `==`, `!=` | `===`, `!==` | 17 |
@@ -27,16 +27,16 @@ Os blocos de JavaScript foram executados no Node.js 22, com `prompt()` simulado,
 | Decisão | `se (c) { } senao se (d) { } senao { }` | `if (c) { } else if (d) { } else { }` | 17 |
 | Escolha | `escolha (x) { caso 1: ... pare caso contrario: ... }` | `switch (x) { case 1: ... break; default: ... }` | 17 |
 | Enquanto | `enquanto (c) { }` | `while (c) { }` | 17 |
-| Faça-enquanto | `faca { } enquanto (c)` | `do { } while (c);` | 17 |
+| Faça-enquanto | `faca { } enquanto (c)` | `do { } while (c)` | 17 |
 | Para | `para (inteiro i = 0; i < n; i++) { }` | `for (let i = 0; i < n; i++) { }` | 17 |
-| Vetor | `real notas[4] = {8.0, 9.5, 5.0, 8.7}` | `const notas = [8.0, 9.5, 5.0, 8.7];` | 18 |
+| Vetor | `real notas[4] = {8.0, 9.5, 5.0, 8.7}` | `const notas = [8.0, 9.5, 5.0, 8.7]` | 18 |
 | Tamanho do vetor | `u.numero_elementos(notas)` | `notas.length` | 18 |
-| Acrescentar no fim | não existe (tamanho fixo) | `notas.push(7.0);` | 18 |
+| Acrescentar no fim | não existe (tamanho fixo) | `notas.push(7.0)` | 18 |
 | Matriz | `inteiro m[2][3]` | `Array.from({ length: 2 }, () => [0, 0, 0])` | 18 |
 | Linhas e colunas | `u.numero_linhas(m)`, `u.numero_colunas(m)` | `m.length`, `m[0].length` | 18 |
-| Função com retorno | `funcao real media(real a, real b) { retorne ... }` | `function media(a, b) { return ...; }` | 18 |
+| Função com retorno | `funcao real media(real a, real b) { retorne ... }` | `function media(a, b) { return ... }` | 18 |
 | Função sem retorno | `funcao mostrar(cadeia t) { }` | `function mostrar(t) { }` | 18 |
-| Função de seta | não existe | `const dobro = (x) => x * 2;` | 18 |
+| Função de seta | não existe | `const dobro = (x) => x * 2` | 18 |
 | Por referência | `funcao trocar(inteiro &a, inteiro &b)` | não existe para números: devolva os valores (`[x, y] = [y, x]`) | 18 |
 
 ---
@@ -107,28 +107,28 @@ programa {
 
 ```javascript
 function media(v) {
-  let soma = 0;
+  let soma = 0
   for (const nota of v) {
-    soma = soma + nota;
+    soma = soma + nota
   }
-  return soma / v.length;
+  return soma / v.length
 }
 
-const n = Number(prompt());
-const notas = [];
+const n = Number(prompt())
+const notas = []
 for (let i = 0; i < n; i++) {
-  notas.push(Number(prompt()));
+  notas.push(Number(prompt()))
 }
 
-const m = media(notas);
-let acima = 0;
+const m = media(notas)
+let acima = 0
 for (let i = 0; i < n; i++) {
   if (notas[i] > m) {
-    acima++;
+    acima++
   }
 }
-console.log("Média:", m);
-console.log("Acima da média:", acima);
+console.log("Média:", m)
+console.log("Acima da média:", acima)
 ```
 
 Com a entrada `4`, `8.0`, `9.5`, `5.0`, `8.7`, as duas versões mostram a média `7.8` e `Acima da média: 3`.
@@ -156,11 +156,11 @@ Com a entrada `4`, `8.0`, `9.5`, `5.0`, `8.7`, as duas versões mostram a média
 O bloco abaixo mostra quatro dessas armadilhas de uma vez:
 
 ```javascript
-console.log("7" + "8", Number("7") + Number("8"));
-console.log(7 / 2, Math.floor(7 / 2));
-console.log(0 == "", 0 === "");
-const v = [8, 9, 5, 8];
-console.log(v[10], v[10] + 1);
+console.log("7" + "8", Number("7") + Number("8"))
+console.log(7 / 2, Math.floor(7 / 2))
+console.log(0 == "", 0 === "")
+const v = [8, 9, 5, 8]
+console.log(v[10], v[10] + 1)
 ```
 
 Saída:

@@ -161,54 +161,54 @@ A página foi construída em quatro etapas. Ao fim de cada uma, a turma abria a 
 
     <script>
       // Etapa 1: a lógica, traduzida do Portugol
-      const FREQUENCIA_MINIMA = 75;
+      const FREQUENCIA_MINIMA = 75
 
       function media(n1, n2, n3) {
-        return (n1 + n2 + n3) / 3;
+        return (n1 + n2 + n3) / 3
       }
 
       function situacao(m, frequencia) {
         if (frequencia < FREQUENCIA_MINIMA) {
-          return "Reprovado por falta";
+          return "Reprovado por falta"
         } else if (m >= 7) {
-          return "Aprovado";
+          return "Aprovado"
         } else if (m >= 5) {
-          return "Recuperação";
+          return "Recuperação"
         }
-        return "Reprovado por nota";
+        return "Reprovado por nota"
       }
 
       // Etapa 2: os dados da turma
-      const nomes = [];
-      const medias = [];
-      const situacoes = [];
+      const nomes = []
+      const medias = []
+      const situacoes = []
 
       // Etapa 3: boletim e resumo
       function boletim() {
-        let texto = "";
+        let texto = ""
         for (let i = 0; i < nomes.length; i++) {
-          texto = texto + nomes[i] + " | " + medias[i].toFixed(1) + " | " + situacoes[i] + "\n";
+          texto = texto + nomes[i] + " | " + medias[i].toFixed(1) + " | " + situacoes[i] + "\n"
         }
-        return texto;
+        return texto
       }
 
       function contar(s) {
-        let c = 0;
+        let c = 0
         for (const x of situacoes) {
           if (x === s) {
-            c++;
+            c++
           }
         }
-        return c;
+        return c
       }
 
       function resumo() {
-        let soma = 0;
-        let melhor = 0;
+        let soma = 0
+        let melhor = 0
         for (let i = 0; i < medias.length; i++) {
-          soma = soma + medias[i];
+          soma = soma + medias[i]
           if (medias[i] > medias[melhor]) {
-            melhor = i;
+            melhor = i
           }
         }
         return "Alunos: " + nomes.length + "\n" +
@@ -217,58 +217,58 @@ A página foi construída em quatro etapas. Ao fim de cada uma, a turma abria a 
           "Recuperação: " + contar("Recuperação") + "\n" +
           "Reprovados por nota: " + contar("Reprovado por nota") + "\n" +
           "Reprovados por falta: " + contar("Reprovado por falta") + "\n" +
-          "Maior média: " + nomes[melhor];
+          "Maior média: " + nomes[melhor]
       }
 
       function atualizar() {
-        document.querySelector("#boletim").textContent = boletim();
-        document.querySelector("#resumo").textContent = resumo();
+        document.querySelector("#boletim").textContent = boletim()
+        document.querySelector("#resumo").textContent = resumo()
       }
 
       // Etapa 4: o clique, com validação
-      const mensagem = document.querySelector("#mensagem");
+      const mensagem = document.querySelector("#mensagem")
 
       function lerNumero(id, minimo, maximo) {
-        const campo = document.querySelector(id);
+        const campo = document.querySelector(id)
         if (campo.value === "") {
-          return NaN;
+          return NaN
         }
-        const x = Number(campo.value);
+        const x = Number(campo.value)
         if (x < minimo || x > maximo) {
-          return NaN;
+          return NaN
         }
-        return x;
+        return x
       }
 
       function lancar() {
-        const nome = document.querySelector("#nome").value;
-        const n1 = lerNumero("#n1", 0, 10);
-        const n2 = lerNumero("#n2", 0, 10);
-        const n3 = lerNumero("#n3", 0, 10);
-        const freq = lerNumero("#freq", 0, 100);
+        const nome = document.querySelector("#nome").value
+        const n1 = lerNumero("#n1", 0, 10)
+        const n2 = lerNumero("#n2", 0, 10)
+        const n3 = lerNumero("#n3", 0, 10)
+        const freq = lerNumero("#freq", 0, 100)
 
         if (nome === "") {
-          mensagem.textContent = "Digite o nome do aluno.";
-          return;
+          mensagem.textContent = "Digite o nome do aluno."
+          return
         }
         if (Number.isNaN(n1) || Number.isNaN(n2) || Number.isNaN(n3)) {
-          mensagem.textContent = "As notas devem estar entre 0 e 10.";
-          return;
+          mensagem.textContent = "As notas devem estar entre 0 e 10."
+          return
         }
         if (Number.isNaN(freq)) {
-          mensagem.textContent = "A frequência deve estar entre 0 e 100.";
-          return;
+          mensagem.textContent = "A frequência deve estar entre 0 e 100."
+          return
         }
 
-        const m = media(n1, n2, n3);
-        nomes.push(nome);
-        medias.push(m);
-        situacoes.push(situacao(m, freq));
-        mensagem.textContent = "";
-        atualizar();
+        const m = media(n1, n2, n3)
+        nomes.push(nome)
+        medias.push(m)
+        situacoes.push(situacao(m, freq))
+        mensagem.textContent = ""
+        atualizar()
       }
 
-      document.querySelector("#lancar").addEventListener("click", lancar);
+      document.querySelector("#lancar").addEventListener("click", lancar)
     </script>
   </body>
 </html>
@@ -310,7 +310,7 @@ As mesmas saídas do Portugol: a tradução não mudou a lógica.
 | `resumo()` | Soma e "maior" num só laço. `melhor` guarda o índice da maior média, para depois pegar o nome. Com `>` estrito, no empate fica o primeiro lançado. |
 | `lerNumero(id, minimo, maximo)` | Lê, confere vazio e faixa, e devolve o número ou `NaN` para "inválido". Evita repetir a mesma validação quatro vezes. |
 | `Number.isNaN(n1)` | A forma certa de testar `NaN`. `n1 === NaN` é sempre `false`, porque `NaN` não é igual nem a si mesmo. |
-| `return;` nos `if` | Se algo é inválido, mostra a mensagem e sai, sem lançar o aluno (R2). |
+| `return` nos `if` | Se algo é inválido, mostra a mensagem e sai, sem lançar o aluno (R2). |
 | `atualizar()` | Redesenha boletim e resumo a cada lançamento (R7). |
 
 > **Curiosidade:** separar "calcular" (`boletim`, `resumo`, que devolvem texto) de "mostrar" (`atualizar`, que mexe no DOM) é comum em sistemas grandes, e a vantagem aparece já aqui: as funções de cálculo podem ser testadas no console, sem página nenhuma.

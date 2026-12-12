@@ -16,7 +16,7 @@ As linhas A e B juntas mostram o problema do `==`: o mesmo `x` é "verdadeiro" n
 a) `if (idade >= 18 && possuiCarteira === "S")`
 b) `while (!achou)`
 c) `for (let i = 10; i >= 0; i -= 2)`
-d) `do { n = Number(prompt()); } while (n < 0);`
+d) `do { n = Number(prompt()) } while (n < 0)`
 
 **2.**
 
@@ -36,23 +36,23 @@ c) 1
 **4.**
 
 ```javascript
-const turno = prompt("Turno (M/T/N):");
+const turno = prompt("Turno (M/T/N):")
 
 switch (turno) {
   case "M":
   case "m":
-    console.log("Entrada às 7:00");
-    break;
+    console.log("Entrada às 7:00")
+    break
   case "T":
   case "t":
-    console.log("Entrada às 13:00");
-    break;
+    console.log("Entrada às 13:00")
+    break
   case "N":
   case "n":
-    console.log("Entrada às 18:30");
-    break;
+    console.log("Entrada às 18:30")
+    break
   default:
-    console.log("Turno inválido");
+    console.log("Turno inválido")
 }
 ```
 
@@ -61,14 +61,14 @@ Com `t`, a saída é `Entrada às 13:00`. Comentário: em JavaScript não existe
 **5.**
 
 ```javascript
-const compra = Number(prompt("Valor da compra:"));
-let aPagar = compra;
+const compra = Number(prompt("Valor da compra:"))
+let aPagar = compra
 
 if (compra > 30) {
-  aPagar = compra * 0.9;
+  aPagar = compra * 0.9
 }
 
-console.log("Valor a pagar: R$", aPagar);
+console.log("Valor a pagar: R$", aPagar)
 ```
 
 Com 40, a saída é `Valor a pagar: R$ 36`.
@@ -76,36 +76,36 @@ Com 40, a saída é `Valor a pagar: R$ 36`.
 **6.**
 
 ```javascript
-const t = Number(prompt("Temperatura:"));
+const t = Number(prompt("Temperatura:"))
 
 if (t > 30) {
-  console.log("Quente");
+  console.log("Quente")
 } else if (t >= 20) {
-  console.log("Agradável");
+  console.log("Agradável")
 } else {
-  console.log("Frio");
+  console.log("Frio")
 }
 ```
 
 **7.**
 
 ```javascript
-const FIM = -1;
-let quantidade = 0;
-let soma = 0;
+const FIM = -1
+let quantidade = 0
+let soma = 0
 
-let media = Number(prompt("Média do aluno (-1 para encerrar):"));
+let media = Number(prompt("Média do aluno (-1 para encerrar):"))
 while (media !== FIM) {
-  soma = soma + media;
-  quantidade++;
-  media = Number(prompt("Média do aluno (-1 para encerrar):"));
+  soma = soma + media
+  quantidade++
+  media = Number(prompt("Média do aluno (-1 para encerrar):"))
 }
 
 if (quantidade > 0) {
-  console.log("Alunos:", quantidade);
-  console.log("Média da turma:", soma / quantidade);
+  console.log("Alunos:", quantidade)
+  console.log("Média da turma:", soma / quantidade)
 } else {
-  console.log("Nenhuma média foi digitada.");
+  console.log("Nenhuma média foi digitada.")
 }
 ```
 
@@ -114,31 +114,31 @@ Com 8, 6, 7 e -1, a saída é `Alunos: 3` e `Média da turma: 7`. Comentário: o
 **8.**
 
 ```javascript
-const numero = Number(prompt("Tabuada do:"));
+const numero = Number(prompt("Tabuada do:"))
 
 for (let i = 1; i <= 10; i++) {
-  console.log(numero, "x", i, "=", numero * i);
+  console.log(numero, "x", i, "=", numero * i)
 }
 ```
 
 **9.**
 
 ```javascript
-const secreto = Math.floor(Math.random() * 100) + 1;
-let palpite;
-let tentativas = 0;
+const secreto = Math.floor(Math.random() * 100) + 1
+let palpite
+let tentativas = 0
 
 do {
-  palpite = Number(prompt("Palpite (1 a 100):"));
-  tentativas++;
+  palpite = Number(prompt("Palpite (1 a 100):"))
+  tentativas++
   if (palpite < secreto) {
-    console.log("Mais alto");
+    console.log("Mais alto")
   } else if (palpite > secreto) {
-    console.log("Mais baixo");
+    console.log("Mais baixo")
   }
-} while (palpite !== secreto);
+} while (palpite !== secreto)
 
-console.log("Acertou em", tentativas, "tentativa(s)!");
+console.log("Acertou em", tentativas, "tentativa(s)!")
 ```
 
 Comentário: `Math.random()` sorteia um real de 0 (inclusive) a 1 (exclusive); multiplicado por 100 e arredondado para baixo, dá de 0 a 99; somando 1, de 1 a 100. É o `u.sorteia(1, 100)` do capítulo 14.
@@ -146,18 +146,18 @@ Comentário: `Math.random()` sorteia um real de 0 (inclusive) a 1 (exclusive); m
 **10.**
 
 ```javascript
-const A = Number(prompt());
-const B = Number(prompt());
-const C = Number(prompt());
+const A = Number(prompt())
+const B = Number(prompt())
+const C = Number(prompt())
 
 if (A >= B + C || B >= A + C || C >= A + B) {
-  console.log("invalido");
+  console.log("invalido")
 } else if (A === B && B === C) {
-  console.log("equilatero");
+  console.log("equilatero")
 } else if (A === B || B === C || A === C) {
-  console.log("isosceles");
+  console.log("isosceles")
 } else {
-  console.log("escaleno");
+  console.log("escaleno")
 }
 ```
 
@@ -166,18 +166,18 @@ Com 5, 5 e 8, a saída é `isosceles`.
 **11.**
 
 ```javascript
-const N = Number(prompt());
+const N = Number(prompt())
 
 for (let i = 0; i < N; i++) {
-  let linha = "";
+  let linha = ""
   for (let j = 0; j < N; j++) {
     if ((i + j) % 2 === 0) {
-      linha = linha + "#";
+      linha = linha + "#"
     } else {
-      linha = linha + ".";
+      linha = linha + "."
     }
   }
-  console.log(linha);
+  console.log(linha)
 }
 ```
 
@@ -188,16 +188,16 @@ Com 3, a saída é `#.#`, `.#.` e `#.#`. Comentário: a variável `linha` é dec
 **13.**
 
 ```javascript
-let resposta;
+let resposta
 
 do {
-  resposta = prompt("O aluno entregou o trabalho? (S/N)").toUpperCase();
-} while (resposta !== "S" && resposta !== "N");
+  resposta = prompt("O aluno entregou o trabalho? (S/N)").toUpperCase()
+} while (resposta !== "S" && resposta !== "N")
 
 if (resposta === "S") {
-  console.log("Trabalho registrado.");
+  console.log("Trabalho registrado.")
 } else {
-  console.log("Pendência registrada.");
+  console.log("Pendência registrada.")
 }
 ```
 
@@ -208,12 +208,12 @@ Com `x` e depois `s`, a saída é `Trabalho registrado.` Comentário: a condiç�
 **Problema 1.**
 
 ```javascript
-const A = Number(prompt());
+const A = Number(prompt())
 
 if ((A % 4 === 0 && A % 100 !== 0) || A % 400 === 0) {
-  console.log("S");
+  console.log("S")
 } else {
-  console.log("N");
+  console.log("N")
 }
 ```
 
@@ -230,19 +230,19 @@ Comentário: compare com o Portugol: `e` → `&&`, `ou` → `||`, `==` → `===`
 **Problema 2.**
 
 ```javascript
-let N = Number(prompt());
-let passos = 0;
+let N = Number(prompt())
+let passos = 0
 
 while (N !== 1) {
   if (N % 2 === 0) {
-    N = N / 2;
+    N = N / 2
   } else {
-    N = 3 * N + 1;
+    N = 3 * N + 1
   }
-  passos++;
+  passos++
 }
 
-console.log(passos);
+console.log(passos)
 ```
 
 Teste de mesa com o exemplo 1 (N = 6):
@@ -263,16 +263,16 @@ Saída: `8`. Comentário: aqui, `N / 2` não precisa de `Math.floor`, porque só
 **Problema 3.**
 
 ```javascript
-const N = Number(prompt());
-let primo = true;
+const N = Number(prompt())
+let primo = true
 
 for (let d = 2; d * d <= N; d++) {
   if (N % d === 0) {
-    primo = false;
+    primo = false
   }
 }
 
-console.log(primo ? "S" : "N");
+console.log(primo ? "S" : "N")
 ```
 
 Teste de mesa com o exemplo 2 (N = 91), mostrando só os divisores testados até o primeiro achado:

@@ -49,18 +49,18 @@ As regras são as mesmas: parênteses obrigatórios na condição, chaves nos bl
 | `senao {` | `} else {` |
 
 ```javascript
-const FREQUENCIA_MINIMA = 75;
-const media = Number(prompt("Média:"));
-const frequencia = Number(prompt("Frequência (%):"));
+const FREQUENCIA_MINIMA = 75
+const media = Number(prompt("Média:"))
+const frequencia = Number(prompt("Frequência (%):"))
 
 if (frequencia < FREQUENCIA_MINIMA) {
-  console.log("Reprovado por falta");
+  console.log("Reprovado por falta")
 } else if (media >= 7) {
-  console.log("Aprovado");
+  console.log("Aprovado")
 } else if (media >= 5 && media < 7) {
-  console.log("Recuperação");
+  console.log("Recuperação")
 } else {
-  console.log("Reprovado por nota");
+  console.log("Reprovado por nota")
 }
 ```
 
@@ -83,7 +83,7 @@ O `escolha` do capítulo 8 se chama `switch`:
 | --- | --- |
 | `escolha (opcao) {` | `switch (opcao) {` |
 | `caso 1:` | `case 1:` |
-| `pare` | `break;` |
+| `pare` | `break` |
 | `caso contrario:` | `default:` |
 
 O "vazamento" sem `break` é idêntico ao do Portugol. A diferença importante é outra: o `switch` compara com `===` (seção 17.2), e o `prompt` devolve texto. Por isso, o valor lido precisa ser convertido antes do `switch`.
@@ -91,24 +91,24 @@ O "vazamento" sem `break` é idêntico ao do Portugol. A diferença importante �
 **Exemplo 17.2 – Dia da semana com switch**
 
 ```javascript
-const n = Number(prompt("Número do dia (1 a 7):"));
+const n = Number(prompt("Número do dia (1 a 7):"))
 
 switch (n) {
   case 1:
-    console.log("domingo");
-    break;
+    console.log("domingo")
+    break
   case 7:
-    console.log("sabado");
-    break;
+    console.log("sabado")
+    break
   case 2:
   case 3:
   case 4:
   case 5:
   case 6:
-    console.log("dia útil");
-    break;
+    console.log("dia útil")
+    break
   default:
-    console.log("invalido");
+    console.log("invalido")
 }
 ```
 
@@ -152,25 +152,25 @@ Repare nas três primeiras linhas: 0 é "igual" a `""` e a `"0"`, mas `""` e `"0
 | Portugol | JavaScript |
 | --- | --- |
 | `enquanto (condição) { ... }` | `while (condição) { ... }` |
-| `faca { ... } enquanto (condição)` | `do { ... } while (condição);` |
+| `faca { ... } enquanto (condição)` | `do { ... } while (condição)` |
 | `para (inteiro i = 0; i < n; i++) { ... }` | `for (let i = 0; i < n; i++) { ... }` |
 
 As três funcionam exatamente como no Portugol: o `while` testa antes, o `do...while` testa depois (executa pelo menos uma vez) e o `for` junta inicialização, condição e atualização. Os detalhes de escrita:
 
-- No `do...while`, o `;` depois do `while (...)` é permitido (e comum). No Portugol, era erro.
+- No `do...while`, o JavaScript aceita um `;` depois do `while (...)`, mas, como no resto do livro, não usamos.
 - No `for`, a variável de controle é declarada com `let` (não com `const`, porque ela muda a cada volta). Como no Portugol, ela só existe dentro do laço.
 
 **Exemplo 17.3 – Soma de 1 a N com for**
 
 ```javascript
-const N = Number(prompt("N:"));
-let soma = 0;
+const N = Number(prompt("N:"))
+let soma = 0
 
 for (let i = 1; i <= N; i++) {
-  soma = soma + i;
+  soma = soma + i
 }
 
-console.log("Soma de 1 a", N, "=", soma);
+console.log("Soma de 1 a", N, "=", soma)
 ```
 
 Com `5`, a saída é `Soma de 1 a 5 = 15`.
@@ -178,38 +178,38 @@ Com `5`, a saída é `Soma de 1 a 5 = 15`.
 **Exemplo 17.4 – O menu com do...while**
 
 ```javascript
-let quantidade = 0;
-let soma = 0;
-let opcao;
+let quantidade = 0
+let soma = 0
+let opcao
 
 do {
-  opcao = Number(prompt("1 - Lançar nota | 2 - Ver média | 0 - Sair"));
+  opcao = Number(prompt("1 - Lançar nota | 2 - Ver média | 0 - Sair"))
 
   switch (opcao) {
     case 1: {
-      let nota;
+      let nota
       do {
-        nota = Number(prompt("Nota (0 a 10):"));
-      } while (nota < 0 || nota > 10);
-      soma = soma + nota;
-      quantidade++;
-      console.log("Nota lançada. Total:", quantidade, "nota(s).");
-      break;
+        nota = Number(prompt("Nota (0 a 10):"))
+      } while (nota < 0 || nota > 10)
+      soma = soma + nota
+      quantidade++
+      console.log("Nota lançada. Total:", quantidade, "nota(s).")
+      break
     }
     case 2:
       if (quantidade > 0) {
-        console.log("Média da turma:", soma / quantidade);
+        console.log("Média da turma:", soma / quantidade)
       } else {
-        console.log("Nenhuma nota lançada ainda.");
+        console.log("Nenhuma nota lançada ainda.")
       }
-      break;
+      break
     case 0:
-      console.log("Até logo, professora!");
-      break;
+      console.log("Até logo, professora!")
+      break
     default:
-      console.log("Opção inválida.");
+      console.log("Opção inválida.")
   }
-} while (opcao !== 0);
+} while (opcao !== 0)
 ```
 
 Com as entradas `1`, `8`, `1`, `75`, `6`, `2`, `0`:
@@ -225,11 +225,11 @@ Até logo, professora!
 
 | Linha | O que faz |
 | --- | --- |
-| `let opcao;` | Declarada fora do `do`, para que a condição `opcao !== 0`, que fica depois do bloco, consiga enxergá-la. Sem valor inicial: o JavaScript permite e deixa `undefined` até a primeira atribuição. |
+| `let opcao` | Declarada fora do `do`, para que a condição `opcao !== 0`, que fica depois do bloco, consiga enxergá-la. Sem valor inicial: o JavaScript permite e deixa `undefined` até a primeira atribuição. |
 | `Number(prompt(...))` | Converte a opção em número; sem isso, `case 1:` nunca bateria com o texto `"1"`. |
 | `case 1: { ... }` | As chaves criam um bloco para o caso, onde a variável `nota` pode ser declarada com `let`. |
-| `do { ... } while (nota < 0 \|\| nota > 10);` | A validação do capítulo 10, com `\|\|` no lugar do `ou`. |
-| `} while (opcao !== 0);` | Repete o menu enquanto a opção não for 0. Comparação estrita, número com número. |
+| `do { ... } while (nota < 0 \|\| nota > 10)` | A validação do capítulo 10, com `\|\|` no lugar do `ou`. |
+| `} while (opcao !== 0)` | Repete o menu enquanto a opção não for 0. Comparação estrita, número com número. |
 
 > **Atenção:** no navegador, um laço infinito trava a aba: a página para de responder, e o navegador acaba oferecendo "Sair da página". Feche a aba e corrija o código. Antes de executar um laço novo, pergunte-se, como no capítulo 9: "o que faz esta condição ficar falsa um dia?".
 
@@ -257,17 +257,17 @@ O teste é idêntico ao que se faria em Portugol: só a coluna da condição mos
 O Caio esqueceu o `Number` no menu:
 
 ```javascript
-const opcao = prompt("Opção:");
+const opcao = prompt("Opção:")
 
 switch (opcao) {
   case 1:
-    console.log("Lançar nota");
-    break;
+    console.log("Lançar nota")
+    break
   case 2:
-    console.log("Ver média");
-    break;
+    console.log("Ver média")
+    break
   default:
-    console.log("Opção inválida.");
+    console.log("Opção inválida.")
 }
 ```
 
@@ -280,7 +280,7 @@ Com a entrada `1`:
 | 3 | `case 2:` | `"1"` | string | `"1" === 2` | false |
 | 4 | `default:` | `"1"` | string | | `Opção inválida.` |
 
-Para o usuário, ele digitou 1 e o programa disse que a opção é inválida. A correção é `const opcao = Number(prompt("Opção:"));` (ou, se preferir manter texto, `case "1":`).
+Para o usuário, ele digitou 1 e o programa disse que a opção é inválida. A correção é `const opcao = Number(prompt("Opção:"))` (ou, se preferir manter texto, `case "1":`).
 
 ---
 
@@ -315,7 +315,7 @@ O Teste 2.
 **Como corrigir:** `for (let i = 0; ...)`.
 
 **8. Declarar a variável da condição do do...while dentro do bloco.**
-`do { let opcao = ... } while (opcao !== 0);` dá `ReferenceError: opcao is not defined`: a condição fica fora do bloco.
+`do { let opcao = ... } while (opcao !== 0)` dá `ReferenceError: opcao is not defined`: a condição fica fora do bloco.
 **Como corrigir:** declare antes do `do`.
 
 **9. Laço infinito no navegador.**
@@ -329,19 +329,19 @@ A aba congela.
 O que o programa abaixo mostra? Explique o resultado de cada `if`.
 
 ```javascript
-const x = "0";
+const x = "0"
 
 if (x) {
-  console.log("A: x é verdadeiro");
+  console.log("A: x é verdadeiro")
 }
 if (x == false) {
-  console.log("B: x é igual a false");
+  console.log("B: x é igual a false")
 }
 if (x === "0") {
-  console.log("C: x é o texto zero");
+  console.log("C: x é o texto zero")
 }
 if (Number(x)) {
-  console.log("D: Number(x) é verdadeiro");
+  console.log("D: Number(x) é verdadeiro")
 }
 ```
 
@@ -370,8 +370,8 @@ f) `!(3 > 2)`
 **3.** Quantas vezes cada laço executa o bloco?
 
 a) `for (let i = 0; i < 4; i++)`
-b) `let k = 10; while (k < 5) { k++; }`
-c) `let k = 10; do { k++; } while (k < 5);`
+b) `let k = 10; while (k < 5) { k++ }`
+c) `let k = 10; do { k++ } while (k < 5)`
 
 **4.** Traduza para JavaScript o `escolha` de turnos do exercício 7 do capítulo 8 (`M`, `T`, `N`, maiúsculas ou minúsculas). Dica: com texto, não é preciso `Number`.
 
@@ -393,7 +393,7 @@ c) `let k = 10; do { k++; } while (k < 5);`
 
 **11.** Traduza para JavaScript o *Tabuleiro de xadrez* do capítulo 11. Como o `console.log` sempre quebra a linha, monte cada linha numa variável de texto (`linha = linha + "#"`) e mostre-a no fim do laço de dentro.
 
-**12.** O Caio escreveu `if (nota = 10) { console.log("Nota máxima!"); }` e o programa diz "Nota máxima!" para qualquer nota. No Portugol, isso era erro de compilação. Explique o que acontece em JavaScript.
+**12.** O Caio escreveu `if (nota = 10) { console.log("Nota máxima!") }` e o programa diz "Nota máxima!" para qualquer nota. No Portugol, isso era erro de compilação. Explique o que acontece em JavaScript.
 
 **13.** Escreva em JavaScript a validação de resposta S/N do capítulo 10, aceitando maiúsculas e minúsculas. Use `resposta.toUpperCase()`, que é o `tx.caixa_alta` do JavaScript.
 

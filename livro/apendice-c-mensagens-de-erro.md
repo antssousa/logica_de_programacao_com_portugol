@@ -122,7 +122,7 @@ programa {
 
 > A expressão ';' não era esperada neste local, remova a expressão para corrigir o problema
 
-**Causa:** o Portugol Studio não usa ponto e vírgula. É um erro comum de quem já viu JavaScript, C ou Java, ou de quem está voltando do capítulo 16.
+**Causa:** o Portugol Studio não usa ponto e vírgula. É um erro comum de quem já viu C ou Java, linguagens em que ele é obrigatório.
 **Correção:** apague o `;`.
 
 ### Aspas sem fechar

@@ -82,9 +82,9 @@ Quando o navegador abre a página, ele monta na memória uma "árvore" com todos
 As três linhas abaixo são o "`leia` e `escreva`" da página:
 
 ```javascript nao-executar
-const campoAlunos = document.querySelector("#alunos");
-const N = Number(campoAlunos.value);
-document.querySelector("#resultado").textContent = "Você digitou " + N;
+const campoAlunos = document.querySelector("#alunos")
+const N = Number(campoAlunos.value)
+document.querySelector("#resultado").textContent = "Você digitou " + N
 ```
 
 > **Atenção:** `Number("")` é 0, não `NaN`. Se o usuário clicar com o campo vazio, o programa vai achar que ele digitou zero. Por isso, confira `campo.value === ""` antes de converter.
@@ -96,7 +96,7 @@ document.querySelector("#resultado").textContent = "Você digitou " + N;
 Um evento é algo que acontece na página: um clique, uma tecla, o mouse passando. Com `addEventListener`, você diz ao navegador: "quando acontecer tal evento neste elemento, execute esta função".
 
 ```javascript nao-executar
-botao.addEventListener("click", calcular);
+botao.addEventListener("click", calcular)
 ```
 
 Repare: `calcular` vai sem parênteses. Você não está chamando a função agora; está entregando a função ao navegador, para que ele a chame a cada clique. Com parênteses, `calcular()` executaria uma vez, no carregamento, e o botão não faria nada depois (erro comum 3).
@@ -120,27 +120,27 @@ Repare: `calcular` vai sem parênteses. Você não está chamando a função ago
     <div id="resultado"></div>
 
     <script>
-      const campoAlunos = document.querySelector("#alunos");
-      const campoLugares = document.querySelector("#lugares");
-      const botao = document.querySelector("#calcular");
-      const resultado = document.querySelector("#resultado");
+      const campoAlunos = document.querySelector("#alunos")
+      const campoLugares = document.querySelector("#lugares")
+      const botao = document.querySelector("#calcular")
+      const resultado = document.querySelector("#resultado")
 
       function calcular() {
         if (campoAlunos.value === "" || campoLugares.value === "") {
-          resultado.textContent = "Preencha os dois campos.";
-          return;
+          resultado.textContent = "Preencha os dois campos."
+          return
         }
-        const N = Number(campoAlunos.value);
-        const C = Number(campoLugares.value);
+        const N = Number(campoAlunos.value)
+        const C = Number(campoLugares.value)
         if (N < 1 || C < 1) {
-          resultado.textContent = "Os valores precisam ser maiores que zero.";
-          return;
+          resultado.textContent = "Os valores precisam ser maiores que zero."
+          return
         }
-        const onibus = Math.floor((N + C - 1) / C);
-        resultado.textContent = "São necessários " + onibus + " ônibus.";
+        const onibus = Math.floor((N + C - 1) / C)
+        resultado.textContent = "São necessários " + onibus + " ônibus."
       }
 
-      botao.addEventListener("click", calcular);
+      botao.addEventListener("click", calcular)
     </script>
   </body>
 </html>
@@ -153,13 +153,13 @@ Digitando 90 e 40 e clicando em Calcular, a `div` passa a mostrar `São necessá
 | Linha | O que faz |
 | --- | --- |
 | `<script>` ... `</script>` | O JavaScript da página. Fica no fim do `body`, para que todos os elementos já existam quando o código procurar por eles. |
-| `const campoAlunos = document.querySelector("#alunos");` | Guarda o elemento (não o valor!) numa constante. O elemento é sempre o mesmo; o valor dele é que muda. |
+| `const campoAlunos = document.querySelector("#alunos")` | Guarda o elemento (não o valor!) numa constante. O elemento é sempre o mesmo; o valor dele é que muda. |
 | `function calcular() { ... }` | Tudo o que deve acontecer a cada clique. |
 | `campoAlunos.value === ""` | Campo vazio? O `value` é lido dentro da função, no momento do clique, para pegar o que está digitado agora. |
-| `return;` | Encerra a função sem devolver nada. Aqui funciona como "pare por aqui": a mensagem já foi mostrada. |
+| `return` | Encerra a função sem devolver nada. Aqui funciona como "pare por aqui": a mensagem já foi mostrada. |
 | `Math.floor((N + C - 1) / C)` | A fórmula do capítulo 5. |
 | `resultado.textContent = ...` | O "escreva" da página: substitui o texto da `div`. Cada clique troca o texto, não acrescenta. |
-| `botao.addEventListener("click", calcular);` | Liga o clique à função. Esta linha executa uma vez, quando a página carrega; depois disso, o programa fica esperando. |
+| `botao.addEventListener("click", calcular)` | Liga o clique à função. Esta linha executa uma vez, quando a página carrega; depois disso, o programa fica esperando. |
 
 > **Curiosidade:** o programa da página não tem um "fim" como o `inicio` do Portugol. Depois de executar o `<script>`, ele fica parado, e só volta a executar quando um evento acontece. Esse jeito de programar se chama programação orientada a eventos, e é como funcionam praticamente todos os aplicativos com botões, do celular ao caixa eletrônico.
 
@@ -202,7 +202,7 @@ O CSS é a linguagem que descreve a aparência da página: cores, tamanhos, espa
 | `background: #2e7d32; color: white;` | Fundo verde e letra branca. `#2e7d32` é uma cor escrita em hexadecimal (vermelho, verde e azul). |
 | `#resultado { ... }` | Regra para o elemento de `id="resultado"`: o mesmo `#` do `querySelector`. |
 
-O JavaScript também pode mudar o estilo: `resultado.style.color = "red";` deixa o texto vermelho. É útil para destacar mensagens de erro.
+O JavaScript também pode mudar o estilo: `resultado.style.color = "red"` deixa o texto vermelho. É útil para destacar mensagens de erro.
 
 > **Dica:** o CSS é um mundo à parte, com centenas de propriedades. Para este livro, o importante é a lógica; use as regras acima como ponto de partida e, quando quiser ir além, consulte o MDN (*developer.mozilla.org*), a referência gratuita mais usada por quem desenvolve para a web.
 
@@ -240,21 +240,21 @@ Repare no passo 3: digitar não muda a `div`. Só o clique executa `calcular`.
     <div id="total">Presentes: 0</div>
 
     <script>
-      let presentes = 0;
-      const total = document.querySelector("#total");
+      let presentes = 0
+      const total = document.querySelector("#total")
 
       function chegou() {
-        presentes++;
-        total.textContent = "Presentes: " + presentes;
+        presentes++
+        total.textContent = "Presentes: " + presentes
       }
 
       function zerar() {
-        presentes = 0;
-        total.textContent = "Presentes: 0";
+        presentes = 0
+        total.textContent = "Presentes: 0"
       }
 
-      document.querySelector("#mais").addEventListener("click", chegou);
-      document.querySelector("#zerar").addEventListener("click", zerar);
+      document.querySelector("#mais").addEventListener("click", chegou)
+      document.querySelector("#zerar").addEventListener("click", zerar)
     </script>
   </body>
 </html>
@@ -286,11 +286,11 @@ Com o `<script>` no `<head>`, o `querySelector` executa antes de os campos exist
 **Como corrigir:** `<script>` no fim do `body`.
 
 **3. Chamar a função no addEventListener.**
-`botao.addEventListener("click", calcular());` executa `calcular` uma vez, no carregamento, e entrega ao navegador o resultado (`undefined`), não a função. O botão não faz nada.
+`botao.addEventListener("click", calcular())` executa `calcular` uma vez, no carregamento, e entrega ao navegador o resultado (`undefined`), não a função. O botão não faz nada.
 **Como corrigir:** `addEventListener("click", calcular)`, sem parênteses.
 
 **4. Ler o value fora da função.**
-`const N = Number(campoAlunos.value);` no início do script lê o campo quando a página abre, ainda vazio: N fica 0 para sempre.
+`const N = Number(campoAlunos.value)` no início do script lê o campo quando a página abre, ainda vazio: N fica 0 para sempre.
 **Como corrigir:** leia os valores dentro da função do evento.
 
 **5. Esquecer a conversão.**
@@ -316,13 +316,13 @@ O `querySelector` devolve só o primeiro; o segundo nunca é encontrado.
 A Bia queria mostrar o histórico de cálculos: cada clique acrescentaria uma linha nova, sem apagar as anteriores. Ela trocou
 
 ```javascript nao-executar
-resultado.textContent = "São necessários " + onibus + " ônibus.";
+resultado.textContent = "São necessários " + onibus + " ônibus."
 ```
 
 por
 
 ```javascript nao-executar
-resultado.textContent = resultado.textContent + onibus + " ônibus; ";
+resultado.textContent = resultado.textContent + onibus + " ônibus; "
 ```
 
 Faça o teste de mesa de três cliques, com 90 e 40, depois 80 e 40, depois 1 e 50. O que a `div` mostra no fim? Que padrão do capítulo 9 é esse?
@@ -341,22 +341,22 @@ a) `<button id="ok">OK</button>`
 b) `color: red;`
 c) `document.querySelector("#ok")`
 d) `<div id="saida"></div>`
-e) `#saida { font-weight: bold; }`
+e) `#saida { font-weight: bold }`
 
 **2.** Qual é o valor de `x` em cada caso, se o campo `#idade` contém o texto `17`?
 
-a) `const x = document.querySelector("#idade").value;`
-b) `const x = Number(document.querySelector("#idade").value) + 1;`
-c) `const x = document.querySelector("#idade").value + 1;`
+a) `const x = document.querySelector("#idade").value`
+b) `const x = Number(document.querySelector("#idade").value) + 1`
+c) `const x = document.querySelector("#idade").value + 1`
 
 **3.** Encontre os três erros:
 
 ```javascript nao-executar
-const saida = document.querySelector("saida");
+const saida = document.querySelector("saida")
 function mostrar() {
-  saida.value = "Olá!";
+  saida.value = "Olá!"
 }
-document.querySelector("#botao").addEventListener("click", mostrar());
+document.querySelector("#botao").addEventListener("click", mostrar())
 ```
 
 **4.** Escreva o CSS que deixa todos os botões com fundo azul (`blue`), letra branca e a `div` de `id="saida"` com letra tamanho `1.5em`.

@@ -13,11 +13,11 @@ A linha 4 é a mais traiçoeira: a multiplicação converte para número, mas o 
 
 **1.**
 
-a) `let idade = 15;`
-b) `const PI = 3.14;`
-c) `let pagou = false;`
-d) `console.log("Idade:", idade);`
-e) `idade = Number(prompt("Idade:"));`
+a) `let idade = 15`
+b) `const PI = 3.14`
+c) `let pagou = false`
+d) `console.log("Idade:", idade)`
+e) `idade = Number(prompt("Idade:"))`
 
 **2.**
 
@@ -33,17 +33,17 @@ h) `true`, boolean
 **3.**
 
 a) Falta `Number`: com `7`, o resultado é `"71"`. Correção: `Number(prompt("Nota:")) + 1`.
-b) Uma `const` não pode mudar: use `let total = 0;`.
-c) O `console.log` já põe um espaço entre os valores (sairia `Média:  7`, com dois espaços) e já quebra a linha. Correção: `console.log("Média:", media);`.
+b) Uma `const` não pode mudar: use `let total = 0`.
+c) O `console.log` já põe um espaço entre os valores (sairia `Média:  7`, com dois espaços) e já quebra a linha. Correção: `console.log("Média:", media)`.
 
 **4.** `number`, depois `55 string` (o número 5 foi concatenado com o texto `"5"`), depois `11 number` (`"55"` vira 55, e 55 / 5 = 11).
 
 **5.**
 
 ```javascript
-const celsius = Number(prompt("Temperatura em °C:"));
-const fahrenheit = celsius * 9 / 5 + 32;
-console.log(celsius, "°C =", fahrenheit, "°F");
+const celsius = Number(prompt("Temperatura em °C:"))
+const fahrenheit = celsius * 9 / 5 + 32
+console.log(celsius, "°C =", fahrenheit, "°F")
 ```
 
 Com 28, a saída é `28 °C = 82.4 °F`.
@@ -51,19 +51,19 @@ Com 28, a saída é `28 °C = 82.4 °F`.
 **6.**
 
 ```javascript
-const preco = Number(prompt("Preço do lanche:"));
-const quantidade = Number(prompt("Quantidade:"));
-console.log("Total: R$", preco * quantidade);
+const preco = Number(prompt("Preço do lanche:"))
+const quantidade = Number(prompt("Quantidade:"))
+console.log("Total: R$", preco * quantidade)
 ```
 
 **7.**
 
 ```javascript
-const total = Number(prompt("Segundos:"));
-const horas = Math.floor(total / 3600);
-const minutos = Math.floor((total % 3600) / 60);
-const segundos = total % 60;
-console.log(horas, "h", minutos, "min", segundos, "s");
+const total = Number(prompt("Segundos:"))
+const horas = Math.floor(total / 3600)
+const minutos = Math.floor((total % 3600) / 60)
+const segundos = total % 60
+console.log(horas, "h", minutos, "min", segundos, "s")
 ```
 
 Com 3725, a saída é `1 h 2 min 5 s`. Comentário: em Portugol, `total / 3600` com inteiros já dava 1. Aqui, sem o `Math.floor`, daria 1.0347222222222223.
@@ -71,10 +71,10 @@ Com 3725, a saída é `1 h 2 min 5 s`. Comentário: em Portugol, `total / 3600` 
 **8.**
 
 ```javascript
-const ANO_ATUAL = 2026;
-const nome = prompt("Nome:");
-const nascimento = Number(prompt("Ano de nascimento:"));
-console.log(nome + ", você faz " + (ANO_ATUAL - nascimento) + " anos em " + ANO_ATUAL);
+const ANO_ATUAL = 2026
+const nome = prompt("Nome:")
+const nascimento = Number(prompt("Ano de nascimento:"))
+console.log(nome + ", você faz " + (ANO_ATUAL - nascimento) + " anos em " + ANO_ATUAL)
 ```
 
 Com `Bia` e `2010`, a saída é `Bia, você faz 16 anos em 2026`. Comentário: os parênteses em `(ANO_ATUAL - nascimento)` são essenciais. Sem eles, o `+` concatenaria primeiro, e a subtração receberia um texto.
@@ -82,11 +82,11 @@ Com `Bia` e `2010`, a saída é `Bia, você faz 16 anos em 2026`. Comentário: o
 **9.**
 
 ```javascript
-const n1 = Number(prompt("Nota 1:"));
-const n2 = Number(prompt("Nota 2:"));
-const n3 = Number(prompt("Nota 3:"));
-const media = (n1 + n2 + n3) / 3;
-console.log("Média:", media.toFixed(1));
+const n1 = Number(prompt("Nota 1:"))
+const n2 = Number(prompt("Nota 2:"))
+const n3 = Number(prompt("Nota 3:"))
+const media = (n1 + n2 + n3) / 3
+console.log("Média:", media.toFixed(1))
 ```
 
 Com 7, 8 e 8, a saída é `Média: 7.7`.
@@ -96,14 +96,14 @@ Com 7, 8 e 8, a saída é `Média: 7.7`.
 **11.**
 
 ```javascript
-let a = 5;
-let b = 9;
-let aux = a;
-a = b;
-b = aux;
-console.log(a, b);
-[a, b] = [b, a];
-console.log(a, b);
+let a = 5
+let b = 9
+let aux = a
+a = b
+b = aux
+console.log(a, b)
+;[a, b] = [b, a]
+console.log(a, b)
 ```
 
 A saída é `9 5` e depois `5 9` (a segunda troca desfaz a primeira).
@@ -119,9 +119,9 @@ A saída é `9 5` e depois `5 9` (a segunda troca desfaz a primeira).
 Em Portugol (capítulo 5), a solução era `escreva((N + C - 1) / C, "\n")`, com N e C inteiros. Em JavaScript:
 
 ```javascript
-const N = Number(prompt());
-const C = Number(prompt());
-console.log(Math.floor((N + C - 1) / C));
+const N = Number(prompt())
+const C = Number(prompt())
+console.log(Math.floor((N + C - 1) / C))
 ```
 
 Teste de mesa com os três exemplos:
@@ -137,20 +137,20 @@ Comentário: sem o `Math.floor`, a saída do exemplo 1 seria `3.225`, e o juiz c
 **Problema 2.**
 
 ```javascript
-let V = Number(prompt());
+let V = Number(prompt())
 
-const m100 = Math.floor(V / 100);
-V = V % 100;
-const m50 = Math.floor(V / 50);
-V = V % 50;
-const m25 = Math.floor(V / 25);
-V = V % 25;
-const m10 = Math.floor(V / 10);
-V = V % 10;
-const m5 = Math.floor(V / 5);
-const m1 = V % 5;
+const m100 = Math.floor(V / 100)
+V = V % 100
+const m50 = Math.floor(V / 50)
+V = V % 50
+const m25 = Math.floor(V / 25)
+V = V % 25
+const m10 = Math.floor(V / 10)
+V = V % 10
+const m5 = Math.floor(V / 5)
+const m1 = V % 5
 
-console.log(m100, m50, m25, m10, m5, m1);
+console.log(m100, m50, m25, m10, m5, m1)
 ```
 
 Teste de mesa com o exemplo 1:

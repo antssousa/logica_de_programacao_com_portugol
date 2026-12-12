@@ -31,8 +31,8 @@ Em JavaScript, o vetor se chama array.
 
 | Portugol | JavaScript |
 | --- | --- |
-| `real notas[4]` | `const notas = [];` ou `new Array(4).fill(0)` |
-| `inteiro v[3] = {10, 20, 30}` | `const v = [10, 20, 30];` |
+| `real notas[4]` | `const notas = []` ou `new Array(4).fill(0)` |
+| `inteiro v[3] = {10, 20, 30}` | `const v = [10, 20, 30]` |
 | `v[0]` | `v[0]` (o índice também começa em 0) |
 | `u.numero_elementos(v)` | `v.length` |
 | (não existe) | `v.push(x)`: acrescenta `x` no fim |
@@ -49,30 +49,30 @@ Diferenças importantes:
 **Exemplo 18.1 – Notas da turma, sem saber o tamanho**
 
 ```javascript
-const notas = [];
+const notas = []
 
-let nota = Number(prompt("Nota (-1 para encerrar):"));
+let nota = Number(prompt("Nota (-1 para encerrar):"))
 while (nota !== -1) {
-  notas.push(nota);
-  nota = Number(prompt("Nota (-1 para encerrar):"));
+  notas.push(nota)
+  nota = Number(prompt("Nota (-1 para encerrar):"))
 }
 
-let soma = 0;
+let soma = 0
 for (let i = 0; i < notas.length; i++) {
-  soma = soma + notas[i];
+  soma = soma + notas[i]
 }
-const media = soma / notas.length;
+const media = soma / notas.length
 
-console.log("Notas:", notas.join(" "));
-console.log("Média:", media);
+console.log("Notas:", notas.join(" "))
+console.log("Média:", media)
 
-let acima = 0;
+let acima = 0
 for (const n of notas) {
   if (n > media) {
-    acima++;
+    acima++
   }
 }
-console.log("Acima da média:", acima);
+console.log("Acima da média:", acima)
 ```
 
 Com as entradas `8`, `5`, `9`, `6` e `-1`:
@@ -87,8 +87,8 @@ Acima da média: 2
 
 | Linha | O que faz |
 | --- | --- |
-| `const notas = [];` | Cria um array vazio: `notas.length` é 0. |
-| `notas.push(nota);` | Acrescenta a nota no fim. Na primeira vez, ela vai para a posição 0; na segunda, para a 1; e assim por diante. |
+| `const notas = []` | Cria um array vazio: `notas.length` é 0. |
+| `notas.push(nota)` | Acrescenta a nota no fim. Na primeira vez, ela vai para a posição 0; na segunda, para a 1; e assim por diante. |
 | `i < notas.length` | O laço vai até o tamanho atual do array, seja ele qual for. |
 | `notas.join(" ")` | Junta os elementos num texto, com `" "` entre eles. |
 | `for (const n of notas)` | O for...of percorre os valores do array, sem índice. A cada volta, `n` recebe o próximo elemento. Pode ser `const`, porque cada volta cria um `n` novo. |
@@ -106,13 +106,13 @@ const m = [
   [2, 7, 6],
   [9, 5, 1],
   [4, 3, 8],
-];
+]
 
-console.log(m[1][2]);
-console.log(m.length, "linhas e", m[0].length, "colunas");
+console.log(m[1][2])
+console.log(m.length, "linhas e", m[0].length, "colunas")
 
 for (let i = 0; i < m.length; i++) {
-  console.log(m[i].join(" "));
+  console.log(m[i].join(" "))
 }
 ```
 
@@ -138,12 +138,12 @@ A última linha da tabela merece explicação. `new Array(4).fill(0)` cria uma l
 A forma "óbvia" está errada, e o Caio caiu nela:
 
 ```javascript
-const linha = new Array(3).fill(0);
-const m = new Array(2).fill(linha);
+const linha = new Array(3).fill(0)
+const m = new Array(2).fill(linha)
 
-m[0][0] = 9;
-console.log(m[0].join(" "));
-console.log(m[1].join(" "));
+m[0][0] = 9
+console.log(m[0].join(" "))
+console.log(m[1].join(" "))
 ```
 
 Saída:
@@ -161,7 +161,7 @@ O Caio alterou só a linha 0, mas a linha 1 mudou junto! O `fill(linha)` não co
 
 | Portugol | JavaScript |
 | --- | --- |
-| `funcao real media(real a, real b) { retorne (a + b) / 2 }` | `function media(a, b) { return (a + b) / 2; }` |
+| `funcao real media(real a, real b) { retorne (a + b) / 2 }` | `function media(a, b) { return (a + b) / 2 }` |
 | `funcao vazio mostrar(cadeia s) { ... }` | `function mostrar(s) { ... }` |
 | tipo de retorno e dos parâmetros | não se escreve |
 
@@ -172,7 +172,7 @@ Uma função que não executa `return` devolve `undefined`. Não há erro de com
 O JavaScript tem uma segunda forma de escrever funções, muito usada:
 
 ```javascript
-const media = (a, b) => (a + b) / 2;
+const media = (a, b) => (a + b) / 2
 ```
 
 Lê-se "`media` é a função que recebe `a` e `b` e devolve `(a + b) / 2`". Quando o corpo é uma única expressão, o `return` e as chaves podem ser omitidos. Com várias linhas, use chaves e `return`:
@@ -180,10 +180,10 @@ Lê-se "`media` é a função que recebe `a` e `b` e devolve `(a + b) / 2`". Qua
 ```javascript
 const situacao = (m) => {
   if (m >= 7) {
-    return "Aprovado";
+    return "Aprovado"
   }
-  return "Recuperação";
-};
+  return "Recuperação"
+}
 ```
 
 Neste livro, use `function` para as funções do programa e a seta para funções curtas passadas a outras funções, como no `Array.from` da seção 18.2.
@@ -192,23 +192,23 @@ Neste livro, use `function` para as funções do programa e a seta para funçõe
 
 ```javascript
 function media(n1, n2, n3) {
-  return (n1 + n2 + n3) / 3;
+  return (n1 + n2 + n3) / 3
 }
 
 function situacao(m) {
   if (m >= 7) {
-    return "Aprovado";
+    return "Aprovado"
   } else if (m >= 5) {
-    return "Recuperação";
+    return "Recuperação"
   }
-  return "Reprovado";
+  return "Reprovado"
 }
 
-const arredondar1 = (x) => Math.round(x * 10) / 10;
+const arredondar1 = (x) => Math.round(x * 10) / 10
 
-const m = media(8, 6.5, 9);
-console.log("Média:", arredondar1(m));
-console.log("Situação:", situacao(m));
+const m = media(8, 6.5, 9)
+console.log("Média:", arredondar1(m))
+console.log("Situação:", situacao(m))
 ```
 
 Saída:
@@ -223,8 +223,8 @@ Situação: Aprovado
 | Linha | O que faz |
 | --- | --- |
 | `function media(n1, n2, n3)` | Sem tipos: nem `real` antes do nome, nem nos parâmetros. |
-| `return (n1 + n2 + n3) / 3;` | Igual ao `retorne`. |
-| `return "Reprovado";` | Depois de dois `return` dentro de `if`, este só é alcançado quando nenhum dos anteriores executou. |
+| `return (n1 + n2 + n3) / 3` | Igual ao `retorne`. |
+| `return "Reprovado"` | Depois de dois `return` dentro de `if`, este só é alcançado quando nenhum dos anteriores executou. |
 | `const arredondar1 = (x) => ...` | Função de seta. `Math.round` arredonda para o inteiro mais próximo; multiplicar por 10 antes e dividir depois mantém uma casa decimal, como o `mat.arredondar(x, 1)` do capítulo 14. |
 
 ### O que a função recebe
@@ -239,18 +239,20 @@ E a função `trocar(&a, &b)` do capítulo 15? Em JavaScript, a função devolve
 ```javascript
 function ordenarPar(a, b) {
   if (a > b) {
-    return [b, a];
+    return [b, a]
   }
-  return [a, b];
+  return [a, b]
 }
 
-let x = 9;
-let y = 2;
-[x, y] = ordenarPar(x, y);
-console.log(x, y);
+let x = 9
+let y = 2
+;[x, y] = ordenarPar(x, y)
+console.log(x, y)
 ```
 
-A saída é `2 9`. A linha `[x, y] = ordenarPar(x, y);` é uma atribuição por desestruturação: o primeiro elemento do array devolvido vai para `x`, o segundo para `y`. Com ela, até a troca simples fica em uma linha: `[x, y] = [y, x];`.
+A saída é `2 9`. A linha `[x, y] = ordenarPar(x, y)` é uma atribuição por desestruturação: o primeiro elemento do array devolvido vai para `x`, o segundo para `y`. Com ela, até a troca simples fica em uma linha: `[x, y] = [y, x]`.
+
+Repare no `;` no começo da linha. É o único caso deste livro em que ele aparece, e o motivo foi visto no capítulo 16: sem ele, o JavaScript emendaria `let y = 2` com o `[` da linha de baixo.
 
 > **Curiosidade:** o `push`, o `join` e o `length` são escritos depois de um ponto, colados no array. Eles "pertencem" ao array: são chamados de métodos e propriedades. É a porta de entrada da orientação a objetos, assunto para um próximo livro. Você já usou um método no capítulo 17: `resposta.toUpperCase()`.
 
@@ -276,23 +278,23 @@ Depois, a soma é 28 e a média, 28 / 4 = 7. No `for...of`, `n` vale 8, 5, 9 e 6
 
 ```javascript
 function zerar(n, v) {
-  n = 0;
-  v[0] = 0;
+  n = 0
+  v[0] = 0
 }
 
-let total = 50;
-const notas = [8, 6];
-zerar(total, notas);
-console.log(total, notas.join(" "));
+let total = 50
+const notas = [8, 6]
+zerar(total, notas)
+console.log(total, notas.join(" "))
 ```
 
 | Passo | Comando | total | notas | n (na função) | v (na função) |
 | --- | --- | --- | --- | --- | --- |
-| 1 | `let total = 50;` | 50 | | | |
-| 2 | `const notas = [8, 6];` | 50 | [8, 6] | | |
+| 1 | `let total = 50` | 50 | | | |
+| 2 | `const notas = [8, 6]` | 50 | [8, 6] | | |
 | 3 | chamada `zerar(total, notas)` | 50 | [8, 6] | 50 (cópia) | o mesmo [8, 6] |
-| 4 | `n = 0;` | 50 | [8, 6] | 0 | o mesmo [8, 6] |
-| 5 | `v[0] = 0;` | 50 | [0, 6] | 0 | o mesmo [0, 6] |
+| 4 | `n = 0` | 50 | [8, 6] | 0 | o mesmo [8, 6] |
+| 5 | `v[0] = 0` | 50 | [0, 6] | 0 | o mesmo [0, 6] |
 | 6 | fim da função | 50 | [0, 6] | (some) | (some) |
 
 Saída: `50 0 6`. A cópia `n` foi zerada e jogada fora; o array foi alterado de verdade, porque `v` e `notas` são dois nomes para o mesmo array.
@@ -314,11 +316,11 @@ As linhas ficam compartilhadas (seção 18.2).
 **Como corrigir:** `Array.from({ length: L }, () => new Array(C).fill(0))`.
 
 **4. Esperar que a função altere um número.**
-`function dobrar(x) { x = x * 2; }` não muda a variável de quem chamou.
-**Como corrigir:** `return x * 2;` e, na chamada, `n = dobrar(n);`.
+`function dobrar(x) { x = x * 2 }` não muda a variável de quem chamou.
+**Como corrigir:** `return x * 2` e, na chamada, `n = dobrar(n)`.
 
 **5. Esquecer o return.**
-`function media(a, b) { (a + b) / 2; }` devolve `undefined`. Não há erro.
+`function media(a, b) { (a + b) / 2 }` devolve `undefined`. Não há erro.
 **Como corrigir:** escreva o `return`. Na função de seta com chaves, o `return` também é obrigatório.
 
 **6. Esquecer os parênteses na chamada.**
@@ -326,8 +328,8 @@ As linhas ficam compartilhadas (seção 18.2).
 **Como corrigir:** `media(8, 6)`.
 
 **7. Colocar chaves na seta de uma linha sem return.**
-`const dobro = (x) => { x * 2 };` devolve `undefined`.
-**Como corrigir:** `(x) => x * 2`, sem chaves, ou `(x) => { return x * 2; }`.
+`const dobro = (x) => { x * 2 }` devolve `undefined`.
+**Como corrigir:** `(x) => x * 2`, sem chaves, ou `(x) => { return x * 2 }`.
 
 **8. Usar for...in em vez de for...of.**
 `for (const n in notas)` percorre os índices, e como texto (`"0"`, `"1"`...).
@@ -340,15 +342,15 @@ As linhas ficam compartilhadas (seção 18.2).
 O que o programa abaixo mostra? Por quê?
 
 ```javascript
-const a = [1, 2, 3];
-const b = a;
-b.push(4);
-console.log(a.length);
+const a = [1, 2, 3]
+const b = a
+b.push(4)
+console.log(a.length)
 
-let x = 1;
-let y = x;
-y = y + 1;
-console.log(x);
+let x = 1
+let y = x
+y = y + 1
+console.log(x)
 ```
 
 ---
@@ -363,25 +365,25 @@ a) `inteiro v[5] = {3, 1, 4, 1, 5}`
 b) `escreva(v[2])`
 c) o laço que mostra todos os elementos de `v`, um por linha.
 
-**2.** Diga o valor de cada expressão, com `const v = [10, 20, 30];`:
+**2.** Diga o valor de cada expressão, com `const v = [10, 20, 30]`:
 
 a) `v.length`
 b) `v[3]`
 c) `v[v.length - 1]`
 d) `v.join("-")`
 
-**3.** Reescreva como função de seta: `function quadrado(n) { return n * n; }`.
+**3.** Reescreva como função de seta: `function quadrado(n) { return n * n }`.
 
 **4.** Qual é a saída?
 
 ```javascript
 function f(v) {
-  v.push(0);
-  return v.length;
+  v.push(0)
+  return v.length
 }
 
-const lista = [5];
-console.log(f(lista), f(lista), lista.join(" "));
+const lista = [5]
+console.log(f(lista), f(lista), lista.join(" "))
 ```
 
 ### Aplicação
@@ -408,7 +410,7 @@ console.log(f(lista), f(lista), lista.join(" "));
 
 ```javascript
 function zerarTudo(v) {
-  v = new Array(v.length).fill(0);
+  v = new Array(v.length).fill(0)
 }
 ```
 
@@ -462,5 +464,5 @@ Três problemas já resolvidos em Portugol, agora em JavaScript. Os enunciados c
 - Array: `[]`, `v[i]`, `v.length`, `v.push(x)`, `v.join(" ")`. Não tem tamanho nem tipo fixo, e ler fora dele devolve `undefined`, sem erro.
 - `for...of` percorre os valores; o `for` com índice, as posições.
 - Matriz é array de arrays: `m[i][j]`, `m.length`, `m[0].length`. Crie com `Array.from`, nunca com `fill` de uma mesma linha.
-- Funções: `function nome(params) { return ...; }` ou `const nome = (params) => expressão;`. Sem tipos; sem `return`, devolvem `undefined`.
+- Funções: `function nome(params) { return ... }` ou `const nome = (params) => expressão`. Sem tipos; sem `return`, devolvem `undefined`.
 - Números, textos e lógicos são copiados para a função; arrays são compartilhados. Não existe `&`: para "devolver várias variáveis", devolva um array e use `[x, y] = ...`.
