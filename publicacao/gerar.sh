@@ -16,7 +16,8 @@ pandoc ../textos/00-*.md -t html -o creditos.html
 pandoc livro.md --include-before-body=creditos.html ../metadados.yaml -s -o miolo.html \
   --toc --toc-depth=1 --embed-resources --resource-path=.:.. \
   --css=../estilos/comum.css --css=../estilos/impresso.css \
-  --highlight-style=monochrome --template=../estilos/miolo.html
+  --highlight-style=monochrome --template=../estilos/miolo.html \
+  --lua-filter=../estilos/barra-em-tabela.lua
 node ../gerar_pdf.mjs miolo.html miolo-16x23.pdf
 # Capítulos começando em página ímpar: segunda passada com páginas em branco.
 python3 ../abrir_na_direita.py miolo.html miolo-16x23.pdf
@@ -48,7 +49,8 @@ CAPA=""
 pandoc ../textos/00-*.md livro.md ../metadados.yaml -o livro.epub \
   --toc --toc-depth=2 --split-level=1 \
   --css=../estilos/comum.css $CAPA \
-  --highlight-style=monochrome --resource-path=.:..
+  --highlight-style=monochrome --resource-path=.:.. \
+  --lua-filter=../estilos/barra-em-tabela.lua
 
 pdfinfo miolo-16x23-pb.pdf 2>/dev/null | grep -E 'Pages|Page size' || true
 ls -la miolo-16x23-pb.pdf livro.epub
