@@ -178,7 +178,7 @@ Veja alguns nomes ruins e uma versão melhor de cada um. Todos os nomes ruins da
 | `Nota1` | Fora do padrão do livro: maiúscula inicial fica para bibliotecas | `nota1` |
 | `nota_2` ao lado de `nota1` | Dois padrões no mesmo programa | `nota2` |
 | `mediaMinima`, para um valor fixo | Constante escrita como variável | `MEDIA_MINIMA` |
-| `quantidadeTotalDeAlunosMatriculadosNaTurma` | Longo demais: cansa de ler e de digitar | `totalAlunos` |
+| `quantidadeDeAlunosDaTurma` | Longo demais: cansa de ler e de digitar | `totalAlunos` |
 
 > **Dica:** um bom teste é ler o nome em voz alta para um colega. Se ele entende o que a variável guarda sem ver o resto do código, o nome está bom.
 
