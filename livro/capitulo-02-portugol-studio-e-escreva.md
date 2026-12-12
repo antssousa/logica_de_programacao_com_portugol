@@ -118,7 +118,8 @@ Pense numa escola:
 | `inicio` | Nome da função por onde a execução começa. Precisa ser exatamente `inicio`, sem acento. | Não |
 | `()` | Parênteses obrigatórios depois do nome de toda função. | Não |
 | `{` depois de `inicio()` | Abre o bloco da função. | Não |
-| `}` e `}` | Fecham, nessa ordem, a função e o programa. | Não |
+| `}` da função | Fecha o bloco da função `inicio`. | Não |
+| `}` do programa (o último) | Fecha o bloco do programa. | Não |
 
 > **Atenção:** toda chave que abre `{` precisa de uma chave que fecha `}`. Repare na indentação (o recuo para a direita): o que está dentro de um bloco fica um passo mais para dentro. O computador não exige isso, mas a indentação mostra, só de olhar, onde cada bloco começa e termina.
 
