@@ -68,8 +68,7 @@ Quando a pergunta envolve faixas (`>=`, `<`), várias variáveis, ou `e`/`ou`, c
 A forma geral é:
 
 ```text
-escolha (variável)
-{
+escolha (variável) {
 	caso valor1:
 		comandos
 		pare
@@ -112,10 +111,8 @@ flowchart TD
 **Exemplo 8.1 – O menu do Sistema de Notas**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		const real MEDIA_MINIMA = 7.0
 		inteiro opcao
 		real nota1, nota2, media
@@ -128,8 +125,7 @@ programa
 		escreva("Opção: ")
 		leia(opcao)
 
-		escolha (opcao)
-		{
+		escolha (opcao) {
 			caso 1:
 				escreva("Nota 1: ")
 				leia(nota1)
@@ -141,12 +137,10 @@ programa
 			caso 2:
 				escreva("Média do aluno: ")
 				leia(media)
-				se (media >= MEDIA_MINIMA)
-				{
+				se (media >= MEDIA_MINIMA) {
 					escreva("Aprovado\n")
 				}
-				senao
-				{
+				senao {
 					escreva("Não aprovado\n")
 				}
 				pare
@@ -202,17 +196,14 @@ Opção inválida.
 A sorveteria da festa junina tem quatro sabores, identificados por uma letra:
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		caracter sabor
 
 		escreva("Sabor (C = chocolate, M = morango, A = açaí, L = limão): ")
 		leia(sabor)
 
-		escolha (sabor)
-		{
+		escolha (sabor) {
 			caso 'C':
 			caso 'c':
 				escreva("Chocolate: R$ 6.00\n")
@@ -266,10 +257,8 @@ Um bom menu segue quatro regras:
 **Exemplo 8.3 – Conversor de unidades com menu**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		inteiro opcao
 		real valor
 
@@ -279,8 +268,7 @@ programa
 		escreva("Opção: ")
 		leia(opcao)
 
-		escolha (opcao)
-		{
+		escolha (opcao) {
 			caso 1:
 				escreva("Metros: ")
 				leia(valor)
@@ -325,16 +313,13 @@ Com a opção `2` e o valor `1.5`, a saída é `1.5 kg = 1500.0 g`.
 O Caio escreveu um programa que mostra o prêmio de cada colocação na gincana, mas esqueceu dois `pare`:
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		inteiro lugar
 
 		leia(lugar)
 
-		escolha (lugar)
-		{
+		escolha (lugar) {
 			caso 1:
 				escreva("Medalha de ouro\n")
 			caso 2:
@@ -428,17 +413,14 @@ Dois `caso 2:` no mesmo `escolha`. O Portugol Studio recusa o programa com uma m
 Sem executar, diga o que aparece na tela quando o usuário digita `2`. E quando digita `4`?
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		inteiro n, pontos
 
 		leia(n)
 		pontos = 0
 
-		escolha (n)
-		{
+		escolha (n) {
 			caso 1:
 				pontos = pontos + 10
 			caso 2:
@@ -474,22 +456,17 @@ a) mostrar o nome do mês a partir do número (1 a 12) b) classificar a temperat
 **3.** Reescreva com `escolha`:
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		inteiro turma
 		leia(turma)
-		se (turma == 1)
-		{
+		se (turma == 1) {
 			escreva("Turma 1A\n")
 		}
-		senao se (turma == 2)
-		{
+		senao se (turma == 2) {
 			escreva("Turma 1B\n")
 		}
-		senao
-		{
+		senao {
 			escreva("Turma não encontrada\n")
 		}
 	}
@@ -519,14 +496,11 @@ programa
 **12.** O Caio quis aproveitar o "vazamento" do `escolha` de propósito. Ele quer um programa que, dado o número do mês (1 a 12), mostre quantos meses faltam para acabar o ano, escrevendo um `*` para cada um. Complete e corrija o programa abaixo, explique por que o vazamento ajuda aqui e mostre o teste de mesa para o mês 10.
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		inteiro mes
 		leia(mes)
-		escolha (mes)
-		{
+		escolha (mes) {
 			caso 10:
 				escreva("*")
 			caso 11:

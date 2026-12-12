@@ -55,10 +55,8 @@ tipo nome[tamanho]
 **Exemplo 12.1 – Declarando e usando um vetor**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		real notas[4]
 
 		notas[0] = 8.5
@@ -107,10 +105,8 @@ Três regras fundamentais:
 Também é possível criar o vetor já com valores, entre chaves:
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		cadeia dias[5] = {"segunda", "terça", "quarta", "quinta", "sexta"}
 		inteiro pontos[] = {3, 1, 0, 3}
 
@@ -133,24 +129,20 @@ Um `para` com `i` indo de 0 a N − 1 visita cada posição do vetor exatamente 
 **Exemplo 12.2 – Lendo e mostrando as notas**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		const inteiro TAMANHO = 4
 		real notas[TAMANHO]
 
 		// preenchendo
-		para (inteiro i = 0; i < TAMANHO; i++)
-		{
+		para (inteiro i = 0; i < TAMANHO; i++) {
 			escreva("Nota do aluno ", i + 1, ": ")
 			leia(notas[i])
 		}
 
 		// percorrendo
 		escreva("Notas digitadas: ")
-		para (inteiro i = 0; i < TAMANHO; i++)
-		{
+		para (inteiro i = 0; i < TAMANHO; i++) {
 			escreva(notas[i], " ")
 		}
 		escreva("\n")
@@ -187,26 +179,22 @@ Com as notas guardadas, a situação-problema finalmente tem solução.
 **Exemplo 12.3 – Notas acima da média**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		const inteiro TAMANHO = 5
 		real notas[TAMANHO]
 		real soma, media
 		inteiro acima
 
 		// 1. leitura
-		para (inteiro i = 0; i < TAMANHO; i++)
-		{
+		para (inteiro i = 0; i < TAMANHO; i++) {
 			escreva("Nota do aluno ", i + 1, ": ")
 			leia(notas[i])
 		}
 
 		// 2. soma e média
 		soma = 0.0
-		para (inteiro i = 0; i < TAMANHO; i++)
-		{
+		para (inteiro i = 0; i < TAMANHO; i++) {
 			soma = soma + notas[i]
 		}
 		media = soma / TAMANHO
@@ -214,10 +202,8 @@ programa
 
 		// 3. comparação com a média
 		acima = 0
-		para (inteiro i = 0; i < TAMANHO; i++)
-		{
-			se (notas[i] > media)
-			{
+		para (inteiro i = 0; i < TAMANHO; i++) {
+			se (notas[i] > media) {
 				escreva("Aluno ", i + 1, " ficou acima da média (", notas[i], ")\n")
 				acima++
 			}
@@ -260,10 +246,8 @@ Para saber se um valor está no vetor (e onde), percorremos até encontrar.
 **Exemplo 12.4 – Algum aluno tirou 10?**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		const inteiro TAMANHO = 6
 		real notas[TAMANHO] = {7.5, 10.0, 6.0, 9.0, 10.0, 4.5}
 		real procurada
@@ -272,20 +256,16 @@ programa
 		procurada = 10.0
 		posicao = -1
 
-		para (inteiro i = 0; i < TAMANHO; i++)
-		{
-			se (notas[i] == procurada e posicao == -1)
-			{
+		para (inteiro i = 0; i < TAMANHO; i++) {
+			se (notas[i] == procurada e posicao == -1) {
 				posicao = i
 			}
 		}
 
-		se (posicao != -1)
-		{
+		se (posicao != -1) {
 			escreva("Primeiro ", procurada, " encontrado: aluno ", posicao + 1, "\n")
 		}
-		senao
-		{
+		senao {
 			escreva("Nenhum aluno tirou ", procurada, "\n")
 		}
 	}
@@ -310,17 +290,14 @@ Um vetor só guarda valores de um tipo. Para guardar o nome e a nota de cada alu
 **Exemplo 12.5 – O artilheiro do time**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		const inteiro JOGADORES = 4
 		cadeia nomes[JOGADORES]
 		inteiro gols[JOGADORES]
 		inteiro artilheiro
 
-		para (inteiro i = 0; i < JOGADORES; i++)
-		{
+		para (inteiro i = 0; i < JOGADORES; i++) {
 			escreva("Nome do jogador ", i + 1, ": ")
 			leia(nomes[i])
 			escreva("Gols de ", nomes[i], ": ")
@@ -328,10 +305,8 @@ programa
 		}
 
 		artilheiro = 0
-		para (inteiro i = 1; i < JOGADORES; i++)
-		{
-			se (gols[i] > gols[artilheiro])
-			{
+		para (inteiro i = 1; i < JOGADORES; i++) {
+			se (gols[i] > gols[artilheiro]) {
 				artilheiro = i
 			}
 		}
@@ -365,33 +340,26 @@ Com `Bia`, `7`, `Caio`, `3`, `Davi`, `9`, `Eva`, `5`, a saída final é `Artilhe
 **Exemplo 12.6 – Distribuição das notas da prova**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		inteiro contagem[11]
 		inteiro nota
 
-		para (inteiro i = 0; i <= 10; i++)
-		{
+		para (inteiro i = 0; i <= 10; i++) {
 			contagem[i] = 0
 		}
 
 		escreva("Notas inteiras de 0 a 10 (-1 para encerrar):\n")
 		leia(nota)
-		enquanto (nota != -1)
-		{
-			se (nota >= 0 e nota <= 10)
-			{
+		enquanto (nota != -1) {
+			se (nota >= 0 e nota <= 10) {
 				contagem[nota]++
 			}
 			leia(nota)
 		}
 
-		para (inteiro i = 10; i >= 0; i--)
-		{
-			se (contagem[i] > 0)
-			{
+		para (inteiro i = 10; i >= 0; i--) {
+			se (contagem[i] > 0) {
 				escreva("Nota ", i, ": ", contagem[i], " aluno(s)\n")
 			}
 		}
@@ -511,23 +479,19 @@ Os contadores precisam começar em 0, como qualquer contador.
 O que o programa abaixo faz com o vetor? Mostre o vetor depois de cada volta e explique por que o laço vai só até a metade.
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		const inteiro N = 5
 		inteiro v[N] = {1, 2, 3, 4, 5}
 		inteiro aux
 
-		para (inteiro i = 0; i < N / 2; i++)
-		{
+		para (inteiro i = 0; i < N / 2; i++) {
 			aux = v[i]
 			v[i] = v[N - 1 - i]
 			v[N - 1 - i] = aux
 		}
 
-		para (inteiro i = 0; i < N; i++)
-		{
+		para (inteiro i = 0; i < N; i++) {
 			escreva(v[i], " ")
 		}
 		escreva("\n")
@@ -552,18 +516,14 @@ a) um vetor para as 35 médias da turma b) um vetor com os nomes dos 12 meses, j
 **3.** Faça o teste de mesa e mostre o vetor no final:
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		inteiro v[5]
 		v[0] = 1
-		para (inteiro i = 1; i < 5; i++)
-		{
+		para (inteiro i = 1; i < 5; i++) {
 			v[i] = v[i - 1] * 2
 		}
-		para (inteiro i = 0; i < 5; i++)
-		{
+		para (inteiro i = 0; i < 5; i++) {
 			escreva(v[i], " ")
 		}
 	}

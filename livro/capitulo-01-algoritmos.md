@@ -253,10 +253,8 @@ Neste livro você vai usar duas linguagens:
 Só para matar a curiosidade, veja como fica o início do algoritmo da média no Portugol Studio. Você vai aprender cada palavra deste código nos próximos capítulos, então não se preocupe em entendê-lo agora.
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		// Por enquanto, as notas já estão escritas no próprio programa
 		real nota1 = 6.5, nota2 = 8.0, nota3 = 9.5
 		real media = (nota1 + nota2 + nota3) / 3
@@ -270,10 +268,8 @@ programa
 
 | Linha | O que faz |
 | --- | --- |
-| `programa` | Avisa que aqui começa um programa. |
-| `{` | Abre o bloco do programa. Tudo que o Portugol Studio vai executar fica entre esta chave e a última. |
-| `funcao inicio()` | Marca o ponto de partida: o computador começa a executar daqui. |
-| `{` | Abre o bloco da função `inicio`. |
+| `programa {` | Avisa que aqui começa um programa e abre o bloco dele. Tudo que o Portugol Studio vai executar fica entre esta chave e a última. |
+| `funcao inicio() {` | Marca o ponto de partida (o computador começa a executar daqui) e abre o bloco da função `inicio`. |
 | `// Por enquanto...` | Um **comentário**: texto para quem lê o código. O computador ignora. |
 | `real nota1 = 6.5, nota2 = 8.0, nota3 = 9.5` | Cria três "gavetas" chamadas `nota1`, `nota2` e `nota3`, que guardam números com vírgula (`real`), e coloca as notas nelas. Faz o papel da **entrada**. |
 | `real media = (nota1 + nota2 + nota3) / 3` | Soma as três notas, divide por 3 e guarda o resultado em `media`. É o **processamento**. Os parênteses fazem a soma acontecer antes da divisão. |

@@ -22,10 +22,8 @@ Há ainda os avisos: o programa roda, mas o Portugol Studio desconfia de algo.
 ### "O escopo do programa não foi fechado corretamente"
 
 ```portugol erro
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		escreva("Olá")
 	}
 ```
@@ -38,10 +36,8 @@ programa
 ### "A variável ... não foi declarada neste escopo"
 
 ```portugol erro
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		inteiro idade
 		idade = 15
 		escreva(Idade)
@@ -57,10 +53,8 @@ programa
 ### "A variável ... não foi inicializada"
 
 ```portugol erro
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		inteiro n
 		escreva(n)
 	}
@@ -75,10 +69,8 @@ programa
 ### "Tipos incompatíveis!"
 
 ```portugol erro
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		inteiro n = "dez"
 	}
 }
@@ -101,13 +93,10 @@ A mesma mensagem, com outras palavras no fim, aparece em vários casos:
 ### "A expressão não foi finalizada corretamente"
 
 ```portugol erro
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		inteiro n = 5
-		se (n = 5)
-		{
+		se (n = 5) {
 			escreva("cinco")
 		}
 	}
@@ -124,10 +113,8 @@ programa
 ### "A expressão ';' não era esperada neste local"
 
 ```portugol erro
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		escreva("oi");
 	}
 }
@@ -141,10 +128,8 @@ programa
 ### Aspas sem fechar
 
 ```portugol erro
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		escreva("Olá)
 	}
 }
@@ -160,13 +145,10 @@ programa
 ### "O token 'senao' não faz sentido neste local"
 
 ```portugol erro
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		inteiro n = 3
-		senao
-		{
+		senao {
 			escreva("x")
 		}
 	}
@@ -181,13 +163,10 @@ programa
 ### "O caracter ':' é necessário após o caso"
 
 ```portugol erro
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		inteiro x = 2
-		escolha (x)
-		{
+		escolha (x) {
 			caso 1:
 				escreva("um")
 				pare
@@ -206,10 +185,8 @@ programa
 ### "... não pode ter seu valor alterado"
 
 ```portugol erro
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		const inteiro MAX = 10
 		MAX = 20
 	}
@@ -223,17 +200,15 @@ programa
 ### "O símbolo ... já foi declarado"
 
 ```portugol erro
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		inteiro n = 3
 		inteiro n = 4
 	}
 }
 ```
 
-> O símbolo "n" já foi declarado como uma variável na linha: 5, coluna: 10.
+> O símbolo "n" já foi declarado como uma variável na linha: 3, coluna: 10.
 
 **Causa:** duas variáveis com o mesmo nome no mesmo bloco.
 **Correção:** para mudar o valor, use só `n = 4`, sem repetir o tipo.
@@ -241,10 +216,8 @@ programa
 ### "A função ... não foi declarada no programa"
 
 ```portugol erro
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		escreva(triplo(2))
 	}
 }
@@ -258,15 +231,12 @@ programa
 ### "A função ... espera 2 parâmetros"
 
 ```portugol erro
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		escreva(soma(1))
 	}
 
-	funcao inteiro soma(inteiro a, inteiro b)
-	{
+	funcao inteiro soma(inteiro a, inteiro b) {
 		retorne a + b
 	}
 }
@@ -279,15 +249,12 @@ programa
 ### "... situações que não retornam nenhum valor"
 
 ```portugol erro
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		escreva(dobro(3))
 	}
 
-	funcao inteiro dobro(inteiro x)
-	{
+	funcao inteiro dobro(inteiro x) {
 		escreva(x * 2)
 	}
 }
@@ -301,10 +268,8 @@ programa
 ### "A biblioteca ... não foi incluída no programa"
 
 ```portugol erro
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		escreva(Texto.numero_caracteres("abc"))
 	}
 }
@@ -323,10 +288,8 @@ Estes programas compilam: o erro só aparece quando a linha problemática é exe
 ### "Você tentou acessar um índice ... inválido"
 
 ```portugol erro
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		inteiro v[3] = {1, 2, 3}
 		escreva(v[3])
 	}
@@ -341,10 +304,8 @@ programa
 ### "Foi efetuada uma divisão por zero"
 
 ```portugol erro
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		inteiro a = 10, b = 0
 		escreva(a / b)
 	}
@@ -363,10 +324,8 @@ programa
 ### "O valor ... será truncado"
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		real media = 7.5
 		inteiro n = media
 		escreva(n)

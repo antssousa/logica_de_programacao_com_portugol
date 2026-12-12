@@ -30,10 +30,8 @@
 **5.**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		real nota1 = 6.0, nota2 = 9.0
 		real media
 
@@ -49,10 +47,8 @@ Conta: `(12.0 + 27.0) / 5 = 39.0 / 5 = 7.8`. Os parênteses são indispensáveis
 **6.**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		const inteiro FATIAS_POR_PIZZA = 8
 		inteiro alunos = 30
 		inteiro pizzas, sobra
@@ -72,10 +68,8 @@ Saída: `Pizzas: 4` e `Fatias que sobram: 2`. Comentário: `30 / 8 = 3` pizzas c
 **7.**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		real preco = 250.0
 		real percentual = 15.0
 		real desconto, precoFinal
@@ -94,10 +88,8 @@ Saída: `Desconto: R$ 37.5` e `Preço final: R$ 212.5`.
 **8.**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		inteiro numero = 472
 		inteiro centena, dezena, unidade
 
@@ -117,10 +109,8 @@ Comentário: `472 / 10 = 47` e `47 % 10 = 7`. Como `/` e `%` têm a mesma priori
 **9.**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		cadeia nome = "Bia"
 		inteiro nota = 8
 		cadeia disciplina = "Lógica"
@@ -136,10 +126,8 @@ programa
 **10.**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		inteiro totalDias = 1000
 		inteiro anos, semanas, dias, resto
 
@@ -175,10 +163,8 @@ Saída: `2 anos, 38 semanas e 4 dias`. Conta de volta: 2 × 365 + 38 × 7 + 4 = 
 O erro está nos parênteses em volta de `9 / 5`: eles obrigam essa divisão a ser feita primeiro, e, como 9 e 5 são inteiros, o resultado é 1 (e não 1.8). A fórmula da matemática está certa; o problema é a divisão inteira. Há duas correções. Tirar os parênteses, `celsius * 9 / 5 + 32`, faz a multiplicação primeiro (`225 / 5 = 45`, divisão exata) e dá 77, mas continua perdendo a parte decimal para temperaturas como 26 °C. A correção mais segura usa reais:
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		real celsius = 25.0
 		real fahrenheit
 		fahrenheit = celsius * 9.0 / 5.0 + 32.0
@@ -203,10 +189,8 @@ No passo 2, `x += x * 2` significa `x = x + (x * 2)`: o lado direito inteiro é 
 **13.**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		inteiro numero = 2026
 		inteiro d1, d2, d3, d4, soma
 
@@ -228,10 +212,8 @@ Saída: `Soma dos dígitos de 2026: 10`. Comentário: no capítulo 9, com repeti
 **Problema 1.**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		// valores do exemplo 1
 		inteiro F = 23
 		inteiro P = 5
@@ -257,10 +239,8 @@ Exemplo 2: `40 / 8 = 5` e `40 % 8 = 0`. Exemplo 3: `3 / 10 = 0` e `3 % 10 = 3`, 
 **Problema 2.**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		// valor do exemplo 2
 		inteiro S = 45296
 		inteiro h, m, seg, resto

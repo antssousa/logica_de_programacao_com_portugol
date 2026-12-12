@@ -24,16 +24,13 @@ A Bia percebeu que as duas queixas têm a mesma cara:
 O Caio tentou com o `enquanto` do capítulo 9:
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		real nota
 
 		escreva("Nota (0 a 10): ")
 		leia(nota)
-		enquanto (nota < 0 ou nota > 10)
-		{
+		enquanto (nota < 0 ou nota > 10) {
 			escreva("Nota inválida! Nota (0 a 10): ")
 			leia(nota)
 		}
@@ -49,8 +46,7 @@ Funciona, mas o pedido da nota aparece duas vezes no código: uma antes do laço
 ## 10.1 faca-enquanto: pelo menos uma vez
 
 ```text
-faca
-{
+faca {
 	comandos que se repetem
 }
 enquanto (condição)
@@ -75,18 +71,14 @@ Compare com o fluxograma do `enquanto` (capítulo 9): lá, o losango vem antes d
 **Exemplo 10.1 – Validação da nota**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		real nota
 
-		faca
-		{
+		faca {
 			escreva("Nota (0 a 10): ")
 			leia(nota)
-			se (nota < 0 ou nota > 10)
-			{
+			se (nota < 0 ou nota > 10) {
 				escreva("Nota inválida! Digite de novo.\n")
 			}
 		}
@@ -134,22 +126,18 @@ Nota registrada: 7.5
 **Exemplo 10.2 – A mesma condição, resultados diferentes**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		inteiro x
 
 		x = 10
-		enquanto (x < 5)
-		{
+		enquanto (x < 5) {
 			escreva("enquanto: ", x, "\n")
 			x++
 		}
 
 		x = 10
-		faca
-		{
+		faca {
 			escreva("faca-enquanto: ", x, "\n")
 			x++
 		}
@@ -175,10 +163,8 @@ O menu é o uso mais típico do `faca-enquanto`: ele precisa aparecer pelo menos
 **Exemplo 10.3 – O menu do Sistema de Notas, agora repetindo**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		const real MEDIA_MINIMA = 7.0
 		inteiro opcao, quantidade
 		real nota, soma
@@ -186,8 +172,7 @@ programa
 		quantidade = 0
 		soma = 0.0
 
-		faca
-		{
+		faca {
 			escreva("\n=== SISTEMA DE NOTAS - TURMA 1A ===\n")
 			escreva("1 - Lançar nota\n")
 			escreva("2 - Ver média da turma\n")
@@ -195,11 +180,9 @@ programa
 			escreva("Opção: ")
 			leia(opcao)
 
-			escolha (opcao)
-			{
+			escolha (opcao) {
 				caso 1:
-					faca
-					{
+					faca {
 						escreva("Nota (0 a 10): ")
 						leia(nota)
 					}
@@ -209,16 +192,13 @@ programa
 					escreva("Nota lançada. Total: ", quantidade, " nota(s).\n")
 					pare
 				caso 2:
-					se (quantidade > 0)
-					{
+					se (quantidade > 0) {
 						escreva("Média da turma: ", soma / quantidade, "\n")
-						se (soma / quantidade >= MEDIA_MINIMA)
-						{
+						se (soma / quantidade >= MEDIA_MINIMA) {
 							escreva("A turma está acima da média mínima.\n")
 						}
 					}
-					senao
-					{
+					senao {
 						escreva("Nenhuma nota lançada ainda.\n")
 					}
 					pare
@@ -286,8 +266,7 @@ Até logo, professora!
 Validar é conferir se um dado digitado faz sentido antes de usá-lo. O padrão é sempre o mesmo:
 
 ```text
-faca
-{
+faca {
 	pedir o dado
 	ler o dado
 	(opcional) avisar se estiver errado
@@ -310,25 +289,20 @@ Exemplos de condições de dado inválido:
 **Exemplo 10.4 – Validando uma resposta S/N**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		caracter resposta
 
-		faca
-		{
+		faca {
 			escreva("O aluno entregou o trabalho? (S/N) ")
 			leia(resposta)
 		}
 		enquanto (resposta != 'S' e resposta != 'N')
 
-		se (resposta == 'S')
-		{
+		se (resposta == 'S') {
 			escreva("Trabalho registrado.\n")
 		}
-		senao
-		{
+		senao {
 			escreva("Pendência registrada.\n")
 		}
 	}
@@ -416,15 +390,12 @@ Um menu com `enquanto (opcao != 0)` que não mostra "0 - Sair" deixa o usuário 
 O programa abaixo deveria somar números digitados até aparecer um 0. Compare com o Problema 1 do capítulo 9, feito com `enquanto`. Ele funciona? O que acontece se o primeiro número digitado for 0? E se a entrada for `5`, `3`, `0`?
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		inteiro n, soma
 
 		soma = 0
-		faca
-		{
+		faca {
 			leia(n)
 			soma = soma + n
 		}
@@ -474,13 +445,10 @@ a) mostrar o menu de um jogo b) somar as compras de um cliente, que pode não te
 **11.** O Caio fez a validação da resposta abaixo e o programa nunca termina, qualquer que seja a letra digitada. Faça a tabela-verdade da condição para as entradas `S`, `N` e `X` e corrija.
 
 ```portugol infinito
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		caracter r = 'S'
-		faca
-		{
+		faca {
 			escreva("Continuar? (S/N) ")
 		}
 		enquanto (r != 'S' ou r != 'N')

@@ -96,10 +96,8 @@ Mais dois detalhes que ajudam no dia a dia:
 Todo programa no Portugol Studio tem o mesmo esqueleto. Ele já aparece pronto quando você cria um arquivo novo:
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 
 	}
 }
@@ -113,15 +111,15 @@ Pense numa escola:
 | Parte | O que significa | Pode faltar? |
 | --- | --- | --- |
 | `programa` | Avisa que o arquivo é um programa em Portugol. | Não |
-| `{` depois de `programa` | Abre o bloco do programa. | Não |
+| `{` no fim da linha de `programa` | Abre o bloco do programa. | Não |
 | `funcao` | Palavra que declara uma **função** (um bloco de comandos com nome). | Não |
 | `inicio` | Nome da função por onde a execução começa. Precisa ser exatamente `inicio`, sem acento. | Não |
 | `()` | Parênteses obrigatórios depois do nome de toda função. | Não |
-| `{` depois de `inicio()` | Abre o bloco da função. | Não |
+| `{` no fim da linha de `funcao inicio()` | Abre o bloco da função. | Não |
 | `}` da função | Fecha o bloco da função `inicio`. | Não |
 | `}` do programa (o último) | Fecha o bloco do programa. | Não |
 
-> **Atenção:** toda chave que abre `{` precisa de uma chave que fecha `}`. Repare na indentação (o recuo para a direita): o que está dentro de um bloco fica um passo mais para dentro. O computador não exige isso, mas a indentação mostra, só de olhar, onde cada bloco começa e termina.
+> **Atenção:** toda chave que abre `{` precisa de uma chave que fecha `}`. Repare na indentação (o recuo para a direita): o que está dentro de um bloco fica um passo mais para dentro. O computador não exige isso, mas a indentação mostra, só de olhar, onde cada bloco começa e termina. Neste livro, a chave que abre fica no fim da linha do comando (`programa {`, `funcao inicio() {`), e a chave que fecha fica sozinha, alinhada com o começo desse comando.
 
 ---
 
@@ -132,10 +130,8 @@ O comando `escreva` mostra um texto no console. O texto vai entre aspas duplas, 
 **Exemplo 2.1 – Olá, mundo!**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		escreva("Olá, mundo!")
 	}
 }
@@ -151,10 +147,8 @@ Olá, mundo!
 
 | Linha | O que faz |
 | --- | --- |
-| `programa` | Diz ao Portugol Studio que começa aqui um programa. |
-| `{` | Abre o bloco do programa. |
-| `funcao inicio()` | Declara a função `inicio`, o ponto de partida da execução. |
-| `{` | Abre o bloco da função `inicio`. |
+| `programa {` | Diz ao Portugol Studio que começa aqui um programa e abre o bloco dele. |
+| `funcao inicio() {` | Declara a função `inicio`, o ponto de partida da execução, e abre o bloco dela. |
 | `escreva("Olá, mundo!")` | Mostra no console exatamente o que está entre as aspas: `Olá, mundo!`. As aspas **não** aparecem. |
 | `}` | Fecha a função `inicio`. Quando a execução chega aqui, o programa termina. |
 | `}` | Fecha o programa. |
@@ -170,10 +164,8 @@ Um programa pode ter quantos `escreva` você quiser. Eles são executados de cim
 **Exemplo 2.2 – Três comandos escreva**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		escreva("Turma 1A")
 		escreva("Lógica de Programação")
 		escreva("Professora Helena")
@@ -207,10 +199,8 @@ Corrigindo o Exemplo 2.2:
 **Exemplo 2.3 – Um texto por linha**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		escreva("Turma 1A\n")
 		escreva("Lógica de Programação\n")
 		escreva("Professora Helena\n")
@@ -227,10 +217,8 @@ Professora Helena
 O `\n` pode aparecer em qualquer lugar da cadeia, quantas vezes você quiser. Este programa mostra exatamente a mesma coisa que o Exemplo 2.3, com um único `escreva`:
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		escreva("Turma 1A\nLógica de Programação\nProfessora Helena\n")
 	}
 }
@@ -245,14 +233,12 @@ Agora, o pedido da professora Helena. A Bia quer que os valores fiquem alinhados
 **Exemplo 2.4 – Cabeçalho do boletim**
 
 ```portugol
-programa
-{
+programa {
 	/*
 	 * Cabeçalho do boletim da turma 1A.
 	 * Autora: Bia
 	 */
-	funcao inicio()
-	{
+	funcao inicio() {
 		// Moldura de cima e título
 		escreva("==============================\n")
 		escreva("   BOLETIM ESCOLAR - TURMA 1A\n")
@@ -309,10 +295,8 @@ Para que servem:
 - "desligar" um comando para testar sem ele, sem precisar apagar.
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		escreva("Esta linha aparece.\n")
 		// escreva("Esta linha NÃO aparece, porque está comentada.\n")
 		escreva("Esta também aparece.\n") // comentário no fim da linha
@@ -343,10 +327,8 @@ Toda mensagem de erro traz duas informações:
 Veja o programa que o Caio digitou:
 
 ```portugol erro
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		escreva("Turma 1A\n"
 		escreva("Professora Helena\n)
 	}
@@ -380,10 +362,8 @@ Nos programas deste capítulo não há contas nem valores guardados. O que muda 
 ### Teste 1 – Cabeçalho com `\n`
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		escreva("BOLETIM\n")
 		escreva("Turma: ")
 		escreva("1A\n")
@@ -406,10 +386,8 @@ O passo 2 é o mais importante: como `"Turma: "` não termina com `\n`, o cursor
 O Caio esqueceu os `\n`:
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		escreva("BOLETIM")
 		escreva("Turma 1A")
 		escreva("\n")
@@ -430,10 +408,8 @@ O teste mostra exatamente onde está o problema: depois do passo 1 o cursor fico
 ### Teste 3 – Linha em branco e tabulação
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		escreva("Nome:\tBia\n\n")
 		escreva("Nota:\t9.5\n")
 	}
@@ -492,10 +468,8 @@ O Caio colocou o `escreva` entre `programa {` e `funcao inicio()`. O Portugol St
 Sem executar, escreva no caderno exatamente o que este programa mostra, incluindo linhas em branco. Use um quadradinho para cada espaço, se precisar.
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		escreva("A\n")
 		escreva("\nB")
 		escreva("C\n")
@@ -516,10 +490,8 @@ Depois, faça o teste de mesa e, se puder, execute no Portugol Studio para confe
 **1.** Complete as lacunas da estrutura de um programa no Portugol Studio:
 
 ```text
-________
-{
-	________ ________()
-	{
+________ {
+	________ ________() {
 		escreva("Oi")
 	}
 ___
@@ -558,10 +530,8 @@ Pão de queijo   R$ 3,50
 **7.** Reescreva o programa abaixo usando um único comando `escreva`, sem mudar o que aparece na tela.
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		escreva("Segunda: Matemática\n")
 		escreva("Terça: Português\n")
 		escreva("Quarta: Lógica de Programação\n")
@@ -588,10 +558,8 @@ programa
 **11.** O programa do Caio abaixo tem três erros de sintaxe. Encontre os três, explique cada um e escreva o programa corrigido.
 
 ```portugol erro
-programa
-{
-	funcao início()
-	{
+programa {
+	funcao início() {
 		escreva("Placar do interclasse\n")
 		escreva("1A 3 x 2 1B\n)
 		Escreva("Fim de jogo\n")
@@ -602,10 +570,8 @@ programa
 **12.** Sem executar, faça o teste de mesa do programa abaixo e escreva a saída exata. Quantas linhas aparecem no console, contando as linhas em branco?
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		escreva("\n")
 		escreva("Bia")
 		escreva("\tCaio\n\n")

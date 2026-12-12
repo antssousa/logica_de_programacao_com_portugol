@@ -11,10 +11,8 @@ Todo programa deste apêndice foi executado no núcleo oficial do Portugol Studi
 ## A.1 Estrutura de todo programa (capítulo 2)
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		escreva("Olá, Turma 1A!\n")
 	}
 }
@@ -42,10 +40,8 @@ programa
 | `logico` | verdadeiro ou falso | `verdadeiro`, `falso` |
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		const real MEDIA_MINIMA = 6.0
 		inteiro faltas = 3
 		real nota1 = 7.5, nota2 = 8.0
@@ -84,10 +80,8 @@ Saída: `Bia (1A): verdadeiro, faltas = 3`.
 Precedência, da mais forte para a mais fraca: parênteses; `nao`; `*  /  %`; `+  -`; relacionais; `e`; `ou`. Na dúvida, use parênteses.
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		escreva(7 / 2, " ", 7 % 2, " ", 7.0 / 2, "\n")
 		escreva(2 + 3 * 4, " ", (2 + 3) * 4, "\n")
 		escreva(nao (5 > 3 e 2 > 4), "\n")
@@ -108,10 +102,8 @@ verdadeiro
 ## A.4 Entrada de dados (capítulo 5)
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		cadeia nome
 		inteiro idade
 
@@ -135,28 +127,22 @@ programa
 ## A.5 Decisões (capítulos 6, 7 e 8)
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		real media = 5.0
 		inteiro bimestre = 2
 
-		se (media >= 6.0)
-		{
+		se (media >= 6.0) {
 			escreva("Aprovado\n")
 		}
-		senao se (media >= 4.0)
-		{
+		senao se (media >= 4.0) {
 			escreva("Recuperação\n")
 		}
-		senao
-		{
+		senao {
 			escreva("Reprovado\n")
 		}
 
-		escolha (bimestre)
-		{
+		escolha (bimestre) {
 			caso 1:
 				escreva("Março a abril\n")
 				pare
@@ -185,31 +171,26 @@ Saída: `Recuperação` e `Maio a junho`.
 ## A.6 Repetições (capítulos 9, 10 e 11)
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		inteiro i, n
 
 		i = 1
-		enquanto (i <= 3)
-		{
+		enquanto (i <= 3) {
 			escreva(i, " ")
 			i++
 		}
 		escreva("| ")
 
 		n = 0
-		faca
-		{
+		faca {
 			escreva(n, " ")
 			n = n + 2
 		}
 		enquanto (n < 6)
 		escreva("| ")
 
-		para (inteiro k = 3; k >= 1; k--)
-		{
+		para (inteiro k = 3; k >= 1; k--) {
 			escreva(k, " ")
 		}
 		escreva("\n")
@@ -232,26 +213,21 @@ Saída: `1 2 3 | 0 2 4 | 3 2 1`.
 ## A.7 Vetores e matrizes (capítulos 12 e 13)
 
 ```portugol
-programa
-{
+programa {
 	inclua biblioteca Util --> u
 
-	funcao inicio()
-	{
+	funcao inicio() {
 		real notas[4] = {8.0, 9.5, 5.0, 8.7}
 		inteiro m[2][3] = {{1, 2, 3}, {4, 5, 6}}
 		real soma = 0.0
 
-		para (inteiro i = 0; i < u.numero_elementos(notas); i++)
-		{
+		para (inteiro i = 0; i < u.numero_elementos(notas); i++) {
 			soma = soma + notas[i]
 		}
 		escreva("Soma: ", soma, "\n")
 
-		para (inteiro l = 0; l < u.numero_linhas(m); l++)
-		{
-			para (inteiro c = 0; c < u.numero_colunas(m); c++)
-			{
+		para (inteiro l = 0; l < u.numero_linhas(m); l++) {
+			para (inteiro c = 0; c < u.numero_colunas(m); c++) {
 				escreva(m[l][c], " ")
 			}
 			escreva("\n")
@@ -280,10 +256,8 @@ Soma: 31.2
 ## A.8 Funções (capítulo 15)
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		inteiro biscoitos = 10
 
 		escreva(media(7.0, 8.0), "\n")
@@ -292,18 +266,15 @@ programa
 		escreva(biscoitos, "\n")
 	}
 
-	funcao real media(real a, real b)
-	{
+	funcao real media(real a, real b) {
 		retorne (a + b) / 2
 	}
 
-	funcao mostrar(cadeia texto)
-	{
+	funcao mostrar(cadeia texto) {
 		escreva("== ", texto, " ==\n")
 	}
 
-	funcao comer(inteiro &quantidade)
-	{
+	funcao comer(inteiro &quantidade) {
 		quantidade = quantidade - 1
 	}
 }
@@ -332,14 +303,12 @@ Saída:
 Inclua a biblioteca logo depois de `programa {` e chame as funções pelo apelido:
 
 ```portugol
-programa
-{
+programa {
 	inclua biblioteca Matematica --> mat
 	inclua biblioteca Texto --> tx
 	inclua biblioteca Tipos --> tp
 
-	funcao inicio()
-	{
+	funcao inicio() {
 		escreva(mat.arredondar(6.625, 1), " ", mat.potencia(2.0, 10.0), "\n")
 		escreva(tx.caixa_alta("maria clara"), " ", tx.numero_caracteres("Bia"), "\n")
 		escreva(tp.cadeia_para_inteiro("42", 10) + 1, "\n")

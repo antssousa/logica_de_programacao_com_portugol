@@ -25,10 +25,8 @@ A Bia pensou alto:
 O Caio achou que era fácil:
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		real media = 8.0
 		escreva("Aprovado\n")
 		escreva("Reprovado\n")
@@ -55,10 +53,8 @@ No capítulo 4, você viu expressões aritméticas, que resultam num número: `7
 Essas expressões se chamam expressões relacionais (ou condições), porque comparam a relação entre dois valores. O resultado delas pode ser mostrado com `escreva` ou guardado numa variável `logico` (capítulo 3):
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		real media = 8.0
 		logico aprovado
 
@@ -117,8 +113,7 @@ Os detalhes que mais causam erros:
 A estrutura `se` executa um bloco de comandos somente se a condição for verdadeira. Se for falsa, o bloco inteiro é pulado, e o programa continua depois dele.
 
 ```text
-se (condição)
-{
+se (condição) {
 	comandos executados só quando a condição é verdadeira
 }
 ```
@@ -134,17 +129,14 @@ flowchart TD
 **Exemplo 6.1 – Aviso de média baixa**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		real media
 
 		escreva("Média do aluno: ")
 		leia(media)
 
-		se (media < 5)
-		{
+		se (media < 5) {
 			escreva("Atenção: média muito baixa!\n")
 			escreva("Procure a coordenação.\n")
 		}
@@ -175,8 +167,7 @@ Fim do boletim.
 | Linha | O que faz |
 | --- | --- |
 | `leia(media)` | Recebe a média. |
-| `se (media < 5)` | Faz a pergunta "a média é menor que 5?". A condição vai **sempre entre parênteses**. |
-| `{` | Abre o bloco do `se`. |
+| `se (media < 5) {` | Faz a pergunta "a média é menor que 5?" e abre o bloco do `se`. A condição vai **sempre entre parênteses**. |
 | Os dois `escreva` de dentro | Só executam se a resposta for **sim**. |
 | `}` | Fecha o bloco do `se`. |
 | `escreva("Fim do boletim.\n")` | Está **fora** do bloco: executa sempre, com qualquer média. |
@@ -188,12 +179,10 @@ Fim do boletim.
 Muitas vezes há dois caminhos, e exatamente um deles deve ser seguido: aprovado ou reprovado, par ou ímpar. Para isso existe o `senao`, que vem logo depois do bloco do `se`:
 
 ```text
-se (condição)
-{
+se (condição) {
 	comandos quando a condição é verdadeira
 }
-senao
-{
+senao {
 	comandos quando a condição é falsa
 }
 ```
@@ -212,10 +201,8 @@ Agora o programa da Bia:
 **Exemplo 6.2 – Aprovado ou reprovado**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		const real MEDIA_MINIMA = 7.0
 		cadeia nome
 		real nota1, nota2, nota3, media
@@ -233,12 +220,10 @@ programa
 
 		// SAÍDA
 		escreva(nome, ", sua média é ", media, ".\n")
-		se (media >= MEDIA_MINIMA)
-		{
+		se (media >= MEDIA_MINIMA) {
 			escreva("Situação: APROVADO\n")
 		}
-		senao
-		{
+		senao {
 			escreva("Situação: REPROVADO\n")
 			escreva("Faltaram ", MEDIA_MINIMA - media, " pontos na média.\n")
 		}
@@ -289,21 +274,17 @@ Faltaram 1.0 pontos na média.
 **Exemplo 6.3 – Maior de dois**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		inteiro a, b, maior
 
 		leia(a)
 		leia(b)
 
-		se (a > b)
-		{
+		se (a > b) {
 			maior = a
 		}
-		senao
-		{
+		senao {
 			maior = b
 		}
 
@@ -333,10 +314,8 @@ Um bloco é um grupo de comandos entre `{` e `}`. Tudo que está dentro do bloco
 O Portugol Studio aceita um `se` sem chaves quando o bloco tem um único comando:
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		inteiro nota = 10
 		se (nota == 10)
 			escreva("Nota máxima!\n")
@@ -350,17 +329,13 @@ Mas cuidado: sem chaves, só o primeiro comando pertence ao `se`. O segundo `esc
 A indentação (o recuo) não muda o que o programa faz, mas mostra a estrutura para quem lê. Compare:
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 	inteiro idade = 15
-	se (idade >= 16)
-	{
+	se (idade >= 16) {
 	escreva("Pode votar.\n")
 	}
-	senao
-	{
+	senao {
 	escreva("Ainda não pode votar.\n")
 	}
 	}
@@ -368,17 +343,13 @@ programa
 ```
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		inteiro idade = 15
-		se (idade >= 16)
-		{
+		se (idade >= 16) {
 			escreva("Pode votar.\n")
 		}
-		senao
-		{
+		senao {
 			escreva("Ainda não pode votar.\n")
 		}
 	}
@@ -459,10 +430,8 @@ A execução 3 é o caso de empate. Ela segue pelo `senao`, mas o resultado cont
 O Caio escreveu:
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		real media = 8.0
 		se (media < 7)
 			escreva("Reprovado.\n")
@@ -489,24 +458,19 @@ O usuário digita `sim`, e o programa testa `resposta == "Sim"`.
 Sem executar, descubra o que aparece na tela quando o usuário digita `10`. E quando digita `3`?
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		inteiro x
 		leia(x)
 
-		se (x > 5)
-		{
+		se (x > 5) {
 			x = x - 5
 		}
 
-		se (x > 5)
-		{
+		se (x > 5) {
 			escreva("grande\n")
 		}
-		senao
-		{
+		senao {
 			escreva("pequeno\n")
 		}
 
@@ -534,18 +498,14 @@ a) a idade é pelo menos 16 b) a nota é menor que 5 c) o turno não é `'N'` d)
 **3.** Para o programa abaixo, diga o que aparece na tela para cada entrada: a) `12` b) `18` c) `17`
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		inteiro idade
 		leia(idade)
-		se (idade >= 18)
-		{
+		se (idade >= 18) {
 			escreva("Maior de idade\n")
 		}
-		senao
-		{
+		senao {
 			escreva("Menor de idade\n")
 		}
 	}
@@ -573,10 +533,8 @@ programa
 **11.** O programa do Caio deve mostrar `Recuperação` ou `Aprovado` e, em seguida, `Boletim emitido` para todos. A Bia olhou a indentação e disse: "`Boletim emitido` só aparece para quem foi aprovado". Faça o teste de mesa com média 8.0 e depois com média 5.0 (trocando o valor na primeira linha), diga quem tem razão e reescreva o programa com chaves.
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		real media = 8.0
 		se (media < 7)
 			escreva("Recuperação\n")

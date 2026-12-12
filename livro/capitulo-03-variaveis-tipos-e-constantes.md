@@ -27,10 +27,8 @@ A Bia pensou um pouco:
 O Caio, que estava ouvindo, resolveu adiantar o serviço e escreveu:
 
 ```portugol erro
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		nome da aluna = "Beatriz"
 		nota 1 = 6,5
 		escreva(nome da aluna)
@@ -91,10 +89,8 @@ Três detalhes que confundem no começo:
 Antes de usar uma gaveta, você precisa criá-la. Isso se chama declarar a variável: escrever o tipo e, depois, o nome.
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		cadeia nome
 		cadeia turma
 		real nota1
@@ -107,10 +103,8 @@ programa
 Variáveis do mesmo tipo podem ser declaradas na mesma linha, separadas por vírgula:
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		cadeia nome, turma
 		real nota1, nota2, nota3
 	}
@@ -156,10 +150,8 @@ Leia o `=` como "recebe": `nota1 = 6.5` se lê "nota1 recebe 6.5". É o mesmo qu
 ### Atribuindo um valor fixo
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		cadeia nome
 		real nota1
 
@@ -174,10 +166,8 @@ programa
 É muito comum declarar a variável já com um valor inicial:
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		cadeia nome = "Beatriz", turma = "1A"
 		real nota1 = 6.5, nota2 = 8.0, nota3 = 9.5
 	}
@@ -189,10 +179,8 @@ programa
 O lado direito também pode ser outra variável. Nesse caso, o valor é copiado: as duas gavetas passam a ter o mesmo conteúdo, e cada uma continua independente.
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		real notaProva = 7.5
 		real notaRecuperacao
 
@@ -226,10 +214,8 @@ Alguns valores nunca mudam durante o programa. Na escola da Bia, a média para a
 Declara-se uma constante com a palavra `const` antes do tipo, e o valor é obrigatório na declaração:
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		const real MEDIA_MINIMA = 7.0
 		const inteiro QUANTIDADE_PROVAS = 3
 
@@ -261,10 +247,8 @@ Vantagens de usar constantes:
 Para mostrar o valor de uma variável, escreva o nome dela no `escreva`, sem aspas:
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		cadeia nome = "Beatriz"
 		escreva(nome)
 		escreva("\n")
@@ -285,10 +269,8 @@ Como você viu no capítulo 2, o `escreva` aceita vários itens separados por v�
 **Exemplo 3.1 – Ficha da aluna**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		// Dados da aluna
 		cadeia nome = "Beatriz Souza"
 		cadeia turma = "1A"
@@ -345,10 +327,8 @@ O lado direito de uma atribuição também pode ser uma conta. Você vai estudar
 **Exemplo 3.2 – Idade pelo ano de nascimento**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		inteiro anoAtual = 2026
 		inteiro anoNascimento = 2011
 		inteiro idade
@@ -385,10 +365,8 @@ Agora há variáveis, e o teste de mesa volta a ser como o do capítulo 1: uma c
 ### Teste 1 – Sequência de atribuições
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		inteiro a = 4
 		inteiro b
 		b = a
@@ -418,10 +396,8 @@ Dois momentos importantes:
 A professora Helena digitou as notas trocadas: `nota1` ficou com a nota da segunda prova e `nota2` com a da primeira. O Caio tentou corrigir assim:
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		real nota1 = 9.0
 		real nota2 = 6.0
 		nota1 = nota2
@@ -442,10 +418,8 @@ programa
 O 9.0 sumiu! No passo 3, ele foi substituído por 6.0, e não há mais nenhuma gaveta que se lembre dele. A Bia resolveu com uma variável auxiliar, que guarda uma cópia antes de o valor ser perdido. É como trocar o conteúdo de dois copos: você precisa de um terceiro copo vazio.
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		real nota1 = 9.0
 		real nota2 = 6.0
 		real aux
@@ -523,10 +497,8 @@ Mesmo com o nome certo, `nomeDaAluna = "Beatriz"` sozinho é erro: a gaveta não
 Sem executar, descubra o que este programa mostra. Faça o teste de mesa no caderno.
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		inteiro x = 1, y = 2, z = 3
 		x = y
 		y = z
@@ -588,10 +560,8 @@ Disponível: verdadeiro
 **9.** Faça o teste de mesa do programa abaixo e escreva a saída.
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		cadeia jogador = "Caio"
 		inteiro gols = 2
 		jogador = "Bia"
@@ -618,10 +588,8 @@ a = a - b
 **13.** O programa abaixo deveria mostrar `Bia tem 15 anos e média 8.0`, mas tem quatro erros. Encontre-os e corrija.
 
 ```portugol erro
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		cadeia nome = Bia
 		inteiro idade = "15"
 		real média = 8,0

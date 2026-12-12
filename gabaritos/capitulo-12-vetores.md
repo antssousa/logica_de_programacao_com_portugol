@@ -29,26 +29,21 @@ O laço vai só até a metade porque cada volta troca dois elementos, um do come
 **5.**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		const inteiro N = 8
 		inteiro v[N]
 		inteiro soma, pares
 
-		para (inteiro i = 0; i < N; i++)
-		{
+		para (inteiro i = 0; i < N; i++) {
 			leia(v[i])
 		}
 
 		soma = 0
 		pares = 0
-		para (inteiro i = 0; i < N; i++)
-		{
+		para (inteiro i = 0; i < N; i++) {
 			soma = soma + v[i]
-			se (v[i] % 2 == 0)
-			{
+			se (v[i] % 2 == 0) {
 				pares++
 			}
 		}
@@ -56,8 +51,7 @@ programa
 		escreva("Pares: ", pares, "\n")
 
 		escreva("Índices pares: ")
-		para (inteiro i = 0; i < N; i += 2)
-		{
+		para (inteiro i = 0; i < N; i += 2) {
 			escreva(v[i], " ")
 		}
 		escreva("\n")
@@ -70,17 +64,14 @@ Comentário: repare na diferença entre "números pares" (`v[i] % 2 == 0`, olha 
 **6.**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		const inteiro DIAS = 7
 		real temperaturas[DIAS]
 		real soma, media
 
 		soma = 0.0
-		para (inteiro i = 0; i < DIAS; i++)
-		{
+		para (inteiro i = 0; i < DIAS; i++) {
 			escreva("Temperatura do dia ", i + 1, ": ")
 			leia(temperaturas[i])
 			soma = soma + temperaturas[i]
@@ -88,10 +79,8 @@ programa
 		media = soma / DIAS
 
 		escreva("Média: ", media, "\n")
-		para (inteiro i = 0; i < DIAS; i++)
-		{
-			se (temperaturas[i] < media)
-			{
+		para (inteiro i = 0; i < DIAS; i++) {
+			se (temperaturas[i] < media) {
 				escreva("Dia ", i + 1, ": ", temperaturas[i], "\n")
 			}
 		}
@@ -104,17 +93,14 @@ Comentário: a soma pode ser feita no mesmo laço da leitura. O que não pode é
 **7.**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		const inteiro N = 6
 		cadeia nomes[N]
 		cadeia procurado
 		inteiro posicao
 
-		para (inteiro i = 0; i < N; i++)
-		{
+		para (inteiro i = 0; i < N; i++) {
 			escreva("Nome ", i + 1, ": ")
 			leia(nomes[i])
 		}
@@ -123,20 +109,16 @@ programa
 		leia(procurado)
 
 		posicao = -1
-		para (inteiro i = 0; i < N; i++)
-		{
-			se (nomes[i] == procurado e posicao == -1)
-			{
+		para (inteiro i = 0; i < N; i++) {
+			se (nomes[i] == procurado e posicao == -1) {
 				posicao = i
 			}
 		}
 
-		se (posicao != -1)
-		{
+		se (posicao != -1) {
 			escreva("Encontrado na posição ", posicao + 1, "\n")
 		}
-		senao
-		{
+		senao {
 			escreva("Não encontrado\n")
 		}
 	}
@@ -146,31 +128,25 @@ programa
 **8.**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		const inteiro N = 5
 		cadeia nomes[N]
 		real medias[N]
 
-		para (inteiro i = 0; i < N; i++)
-		{
+		para (inteiro i = 0; i < N; i++) {
 			escreva("Nome: ")
 			leia(nomes[i])
 			escreva("Média: ")
 			leia(medias[i])
 		}
 
-		para (inteiro i = 0; i < N; i++)
-		{
+		para (inteiro i = 0; i < N; i++) {
 			escreva(nomes[i], ": ")
-			se (medias[i] >= 7)
-			{
+			se (medias[i] >= 7) {
 				escreva("Aprovado\n")
 			}
-			senao
-			{
+			senao {
 				escreva("Recuperação\n")
 			}
 		}
@@ -181,20 +157,16 @@ programa
 **9.**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		const inteiro N = 10
 		inteiro v[N]
 
-		para (inteiro i = 0; i < N; i++)
-		{
+		para (inteiro i = 0; i < N; i++) {
 			leia(v[i])
 		}
 
-		para (inteiro i = N - 1; i >= 0; i--)
-		{
+		para (inteiro i = N - 1; i >= 0; i--) {
 			escreva(v[i], " ")
 		}
 		escreva("\n")
@@ -207,34 +179,27 @@ Comentário: o vetor não muda; só a ordem em que é percorrido. O laço começ
 **10.**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		const inteiro N = 10
 		inteiro v[N]
 		inteiro diferentes
 		logico repetido
 
-		para (inteiro i = 0; i < N; i++)
-		{
+		para (inteiro i = 0; i < N; i++) {
 			leia(v[i])
 		}
 
 		diferentes = 0
-		para (inteiro i = 0; i < N; i++)
-		{
+		para (inteiro i = 0; i < N; i++) {
 			// v[i] já apareceu antes da posição i?
 			repetido = falso
-			para (inteiro j = 0; j < i; j++)
-			{
-				se (v[j] == v[i])
-				{
+			para (inteiro j = 0; j < i; j++) {
+				se (v[j] == v[i]) {
 					repetido = verdadeiro
 				}
 			}
-			se (nao repetido)
-			{
+			se (nao repetido) {
 				diferentes++
 			}
 		}
@@ -249,32 +214,25 @@ Comentário: cada número é contado só na sua primeira aparição. O laço de 
 **11.**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		inteiro faces[7]
 		inteiro resultado
 
-		para (inteiro f = 0; f <= 6; f++)
-		{
+		para (inteiro f = 0; f <= 6; f++) {
 			faces[f] = 0
 		}
 
-		para (inteiro lancamento = 1; lancamento <= 20; lancamento++)
-		{
+		para (inteiro lancamento = 1; lancamento <= 20; lancamento++) {
 			leia(resultado)
-			se (resultado >= 1 e resultado <= 6)
-			{
+			se (resultado >= 1 e resultado <= 6) {
 				faces[resultado]++
 			}
 		}
 
-		para (inteiro f = 1; f <= 6; f++)
-		{
+		para (inteiro f = 1; f <= 6; f++) {
 			escreva(f, ": ")
-			para (inteiro k = 1; k <= faces[f]; k++)
-			{
+			para (inteiro k = 1; k <= faces[f]; k++) {
 				escreva("*")
 			}
 			escreva("\n")
@@ -288,29 +246,23 @@ Comentário: o vetor tem 7 posições para que o índice seja a própria face (1
 **12.**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		const inteiro N = 5
 		inteiro a[N], b[N], c[N]
 
-		para (inteiro i = 0; i < N; i++)
-		{
+		para (inteiro i = 0; i < N; i++) {
 			leia(a[i])
 		}
-		para (inteiro i = 0; i < N; i++)
-		{
+		para (inteiro i = 0; i < N; i++) {
 			leia(b[i])
 		}
 
-		para (inteiro i = 0; i < N; i++)
-		{
+		para (inteiro i = 0; i < N; i++) {
 			c[i] = a[i] + b[i]
 		}
 
-		para (inteiro i = 0; i < N; i++)
-		{
+		para (inteiro i = 0; i < N; i++) {
 			escreva(a[i], " + ", b[i], " = ", c[i], "\n")
 		}
 	}
@@ -320,27 +272,21 @@ programa
 **13.**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		const inteiro N = 8
 		real notas[N]
 		real aux
 		inteiro posMenor
 
-		para (inteiro i = 0; i < N; i++)
-		{
+		para (inteiro i = 0; i < N; i++) {
 			leia(notas[i])
 		}
 
-		para (inteiro i = 0; i < N - 1; i++)
-		{
+		para (inteiro i = 0; i < N - 1; i++) {
 			posMenor = i
-			para (inteiro j = i + 1; j < N; j++)
-			{
-				se (notas[j] < notas[posMenor])
-				{
+			para (inteiro j = i + 1; j < N; j++) {
+				se (notas[j] < notas[posMenor]) {
 					posMenor = j
 				}
 			}
@@ -349,8 +295,7 @@ programa
 			notas[posMenor] = aux
 		}
 
-		para (inteiro i = 0; i < N; i++)
-		{
+		para (inteiro i = 0; i < N; i++) {
 			escreva(notas[i], " ")
 		}
 		escreva("\n")
@@ -374,10 +319,8 @@ Comentário: o mesmo código ordena 8 ou 8000 notas; basta mudar `N`. Compare co
 **Problema 1.**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		const inteiro MAX_CANDIDATOS = 10
 		inteiro votos[MAX_CANDIDATOS + 1]
 		inteiro C, V, voto, vencedor
@@ -385,25 +328,20 @@ programa
 		leia(C)
 		leia(V)
 
-		para (inteiro k = 0; k <= MAX_CANDIDATOS; k++)
-		{
+		para (inteiro k = 0; k <= MAX_CANDIDATOS; k++) {
 			votos[k] = 0
 		}
 
-		para (inteiro i = 1; i <= V; i++)
-		{
+		para (inteiro i = 1; i <= V; i++) {
 			leia(voto)
-			se (voto >= 1 e voto <= C)
-			{
+			se (voto >= 1 e voto <= C) {
 				votos[voto]++
 			}
 		}
 
 		vencedor = 1
-		para (inteiro k = 2; k <= C; k++)
-		{
-			se (votos[k] > votos[vencedor])
-			{
+		para (inteiro k = 2; k <= C; k++) {
+			se (votos[k] > votos[vencedor]) {
 				vencedor = k
 			}
 		}
@@ -430,25 +368,20 @@ Depois, a busca do maior: começa com o candidato 1 (2 votos); o 2 tem 3 > 2 e a
 **Problema 2.**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		const inteiro MAX = 100
 		inteiro v[MAX]
 		inteiro N
 
 		leia(N)
-		para (inteiro i = 0; i < N; i++)
-		{
+		para (inteiro i = 0; i < N; i++) {
 			leia(v[i])
 		}
 
-		para (inteiro i = N - 1; i >= 0; i--)
-		{
+		para (inteiro i = N - 1; i >= 0; i--) {
 			escreva(v[i])
-			se (i > 0)
-			{
+			se (i > 0) {
 				escreva(" ")
 			}
 		}
@@ -471,10 +404,8 @@ Comentário: dois detalhes de olimpíada. O vetor tem o tamanho máximo (100), m
 **Problema 3.**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		const inteiro MAX = 100
 		cadeia nomes[MAX]
 		inteiro tempos[MAX]
@@ -484,8 +415,7 @@ programa
 
 		leia(N)
 		soma = 0
-		para (inteiro i = 0; i < N; i++)
-		{
+		para (inteiro i = 0; i < N; i++) {
 			leia(nomes[i])
 			leia(tempos[i])
 			soma = soma + tempos[i]
@@ -493,17 +423,14 @@ programa
 		media = soma * 1.0 / N
 
 		alguem = falso
-		para (inteiro i = 0; i < N; i++)
-		{
-			se (tempos[i] > media)
-			{
+		para (inteiro i = 0; i < N; i++) {
+			se (tempos[i] > media) {
 				escreva(nomes[i], "\n")
 				alguem = verdadeiro
 			}
 		}
 
-		se (nao alguem)
-		{
+		se (nao alguem) {
 			escreva("ninguem\n")
 		}
 	}

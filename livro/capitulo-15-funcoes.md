@@ -44,8 +44,7 @@ Dividir o programa em funções traz quatro vantagens:
 ## 15.2 Função sem parâmetro e sem retorno
 
 ```text
-funcao nomeDaFuncao()
-{
+funcao nomeDaFuncao() {
 	comandos
 }
 ```
@@ -53,18 +52,15 @@ funcao nomeDaFuncao()
 **Exemplo 15.1 – Um cabeçalho que se repete**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		mostrarCabecalho()
 		escreva("Relatório de notas\n")
 		mostrarCabecalho()
 		escreva("Relatório de frequência\n")
 	}
 
-	funcao mostrarCabecalho()
-	{
+	funcao mostrarCabecalho() {
 		escreva("==============================\n")
 		escreva("  SISTEMA DE NOTAS - TURMA 1A\n")
 		escreva("==============================\n")
@@ -106,19 +102,15 @@ Uma função fica muito mais útil quando recebe valores para trabalhar. Esses v
 **Exemplo 15.2 – Uma linha de qualquer tamanho**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		desenharLinha(10, '*')
 		escreva("Boletim\n")
 		desenharLinha(20, '-')
 	}
 
-	funcao desenharLinha(inteiro tamanho, caracter simbolo)
-	{
-		para (inteiro i = 1; i <= tamanho; i++)
-		{
+	funcao desenharLinha(inteiro tamanho, caracter simbolo) {
+		para (inteiro i = 1; i <= tamanho; i++) {
 			escreva(simbolo)
 		}
 		escreva("\n")
@@ -150,8 +142,7 @@ Boletim
 Algumas funções calculam um resultado e o devolvem para quem chamou, como `mat.arredondar`. Para isso, a função declara o tipo do valor que devolve e usa o comando `retorne`.
 
 ```text
-funcao tipo nomeDaFuncao(parâmetros)
-{
+funcao tipo nomeDaFuncao(parâmetros) {
 	comandos
 	retorne valor
 }
@@ -160,12 +151,10 @@ funcao tipo nomeDaFuncao(parâmetros)
 **Exemplo 15.3 – O Sistema de Notas reorganizado**
 
 ```portugol
-programa
-{
+programa {
 	const real MEDIA_MINIMA = 7.0
 
-	funcao inicio()
-	{
+	funcao inicio() {
 		real n1, n2, n3, media
 
 		n1 = lerNotaValida(1)
@@ -177,11 +166,9 @@ programa
 		mostrarSituacao(media)
 	}
 
-	funcao real lerNotaValida(inteiro numero)
-	{
+	funcao real lerNotaValida(inteiro numero) {
 		real nota
-		faca
-		{
+		faca {
 			escreva("Nota ", numero, " (0 a 10): ")
 			leia(nota)
 		}
@@ -189,20 +176,16 @@ programa
 		retorne nota
 	}
 
-	funcao real calcularMedia(real a, real b, real c)
-	{
+	funcao real calcularMedia(real a, real b, real c) {
 		retorne (a + b + c) / 3
 	}
 
-	funcao mostrarSituacao(real media)
-	{
+	funcao mostrarSituacao(real media) {
 		escreva("Média: ", media, "\n")
-		se (media >= MEDIA_MINIMA)
-		{
+		se (media >= MEDIA_MINIMA) {
 			escreva("Aprovado\n")
 		}
-		senao
-		{
+		senao {
 			escreva("Reprovado\n")
 		}
 	}
@@ -243,21 +226,16 @@ Agora, a `inicio` lê como um resumo do programa: lê três notas válidas, calc
 **Exemplo 15.4 – Função lógica**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
-		para (inteiro ano = 2024; ano <= 2028; ano++)
-		{
-			se (ehBissexto(ano))
-			{
+programa {
+	funcao inicio() {
+		para (inteiro ano = 2024; ano <= 2028; ano++) {
+			se (ehBissexto(ano)) {
 				escreva(ano, " é bissexto\n")
 			}
 		}
 	}
 
-	funcao logico ehBissexto(inteiro ano)
-	{
+	funcao logico ehBissexto(inteiro ano) {
 		retorne (ano % 4 == 0 e ano % 100 != 0) ou ano % 400 == 0
 	}
 }
@@ -281,20 +259,17 @@ No Exemplo 15.3, `n1` é local da `inicio`, e `nota` é local da `lerNotaValida`
 **Exemplo 15.5 – Um contador global**
 
 ```portugol
-programa
-{
+programa {
 	inteiro notasLancadas = 0
 
-	funcao inicio()
-	{
+	funcao inicio() {
 		lancarNota(8.0)
 		lancarNota(6.5)
 		lancarNota(9.0)
 		escreva("Total de notas lançadas: ", notasLancadas, "\n")
 	}
 
-	funcao lancarNota(real nota)
-	{
+	funcao lancarNota(real nota) {
 		notasLancadas++
 		escreva("Nota ", notasLancadas, ": ", nota, "\n")
 	}
@@ -331,10 +306,8 @@ Com um `&` antes do nome do parâmetro, a passagem é por referência: o parâme
 A Bia e o Caio dividem um pote de biscoitos. Cada um tem sua forma de "comer 3 biscoitos":
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		inteiro pote
 
 		pote = 10
@@ -346,14 +319,12 @@ programa
 		escreva("Depois de comerPorReferencia: ", pote, " biscoitos\n")
 	}
 
-	funcao comerPorValor(inteiro biscoitos)
-	{
+	funcao comerPorValor(inteiro biscoitos) {
 		biscoitos = biscoitos - 3
 		escreva("Dentro de comerPorValor: ", biscoitos, "\n")
 	}
 
-	funcao comerPorReferencia(inteiro &biscoitos)
-	{
+	funcao comerPorReferencia(inteiro &biscoitos) {
 		biscoitos = biscoitos - 3
 		escreva("Dentro de comerPorReferencia: ", biscoitos, "\n")
 	}
@@ -395,12 +366,10 @@ Um vetor é declarado como parâmetro com colchetes vazios: `real notas[]`. Como
 **Exemplo 15.7 – Funções que trabalham com o vetor de notas**
 
 ```portugol
-programa
-{
+programa {
 	inclua biblioteca Matematica --> mat
 
-	funcao inicio()
-	{
+	funcao inicio() {
 		const inteiro N = 5
 		real notas[N] = {8.0, 5.0, 9.0, 6.0, 7.0}
 
@@ -410,33 +379,26 @@ programa
 		arredondarTodas(notas, N)
 	}
 
-	funcao real mediaDoVetor(real v[], inteiro tamanho)
-	{
+	funcao real mediaDoVetor(real v[], inteiro tamanho) {
 		real soma = 0.0
-		para (inteiro i = 0; i < tamanho; i++)
-		{
+		para (inteiro i = 0; i < tamanho; i++) {
 			soma = soma + v[i]
 		}
 		retorne soma / tamanho
 	}
 
-	funcao real maiorDoVetor(real v[], inteiro tamanho)
-	{
+	funcao real maiorDoVetor(real v[], inteiro tamanho) {
 		real maior = v[0]
-		para (inteiro i = 1; i < tamanho; i++)
-		{
-			se (v[i] > maior)
-			{
+		para (inteiro i = 1; i < tamanho; i++) {
+			se (v[i] > maior) {
 				maior = v[i]
 			}
 		}
 		retorne maior
 	}
 
-	funcao arredondarTodas(real v[], inteiro tamanho)
-	{
-		para (inteiro i = 0; i < tamanho; i++)
-		{
+	funcao arredondarTodas(real v[], inteiro tamanho) {
+		para (inteiro i = 0; i < tamanho; i++) {
 			v[i] = mat.arredondar(v[i], 0)
 			escreva(v[i], " ")
 		}
@@ -491,8 +453,7 @@ Repare em três coisas: cada chamada de `lerNotaValida` tem o seu `nota`, que na
 A função `trocar` do Problema 3 deste capítulo, chamada como `trocar(x, y)` com `x = 5` e `y = 2`:
 
 ```text
-funcao trocar(inteiro &a, inteiro &b)
-{
+funcao trocar(inteiro &a, inteiro &b) {
 	inteiro aux = a
 	a = b
 	b = aux
@@ -560,22 +521,18 @@ Todas as variáveis globais, nenhuma passagem de parâmetro: as funções ficam 
 O que o programa abaixo mostra? Faça o teste de mesa com a pilha de chamadas.
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		inteiro x = 3
 		escreva(f(x), " ", x, "\n")
 	}
 
-	funcao inteiro f(inteiro x)
-	{
+	funcao inteiro f(inteiro x) {
 		x = x + 1
 		retorne g(x) * 2
 	}
 
-	funcao inteiro g(inteiro x)
-	{
+	funcao inteiro g(inteiro x) {
 		retorne x + 10
 	}
 }
@@ -598,19 +555,16 @@ a) `funcao inteiro quadrado(inteiro n) { escreva(n * n) }` b) chamar `area(5.0)`
 **3.** Diga o que é mostrado:
 
 ```portugol
-programa
-{
+programa {
 	inteiro total = 0
 
-	funcao inicio()
-	{
+	funcao inicio() {
 		somar(5)
 		somar(3)
 		escreva(total, "\n")
 	}
 
-	funcao somar(inteiro valor)
-	{
+	funcao somar(inteiro valor) {
 		total = total + valor
 	}
 }

@@ -33,18 +33,15 @@ Saída: `1 3 9 27`.
 **5.**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		inteiro numero, i
 
 		escreva("Tabuada do: ")
 		leia(numero)
 
 		i = 1
-		enquanto (i <= 10)
-		{
+		enquanto (i <= 10) {
 			escreva(numero, " x ", i, " = ", numero * i, "\n")
 			i++
 		}
@@ -55,24 +52,19 @@ programa
 **6.**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		inteiro numero, pares, impares
 
 		pares = 0
 		impares = 0
 
 		leia(numero)
-		enquanto (numero != 0)
-		{
-			se (numero % 2 == 0)
-			{
+		enquanto (numero != 0) {
+			se (numero % 2 == 0) {
 				pares++
 			}
-			senao
-			{
+			senao {
 				impares++
 			}
 			leia(numero)
@@ -87,10 +79,8 @@ programa
 **7.**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		real venda, total
 		inteiro vendas
 
@@ -99,8 +89,7 @@ programa
 
 		escreva("Venda (0 para fechar): ")
 		leia(venda)
-		enquanto (venda != 0)
-		{
+		enquanto (venda != 0) {
 			total = total + venda
 			vendas++
 			escreva("Venda (0 para fechar): ")
@@ -109,8 +98,7 @@ programa
 
 		escreva("Total: R$ ", total, "\n")
 		escreva("Vendas: ", vendas, "\n")
-		se (vendas > 0)
-		{
+		se (vendas > 0) {
 			escreva("Média por venda: R$ ", total / vendas, "\n")
 		}
 	}
@@ -120,10 +108,8 @@ programa
 **8.**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		real media
 		inteiro aprovados, recuperacao, reprovados
 
@@ -132,18 +118,14 @@ programa
 		reprovados = 0
 
 		leia(media)
-		enquanto (media != -1)
-		{
-			se (media >= 7)
-			{
+		enquanto (media != -1) {
+			se (media >= 7) {
 				aprovados++
 			}
-			senao se (media >= 5)
-			{
+			senao se (media >= 5) {
 				recuperacao++
 			}
-			senao
-			{
+			senao {
 				reprovados++
 			}
 			leia(media)
@@ -161,18 +143,15 @@ Comentário: aqui o capítulo 7 (`senao se`) aparece dentro do laço. Três cont
 **9.**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		inteiro N, i, soma
 
 		leia(N)
 
 		soma = 0
 		i = 1
-		enquanto (i <= N)
-		{
+		enquanto (i <= N) {
 			soma = soma + i
 			i++
 		}
@@ -187,30 +166,24 @@ programa
 **10.**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		real nota, maior
 
 		leia(nota)
 		maior = nota
 
-		enquanto (nota != -1)
-		{
-			se (nota > maior)
-			{
+		enquanto (nota != -1) {
+			se (nota > maior) {
 				maior = nota
 			}
 			leia(nota)
 		}
 
-		se (maior != -1)
-		{
+		se (maior != -1) {
 			escreva("Maior nota: ", maior, "\n")
 		}
-		senao
-		{
+		senao {
 			escreva("Nenhuma nota digitada.\n")
 		}
 	}
@@ -230,10 +203,8 @@ Comentário: `maior` começa com a primeira nota, e não com 0. Se começasse co
 **11.**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		real valor, desejado
 		inteiro meses
 
@@ -243,8 +214,7 @@ programa
 		leia(desejado)
 
 		meses = 0
-		enquanto (valor < desejado)
-		{
+		enquanto (valor < desejado) {
 			valor = valor * 1.01
 			meses++
 		}
@@ -259,31 +229,25 @@ Comentário: aqui não se sabe de antemão quantas voltas serão: é exatamente 
 **12.**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		real media
 		logico todosAprovados
 
 		todosAprovados = verdadeiro
 
 		leia(media)
-		enquanto (media != -1)
-		{
-			se (media < 7)
-			{
+		enquanto (media != -1) {
+			se (media < 7) {
 				todosAprovados = falso
 			}
 			leia(media)
 		}
 
-		se (todosAprovados)
-		{
+		se (todosAprovados) {
 			escreva("Todos aprovados\n")
 		}
-		senao
-		{
+		senao {
 			escreva("Há alunos abaixo da média\n")
 		}
 	}
@@ -295,16 +259,13 @@ Comentário: a flag começa verdadeira ("até prova em contrário, todos passara
 **13.**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		inteiro n
 
 		leia(n)
 
-		enquanto (n > 0)
-		{
+		enquanto (n > 0) {
 			escreva(n % 10, "\n")
 			n = n / 10
 		}
@@ -324,16 +285,13 @@ programa
 **Problema 1.**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		inteiro V, soma
 
 		soma = 0
 		leia(V)
-		enquanto (V != 0)
-		{
+		enquanto (V != 0) {
 			soma = soma + V
 			leia(V)
 		}
@@ -358,23 +316,18 @@ Saída: `60`. No exemplo 3, o primeiro valor já é 0: o laço não executa nenh
 **Problema 2.**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		inteiro N, passos
 
 		leia(N)
 
 		passos = 0
-		enquanto (N != 1)
-		{
-			se (N % 2 == 0)
-			{
+		enquanto (N != 1) {
+			se (N % 2 == 0) {
 				N = N / 2
 			}
-			senao
-			{
+			senao {
 				N = 3 * N + 1
 			}
 			passos++
@@ -405,10 +358,8 @@ Saída: `8`. Com N = 1, a condição já começa falsa, e a saída é `0`.
 **Problema 3.**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		inteiro N, quantidade, soma
 
 		leia(N)
@@ -416,13 +367,11 @@ programa
 		quantidade = 0
 		soma = 0
 
-		se (N == 0)
-		{
+		se (N == 0) {
 			quantidade = 1
 		}
 
-		enquanto (N > 0)
-		{
+		enquanto (N > 0) {
 			soma = soma + N % 10
 			quantidade++
 			N = N / 10

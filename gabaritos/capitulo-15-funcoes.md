@@ -23,18 +23,14 @@ Três variáveis diferentes se chamam `x`, uma em cada função. O `x = x + 1` d
 **5.**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
-		para (inteiro c = 0; c <= 40; c += 5)
-		{
+programa {
+	funcao inicio() {
+		para (inteiro c = 0; c <= 40; c += 5) {
 			escreva(c, " °C = ", celsiusParaFahrenheit(c), " °F\n")
 		}
 	}
 
-	funcao real celsiusParaFahrenheit(real c)
-	{
+	funcao real celsiusParaFahrenheit(real c) {
 		retorne c * 9 / 5 + 32
 	}
 }
@@ -45,30 +41,22 @@ Comentário: o `c` do `para` é `inteiro`, e o parâmetro é `real`: o Portugol 
 **6.**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
-		para (inteiro n = 1; n <= 50; n++)
-		{
-			se (ehPrimo(n))
-			{
+programa {
+	funcao inicio() {
+		para (inteiro n = 1; n <= 50; n++) {
+			se (ehPrimo(n)) {
 				escreva(n, " ")
 			}
 		}
 		escreva("\n")
 	}
 
-	funcao logico ehPrimo(inteiro n)
-	{
-		se (n < 2)
-		{
+	funcao logico ehPrimo(inteiro n) {
+		se (n < 2) {
 			retorne falso
 		}
-		para (inteiro d = 2; d * d <= n; d++)
-		{
-			se (n % d == 0)
-			{
+		para (inteiro d = 2; d * d <= n; d++) {
+			se (n % d == 0) {
 				retorne falso
 			}
 		}
@@ -82,24 +70,20 @@ Comentário: o `retorne` dentro do laço encerra a função assim que um divisor
 **7.**
 
 ```portugol
-programa
-{
+programa {
 	inclua biblioteca Texto --> tx
 
-	funcao inicio()
-	{
+	funcao inicio() {
 		cadeia frase, melhor
 		inteiro maiorQtd, qtd
 
 		maiorQtd = -1
 		melhor = ""
-		para (inteiro i = 1; i <= 3; i++)
-		{
+		para (inteiro i = 1; i <= 3; i++) {
 			escreva("Frase ", i, ": ")
 			leia(frase)
 			qtd = contarVogais(frase)
-			se (qtd > maiorQtd)
-			{
+			se (qtd > maiorQtd) {
 				maiorQtd = qtd
 				melhor = frase
 			}
@@ -108,16 +92,13 @@ programa
 		escreva("Mais vogais (", maiorQtd, "): ", melhor, "\n")
 	}
 
-	funcao inteiro contarVogais(cadeia frase)
-	{
+	funcao inteiro contarVogais(cadeia frase) {
 		inteiro vogais = 0
 		caracter c
 		cadeia f = tx.caixa_baixa(frase)
-		para (inteiro i = 0; i < tx.numero_caracteres(f); i++)
-		{
+		para (inteiro i = 0; i < tx.numero_caracteres(f); i++) {
 			c = tx.obter_caracter(f, i)
-			se (c == 'a' ou c == 'e' ou c == 'i' ou c == 'o' ou c == 'u')
-			{
+			se (c == 'a' ou c == 'e' ou c == 'i' ou c == 'o' ou c == 'u') {
 				vogais++
 			}
 		}
@@ -129,10 +110,8 @@ programa
 **8.**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		inteiro dia, mes, ano
 
 		dia = lerInteiroEntre(1, 31)
@@ -142,11 +121,9 @@ programa
 		escreva("Data: ", dia, "/", mes, "/", ano, "\n")
 	}
 
-	funcao inteiro lerInteiroEntre(inteiro minimo, inteiro maximo)
-	{
+	funcao inteiro lerInteiroEntre(inteiro minimo, inteiro maximo) {
 		inteiro valor
-		faca
-		{
+		faca {
 			escreva("Valor (", minimo, " a ", maximo, "): ")
 			leia(valor)
 		}
@@ -159,10 +136,8 @@ programa
 **9.**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		real a = 0.0
 		real b = 0.0
 
@@ -170,16 +145,14 @@ programa
 		escreva("Média: ", media(a, b), "\n")
 	}
 
-	funcao lerDuasNotas(real &n1, real &n2)
-	{
+	funcao lerDuasNotas(real &n1, real &n2) {
 		escreva("Nota 1: ")
 		leia(n1)
 		escreva("Nota 2: ")
 		leia(n2)
 	}
 
-	funcao real media(real a, real b)
-	{
+	funcao real media(real a, real b) {
 		retorne (a + b) / 2
 	}
 }
@@ -190,32 +163,26 @@ Comentário: uma função só pode `retorne` um valor. Para "devolver" dois, usa
 **10.**
 
 ```portugol
-programa
-{
+programa {
 	inclua biblioteca Matematica --> mat
 
-	funcao inicio()
-	{
+	funcao inicio() {
 		real notas[4] = {6.0, 8.0, 10.0, 4.0}
 		escreva("Desvio médio: ", desvioDaMedia(notas, 4), "\n")
 	}
 
-	funcao real mediaDoVetor(real v[], inteiro tamanho)
-	{
+	funcao real mediaDoVetor(real v[], inteiro tamanho) {
 		real soma = 0.0
-		para (inteiro i = 0; i < tamanho; i++)
-		{
+		para (inteiro i = 0; i < tamanho; i++) {
 			soma = soma + v[i]
 		}
 		retorne soma / tamanho
 	}
 
-	funcao real desvioDaMedia(real v[], inteiro tamanho)
-	{
+	funcao real desvioDaMedia(real v[], inteiro tamanho) {
 		real media = mediaDoVetor(v, tamanho)
 		real soma = 0.0
-		para (inteiro i = 0; i < tamanho; i++)
-		{
+		para (inteiro i = 0; i < tamanho; i++) {
 			soma = soma + mat.valor_absoluto(v[i] - media)
 		}
 		retorne soma / tamanho
@@ -228,31 +195,24 @@ Com as notas 6, 8, 10 e 4 (média 7), as distâncias são 1, 1, 3 e 3, e o desvi
 **11.**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		inteiro v[8] = {7, 3, 9, 1, 8, 2, 6, 5}
 
 		ordenarVetor(v, 8)
 
-		para (inteiro i = 0; i < 8; i++)
-		{
+		para (inteiro i = 0; i < 8; i++) {
 			escreva(v[i], " ")
 		}
 		escreva("\n")
 	}
 
-	funcao ordenarVetor(inteiro v[], inteiro tamanho)
-	{
+	funcao ordenarVetor(inteiro v[], inteiro tamanho) {
 		inteiro posMenor
-		para (inteiro i = 0; i < tamanho - 1; i++)
-		{
+		para (inteiro i = 0; i < tamanho - 1; i++) {
 			posMenor = i
-			para (inteiro j = i + 1; j < tamanho; j++)
-			{
-				se (v[j] < v[posMenor])
-				{
+			para (inteiro j = i + 1; j < tamanho; j++) {
+				se (v[j] < v[posMenor]) {
 					posMenor = j
 				}
 			}
@@ -260,8 +220,7 @@ programa
 		}
 	}
 
-	funcao trocarPosicoes(inteiro v[], inteiro i, inteiro j)
-	{
+	funcao trocarPosicoes(inteiro v[], inteiro i, inteiro j) {
 		inteiro aux = v[i]
 		v[i] = v[j]
 		v[j] = aux
@@ -274,19 +233,15 @@ Saída: `1 2 3 5 6 7 8 9`. Comentário: por que não usar a função `trocar(int
 **12.**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		inteiro opcao
 		inteiro quantidade = 0
 		real soma = 0.0
 
-		faca
-		{
+		faca {
 			opcao = mostrarMenuELerOpcao()
-			escolha (opcao)
-			{
+			escolha (opcao) {
 				caso 1:
 					soma = soma + lerNotaValida()
 					quantidade++
@@ -304,8 +259,7 @@ programa
 		enquanto (opcao != 0)
 	}
 
-	funcao inteiro mostrarMenuELerOpcao()
-	{
+	funcao inteiro mostrarMenuELerOpcao() {
 		inteiro opcao
 		escreva("1 - Lançar nota\n")
 		escreva("2 - Ver média da turma\n")
@@ -315,11 +269,9 @@ programa
 		retorne opcao
 	}
 
-	funcao real lerNotaValida()
-	{
+	funcao real lerNotaValida() {
 		real nota
-		faca
-		{
+		faca {
 			escreva("Nota (0 a 10): ")
 			leia(nota)
 		}
@@ -327,14 +279,11 @@ programa
 		retorne nota
 	}
 
-	funcao mostrarMedia(real soma, inteiro quantidade)
-	{
-		se (quantidade > 0)
-		{
+	funcao mostrarMedia(real soma, inteiro quantidade) {
+		se (quantidade > 0) {
 			escreva("Média da turma: ", soma / quantidade, "\n")
 		}
-		senao
-		{
+		senao {
 			escreva("Nenhuma nota lançada ainda.\n")
 		}
 	}
@@ -346,18 +295,14 @@ Comentário: compare com o Exemplo 10.3. O comportamento é o mesmo, mas a `inic
 **13.**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		escreva("mmc(12, 18) = ", mmc(12, 18), "\n")
 	}
 
-	funcao inteiro mdc(inteiro a, inteiro b)
-	{
+	funcao inteiro mdc(inteiro a, inteiro b) {
 		inteiro resto
-		enquanto (b != 0)
-		{
+		enquanto (b != 0) {
 			resto = a % b
 			a = b
 			b = resto
@@ -365,8 +310,7 @@ programa
 		retorne a
 	}
 
-	funcao inteiro mmc(inteiro a, inteiro b)
-	{
+	funcao inteiro mmc(inteiro a, inteiro b) {
 		retorne a / mdc(a, b) * b
 	}
 }
@@ -379,10 +323,8 @@ Saída: `mmc(12, 18) = 36`. Comentário: a conta foi escrita como `a / mdc(a, b)
 **Problema 1.**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		inteiro A, B
 
 		leia(A)
@@ -391,11 +333,9 @@ programa
 		escreva(mdc(A, B), "\n")
 	}
 
-	funcao inteiro mdc(inteiro a, inteiro b)
-	{
+	funcao inteiro mdc(inteiro a, inteiro b) {
 		inteiro resto
-		enquanto (b != 0)
-		{
+		enquanto (b != 0) {
 			resto = a % b
 			a = b
 			b = resto
@@ -419,41 +359,32 @@ Saída: `6`. Comentário: `a` e `b` são parâmetros por valor: a função pode 
 **Problema 2.**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		inteiro N
 		logico achou
 
 		leia(N)
 
 		achou = falso
-		para (inteiro p = 2; p + 2 <= N; p++)
-		{
-			se (ehPrimo(p) e ehPrimo(p + 2))
-			{
+		para (inteiro p = 2; p + 2 <= N; p++) {
+			se (ehPrimo(p) e ehPrimo(p + 2)) {
 				escreva(p, " ", p + 2, "\n")
 				achou = verdadeiro
 			}
 		}
 
-		se (nao achou)
-		{
+		se (nao achou) {
 			escreva("nenhum\n")
 		}
 	}
 
-	funcao logico ehPrimo(inteiro n)
-	{
-		se (n < 2)
-		{
+	funcao logico ehPrimo(inteiro n) {
+		se (n < 2) {
 			retorne falso
 		}
-		para (inteiro d = 2; d * d <= n; d++)
-		{
-			se (n % d == 0)
-			{
+		para (inteiro d = 2; d * d <= n; d++) {
+			se (n % d == 0) {
 				retorne falso
 			}
 		}
@@ -477,34 +408,28 @@ Comentário: com a função `ehPrimo`, a condição do laço principal se lê co
 **Problema 3.**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		inteiro A, B, C
 
 		leia(A)
 		leia(B)
 		leia(C)
 
-		se (A > B)
-		{
+		se (A > B) {
 			trocar(A, B)
 		}
-		se (B > C)
-		{
+		se (B > C) {
 			trocar(B, C)
 		}
-		se (A > B)
-		{
+		se (A > B) {
 			trocar(A, B)
 		}
 
 		escreva(A, " ", B, " ", C, "\n")
 	}
 
-	funcao trocar(inteiro &x, inteiro &y)
-	{
+	funcao trocar(inteiro &x, inteiro &y) {
 		inteiro aux = x
 		x = y
 		y = aux

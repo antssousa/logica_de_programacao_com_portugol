@@ -18,12 +18,9 @@
 **3.**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
-		para (inteiro k = 20; k >= 0; k -= 5)
-		{
+programa {
+	funcao inicio() {
+		para (inteiro k = 20; k >= 0; k -= 5) {
 			escreva(k, " ")
 		}
 	}
@@ -37,14 +34,11 @@ Saída: `20 15 10 5 0`.
 **5.**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		inteiro soma = 0
 
-		para (inteiro i = 1; i <= 99; i += 2)
-		{
+		para (inteiro i = 1; i <= 99; i += 2) {
 			soma = soma + i
 		}
 
@@ -58,18 +52,14 @@ Saída: `Soma dos ímpares: 2500`. Comentário: com passo 2 a partir de 1, o la�
 **6.**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		inteiro N
 
 		leia(N)
 
-		para (inteiro d = 1; d <= N; d++)
-		{
-			se (N % d == 0)
-			{
+		para (inteiro d = 1; d <= N; d++) {
+			se (N % d == 0) {
 				escreva(d, " ")
 			}
 		}
@@ -81,17 +71,14 @@ programa
 **7.**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		inteiro N, fatorial
 
 		leia(N)
 
 		fatorial = 1
-		para (inteiro i = 2; i <= N; i++)
-		{
+		para (inteiro i = 2; i <= N; i++) {
 			fatorial = fatorial * i
 		}
 
@@ -105,18 +92,15 @@ Comentário: o laço começa em 2 porque multiplicar por 1 não muda nada. Para 
 **8.**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		const inteiro ALUNOS = 5
 		real nota, soma, mediaTurma
 		inteiro acima
 
 		soma = 0.0
 		escreva("Digite as notas (1ª vez):\n")
-		para (inteiro i = 1; i <= ALUNOS; i++)
-		{
+		para (inteiro i = 1; i <= ALUNOS; i++) {
 			leia(nota)
 			soma = soma + nota
 		}
@@ -124,11 +108,9 @@ programa
 
 		acima = 0
 		escreva("Digite as notas de novo (2ª vez):\n")
-		para (inteiro i = 1; i <= ALUNOS; i++)
-		{
+		para (inteiro i = 1; i <= ALUNOS; i++) {
 			leia(nota)
-			se (nota > mediaTurma)
-			{
+			se (nota > mediaTurma) {
 				acima++
 			}
 		}
@@ -144,25 +126,20 @@ Comentário: digitar tudo duas vezes é tedioso e arriscado (e se o usuário err
 **9.**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		real temperatura, maior, menor
 
 		maior = 0.0
 		menor = 0.0
 
-		para (inteiro dia = 1; dia <= 7; dia++)
-		{
+		para (inteiro dia = 1; dia <= 7; dia++) {
 			escreva("Temperatura do dia ", dia, ": ")
 			leia(temperatura)
-			se (dia == 1 ou temperatura > maior)
-			{
+			se (dia == 1 ou temperatura > maior) {
 				maior = temperatura
 			}
-			se (dia == 1 ou temperatura < menor)
-			{
+			se (dia == 1 ou temperatura < menor) {
 				menor = temperatura
 			}
 		}
@@ -179,18 +156,14 @@ Comentário: uma forma mais curta do Exemplo 11.4: o `dia == 1 ou ...` faz a pri
 **10.**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		inteiro N
 
 		leia(N)
 
-		para (inteiro i = 1; i <= N; i++)
-		{
-			para (inteiro j = 1; j <= i; j++)
-			{
+		para (inteiro i = 1; i <= N; i++) {
+			para (inteiro j = 1; j <= i; j++) {
 				escreva(j, " ")
 			}
 			escreva("\n")
@@ -202,14 +175,10 @@ programa
 **11.**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
-		para (inteiro i = 1; i <= 10; i++)
-		{
-			para (inteiro j = 1; j <= 10; j++)
-			{
+programa {
+	funcao inicio() {
+		para (inteiro i = 1; i <= 10; i++) {
+			para (inteiro j = 1; j <= 10; j++) {
 				escreva(i * j, "\t")
 			}
 			escreva("\n")
@@ -221,10 +190,8 @@ programa
 **12.**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		inteiro alunos, notas, melhorAluno
 		real nota, soma, media, maiorMedia
 
@@ -234,14 +201,12 @@ programa
 		melhorAluno = 0
 		maiorMedia = 0.0
 
-		para (inteiro a = 1; a <= alunos; a++)
-		{
+		para (inteiro a = 1; a <= alunos; a++) {
 			escreva("Quantas notas tem o aluno ", a, "? ")
 			leia(notas)
 
 			soma = 0.0
-			para (inteiro n = 1; n <= notas; n++)
-			{
+			para (inteiro n = 1; n <= notas; n++) {
 				escreva("Nota ", n, ": ")
 				leia(nota)
 				soma = soma + nota
@@ -249,8 +214,7 @@ programa
 			media = soma / notas
 			escreva("Média do aluno ", a, ": ", media, "\n")
 
-			se (a == 1 ou media > maiorMedia)
-			{
+			se (a == 1 ou media > maiorMedia) {
 				maiorMedia = media
 				melhorAluno = a
 			}
@@ -266,14 +230,10 @@ Comentário: o `soma = 0.0` fica dentro do laço de fora, mas antes do de dentro
 **13.**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
-		para (inteiro salgado = 1; salgado <= 3; salgado++)
-		{
-			para (inteiro suco = 1; suco <= 4; suco++)
-			{
+programa {
+	funcao inicio() {
+		para (inteiro salgado = 1; salgado <= 3; salgado++) {
+			para (inteiro suco = 1; suco <= 4; suco++) {
 				escreva("salgado ", salgado, " + suco ", suco, "\n")
 			}
 		}
@@ -288,30 +248,24 @@ São 3 × 4 = 12 linhas. Com 2 sobremesas, seriam três laços aninhados e 3 × 
 **Problema 1.**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		inteiro N
 		logico primo
 
 		leia(N)
 
 		primo = verdadeiro
-		para (inteiro d = 2; d * d <= N; d++)
-		{
-			se (N % d == 0)
-			{
+		para (inteiro d = 2; d * d <= N; d++) {
+			se (N % d == 0) {
 				primo = falso
 			}
 		}
 
-		se (primo)
-		{
+		se (primo) {
 			escreva("S\n")
 		}
-		senao
-		{
+		senao {
 			escreva("N\n")
 		}
 	}
@@ -337,24 +291,18 @@ Saída: `N` (91 = 7 × 13). Comentário: por que parar em `d * d <= N`? Se N tem
 **Problema 2.**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		inteiro N
 
 		leia(N)
 
-		para (inteiro linha = 0; linha < N; linha++)
-		{
-			para (inteiro coluna = 0; coluna < N; coluna++)
-			{
-				se ((linha + coluna) % 2 == 0)
-				{
+		para (inteiro linha = 0; linha < N; linha++) {
+			para (inteiro coluna = 0; coluna < N; coluna++) {
+				se ((linha + coluna) % 2 == 0) {
 					escreva("#")
 				}
-				senao
-				{
+				senao {
 					escreva(".")
 				}
 			}
@@ -383,10 +331,8 @@ Saída: `#.#`, `.#.`, `#.#`. A observação-chave: andar uma casa em qualquer di
 **Problema 3.**
 
 ```portugol
-programa
-{
-	funcao inicio()
-	{
+programa {
+	funcao inicio() {
 		inteiro N, nota, anterior, atual, maior
 
 		leia(N)
@@ -395,19 +341,15 @@ programa
 		atual = 1
 		maior = 1
 
-		para (inteiro i = 2; i <= N; i++)
-		{
+		para (inteiro i = 2; i <= N; i++) {
 			leia(nota)
-			se (nota > anterior)
-			{
+			se (nota > anterior) {
 				atual++
 			}
-			senao
-			{
+			senao {
 				atual = 1
 			}
-			se (atual > maior)
-			{
+			se (atual > maior) {
 				maior = atual
 			}
 			anterior = nota

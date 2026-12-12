@@ -33,12 +33,10 @@ Alguém já fez. O Portugol Studio vem com bibliotecas: coleções de funções 
 Uma biblioteca é um conjunto de funções prontas, agrupadas por assunto. Você já usa funções desde o capítulo 2: `escreva` e `leia` são funções que já vêm na linguagem. As das bibliotecas precisam ser incluídas antes do uso.
 
 ```text
-programa
-{
+programa {
 	inclua biblioteca NomeDaBiblioteca --> apelido
 
-	funcao inicio()
-	{
+	funcao inicio() {
 		... apelido.nome_da_funcao(valores) ...
 	}
 }
@@ -47,12 +45,10 @@ programa
 **Exemplo 14.1 – Primeira chamada a uma biblioteca**
 
 ```portugol
-programa
-{
+programa {
 	inclua biblioteca Matematica --> mat
 
-	funcao inicio()
-	{
+	funcao inicio() {
 		real media = 6.625
 
 		escreva("Média original: ", media, "\n")
@@ -102,12 +98,10 @@ Todas trabalham com `real` e devolvem `real`. Se você passar um `inteiro`, o Po
 A quadra da escola tem um sistema de coordenadas (em metros). A distância entre dois pontos (x1, y1) e (x2, y2) é a raiz quadrada de (x2 − x1)² + (y2 − y1)², pelo teorema de Pitágoras.
 
 ```portugol
-programa
-{
+programa {
 	inclua biblioteca Matematica --> mat
 
-	funcao inicio()
-	{
+	funcao inicio() {
 		real x1, y1, x2, y2, distancia
 
 		leia(x1)
@@ -149,19 +143,16 @@ Uma cadeia funciona como um vetor de caracteres: as posições começam em 0 e v
 **Exemplo 14.3 – Padronizando os nomes em maiúsculas**
 
 ```portugol
-programa
-{
+programa {
 	inclua biblioteca Texto --> tx
 
-	funcao inicio()
-	{
+	funcao inicio() {
 		const inteiro N = 3
 		cadeia nomes[N]
 		cadeia procurado
 		inteiro posicao
 
-		para (inteiro i = 0; i < N; i++)
-		{
+		para (inteiro i = 0; i < N; i++) {
 			escreva("Nome ", i + 1, ": ")
 			leia(nomes[i])
 			nomes[i] = tx.caixa_alta(nomes[i])
@@ -172,20 +163,16 @@ programa
 		procurado = tx.caixa_alta(procurado)
 
 		posicao = -1
-		para (inteiro i = 0; i < N; i++)
-		{
-			se (nomes[i] == procurado)
-			{
+		para (inteiro i = 0; i < N; i++) {
+			se (nomes[i] == procurado) {
 				posicao = i
 			}
 		}
 
-		se (posicao != -1)
-		{
+		se (posicao != -1) {
 			escreva(procurado, " é o aluno ", posicao + 1, "\n")
 		}
-		senao
-		{
+		senao {
 			escreva(procurado, " não encontrado\n")
 		}
 	}
@@ -217,12 +204,10 @@ Com `numero_caracteres` e `obter_caracter`, um `para` visita cada letra, exatame
 **Exemplo 14.4 – Iniciais de um nome**
 
 ```portugol
-programa
-{
+programa {
 	inclua biblioteca Texto --> tx
 
-	funcao inicio()
-	{
+	funcao inicio() {
 		cadeia nome, iniciais
 		caracter c, anterior
 
@@ -231,11 +216,9 @@ programa
 
 		iniciais = ""
 		anterior = ' '
-		para (inteiro i = 0; i < tx.numero_caracteres(nome); i++)
-		{
+		para (inteiro i = 0; i < tx.numero_caracteres(nome); i++) {
 			c = tx.obter_caracter(nome, i)
-			se (anterior == ' ' e c != ' ')
-			{
+			se (anterior == ' ' e c != ' ') {
 				iniciais = iniciais + c
 			}
 			anterior = c
@@ -274,30 +257,25 @@ Com `ana beatriz souza`, a saída é `Iniciais: ABS`.
 O jogo do exercício 7 do capítulo 10 tinha o número secreto fixo, 42. Depois da primeira partida, todo mundo já sabia a resposta.
 
 ```portugol
-programa
-{
+programa {
 	inclua biblioteca Util --> u
 
-	funcao inicio()
-	{
+	funcao inicio() {
 		inteiro secreto, palpite, tentativas
 
 		secreto = u.sorteia(1, 100)
 		tentativas = 0
 
 		escreva("Pensei num número de 1 a 100. Adivinhe!\n")
-		faca
-		{
+		faca {
 			escreva("Palpite: ")
 			leia(palpite)
 			tentativas++
 
-			se (palpite < secreto)
-			{
+			se (palpite < secreto) {
 				escreva("Mais alto\n")
 			}
-			senao se (palpite > secreto)
-			{
+			senao se (palpite > secreto) {
 				escreva("Mais baixo\n")
 			}
 		}
@@ -333,13 +311,11 @@ O `10` nas funções de inteiro é a base de numeração (decimal). Com 2, a cad
 **Exemplo 14.6 – Somando os dígitos da matrícula**
 
 ```portugol
-programa
-{
+programa {
 	inclua biblioteca Texto --> tx
 	inclua biblioteca Tipos --> tp
 
-	funcao inicio()
-	{
+	funcao inicio() {
 		cadeia matricula
 		caracter c
 		inteiro soma
@@ -348,11 +324,9 @@ programa
 		leia(matricula)
 
 		soma = 0
-		para (inteiro i = 0; i < tx.numero_caracteres(matricula); i++)
-		{
+		para (inteiro i = 0; i < tx.numero_caracteres(matricula); i++) {
 			c = tx.obter_caracter(matricula, i)
-			se (c >= '0' e c <= '9')
-			{
+			se (c >= '0' e c <= '9') {
 				soma = soma + tp.caracter_para_inteiro(c)
 			}
 		}
@@ -445,12 +419,10 @@ Testar um programa com `u.sorteia` e esperar sempre a mesma saída.
 O que o programa abaixo mostra quando o usuário digita `banana`? E `Arara`? Descubra o que ele conta.
 
 ```portugol
-programa
-{
+programa {
 	inclua biblioteca Texto --> tx
 
-	funcao inicio()
-	{
+	funcao inicio() {
 		cadeia palavra
 		inteiro conta
 
@@ -458,10 +430,8 @@ programa
 		palavra = tx.caixa_baixa(palavra)
 
 		conta = 0
-		para (inteiro i = 0; i < tx.numero_caracteres(palavra); i++)
-		{
-			se (tx.obter_caracter(palavra, i) == 'a')
-			{
+		para (inteiro i = 0; i < tx.numero_caracteres(palavra); i++) {
+			se (tx.obter_caracter(palavra, i) == 'a') {
 				conta++
 			}
 		}
