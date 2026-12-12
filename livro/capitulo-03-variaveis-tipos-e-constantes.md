@@ -471,8 +471,8 @@ TypeError: can only concatenate str (not "int") to str
 O Python para o programa com um erro de tipo: ele não sabe se você queria juntar textos ou somar números, então prefere não adivinhar. Por isso costuma ser chamado de linguagem de tipagem forte. Já o JavaScript adivinha:
 
 ```javascript
-console.log("5" + 1);
-console.log("5" - 1);
+console.log("5" + 1)
+console.log("5" - 1)
 ```
 
 ```text

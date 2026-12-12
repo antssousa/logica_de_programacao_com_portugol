@@ -26,9 +26,9 @@ d) não conferível (seria conferível com um número: "deve mostrar o boletim e
 
 ```javascript nao-executar
 for (const id of ["#nome", "#n1", "#n2", "#n3", "#freq"]) {
-  document.querySelector(id).value = "";
+  document.querySelector(id).value = ""
 }
-document.querySelector("#nome").focus();
+document.querySelector("#nome").focus()
 ```
 
 **6.** Um botão `<button id="desfazer">Desfazer</button>` e:
@@ -36,66 +36,66 @@ document.querySelector("#nome").focus();
 ```javascript nao-executar
 function desfazer() {
   if (nomes.length > 0) {
-    nomes.pop();
-    medias.pop();
-    situacoes.pop();
+    nomes.pop()
+    medias.pop()
+    situacoes.pop()
   }
   if (nomes.length > 0) {
-    atualizar();
+    atualizar()
   } else {
-    document.querySelector("#boletim").textContent = "Nenhum aluno lançado.";
-    document.querySelector("#resumo").textContent = "";
+    document.querySelector("#boletim").textContent = "Nenhum aluno lançado."
+    document.querySelector("#resumo").textContent = ""
   }
 }
 
-document.querySelector("#desfazer").addEventListener("click", desfazer);
+document.querySelector("#desfazer").addEventListener("click", desfazer)
 ```
 
 Comentário: `pop()` remove o último elemento. Os três arrays perdem o último juntos, mantendo a correspondência. Com a turma vazia, `resumo()` dividiria por zero e mostraria `NaN`; por isso o caso especial.
 
-**7.** Dentro do laço de `resumo()`, uma variável `pior` igual a `melhor`, com `if (medias[i] < medias[pior]) { pior = i; }`, e uma linha a mais no texto: `"Menor média: " + nomes[pior]`.
+**7.** Dentro do laço de `resumo()`, uma variável `pior` igual a `melhor`, com `if (medias[i] < medias[pior]) { pior = i }`, e uma linha a mais no texto: `"Menor média: " + nomes[pior]`.
 
 **8.**
 
 ```javascript
 function media(n1, n2, n3) {
-  return (n1 + n2 + n3) / 3;
+  return (n1 + n2 + n3) / 3
 }
 
 function situacao(m, frequencia) {
   if (frequencia < 75) {
-    return "Reprovado por falta";
+    return "Reprovado por falta"
   } else if (m >= 7) {
-    return "Aprovado";
+    return "Aprovado"
   } else if (m >= 5) {
-    return "Recuperação";
+    return "Recuperação"
   }
-  return "Reprovado por nota";
+  return "Reprovado por nota"
 }
 
 function testar(nomeDoCaso, obtido, esperado) {
   if (obtido === esperado) {
-    console.log("OK     ", nomeDoCaso);
+    console.log("OK     ", nomeDoCaso)
   } else {
-    console.log("FALHOU ", nomeDoCaso, "obtido:", obtido, "esperado:", esperado);
+    console.log("FALHOU ", nomeDoCaso, "obtido:", obtido, "esperado:", esperado)
   }
 }
 
-testar("T1 Ana", situacao(media(8, 7, 9), 90), "Aprovado");
-testar("T1 Caio", situacao(media(6, 5, 4), 80), "Recuperação");
-testar("T1 Davi", situacao(media(9, 9, 8), 60), "Reprovado por falta");
-testar("T5", situacao(media(7, 7, 7), 75), "Aprovado");
-testar("T6", situacao(media(5, 5, 5), 74), "Reprovado por falta");
-testar("T7", situacao(media(0, 0, 0), 100), "Reprovado por nota");
+testar("T1 Ana", situacao(media(8, 7, 9), 90), "Aprovado")
+testar("T1 Caio", situacao(media(6, 5, 4), 80), "Recuperação")
+testar("T1 Davi", situacao(media(9, 9, 8), 60), "Reprovado por falta")
+testar("T5", situacao(media(7, 7, 7), 75), "Aprovado")
+testar("T6", situacao(media(5, 5, 5), 74), "Reprovado por falta")
+testar("T7", situacao(media(0, 0, 0), 100), "Reprovado por nota")
 ```
 
 Saída: seis linhas começando com `OK`. Comentário: isso é um teste automatizado em miniatura. Mude `m >= 7` para `m > 7` e rode de novo: o T5 passa a mostrar `FALHOU`. Testes assim avisam na hora quando uma mudança quebra uma regra.
 
-**9.** Requisito: "Recusar nota com mais de uma casa decimal." Em `lerNumero`, antes do `return x;`:
+**9.** Requisito: "Recusar nota com mais de uma casa decimal." Em `lerNumero`, antes do `return x`:
 
 ```javascript nao-executar
 if (!Number.isInteger(x * 10)) {
-  return NaN;
+  return NaN
 }
 ```
 
@@ -104,13 +104,13 @@ Comentário: 7.3 × 10 = 73 é inteiro; 7.25 × 10 = 72.5 não é. Conferimos to
 **10.** A estrutura de dados vira:
 
 ```javascript nao-executar
-const alunos = [];
-alunos.push({ nome: nome, media: m, situacao: situacao(m, freq) });
+const alunos = []
+alunos.push({ nome: nome, media: m, situacao: situacao(m, freq) })
 ```
 
 e, no boletim, `alunos[i].nome`, `alunos[i].media`, `alunos[i].situacao`. Um array só, sem risco de desencontro (erro comum 6).
 
-**11.** Depois de cada alteração, `localStorage.setItem("turma1A", JSON.stringify(alunos));`. Ao carregar a página: `const salvo = localStorage.getItem("turma1A"); if (salvo !== null) { alunos.push(...JSON.parse(salvo)); atualizar(); }`. O `JSON.stringify` transforma o array em texto, porque o `localStorage` só guarda textos.
+**11.** Depois de cada alteração, `localStorage.setItem("turma1A", JSON.stringify(alunos))`. Ao carregar a página: `const salvo = localStorage.getItem("turma1A"); if (salvo !== null) { alunos.push(...JSON.parse(salvo)); atualizar() }`. O `JSON.stringify` transforma o array em texto, porque o `localStorage` só guarda textos.
 
 **12.** Adapte a solução do Problema 3 para os três arrays paralelos: a cada troca de posição, troque nos três arrays, e chame `atualizar()` no fim.
 
@@ -121,31 +121,31 @@ e, no boletim, `alunos[i].nome`, `alunos[i].media`, `alunos[i].situacao`. Um arr
 **Problema 1.**
 
 ```javascript
-const N = Number(prompt());
-let aprovados = 0;
-let recuperacao = 0;
-let reprovNota = 0;
-let reprovFalta = 0;
+const N = Number(prompt())
+let aprovados = 0
+let recuperacao = 0
+let reprovNota = 0
+let reprovFalta = 0
 
 for (let k = 0; k < N; k++) {
-  const n1 = Number(prompt());
-  const n2 = Number(prompt());
-  const n3 = Number(prompt());
-  const freq = Number(prompt());
-  const m = (n1 + n2 + n3) / 3;
+  const n1 = Number(prompt())
+  const n2 = Number(prompt())
+  const n3 = Number(prompt())
+  const freq = Number(prompt())
+  const m = (n1 + n2 + n3) / 3
 
   if (freq < 75) {
-    reprovFalta++;
+    reprovFalta++
   } else if (m >= 7) {
-    aprovados++;
+    aprovados++
   } else if (m >= 5) {
-    recuperacao++;
+    recuperacao++
   } else {
-    reprovNota++;
+    reprovNota++
   }
 }
 
-console.log(aprovados, recuperacao, reprovNota, reprovFalta);
+console.log(aprovados, recuperacao, reprovNota, reprovFalta)
 ```
 
 Teste de mesa com o exemplo 2:
@@ -160,20 +160,20 @@ Saída: `1 0 1 0`. Comentário: o exemplo 2 é feito de limites: 75 de frequênc
 **Problema 2.**
 
 ```javascript
-const N = Number(prompt());
-let melhorNome = "";
-let melhorMedia = -1;
+const N = Number(prompt())
+let melhorNome = ""
+let melhorMedia = -1
 
 for (let k = 0; k < N; k++) {
-  const nome = prompt();
-  const m = (Number(prompt()) + Number(prompt()) + Number(prompt())) / 3;
+  const nome = prompt()
+  const m = (Number(prompt()) + Number(prompt()) + Number(prompt())) / 3
   if (m > melhorMedia) {
-    melhorMedia = m;
-    melhorNome = nome;
+    melhorMedia = m
+    melhorNome = nome
   }
 }
 
-console.log(melhorNome, melhorMedia.toFixed(1));
+console.log(melhorNome, melhorMedia.toFixed(1))
 ```
 
 Teste de mesa com o exemplo 2:
@@ -189,45 +189,45 @@ Saída: `Davi 8.0`. Comentário: `melhorMedia` começa em −1, menor que qualqu
 **Problema 3.**
 
 ```javascript
-const N = Number(prompt());
-const nomes = [];
-const medias = [];
-const textos = [];
+const N = Number(prompt())
+const nomes = []
+const medias = []
+const textos = []
 
 for (let k = 0; k < N; k++) {
-  nomes.push(prompt());
-  const t = prompt();
-  textos.push(t);
-  medias.push(Number(t));
+  nomes.push(prompt())
+  const t = prompt()
+  textos.push(t)
+  medias.push(Number(t))
 }
 
 function vemAntes(i, j) {
   if (medias[i] !== medias[j]) {
-    return medias[i] > medias[j];
+    return medias[i] > medias[j]
   }
-  return nomes[i] < nomes[j];
+  return nomes[i] < nomes[j]
 }
 
 function trocar(v, i, j) {
-  const aux = v[i];
-  v[i] = v[j];
-  v[j] = aux;
+  const aux = v[i]
+  v[i] = v[j]
+  v[j] = aux
 }
 
 for (let i = 0; i < N - 1; i++) {
-  let primeiro = i;
+  let primeiro = i
   for (let j = i + 1; j < N; j++) {
     if (vemAntes(j, primeiro)) {
-      primeiro = j;
+      primeiro = j
     }
   }
-  trocar(nomes, i, primeiro);
-  trocar(medias, i, primeiro);
-  trocar(textos, i, primeiro);
+  trocar(nomes, i, primeiro)
+  trocar(medias, i, primeiro)
+  trocar(textos, i, primeiro)
 }
 
 for (let i = 0; i < N; i++) {
-  console.log(i + 1, nomes[i], textos[i]);
+  console.log(i + 1, nomes[i], textos[i])
 }
 ```
 

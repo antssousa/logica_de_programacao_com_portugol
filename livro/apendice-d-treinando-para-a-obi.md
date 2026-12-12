@@ -68,18 +68,18 @@ programa {
 **Passo 2, em JavaScript com `prompt`**, como nos capítulos 16 a 18:
 
 ```javascript
-const N = Number(prompt());
-const C = Number(prompt());
-console.log(Math.floor((N + C - 1) / C));
+const N = Number(prompt())
+const C = Number(prompt())
+console.log(Math.floor((N + C - 1) / C))
 ```
 
 **Passo 3, em JavaScript lendo a entrada padrão:**
 
 ```javascript nao-executar
-const dados = require("fs").readFileSync(0, "utf8").trim().split(/\s+/).map(Number);
-const N = dados[0];
-const C = dados[1];
-console.log(Math.floor((N + C - 1) / C));
+const dados = require("fs").readFileSync(0, "utf8").trim().split(/\s+/).map(Number)
+const N = dados[0]
+const C = dados[1]
+console.log(Math.floor((N + C - 1) / C))
 ```
 
 | Trecho | O que faz |
@@ -92,7 +92,7 @@ console.log(Math.floor((N + C - 1) / C));
 
 Com a entrada `90` e `40`, as três versões mostram `3`. Para testar a versão do passo 3 no seu computador, salve como `onibus.js` e rode `node onibus.js` no terminal; digite os números e termine com Ctrl+D (Linux e macOS) ou Ctrl+Z seguido de Enter (Windows).
 
-> **Curiosidade:** quando a entrada tem muitos valores, como uma lista de N notas, use um contador que avança: `let pos = 0;` e, a cada valor, `dados[pos++]`. É o mesmo papel que o `leia` cumpria a cada chamada.
+> **Curiosidade:** quando a entrada tem muitos valores, como uma lista de N notas, use um contador que avança: `let pos = 0` e, a cada valor, `dados[pos++]`. É o mesmo papel que o `leia` cumpria a cada chamada.
 
 ---
 

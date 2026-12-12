@@ -4,20 +4,20 @@
 
 | Passo | Comando | a | b | x | y |
 | --- | --- | --- | --- | --- | --- |
-| 1 | `const a = [1, 2, 3];` | [1, 2, 3] | | | |
-| 2 | `const b = a;` | [1, 2, 3] | o mesmo array | | |
-| 3 | `b.push(4);` | [1, 2, 3, 4] | o mesmo array | | |
-| 4 | `let x = 1;` | | | 1 | |
-| 5 | `let y = x;` | | | 1 | 1 (cópia) |
-| 6 | `y = y + 1;` | | | 1 | 2 |
+| 1 | `const a = [1, 2, 3]` | [1, 2, 3] | | | |
+| 2 | `const b = a` | [1, 2, 3] | o mesmo array | | |
+| 3 | `b.push(4)` | [1, 2, 3, 4] | o mesmo array | | |
+| 4 | `let x = 1` | | | 1 | |
+| 5 | `let y = x` | | | 1 | 1 (cópia) |
+| 6 | `y = y + 1` | | | 1 | 2 |
 
-`b = a` não copia o array: dá um segundo nome ao mesmo array. Já `y = x` copia o número. É a mesma regra das funções: números são copiados, arrays são compartilhados. Para copiar um array de verdade, use `const b = [...a];` (o `...` "espalha" os elementos de `a` dentro de um array novo).
+`b = a` não copia o array: dá um segundo nome ao mesmo array. Já `y = x` copia o número. É a mesma regra das funções: números são copiados, arrays são compartilhados. Para copiar um array de verdade, use `const b = [...a]` (o `...` "espalha" os elementos de `a` dentro de um array novo).
 
 **1.**
 
-a) `const v = [3, 1, 4, 1, 5];`
-b) `console.log(v[2]);`
-c) `for (const x of v) { console.log(x); }`
+a) `const v = [3, 1, 4, 1, 5]`
+b) `console.log(v[2])`
+c) `for (const x of v) { console.log(x) }`
 
 **2.**
 
@@ -26,23 +26,23 @@ b) `undefined`
 c) 30
 d) `"10-20-30"`
 
-**3.** `const quadrado = (n) => n * n;`
+**3.** `const quadrado = (n) => n * n`
 
 **4.** A saída é `2 3 5 0 0`. A primeira chamada acrescenta um 0 e devolve 2; a segunda acrescenta outro e devolve 3. Como o array é compartilhado, `lista` termina com `[5, 0, 0]`.
 
 **5.**
 
 ```javascript
-const nomes = [];
-let nome = prompt("Nome (fim para encerrar):");
+const nomes = []
+let nome = prompt("Nome (fim para encerrar):")
 while (nome !== "fim") {
-  nomes.push(nome);
-  nome = prompt("Nome (fim para encerrar):");
+  nomes.push(nome)
+  nome = prompt("Nome (fim para encerrar):")
 }
 
-console.log("Total:", nomes.length);
+console.log("Total:", nomes.length)
 for (let i = nomes.length - 1; i >= 0; i--) {
-  console.log(nomes[i]);
+  console.log(nomes[i])
 }
 ```
 
@@ -52,16 +52,16 @@ Com `Ana`, `Bia`, `Caio` e `fim`, a saída é `Total: 3`, `Caio`, `Bia` e `Ana`.
 
 ```javascript
 function maior(v) {
-  let m = v[0];
+  let m = v[0]
   for (const x of v) {
     if (x > m) {
-      m = x;
+      m = x
     }
   }
-  return m;
+  return m
 }
 
-console.log(maior([7, 2, 9, 4]));
+console.log(maior([7, 2, 9, 4]))
 ```
 
 A saída é `9`. Comentário: começar com `m = v[0]`, e não com `m = 0`, faz a função funcionar também com números negativos, como no capítulo 12.
@@ -70,16 +70,16 @@ A saída é `9`. Comentário: começar com `m = v[0]`, e não com `m = 0`, faz a
 
 ```javascript
 function contar(v, x) {
-  let c = 0;
+  let c = 0
   for (const e of v) {
     if (e === x) {
-      c++;
+      c++
     }
   }
-  return c;
+  return c
 }
 
-console.log(contar([3, 1, 4, 1, 5], 1));
+console.log(contar([3, 1, 4, 1, 5], 1))
 ```
 
 A saída é `2`.
@@ -91,18 +91,18 @@ const notas = [
   [8, 7, 9],
   [5, 6, 4],
   [10, 9, 8],
-];
+]
 
 function mediaLinha(m, i) {
-  let soma = 0;
+  let soma = 0
   for (const n of m[i]) {
-    soma = soma + n;
+    soma = soma + n
   }
-  return soma / m[i].length;
+  return soma / m[i].length
 }
 
 for (let i = 0; i < notas.length; i++) {
-  console.log("Aluno", i + 1, "média", mediaLinha(notas, i));
+  console.log("Aluno", i + 1, "média", mediaLinha(notas, i))
 }
 ```
 
@@ -113,19 +113,19 @@ A saída é `Aluno 1 média 8`, `Aluno 2 média 5` e `Aluno 3 média 9`. Coment�
 ```javascript
 function ordenarPar(a, b) {
   if (a > b) {
-    return [b, a];
+    return [b, a]
   }
-  return [a, b];
+  return [a, b]
 }
 
 function ordenarTres(a, b, c) {
-  [a, b] = ordenarPar(a, b);
-  [b, c] = ordenarPar(b, c);
-  [a, b] = ordenarPar(a, b);
-  return [a, b, c];
+  [a, b] = ordenarPar(a, b)
+  ;[b, c] = ordenarPar(b, c)
+  ;[a, b] = ordenarPar(a, b)
+  return [a, b, c]
 }
 
-console.log(ordenarTres(9, 2, 5).join(" "));
+console.log(ordenarTres(9, 2, 5).join(" "))
 ```
 
 A saída é `2 5 9`. Comentário: é exatamente a sequência de trocas do Problema 3 do capítulo 15; só muda o jeito de "trocar".
@@ -133,17 +133,17 @@ A saída é `2 5 9`. Comentário: é exatamente a sequência de trocas do Proble
 **10.**
 
 ```javascript
-const N = Number(prompt());
-const v = [];
+const N = Number(prompt())
+const v = []
 for (let i = 0; i < N; i++) {
-  v.push(Number(prompt()));
+  v.push(Number(prompt()))
 }
 
-const invertida = [];
+const invertida = []
 for (let i = N - 1; i >= 0; i--) {
-  invertida.push(v[i]);
+  invertida.push(v[i])
 }
-console.log(invertida.join(" "));
+console.log(invertida.join(" "))
 ```
 
 Com 4, 10, 20, 30 e 40, a saída é `40 30 20 10`.
@@ -151,40 +151,40 @@ Com 4, 10, 20, 30 e 40, a saída é `40 30 20 10`.
 **11.**
 
 ```javascript
-const N = Number(prompt());
-const m = Array.from({ length: N }, () => new Array(N).fill(0));
+const N = Number(prompt())
+const m = Array.from({ length: N }, () => new Array(N).fill(0))
 for (let i = 0; i < N; i++) {
   for (let j = 0; j < N; j++) {
-    m[i][j] = Number(prompt());
+    m[i][j] = Number(prompt())
   }
 }
 
-let alvo = 0;
+let alvo = 0
 for (let j = 0; j < N; j++) {
-  alvo = alvo + m[0][j];
+  alvo = alvo + m[0][j]
 }
 
-let magico = true;
-let d1 = 0;
-let d2 = 0;
+let magico = true
+let d1 = 0
+let d2 = 0
 for (let i = 0; i < N; i++) {
-  let somaL = 0;
-  let somaC = 0;
+  let somaL = 0
+  let somaC = 0
   for (let j = 0; j < N; j++) {
-    somaL = somaL + m[i][j];
-    somaC = somaC + m[j][i];
+    somaL = somaL + m[i][j]
+    somaC = somaC + m[j][i]
   }
   if (somaL !== alvo || somaC !== alvo) {
-    magico = false;
+    magico = false
   }
-  d1 = d1 + m[i][i];
-  d2 = d2 + m[i][N - 1 - i];
+  d1 = d1 + m[i][i]
+  d2 = d2 + m[i][N - 1 - i]
 }
 if (d1 !== alvo || d2 !== alvo) {
-  magico = false;
+  magico = false
 }
 
-console.log(magico ? "S" : "N");
+console.log(magico ? "S" : "N")
 ```
 
 Com o exemplo 1 do capítulo 13, a saída é `S`; com o exemplo 2, `N`.
@@ -194,26 +194,26 @@ Com o exemplo 1 do capítulo 13, a saída é `S`; com o exemplo 2, `N`.
 ```javascript
 function ehPrimo(n) {
   if (n < 2) {
-    return false;
+    return false
   }
   for (let d = 2; d * d <= n; d++) {
     if (n % d === 0) {
-      return false;
+      return false
     }
   }
-  return true;
+  return true
 }
 
-const N = Number(prompt());
-let achou = false;
+const N = Number(prompt())
+let achou = false
 for (let p = 2; p + 2 <= N; p++) {
   if (ehPrimo(p) && ehPrimo(p + 2)) {
-    console.log(p, p + 2);
-    achou = true;
+    console.log(p, p + 2)
+    achou = true
   }
 }
 if (!achou) {
-  console.log("nenhum");
+  console.log("nenhum")
 }
 ```
 
@@ -224,13 +224,13 @@ Com 20, a saída é `3 5`, `5 7`, `11 13` e `17 19`; com 4, `nenhum`. Comentári
 ```javascript
 function zerarTudo(v) {
   for (let i = 0; i < v.length; i++) {
-    v[i] = 0;
+    v[i] = 0
   }
 }
 
-const notas = [8, 6, 9];
-zerarTudo(notas);
-console.log(notas.join(" "));
+const notas = [8, 6, 9]
+zerarTudo(notas)
+console.log(notas.join(" "))
 ```
 
 A saída é `0 0 0`.
@@ -240,25 +240,25 @@ A saída é `0 0 0`.
 **Problema 1.**
 
 ```javascript
-const C = Number(prompt());
-const V = Number(prompt());
-const votos = new Array(C + 1).fill(0);
+const C = Number(prompt())
+const V = Number(prompt())
+const votos = new Array(C + 1).fill(0)
 
 for (let k = 0; k < V; k++) {
-  const voto = Number(prompt());
+  const voto = Number(prompt())
   if (voto >= 1 && voto <= C) {
-    votos[voto]++;
+    votos[voto]++
   }
 }
 
-let vencedor = 1;
+let vencedor = 1
 for (let c = 2; c <= C; c++) {
   if (votos[c] > votos[vencedor]) {
-    vencedor = c;
+    vencedor = c
   }
 }
 
-console.log(vencedor, votos[vencedor]);
+console.log(vencedor, votos[vencedor])
 ```
 
 Teste de mesa com o exemplo 1 (C = 3; votos 2, 1, 2, 3, 2, 9, 1):
@@ -278,37 +278,37 @@ Na busca do vencedor, começa `vencedor = 1` (2 votos); `c = 2` tem 3 > 2, e o v
 **Problema 2.**
 
 ```javascript
-const L = Number(prompt());
-const C = Number(prompt());
-const campo = Array.from({ length: L }, () => new Array(C).fill(0));
+const L = Number(prompt())
+const C = Number(prompt())
+const campo = Array.from({ length: L }, () => new Array(C).fill(0))
 for (let i = 0; i < L; i++) {
   for (let j = 0; j < C; j++) {
-    campo[i][j] = Number(prompt());
+    campo[i][j] = Number(prompt())
   }
 }
 
 function minasVizinhas(i, j) {
-  let total = 0;
+  let total = 0
   for (let a = i - 1; a <= i + 1; a++) {
     for (let b = j - 1; b <= j + 1; b++) {
       if (a >= 0 && a < L && b >= 0 && b < C && campo[a][b] === 1) {
-        total++;
+        total++
       }
     }
   }
-  return total;
+  return total
 }
 
 for (let i = 0; i < L; i++) {
-  let linha = "";
+  let linha = ""
   for (let j = 0; j < C; j++) {
     if (campo[i][j] === 1) {
-      linha = linha + "*";
+      linha = linha + "*"
     } else {
-      linha = linha + minasVizinhas(i, j);
+      linha = linha + minasVizinhas(i, j)
     }
   }
-  console.log(linha);
+  console.log(linha)
 }
 ```
 
@@ -327,16 +327,16 @@ Saída completa: `*10`, `221` e `1*1`. Comentário: a casa da própria mina nunc
 ```javascript
 function mdc(a, b) {
   while (b !== 0) {
-    const resto = a % b;
-    a = b;
-    b = resto;
+    const resto = a % b
+    a = b
+    b = resto
   }
-  return a;
+  return a
 }
 
-const A = Number(prompt());
-const B = Number(prompt());
-console.log(mdc(A, B));
+const A = Number(prompt())
+const B = Number(prompt())
+console.log(mdc(A, B))
 ```
 
 Teste de mesa com o exemplo 1 (48 e 18):

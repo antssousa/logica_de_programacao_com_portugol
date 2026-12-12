@@ -28,11 +28,11 @@ c) `"171"`
 **3.** Falta o `#` em `"saida"`; uma `div` usa `textContent`, não `value`; `mostrar()` com parênteses no `addEventListener`. Correção:
 
 ```javascript nao-executar
-const saida = document.querySelector("#saida");
+const saida = document.querySelector("#saida")
 function mostrar() {
-  saida.textContent = "Olá!";
+  saida.textContent = "Olá!"
 }
-document.querySelector("#botao").addEventListener("click", mostrar);
+document.querySelector("#botao").addEventListener("click", mostrar)
 ```
 
 **4.**
@@ -57,18 +57,18 @@ document.querySelector("#botao").addEventListener("click", mostrar);
   <button id="cumprimentar">Cumprimentar</button>
   <div id="saida"></div>
   <script>
-    const campoNome = document.querySelector("#nome");
-    const saida = document.querySelector("#saida");
+    const campoNome = document.querySelector("#nome")
+    const saida = document.querySelector("#saida")
 
     function cumprimentar() {
       if (campoNome.value === "") {
-        saida.textContent = "Digite seu nome.";
+        saida.textContent = "Digite seu nome."
       } else {
-        saida.textContent = "Olá, " + campoNome.value + "!";
+        saida.textContent = "Olá, " + campoNome.value + "!"
       }
     }
 
-    document.querySelector("#cumprimentar").addEventListener("click", cumprimentar);
+    document.querySelector("#cumprimentar").addEventListener("click", cumprimentar)
   </script>
 </body>
 ```
@@ -87,29 +87,29 @@ Com `Bia`, a `div` mostra `Olá, Bia!`. Comentário: sem `type`, o `input` aceit
   <button id="calcular">Calcular</button>
   <div id="saida"></div>
   <script>
-    const saida = document.querySelector("#saida");
+    const saida = document.querySelector("#saida")
 
     function calcular() {
-      const n1 = Number(document.querySelector("#n1").value);
-      const n2 = Number(document.querySelector("#n2").value);
-      const n3 = Number(document.querySelector("#n3").value);
-      const media = (n1 + n2 + n3) / 3;
+      const n1 = Number(document.querySelector("#n1").value)
+      const n2 = Number(document.querySelector("#n2").value)
+      const n3 = Number(document.querySelector("#n3").value)
+      const media = (n1 + n2 + n3) / 3
 
-      let situacao;
+      let situacao
       if (media >= 7) {
-        situacao = "Aprovado";
-        saida.style.color = "green";
+        situacao = "Aprovado"
+        saida.style.color = "green"
       } else if (media >= 5) {
-        situacao = "Recuperação";
-        saida.style.color = "black";
+        situacao = "Recuperação"
+        saida.style.color = "black"
       } else {
-        situacao = "Reprovado";
-        saida.style.color = "red";
+        situacao = "Reprovado"
+        saida.style.color = "red"
       }
-      saida.textContent = "Média " + media.toFixed(1) + ": " + situacao;
+      saida.textContent = "Média " + media.toFixed(1) + ": " + situacao
     }
 
-    document.querySelector("#calcular").addEventListener("click", calcular);
+    document.querySelector("#calcular").addEventListener("click", calcular)
   </script>
 </body>
 ```
@@ -125,28 +125,28 @@ Com 8, 6.5 e 9, a `div` mostra `Média 7.8: Aprovado`, em verde. Comentário: o 
   <button id="paraC">Para Celsius</button>
   <div id="saida"></div>
   <script>
-    const campo = document.querySelector("#temp");
-    const saida = document.querySelector("#saida");
+    const campo = document.querySelector("#temp")
+    const saida = document.querySelector("#saida")
 
     function paraFahrenheit() {
-      const c = Number(campo.value);
-      saida.textContent = c + " °C = " + (c * 9 / 5 + 32) + " °F";
+      const c = Number(campo.value)
+      saida.textContent = c + " °C = " + (c * 9 / 5 + 32) + " °F"
     }
 
     function paraCelsius() {
-      const f = Number(campo.value);
-      saida.textContent = f + " °F = " + ((f - 32) * 5 / 9) + " °C";
+      const f = Number(campo.value)
+      saida.textContent = f + " °F = " + ((f - 32) * 5 / 9) + " °C"
     }
 
-    document.querySelector("#paraF").addEventListener("click", paraFahrenheit);
-    document.querySelector("#paraC").addEventListener("click", paraCelsius);
+    document.querySelector("#paraF").addEventListener("click", paraFahrenheit)
+    document.querySelector("#paraC").addEventListener("click", paraCelsius)
   </script>
 </body>
 ```
 
 Com 100 e Para Fahrenheit, a `div` mostra `100 °C = 212 °F`. Comentário: os parênteses em volta das contas são obrigatórios: sem eles, o `+` juntaria textos antes de fazer a soma.
 
-**9.** É o Problema 2 com outro formato de saída: troque a linha que escreve o placar por `placar.textContent = "A " + golsA + " x " + golsB + " B";`.
+**9.** É o Problema 2 com outro formato de saída: troque a linha que escreve o placar por `placar.textContent = "A " + golsA + " x " + golsB + " B"`.
 
 **10.**
 
@@ -156,23 +156,23 @@ Com 100 e Para Fahrenheit, a `div` mostra `100 °C = 212 °F`. Comentário: os p
   <button id="chutar">Chutar</button>
   <div id="saida"></div>
   <script>
-    const secreto = Math.floor(Math.random() * 100) + 1;
-    let tentativas = 0;
-    const saida = document.querySelector("#saida");
+    const secreto = Math.floor(Math.random() * 100) + 1
+    let tentativas = 0
+    const saida = document.querySelector("#saida")
 
     function chutar() {
-      const palpite = Number(document.querySelector("#chute").value);
-      tentativas++;
+      const palpite = Number(document.querySelector("#chute").value)
+      tentativas++
       if (palpite < secreto) {
-        saida.textContent = "Mais alto";
+        saida.textContent = "Mais alto"
       } else if (palpite > secreto) {
-        saida.textContent = "Mais baixo";
+        saida.textContent = "Mais baixo"
       } else {
-        saida.textContent = "Acertou em " + tentativas + " tentativas!";
+        saida.textContent = "Acertou em " + tentativas + " tentativas!"
       }
     }
 
-    document.querySelector("#chutar").addEventListener("click", chutar);
+    document.querySelector("#chutar").addEventListener("click", chutar)
   </script>
 </body>
 ```
@@ -187,18 +187,18 @@ Comentário: o sorteio fica fora da função, para acontecer uma vez só; dentro
   <button id="adicionar">Adicionar</button>
   <div id="saida"></div>
   <script>
-    const itens = [];
-    const campo = document.querySelector("#item");
-    const saida = document.querySelector("#saida");
+    const itens = []
+    const campo = document.querySelector("#item")
+    const saida = document.querySelector("#saida")
 
     function adicionar() {
       if (campo.value !== "") {
-        itens.push(campo.value);
+        itens.push(campo.value)
       }
-      saida.textContent = itens.length + " item(ns): " + itens.join(", ");
+      saida.textContent = itens.length + " item(ns): " + itens.join(", ")
     }
 
-    document.querySelector("#adicionar").addEventListener("click", adicionar);
+    document.querySelector("#adicionar").addEventListener("click", adicionar)
   </script>
 </body>
 ```
@@ -212,14 +212,14 @@ Com `pão` e depois `leite`, a `div` mostra `2 item(ns): pão, leite`.
   <input id="numero" type="number">
   <div id="saida"></div>
   <script>
-    const campo = document.querySelector("#numero");
-    const saida = document.querySelector("#saida");
+    const campo = document.querySelector("#numero")
+    const saida = document.querySelector("#saida")
 
     function mostrarDobro() {
-      saida.textContent = "Dobro: " + Number(campo.value) * 2;
+      saida.textContent = "Dobro: " + Number(campo.value) * 2
     }
 
-    campo.addEventListener("input", mostrarDobro);
+    campo.addEventListener("input", mostrarDobro)
   </script>
 </body>
 ```
@@ -229,8 +229,8 @@ Digitando `2` e depois `1` (o campo fica com `21`), a `div` mostra `Dobro: 4` e 
 **13.** Acrescente ao fim da função `calcular`, depois de mostrar o resultado:
 
 ```javascript nao-executar
-campoAlunos.value = "";
-campoAlunos.focus();
+campoAlunos.value = ""
+campoAlunos.focus()
 ```
 
 Atribuir ao `value` troca o que está no campo; `focus()` coloca o cursor nele, para o usuário já digitar o próximo número.
@@ -245,27 +245,27 @@ Atribuir ao `value` troca o que está no campo; `focus()` coloca o cursor nele, 
   <button id="verificar">Verificar</button>
   <div id="resposta"></div>
   <script>
-    const campoAno = document.querySelector("#ano");
-    const resposta = document.querySelector("#resposta");
+    const campoAno = document.querySelector("#ano")
+    const resposta = document.querySelector("#resposta")
 
     function bissexto(a) {
-      return (a % 4 === 0 && a % 100 !== 0) || a % 400 === 0;
+      return (a % 4 === 0 && a % 100 !== 0) || a % 400 === 0
     }
 
     function verificar() {
       if (campoAno.value === "") {
-        resposta.textContent = "Digite um ano";
-        return;
+        resposta.textContent = "Digite um ano"
+        return
       }
-      const A = Number(campoAno.value);
+      const A = Number(campoAno.value)
       if (bissexto(A)) {
-        resposta.textContent = A + " é bissexto";
+        resposta.textContent = A + " é bissexto"
       } else {
-        resposta.textContent = A + " não é bissexto";
+        resposta.textContent = A + " não é bissexto"
       }
     }
 
-    document.querySelector("#verificar").addEventListener("click", verificar);
+    document.querySelector("#verificar").addEventListener("click", verificar)
   </script>
 </body>
 ```
@@ -287,27 +287,27 @@ Comentário: a função `bissexto` devolve diretamente o resultado da condição
   <button id="zerar">Zerar</button>
   <div id="placar">0 x 0</div>
   <script>
-    let golsA = 0;
-    let golsB = 0;
-    const placar = document.querySelector("#placar");
+    let golsA = 0
+    let golsB = 0
+    const placar = document.querySelector("#placar")
 
     function mostrar() {
-      placar.textContent = golsA + " x " + golsB;
+      placar.textContent = golsA + " x " + golsB
     }
 
     document.querySelector("#golA").addEventListener("click", () => {
-      golsA++;
-      mostrar();
-    });
+      golsA++
+      mostrar()
+    })
     document.querySelector("#golB").addEventListener("click", () => {
-      golsB++;
-      mostrar();
-    });
+      golsB++
+      mostrar()
+    })
     document.querySelector("#zerar").addEventListener("click", () => {
-      golsA = 0;
-      golsB = 0;
-      mostrar();
-    });
+      golsA = 0
+      golsB = 0
+      mostrar()
+    })
   </script>
 </body>
 ```
@@ -331,19 +331,19 @@ Comentário: as funções curtas de cada botão foram escritas como funções de
   <button id="adicionar">Adicionar</button>
   <div id="lista">0 aluno(s): </div>
   <script>
-    const nomes = [];
-    const campoNome = document.querySelector("#nome");
-    const lista = document.querySelector("#lista");
+    const nomes = []
+    const campoNome = document.querySelector("#nome")
+    const lista = document.querySelector("#lista")
 
     function adicionar() {
       if (campoNome.value !== "") {
-        nomes.push(campoNome.value);
+        nomes.push(campoNome.value)
       }
-      lista.textContent = nomes.length + " aluno(s): " + nomes.join(", ");
-      campoNome.value = "";
+      lista.textContent = nomes.length + " aluno(s): " + nomes.join(", ")
+      campoNome.value = ""
     }
 
-    document.querySelector("#adicionar").addEventListener("click", adicionar);
+    document.querySelector("#adicionar").addEventListener("click", adicionar)
   </script>
 </body>
 ```

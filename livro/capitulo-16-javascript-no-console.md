@@ -54,7 +54,7 @@ Para programas de várias linhas, use Shift + Enter para quebrar a linha sem exe
 O `prompt()`, que lê dados do usuário, existe no navegador, mas não no Node.js. Para usá-lo no Node, instale um pacote uma vez na pasta (`npm install prompt-sync`) e coloque esta linha no topo de cada arquivo que lê dados:
 
 ```javascript nao-executar
-const prompt = require("prompt-sync")();
+const prompt = require("prompt-sync")()
 ```
 
 Os programas deste livro foram escritos para funcionar nos dois lugares: no navegador, como estão; no Node.js, com essa linha a mais no começo.
@@ -66,7 +66,7 @@ Os programas deste livro foram escritos para funcionar nos dois lugares: no nave
 | Ideia | Portugol | JavaScript |
 | --- | --- | --- |
 | Estrutura do programa | `programa { funcao inicio() { ... } }` | nada: os comandos ficam soltos no arquivo |
-| Fim de comando | fim da linha | fim da linha (o `;` é opcional; neste livro, usamos) |
+| Fim de comando | fim da linha | fim da linha (o `;` é opcional; neste livro, não usamos) |
 | Comentário | `// ...` e `/* ... */` | `// ...` e `/* ... */` (igual) |
 | Variável | `inteiro idade` | `let idade` |
 | Constante | `const real MEDIA = 7.0` | `const MEDIA = 7.0` |
@@ -81,6 +81,23 @@ Os programas deste livro foram escritos para funcionar nos dois lugares: no nave
 
 Repare que a maior parte da tabela é "a mesma coisa com outro nome". As diferenças que mudam o comportamento do programa são poucas, e este capítulo trata das três mais importantes: os tipos dinâmicos, a divisão e a leitura de dados como texto.
 
+### E o ponto e vírgula?
+
+Se você procurar exemplos de JavaScript na internet, vai ver muitos com `;` no fim de cada comando:
+
+```javascript
+let nota = 8.5;
+console.log(nota);
+```
+
+```text
+8.5
+```
+
+Em JavaScript, esse `;` é opcional: quando ele falta, a própria linguagem entende que o comando acabou no fim da linha. As duas formas estão certas, e muitos programadores e empresas escolhem uma delas e seguem sempre a mesma. Neste livro, vamos escrever sem ponto e vírgula, como você já fazia no Portugol.
+
+Só existe uma armadilha. Se uma linha começa com `[` ou `(`, o JavaScript pode emendá-la com a linha de cima, como se fossem um comando só. Nesse caso raro, põe-se um `;` no começo da linha, e você vai vê-lo uma única vez, no capítulo 18.
+
 ---
 
 ## 16.3 let e const; tipagem dinâmica
@@ -88,13 +105,13 @@ Repare que a maior parte da tabela é "a mesma coisa com outro nome". As diferen
 Em JavaScript, uma variável é declarada com `let` e uma constante com `const`. Não se escreve o tipo.
 
 ```javascript
-const MEDIA_MINIMA = 7.0;
-let nome = "Bia";
-let nota = 8.5;
-let aprovada = nota >= MEDIA_MINIMA;
+const MEDIA_MINIMA = 7.0
+let nome = "Bia"
+let nota = 8.5
+let aprovada = nota >= MEDIA_MINIMA
 
-console.log(nome, nota, aprovada);
-console.log(typeof nome, typeof nota, typeof aprovada);
+console.log(nome, nota, aprovada)
+console.log(typeof nome, typeof nota, typeof aprovada)
 ```
 
 ```text
@@ -104,9 +121,9 @@ string number boolean
 
 | Linha | O que faz |
 | --- | --- |
-| `const MEDIA_MINIMA = 7.0;` | Constante: tentar mudar o valor depois dá erro (`TypeError: Assignment to constant variable`). |
-| `let nome = "Bia";` | Variável. O tipo (`string`) vem do valor, não da declaração. |
-| `let aprovada = nota >= MEDIA_MINIMA;` | Uma comparação dá `true` ou `false`, como no Portugol. |
+| `const MEDIA_MINIMA = 7.0` | Constante: tentar mudar o valor depois dá erro (`TypeError: Assignment to constant variable`). |
+| `let nome = "Bia"` | Variável. O tipo (`string`) vem do valor, não da declaração. |
+| `let aprovada = nota >= MEDIA_MINIMA` | Uma comparação dá `true` ou `false`, como no Portugol. |
 | `typeof` | Operador que diz o tipo atual de um valor. |
 
 ### Tipagem dinâmica
@@ -114,10 +131,10 @@ string number boolean
 No Portugol, uma variável `inteiro` é inteira para sempre: o tipo é estático. Em JavaScript, o tipo pertence ao valor, e a mesma variável pode guardar um número agora e um texto depois. Isso se chama tipagem dinâmica.
 
 ```javascript
-let x = 10;
-console.log(typeof x);
-x = "dez";
-console.log(typeof x);
+let x = 10
+console.log(typeof x)
+x = "dez"
+console.log(typeof x)
 ```
 
 A saída é `number` e depois `string`. O JavaScript não reclama. Isso é prático, mas tira de você a rede de proteção que o Portugol Studio oferecia: lá, `inteiro x = "dez"` era erro de compilação; aqui, o erro só aparece mais tarde, quando alguma conta der um resultado estranho.
@@ -149,8 +166,8 @@ A última linha mostra uma diferença visível: o JavaScript não mostra o `.0` 
 `prompt("mensagem")` abre uma caixinha com a mensagem e um campo para digitar, e devolve o que foi digitado como texto (`string`). Se o usuário clicar em Cancelar, devolve `null`.
 
 ```javascript
-let nome = prompt("Qual é o seu nome?");
-console.log("Olá,", nome);
+let nome = prompt("Qual é o seu nome?")
+console.log("Olá,", nome)
 ```
 
 Com `Bia`, a saída é `Olá, Bia`.
@@ -164,9 +181,9 @@ Com `Bia`, a saída é `Olá, Bia`.
 O Caio traduziu a soma de duas notas assim:
 
 ```javascript
-let nota1 = prompt("Nota 1:");
-let nota2 = prompt("Nota 2:");
-console.log("Soma:", nota1 + nota2);
+let nota1 = prompt("Nota 1:")
+let nota2 = prompt("Nota 2:")
+console.log("Soma:", nota1 + nota2)
 ```
 
 Com `7` e `8`, a saída é:
@@ -188,9 +205,9 @@ As duas notas são textos, `"7"` e `"8"`, e o `+` entre textos concatena (capít
 A versão correta:
 
 ```javascript
-let nota1 = Number(prompt("Nota 1:"));
-let nota2 = Number(prompt("Nota 2:"));
-console.log("Soma:", nota1 + nota2);
+let nota1 = Number(prompt("Nota 1:"))
+let nota2 = Number(prompt("Nota 2:"))
+console.log("Soma:", nota1 + nota2)
 ```
 
 Com `7` e `8`, a saída agora é `Soma: 15`.
@@ -215,31 +232,31 @@ Para números positivos, `Math.floor` e `Math.trunc` dão o mesmo resultado. Nes
 
 | Portugol (capítulo 5) | JavaScript |
 | --- | --- |
-| `const real MEDIA_MINIMA = 7.0` | `const MEDIA_MINIMA = 7.0;` |
-| `cadeia nome` + `leia(nome)` | `const nome = prompt("Nome do aluno:");` |
-| `real nota1` + `leia(nota1)` | `const nota1 = Number(prompt("1ª nota:"));` |
-| `media = (nota1 + nota2 + nota3) / 3` | `const media = (nota1 + nota2 + nota3) / 3;` |
-| `escreva("Média: ", media, "\n")` | `console.log("Média:", media);` |
+| `const real MEDIA_MINIMA = 7.0` | `const MEDIA_MINIMA = 7.0` |
+| `cadeia nome` + `leia(nome)` | `const nome = prompt("Nome do aluno:")` |
+| `real nota1` + `leia(nota1)` | `const nota1 = Number(prompt("1ª nota:"))` |
+| `media = (nota1 + nota2 + nota3) / 3` | `const media = (nota1 + nota2 + nota3) / 3` |
+| `escreva("Média: ", media, "\n")` | `console.log("Média:", media)` |
 
 O programa completo:
 
 ```javascript
 // ===== ENTRADA =====
-const MEDIA_MINIMA = 7.0;
-const nome = prompt("Nome do aluno:");
-const nota1 = Number(prompt("1ª nota:"));
-const nota2 = Number(prompt("2ª nota:"));
-const nota3 = Number(prompt("3ª nota:"));
+const MEDIA_MINIMA = 7.0
+const nome = prompt("Nome do aluno:")
+const nota1 = Number(prompt("1ª nota:"))
+const nota2 = Number(prompt("2ª nota:"))
+const nota3 = Number(prompt("3ª nota:"))
 
 // ===== PROCESSAMENTO =====
-const media = (nota1 + nota2 + nota3) / 3;
+const media = (nota1 + nota2 + nota3) / 3
 
 // ===== SAÍDA =====
-console.log("----- BOLETIM -----");
-console.log("Aluno:", nome);
-console.log("Notas:", nota1, "|", nota2, "|", nota3);
-console.log("Média:", media);
-console.log("Média mínima para aprovação:", MEDIA_MINIMA);
+console.log("----- BOLETIM -----")
+console.log("Aluno:", nome)
+console.log("Notas:", nota1, "|", nota2, "|", nota3)
+console.log("Média:", media)
+console.log("Média mínima para aprovação:", MEDIA_MINIMA)
 ```
 
 Com `Bia`, `6.5`, `8.0` e `9.5`:
@@ -257,9 +274,9 @@ Média mínima para aprovação: 7
 | Linha | O que faz |
 | --- | --- |
 | Sem `programa` e sem `funcao inicio()` | Em JavaScript, os comandos do arquivo executam de cima para baixo, direto. |
-| `const nome = prompt("Nome do aluno:");` | A mensagem que era um `escreva` antes do `leia` vai dentro do `prompt`. O nome fica como texto, e é isso que queremos. |
-| `const nota1 = Number(prompt("1ª nota:"));` | Lê o texto e converte em número na mesma linha. As notas não mudam depois de lidas, então são `const`. |
-| `const media = (nota1 + nota2 + nota3) / 3;` | O processamento é idêntico ao do Portugol, letra por letra. |
+| `const nome = prompt("Nome do aluno:")` | A mensagem que era um `escreva` antes do `leia` vai dentro do `prompt`. O nome fica como texto, e é isso que queremos. |
+| `const nota1 = Number(prompt("1ª nota:"))` | Lê o texto e converte em número na mesma linha. As notas não mudam depois de lidas, então são `const`. |
+| `const media = (nota1 + nota2 + nota3) / 3` | O processamento é idêntico ao do Portugol, letra por letra. |
 | `console.log("Notas:", nota1, "\|", ...)` | Cada vírgula vira um espaço na saída. |
 | Saída `8` e `7` | O JavaScript não mostra o `.0`. A média continua sendo 8. |
 
@@ -323,11 +340,11 @@ Funciona, mas tem regras de escopo antigas que confundem.
 **Como corrigir:** `let` para o que muda, `const` para o que não muda.
 
 **6. Mudar uma const.**
-`const media = 7; media = 8;` dá `TypeError: Assignment to constant variable`.
+`const media = 7; media = 8` dá `TypeError: Assignment to constant variable`.
 **Como corrigir:** se o valor precisa mudar, declare com `let`.
 
 **7. Usar a variável sem declarar ou declarar duas vezes.**
-`let nota = 5;` e depois `let nota = 6;` dá `SyntaxError: Identifier 'nota' has already been declared`. Usar sem declarar pode criar variáveis globais sem querer.
+`let nota = 5` e depois `let nota = 6` dá `SyntaxError: Identifier 'nota' has already been declared`. Usar sem declarar pode criar variáveis globais sem querer.
 **Como corrigir:** declare uma vez, com `let` ou `const`; depois, só atribua.
 
 **8. Escrever em português.**
@@ -336,7 +353,7 @@ Funciona, mas tem regras de escopo antigas que confundem.
 
 **9. Rodar prompt() no Node.js sem o pacote.**
 `ReferenceError: prompt is not defined`.
-**Como corrigir:** `npm install prompt-sync` e `const prompt = require("prompt-sync")();` no topo do arquivo, ou rode no navegador.
+**Como corrigir:** `npm install prompt-sync` e `const prompt = require("prompt-sync")()` no topo do arquivo, ou rode no navegador.
 
 ---
 
@@ -345,12 +362,12 @@ Funciona, mas tem regras de escopo antigas que confundem.
 Sem executar, diga o que o programa mostra quando o usuário digita `10` e depois `4`. Explique cada linha da saída.
 
 ```javascript
-const a = prompt("a:");
-const b = prompt("b:");
-console.log(a + b);
-console.log(a - b);
-console.log(Number(a) + Number(b));
-console.log(a * 2 + b);
+const a = prompt("a:")
+const b = prompt("b:")
+console.log(a + b)
+console.log(a - b)
+console.log(Number(a) + Number(b))
+console.log(a * 2 + b)
 ```
 
 ---
@@ -380,19 +397,19 @@ h) `10 > 9`
 
 **3.** O que está errado em cada linha?
 
-a) `let nota = prompt("Nota:") + 1;`
-b) `const total = 0; total = total + 5;`
-c) `console.log("Média: ", media, "\n");`
+a) `let nota = prompt("Nota:") + 1`
+b) `const total = 0; total = total + 5`
+c) `console.log("Média: ", media, "\n")`
 
 **4.** Diga o que o programa abaixo mostra:
 
 ```javascript
-let x = 5;
-console.log(typeof x);
-x = x + "5";
-console.log(x, typeof x);
-x = Number(x) / 5;
-console.log(x, typeof x);
+let x = 5
+console.log(typeof x)
+x = x + "5"
+console.log(x, typeof x)
+x = Number(x) / 5
+console.log(x, typeof x)
 ```
 
 ### Aplicação
@@ -411,9 +428,9 @@ console.log(x, typeof x);
 
 **10.** Faça o teste de mesa de `parseInt("08")`, `Number("")`, `Number(" 7 ")` e `Number(null)` no console do navegador e explique os resultados. Por que `Number(prompt(...))` dá 0 quando o usuário clica em OK sem digitar nada?
 
-**11.** Traduza para JavaScript o programa da troca de valores com variável auxiliar (capítulo 3). Depois, pesquise e teste a troca "sem auxiliar" do JavaScript: `[a, b] = [b, a];`.
+**11.** Traduza para JavaScript o programa da troca de valores com variável auxiliar (capítulo 3). Depois, pesquise e teste a troca "sem auxiliar" do JavaScript: `[a, b] = [b, a]`.
 
-**12.** O Caio escreveu `const media = Number(prompt("N1:")) + Number(prompt("N2:")) / 2;`. Faça o teste de mesa com 6 e 8 e explique o erro (dica: capítulo 4).
+**12.** O Caio escreveu `const media = Number(prompt("N1:")) + Number(prompt("N2:")) / 2`. Faça o teste de mesa com 6 e 8 e explique o erro (dica: capítulo 4).
 
 **13.** Monte uma tabela com cinco programas que você escreveu nos capítulos 2 a 5 e, para cada um, liste as linhas que mudam e as que ficam iguais na tradução para JavaScript. Qual parte de um programa muda mais: entrada, processamento ou saída?
 
