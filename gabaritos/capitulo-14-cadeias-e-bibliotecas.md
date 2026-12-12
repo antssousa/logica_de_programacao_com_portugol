@@ -137,7 +137,7 @@ programa
 }
 ```
 
-Comentário: o `extrair_subtexto` vai da posição inicial até **antes** da final, então `(nome, 0, espaco)` pega exatamente o primeiro nome, sem o espaço. O `se` trata o caso de um nome sem sobrenome, em que `posicao_texto` devolve −1.
+Comentário: o `extrair_subtexto` vai da posição inicial até antes da final, então `(nome, 0, espaco)` pega exatamente o primeiro nome, sem o espaço. O `se` trata o caso de um nome sem sobrenome, em que `posicao_texto` devolve −1.
 
 **10.**
 
@@ -381,7 +381,7 @@ Teste de mesa com o exemplo 2 (K = 1, `xyz`):
 | 2 | 1 | y | 24 | 25 | z | `"yz"` |
 | 3 | 2 | z | 25 | 0 | a | `"yza"` |
 
-Saída: `yza`. Comentário: o `% 26` faz a "volta" do fim do alfabeto para o começo, como os ponteiros de um relógio. A letra é extraída como **cadeia** de um caractere (`extrair_subtexto(M, i, i + 1)`), porque `posicao_texto` procura uma cadeia dentro de outra. O espaço não está no alfabeto (posição −1) e é copiado sem mudança.
+Saída: `yza`. Comentário: o `% 26` faz a "volta" do fim do alfabeto para o começo, como os ponteiros de um relógio. A letra é extraída como cadeia de um caractere (`extrair_subtexto(M, i, i + 1)`), porque `posicao_texto` procura uma cadeia dentro de outra. O espaço não está no alfabeto (posição −1) e é copiado sem mudança.
 
 **Problema 3.**
 

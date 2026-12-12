@@ -1,6 +1,6 @@
 # Gabarito comentado – Capítulo 3 – Variáveis, tipos e constantes
 
-**Para pensar.** A saída é **`232`**, tudo junto.
+**Para pensar.** A saída é `232`, tudo junto.
 
 | Passo | Comando | x | y | z | Saída na tela |
 | --- | --- | --- | --- | --- | --- |
@@ -18,7 +18,7 @@ No passo 4, `x` já vale 2 (recebeu o valor de `y` no passo 2), então `z` receb
 
 **3.** a) `15.0` é um valor real: o Portugol Studio mostra um aviso de que o valor será truncado. Aqui o resultado até seria 15, mas o certo é escrever o valor no tipo da variável: `inteiro idade = 15`. b) faltam aspas: `cadeia turma = "1A"`. c) vírgula decimal: `real altura = 1.72`. d) aspas duplas: `caracter conceito = 'B'`. e) com aspas vira texto: `logico aprovado = falso`.
 
-**4.** `escreva(turma)` mostra o **conteúdo** da variável: `1A`. `escreva("turma")` mostra o **texto** `turma`, porque está entre aspas.
+**4.** `escreva(turma)` mostra o conteúdo da variável: `1A`. `escreva("turma")` mostra o texto `turma`, porque está entre aspas.
 
 **5.** Resposta possível:
 
@@ -125,7 +125,7 @@ programa
 }
 ```
 
-Vantagens: (1) se a escola mudar a média para 6.0, basta trocar **uma** linha, em vez de procurar o `7.0` em três lugares (e correr o risco de esquecer um); (2) o nome `MEDIA_MINIMA` explica o que o número significa, o que um `7.0` solto não faz. Uma terceira: o Portugol Studio impede que o valor seja alterado por engano.
+Vantagens: (1) se a escola mudar a média para 6.0, basta trocar uma linha, em vez de procurar o `7.0` em três lugares (e correr o risco de esquecer um); (2) o nome `MEDIA_MINIMA` explica o que o número significa, o que um `7.0` solto não faz. Uma terceira: o Portugol Studio impede que o valor seja alterado por engano.
 
 **11.**
 
@@ -163,7 +163,7 @@ programa
 | 2 | `b = a - b` | 8 | 5 |
 | 3 | `a = a - b` | 3 | 5 |
 
-No fim, `a = 3` e `b = 5`: trocados. O truque é que, no passo 1, `a` guarda a **soma** dos dois, e a partir da soma dá para recuperar cada um. É o mesmo truque do "Para pensar" do capítulo 1. Na prática, a troca com auxiliar é mais usada: é mais fácil de ler e funciona com qualquer tipo, inclusive `cadeia`.
+No fim, `a = 3` e `b = 5`: trocados. O truque é que, no passo 1, `a` guarda a soma dos dois, e a partir da soma dá para recuperar cada um. É o mesmo truque do "Para pensar" do capítulo 1. Na prática, a troca com auxiliar é mais usada: é mais fácil de ler e funciona com qualquer tipo, inclusive `cadeia`.
 
 **13.** Os quatro erros: (1) `Bia` sem aspas; (2) `"15"` com aspas numa variável `inteiro`; (3) `média` com acento e `8,0` com vírgula (o nome depois é usado sem acento, como `media`, o que também não bate com a declaração); (4) faltam os espaços dentro das aspas do `escreva`, e a saída ficaria `Biatem15anos e média8.0`. Programa corrigido:
 
@@ -245,4 +245,4 @@ programa
 | 5 | `c3 = aux` | Bia | Caio | Ana | Ana | |
 | 6 | `escreva(...)` | Bia | Caio | Ana | Ana | `Bia Caio Ana` |
 
-Comentário: a **ordem** das atribuições importa. Se você fizesse `c2 = c3` antes de `c1 = c2`, o valor original de `c2` (`Bia`) se perderia e seria preciso uma segunda auxiliar. Com o exemplo 2, a saída é `Y Z X`.
+Comentário: a ordem das atribuições importa. Se você fizesse `c2 = c3` antes de `c1 = c2`, o valor original de `c2` (`Bia`) se perderia e seria preciso uma segunda auxiliar. Com o exemplo 2, a saída é `Y Z X`.

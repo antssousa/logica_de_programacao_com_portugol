@@ -1,6 +1,6 @@
 # Gabarito comentado – Capítulo 11 – A estrutura para e laços aninhados
 
-**Para pensar.** `oi` aparece **10** vezes. Para i = 1, o `j` vai de 1 a 4 (4 vezes); para i = 2, de 2 a 4 (3 vezes); para i = 3, 2 vezes; para i = 4, 1 vez. Total: 4 + 3 + 2 + 1 = 10.
+**Para pensar.** `oi` aparece 10 vezes. Para i = 1, o `j` vai de 1 a 4 (4 vezes); para i = 2, de 2 a 4 (3 vezes); para i = 3, 2 vezes; para i = 4, 1 vez. Total: 4 + 3 + 2 + 1 = 10.
 
 | Passo | i | j vai de... até 4 | Voltas do de dentro | Total acumulado |
 | --- | --- | --- | --- | --- |
@@ -139,7 +139,7 @@ programa
 }
 ```
 
-Comentário: digitar tudo duas vezes é tedioso e arriscado (e se o usuário errar na segunda vez?). O problema é que, com uma variável `nota` só, cada valor novo **apaga** o anterior. Guardar todos os valores para usá-los depois é exatamente o que os vetores fazem.
+Comentário: digitar tudo duas vezes é tedioso e arriscado (e se o usuário errar na segunda vez?). O problema é que, com uma variável `nota` só, cada valor novo apaga o anterior. Guardar todos os valores para usá-los depois é exatamente o que os vetores fazem.
 
 **9.**
 
@@ -261,7 +261,7 @@ programa
 }
 ```
 
-Comentário: o `soma = 0.0` fica **dentro** do laço de fora, mas **antes** do de dentro: cada aluno começa sua soma do zero. É o erro comum 2 do capítulo 9 ao contrário: aqui, zerar dentro do laço de fora é exatamente o que se quer.
+Comentário: o `soma = 0.0` fica dentro do laço de fora, mas antes do de dentro: cada aluno começa sua soma do zero. É o erro comum 2 do capítulo 9 ao contrário: aqui, zerar dentro do laço de fora é exatamente o que se quer.
 
 **13.**
 
@@ -281,7 +281,7 @@ programa
 }
 ```
 
-São 3 × 4 = 12 linhas. Com 2 sobremesas, seriam três laços aninhados e 3 × 4 × 2 = 24 combinações. Esse é o **princípio multiplicativo** da análise combinatória.
+São 3 × 4 = 12 linhas. Com 2 sobremesas, seriam três laços aninhados e 3 × 4 × 2 = 24 combinações. Esse é o princípio multiplicativo da análise combinatória.
 
 ### Treino olímpico
 
@@ -332,7 +332,7 @@ Teste de mesa com o exemplo 4 (N = 91):
 | 8 | 9 | V (81) | 1 | F |
 | 9 | 10 | F (100): sai | | F |
 
-Saída: `N` (91 = 7 × 13). Comentário: por que parar em `d * d <= N`? Se N tem um divisor maior que a raiz quadrada de N, ele tem que ter também um divisor **menor** que ela (13 × 7: o 7 é encontrado antes). Para N = 100000, isso reduz o laço de 99998 voltas para 315. Com N = 2 ou 3, o laço não executa nenhuma volta e a flag continua verdadeira: os dois são primos.
+Saída: `N` (91 = 7 × 13). Comentário: por que parar em `d * d <= N`? Se N tem um divisor maior que a raiz quadrada de N, ele tem que ter também um divisor menor que ela (13 × 7: o 7 é encontrado antes). Para N = 100000, isso reduz o laço de 99998 voltas para 315. Com N = 2 ou 3, o laço não executa nenhuma volta e a flag continua verdadeira: os dois são primos.
 
 **Problema 2.**
 
@@ -430,4 +430,4 @@ Teste de mesa com o exemplo 3:
 | 6 | 6 | 60 | 70 | V | 4 | 4 |
 | 7 | 7 | 70 | 20 | F | 1 | 4 |
 
-Saída: `4`. Comentário: o programa só precisa lembrar **duas** notas (a anterior e a atual) e dois contadores (o tamanho da sequência atual e o da maior). A primeira nota é lida antes do laço, que começa em `i = 2`. Com N = 1, o laço não executa e a resposta é 1.
+Saída: `4`. Comentário: o programa só precisa lembrar duas notas (a anterior e a atual) e dois contadores (o tamanho da sequência atual e o da maior). A primeira nota é lida antes do laço, que começa em `i = 2`. Com N = 1, o laço não executa e a resposta é 1.

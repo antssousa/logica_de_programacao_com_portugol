@@ -10,7 +10,7 @@
 | 4 | 3 | 2 → 1 | V | 24 |
 | 5 | – | 1 | F: sai | 24 |
 
-O programa calcula o **fatorial** de 4: 4 × 3 × 2 × 1 = 24. Repare que o `resultado` começa em **1**, e não em 0: num acumulador de **produtos**, o valor neutro é 1 (multiplicar por 0 estragaria tudo).
+O programa calcula o fatorial de 4: 4 × 3 × 2 × 1 = 24. Repare que o `resultado` começa em 1, e não em 0: num acumulador de produtos, o valor neutro é 1 (multiplicar por 0 estragaria tudo).
 
 **1.** a) 10 b) 10 c) 0 (a condição já começa falsa) d) 10
 
@@ -156,7 +156,7 @@ programa
 }
 ```
 
-Comentário: aqui o capítulo 7 (`senao se`) aparece **dentro** do laço. Três contadores condicionais, um para cada faixa.
+Comentário: aqui o capítulo 7 (`senao se`) aparece dentro do laço. Três contadores condicionais, um para cada faixa.
 
 **9.**
 
@@ -225,7 +225,7 @@ programa
 | 3 | 8.0 | F | 9.5 |
 | – | -1 | sai | 9.5 |
 
-Comentário: `maior` começa com a **primeira nota**, e não com 0. Se começasse com 0, funcionaria para notas, mas não para valores que podem ser negativos (temperaturas, por exemplo).
+Comentário: `maior` começa com a primeira nota, e não com 0. Se começasse com 0, funcionaria para notas, mas não para valores que podem ser negativos (temperaturas, por exemplo).
 
 **11.**
 
@@ -254,7 +254,7 @@ programa
 }
 ```
 
-Comentário: aqui não se sabe **de antemão** quantas voltas serão: é exatamente o tipo de problema em que o `enquanto` brilha.
+Comentário: aqui não se sabe de antemão quantas voltas serão: é exatamente o tipo de problema em que o `enquanto` brilha.
 
 **12.**
 
@@ -290,7 +290,7 @@ programa
 }
 ```
 
-Comentário: a flag começa **verdadeira** ("até prova em contrário, todos passaram") e vira falsa na primeira média baixa. A condição do laço só olha o sentinela; para parar mais cedo, seria preciso mudá-la para `media != -1 e todosAprovados`. Mas aí a professora ficaria com médias não digitadas "sobrando", o que, neste programa, não é o que ela quer.
+Comentário: a flag começa verdadeira ("até prova em contrário, todos passaram") e vira falsa na primeira média baixa. A condição do laço só olha o sentinela; para parar mais cedo, seria preciso mudá-la para `media != -1 e todosAprovados`. Mas aí a professora ficaria com médias não digitadas "sobrando", o que, neste programa, não é o que ela quer.
 
 **13.**
 
@@ -442,4 +442,4 @@ Teste de mesa com o exemplo 1:
 | 3 | 12 | 2 | 9 | 3 | 1 |
 | 4 | 1 | 1 | 10 | 4 | 0 |
 
-Saída: `4 10`. O exemplo 3 é a armadilha: com N = 0, o laço não executa nenhuma vez e daria `0 0`, mas o número 0 tem **um** dígito. O `se (N == 0)` antes do laço trata esse caso especial.
+Saída: `4 10`. O exemplo 3 é a armadilha: com N = 0, o laço não executa nenhuma vez e daria `0 0`, mas o número 0 tem um dígito. O `se (N == 0)` antes do laço trata esse caso especial.

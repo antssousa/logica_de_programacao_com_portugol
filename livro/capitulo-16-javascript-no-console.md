@@ -19,13 +19,13 @@ O Sistema de Notas da Turma 1A ficou bom. Tão bom que a coordenação quer usá
 
 A professora Helena explicou à turma:
 
-> — O Portugol foi feito para **aprender** a programar, em português. Para colocar um programa no ar, a gente usa uma linguagem "do mercado". A que roda em todos os navegadores do mundo é o **JavaScript**.
+> — O Portugol foi feito para aprender a programar, em português. Para colocar um programa no ar, a gente usa uma linguagem "do mercado". A que roda em todos os navegadores do mundo é o JavaScript.
 
 O Caio ficou pálido:
 
 > — Vou ter que aprender tudo de novo?
 
-> — Não — respondeu a professora. — Você vai aprender **palavras novas** para as **mesmas ideias**. Variável, decisão, repetição, vetor, função: tudo o que você sabe continua valendo. É como quem aprende a dirigir num carro e depois troca de carro: os pedais mudam de lugar, mas dirigir é a mesma coisa.
+> — Não — respondeu a professora. — Você vai aprender palavras novas para as mesmas ideias. Variável, decisão, repetição, vetor, função: tudo o que você sabe continua valendo. É como quem aprende a dirigir num carro e depois troca de carro: os pedais mudam de lugar, mas dirigir é a mesma coisa.
 
 Esta parte do livro retoma problemas que você já resolveu em Portugol e mostra a solução em JavaScript, lado a lado.
 
@@ -38,20 +38,20 @@ Há dois lugares fáceis para executar JavaScript, e você só precisa de um del
 ### No console do navegador (nada para instalar)
 
 1. Abra o Chrome, o Edge ou o Firefox, em qualquer página (pode ser uma aba vazia).
-2. Pressione **F12** (ou clique com o botão direito e escolha **Inspecionar**) e abra a aba **Console**.
-3. Digite uma linha e pressione **Enter**: `console.log("Olá, Turma 1A!")`.
+2. Pressione F12 (ou clique com o botão direito e escolha Inspecionar) e abra a aba Console.
+3. Digite uma linha e pressione Enter: `console.log("Olá, Turma 1A!")`.
 
-Para programas de várias linhas, use **Shift + Enter** para quebrar a linha sem executar, ou abra a aba **Sources** (ou **Fontes**), crie um **snippet** e execute com **Ctrl + Enter**.
+Para programas de várias linhas, use Shift + Enter para quebrar a linha sem executar, ou abra a aba Sources (ou Fontes), crie um snippet e execute com Ctrl + Enter.
 
 > **Atenção:** na primeira vez que você tenta colar código no console, alguns navegadores bloqueiam e pedem que você digite `allow pasting` (ou `permitir colar`). É uma proteção contra golpes: nunca cole no console código que um desconhecido mandou.
 
 ### No VS Code com Node.js
 
-1. Instale o **Node.js** (versão LTS, em nodejs.org) e o editor **VS Code**.
+1. Instale o Node.js (versão LTS, em nodejs.org) e o editor VS Code.
 2. Crie uma pasta, abra-a no VS Code e crie um arquivo `boletim.js`.
 3. Escreva o programa, salve e, no terminal do VS Code, execute: `node boletim.js`.
 
-O `prompt()`, que lê dados do usuário, existe no navegador, mas não no Node.js. Para usá-lo no Node, instale um pacote uma vez na pasta (`npm install prompt-sync`) e coloque esta linha no **topo** de cada arquivo que lê dados:
+O `prompt()`, que lê dados do usuário, existe no navegador, mas não no Node.js. Para usá-lo no Node, instale um pacote uma vez na pasta (`npm install prompt-sync`) e coloque esta linha no topo de cada arquivo que lê dados:
 
 ```javascript nao-executar
 const prompt = require("prompt-sync")();
@@ -79,13 +79,13 @@ Os programas deste livro foram escritos para funcionar nos dois lugares: no nave
 | Comparação | `==`, `!=` | `===`, `!==` (capítulo 17) |
 | Lógicos | `e`, `ou`, `nao` | `&&`, `\|\|`, `!` |
 
-Repare que a maior parte da tabela é "a mesma coisa com outro nome". As diferenças que **mudam o comportamento** do programa são poucas, e este capítulo trata das três mais importantes: os tipos dinâmicos, a divisão e a leitura de dados como texto.
+Repare que a maior parte da tabela é "a mesma coisa com outro nome". As diferenças que mudam o comportamento do programa são poucas, e este capítulo trata das três mais importantes: os tipos dinâmicos, a divisão e a leitura de dados como texto.
 
 ---
 
 ## 16.3 let e const; tipagem dinâmica
 
-Em JavaScript, uma variável é declarada com **`let`** e uma constante com **`const`**. Não se escreve o tipo.
+Em JavaScript, uma variável é declarada com `let` e uma constante com `const`. Não se escreve o tipo.
 
 ```javascript
 const MEDIA_MINIMA = 7.0;
@@ -111,7 +111,7 @@ string number boolean
 
 ### Tipagem dinâmica
 
-No Portugol, uma variável `inteiro` é inteira para sempre: o tipo é **estático**. Em JavaScript, o tipo pertence ao **valor**, e a mesma variável pode guardar um número agora e um texto depois. Isso se chama **tipagem dinâmica**.
+No Portugol, uma variável `inteiro` é inteira para sempre: o tipo é estático. Em JavaScript, o tipo pertence ao valor, e a mesma variável pode guardar um número agora e um texto depois. Isso se chama tipagem dinâmica.
 
 ```javascript
 let x = 10;
@@ -126,7 +126,7 @@ A saída é `number` e depois `string`. O JavaScript não reclama. Isso é prát
 
 ### E o var?
 
-Em códigos antigos e em muitos tutoriais, você vai encontrar `var idade = 15`. O `var` é a forma antiga de declarar variáveis e tem regras de escopo diferentes das que você aprendeu no capítulo 15: uma variável `var` declarada dentro de um bloco `if` ou `for` continua existindo fora dele. Isso causa erros difíceis de achar. **Neste livro, não usamos `var`**: `let` e `const` se comportam como as variáveis locais do Portugol.
+Em códigos antigos e em muitos tutoriais, você vai encontrar `var idade = 15`. O `var` é a forma antiga de declarar variáveis e tem regras de escopo diferentes das que você aprendeu no capítulo 15: uma variável `var` declarada dentro de um bloco `if` ou `for` continua existindo fora dele. Isso causa erros difíceis de achar. Neste livro, não usamos `var`: `let` e `const` se comportam como as variáveis locais do Portugol.
 
 ---
 
@@ -134,7 +134,7 @@ Em códigos antigos e em muitos tutoriais, você vai encontrar `var idade = 15`.
 
 ### console.log
 
-`console.log` mostra os valores separados por **um espaço** e **sempre** termina com uma quebra de linha. Não é preciso (nem se deve) colocar `"\n"` no fim.
+`console.log` mostra os valores separados por um espaço e sempre termina com uma quebra de linha. Não é preciso (nem se deve) colocar `"\n"` no fim.
 
 | Portugol | JavaScript | Saída |
 | --- | --- | --- |
@@ -146,7 +146,7 @@ A última linha mostra uma diferença visível: o JavaScript não mostra o `.0` 
 
 ### prompt
 
-`prompt("mensagem")` abre uma caixinha com a mensagem e um campo para digitar, e **devolve o que foi digitado** como **texto** (`string`). Se o usuário clicar em **Cancelar**, devolve `null`.
+`prompt("mensagem")` abre uma caixinha com a mensagem e um campo para digitar, e devolve o que foi digitado como texto (`string`). Se o usuário clicar em Cancelar, devolve `null`.
 
 ```javascript
 let nome = prompt("Qual é o seu nome?");
@@ -155,7 +155,7 @@ console.log("Olá,", nome);
 
 Com `Bia`, a saída é `Olá, Bia`.
 
-> **Atenção:** `prompt` **sempre** devolve texto, mesmo que o usuário digite um número. Esta é a diferença que mais causa erros na passagem do Portugol para o JavaScript, e é o assunto da próxima seção.
+> **Atenção:** `prompt` sempre devolve texto, mesmo que o usuário digite um número. Esta é a diferença que mais causa erros na passagem do Portugol para o JavaScript, e é o assunto da próxima seção.
 
 ---
 
@@ -175,7 +175,7 @@ Com `7` e `8`, a saída é:
 Soma: 78
 ```
 
-As duas notas são **textos**, `"7"` e `"8"`, e o `+` entre textos **concatena** (capítulo 4: `"5" + "3"` dava `"53"` no Portugol também). A diferença é que, no Portugol, `leia` num `real` já guardava um número; aqui, a conversão é **sua** responsabilidade.
+As duas notas são textos, `"7"` e `"8"`, e o `+` entre textos concatena (capítulo 4: `"5" + "3"` dava `"53"` no Portugol também). A diferença é que, no Portugol, `leia` num `real` já guardava um número; aqui, a conversão é sua responsabilidade.
 
 | Função | O que faz | Exemplos |
 | --- | --- | --- |
@@ -195,13 +195,13 @@ console.log("Soma:", nota1 + nota2);
 
 Com `7` e `8`, a saída agora é `Soma: 15`.
 
-> **Dica:** adote uma regra fixa: **todo `prompt` que lê um número vem embrulhado em `Number(...)`**. Use `parseInt` só quando quiser, de propósito, descartar a parte decimal ou ignorar texto depois do número.
+> **Dica:** adote uma regra fixa: todo `prompt` que lê um número vem embrulhado em `Number(...)`. Use `parseInt` só quando quiser, de propósito, descartar a parte decimal ou ignorar texto depois do número.
 
-> **Atenção:** em JavaScript, o separador decimal é o **ponto**, como no Portugol. `Number("7,5")` dá `NaN`.
+> **Atenção:** em JavaScript, o separador decimal é o ponto, como no Portugol. `Number("7,5")` dá `NaN`.
 
 ### A divisão é sempre real
 
-No Portugol, `7 / 2` com dois inteiros dava 3. Em JavaScript, como só existe um tipo de número, `7 / 2` dá **3.5**. Para a divisão inteira, use **`Math.floor`** (arredonda para baixo) ou **`Math.trunc`** (descarta a parte decimal):
+No Portugol, `7 / 2` com dois inteiros dava 3. Em JavaScript, como só existe um tipo de número, `7 / 2` dá 3.5. Para a divisão inteira, use `Math.floor` (arredonda para baixo) ou `Math.trunc` (descarta a parte decimal):
 
 | Portugol (inteiros) | JavaScript | Resultado |
 | --- | --- | --- |
@@ -263,7 +263,7 @@ Média mínima para aprovação: 7
 | `console.log("Notas:", nota1, "\|", ...)` | Cada vírgula vira um espaço na saída. |
 | Saída `8` e `7` | O JavaScript não mostra o `.0`. A média continua sendo 8. |
 
-> **Curiosidade:** para mostrar sempre uma casa decimal, existe `media.toFixed(1)`, que devolve o **texto** `"8.0"`. Ele também arredonda: `(6.625).toFixed(1)` dá `"6.6"`, o mesmo papel do `mat.arredondar` do capítulo 14.
+> **Curiosidade:** para mostrar sempre uma casa decimal, existe `media.toFixed(1)`, que devolve o texto `"8.0"`. Ele também arredonda: `(6.625).toFixed(1)` dá `"6.6"`, o mesmo papel do `mat.arredondar` do capítulo 14.
 
 ---
 
@@ -271,7 +271,7 @@ Média mínima para aprovação: 7
 
 ### Teste 1 – Portugol e JavaScript lado a lado
 
-O Exemplo 16.1 com as entradas `Caio`, `5`, `7` e `9`. Nas colunas, o valor de cada variável **e o seu tipo** em cada linguagem.
+O Exemplo 16.1 com as entradas `Caio`, `5`, `7` e `9`. Nas colunas, o valor de cada variável e o seu tipo em cada linguagem.
 
 | Passo | Comando (JavaScript) | Valor em Portugol | Valor em JavaScript | Tipo em JavaScript |
 | --- | --- | --- | --- | --- |
@@ -283,7 +283,7 @@ O Exemplo 16.1 com as entradas `Caio`, `5`, `7` e `9`. Nas colunas, o valor de c
 | 6 | `media = (5 + 7 + 9) / 3` | 7.0 | 7 | number |
 | 7 | `console.log("Média:", media)` | `Média: 7.0` | `Média: 7` | – |
 
-O passo 2 é o que não existe no Portugol: o valor passa um instante como **texto** antes de virar número. Os passos 3 a 6 são iguais nas duas linguagens; só o passo 7 mostra uma diferença visível, de formatação.
+O passo 2 é o que não existe no Portugol: o valor passa um instante como texto antes de virar número. Os passos 3 a 6 são iguais nas duas linguagens; só o passo 7 mostra uma diferença visível, de formatação.
 
 ### Teste 2 – O erro clássico "7" + "8" = "78"
 
@@ -296,7 +296,7 @@ O programa do Caio, sem `Number`, com as entradas `7` e `8`:
 | 3 | `nota1 + nota2` | `"7"` | `"8"` | `"7" + "8"` | `"78"` | string |
 | 4 | `(nota1 + nota2) / 2` | `"7"` | `"8"` | `"78" / 2` | 39 | number |
 
-O passo 4 é ainda mais traiçoeiro: o `/` não existe para textos, então o JavaScript **converte** `"78"` em 78 e divide. A média de 7 e 8 sai **39**, sem nenhum aviso de erro. No Portugol, um programa assim nem compilaria.
+O passo 4 é ainda mais traiçoeiro: o `/` não existe para textos, então o JavaScript converte `"78"` em 78 e divide. A média de 7 e 8 sai 39, sem nenhum aviso de erro. No Portugol, um programa assim nem compilaria.
 
 ---
 
@@ -392,7 +392,7 @@ console.log(x, typeof x);
 
 **8.** Faça um programa que leia o nome e o ano de nascimento de uma pessoa e mostre `Bia, você faz 16 anos em 2026` (considere o ano atual numa constante).
 
-**9.** Faça um programa que leia três notas e mostre a média com **uma** casa decimal, usando `toFixed(1)`.
+**9.** Faça um programa que leia três notas e mostre a média com uma casa decimal, usando `toFixed(1)`.
 
 ### Desafio
 
@@ -440,9 +440,9 @@ Os dois problemas do capítulo 5, agora em JavaScript. Os enunciados são os mes
 
 ## Resumo do capítulo
 
-- JavaScript roda no **console do navegador** (F12) e no **Node.js** (`node arquivo.js`). No Node, `prompt` precisa do pacote `prompt-sync`.
+- JavaScript roda no console do navegador (F12) e no Node.js (`node arquivo.js`). No Node, `prompt` precisa do pacote `prompt-sync`.
 - A lógica é a mesma do Portugol; muda o vocabulário (tabela da seção 16.2).
-- `let` declara variáveis; `const`, constantes. Não use `var`. O tipo vem do valor (**tipagem dinâmica**): `number`, `string`, `boolean`.
+- `let` declara variáveis; `const`, constantes. Não use `var`. O tipo vem do valor (tipagem dinâmica): `number`, `string`, `boolean`.
 - `console.log(a, b)` mostra os valores separados por espaço e quebra a linha sozinho. Números redondos aparecem sem `.0`.
-- `prompt("mensagem")` devolve **texto**. Converta com `Number(...)` (ou `parseInt` para inteiros). Conversões impossíveis dão `NaN`.
+- `prompt("mensagem")` devolve texto. Converta com `Number(...)` (ou `parseInt` para inteiros). Conversões impossíveis dão `NaN`.
 - `/` é sempre divisão real; para divisão inteira, `Math.floor(a / b)`. O `%` funciona como no Portugol.

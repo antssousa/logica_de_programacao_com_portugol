@@ -210,7 +210,7 @@ if (!achou) {
 
 Com 20, a saída é `3 5`, `5 7`, `11 13` e `17 19`; com 4, `nenhum`. Comentário: em JavaScript, um `return` dentro do `for` é permitido e encerra a função na hora, como no Portugol.
 
-**13.** `v = new Array(...)` faz o **parâmetro** `v` apontar para um array **novo**; o array de quem chamou não é tocado. É diferente de alterar os **elementos** do array recebido. Correção:
+**13.** `v = new Array(...)` faz o parâmetro `v` apontar para um array novo; o array de quem chamou não é tocado. É diferente de alterar os elementos do array recebido. Correção:
 
 ```javascript
 function zerarTudo(v) {
@@ -311,7 +311,7 @@ Teste de mesa da linha 1 (i = 1) do exemplo 1, com as minas em (0, 0) e (2, 1):
 | 2 | 1 | 0 | (0, 0) e (2, 1) | `2` | `22` |
 | 3 | 2 | 0 | (2, 1) | `1` | `221` |
 
-Saída completa: `*10`, `221` e `1*1`. Comentário: a casa da própria mina nunca é contada, porque só calculamos vizinhas de casas livres. Em `linha + minasVizinhas(i, j)`, o número é convertido em texto pelo `+`, como no capítulo 16; aqui isso é exatamente o que queremos. A condição `a >= 0 && a < L && ...` vem **antes** de `campo[a][b]`: graças ao curto-circuito, nunca lemos fora da matriz. Sem ela, `campo[-1]` seria `undefined`, e `undefined[0]` daria erro de execução.
+Saída completa: `*10`, `221` e `1*1`. Comentário: a casa da própria mina nunca é contada, porque só calculamos vizinhas de casas livres. Em `linha + minasVizinhas(i, j)`, o número é convertido em texto pelo `+`, como no capítulo 16; aqui isso é exatamente o que queremos. A condição `a >= 0 && a < L && ...` vem antes de `campo[a][b]`: graças ao curto-circuito, nunca lemos fora da matriz. Sem ela, `campo[-1]` seria `undefined`, e `undefined[0]` daria erro de execução.
 
 **Problema 3.**
 

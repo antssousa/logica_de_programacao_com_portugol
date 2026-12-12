@@ -16,7 +16,7 @@ Ao final deste capítulo, você será capaz de:
 
 O boletim do capítulo 5 já lê as notas e calcula a média. Mas a professora Helena encontrou um problema na reunião de pais:
 
-> — O boletim mostra a média e mostra a média mínima. Aí cada pai tem que comparar os dois números de cabeça. O programa não pode dizer logo se o aluno está **aprovado**?
+> — O boletim mostra a média e mostra a média mínima. Aí cada pai tem que comparar os dois números de cabeça. O programa não pode dizer logo se o aluno está aprovado?
 
 A Bia pensou alto:
 
@@ -38,13 +38,13 @@ programa
 
 > — Aí aparece as duas coisas — riu a Bia. — O pai escolhe a que preferir?
 
-Até agora, **todos** os comandos dos nossos programas foram executados, um depois do outro, de cima para baixo. Para responder à professora, o programa precisa **decidir**: executar alguns comandos e pular outros, dependendo de uma condição. É o losango do fluxograma do capítulo 1, que agora vira código.
+Até agora, todos os comandos dos nossos programas foram executados, um depois do outro, de cima para baixo. Para responder à professora, o programa precisa decidir: executar alguns comandos e pular outros, dependendo de uma condição. É o losango do fluxograma do capítulo 1, que agora vira código.
 
 ---
 
 ## 6.1 Expressões que valem verdadeiro ou falso
 
-No capítulo 4, você viu expressões aritméticas, que resultam num **número**: `7 + 3` vale `10`. Agora vamos usar expressões que resultam num valor **lógico**: `verdadeiro` ou `falso`. São perguntas de sim ou não:
+No capítulo 4, você viu expressões aritméticas, que resultam num número: `7 + 3` vale `10`. Agora vamos usar expressões que resultam num valor lógico: `verdadeiro` ou `falso`. São perguntas de sim ou não:
 
 | Pergunta em português | Expressão | Resultado (com `media = 8.0`) |
 | --- | --- | --- |
@@ -52,7 +52,7 @@ No capítulo 4, você viu expressões aritméticas, que resultam num **número**
 | A média é menor que 5? | `media < 5` | `falso` |
 | A média é exatamente 10? | `media == 10` | `falso` |
 
-Essas expressões se chamam **expressões relacionais** (ou **condições**), porque comparam a **relação** entre dois valores. O resultado delas pode ser mostrado com `escreva` ou guardado numa variável `logico` (capítulo 3):
+Essas expressões se chamam expressões relacionais (ou condições), porque comparam a relação entre dois valores. O resultado delas pode ser mostrado com `escreva` ou guardado numa variável `logico` (capítulo 3):
 
 ```portugol
 programa
@@ -92,7 +92,7 @@ Média é 10? falso
 
 Os detalhes que mais causam erros:
 
-- **`==` (dois iguais) compara; `=` (um igual) atribui.** `media = 7` guarda 7 em `media`; `media == 7` **pergunta** se `media` vale 7. Trocar um pelo outro é o erro mais comum deste capítulo.
+- **`==` (dois iguais) compara; `=` (um igual) atribui.** `media = 7` guarda 7 em `media`; `media == 7` pergunta se `media` vale 7. Trocar um pelo outro é o erro mais comum deste capítulo.
 - **`>=` e `<=` se escrevem nessa ordem**, com o sinal de igual por último: `>=`, e não `=>`.
 - **Não há espaço** entre os dois sinais: `> =` não funciona.
 - **Fronteira:** `7 > 7` é `falso`, mas `7 >= 7` é `verdadeiro`. A diferença entre "maior que" e "maior ou igual" decide se o aluno com média exatamente 7 passa ou não.
@@ -108,13 +108,13 @@ Os detalhes que mais causam erros:
 
 > **Atenção:** comparações de cadeias diferenciam maiúsculas de minúsculas: `"Bia" == "bia"` vale `falso`. E o Portugol Studio não deixa usar `<` ou `>` com cadeias.
 
-> **Curiosidade:** os operadores relacionais têm prioridade **menor** que os aritméticos. Em `nota1 + nota2 >= 14`, a soma é feita primeiro e só depois vem a comparação, exatamente como você esperaria.
+> **Curiosidade:** os operadores relacionais têm prioridade menor que os aritméticos. Em `nota1 + nota2 >= 14`, a soma é feita primeiro e só depois vem a comparação, exatamente como você esperaria.
 
 ---
 
 ## 6.3 Condicional simples: se
 
-A estrutura **`se`** executa um bloco de comandos **somente se** a condição for verdadeira. Se for falsa, o bloco inteiro é **pulado**, e o programa continua depois dele.
+A estrutura `se` executa um bloco de comandos somente se a condição for verdadeira. Se for falsa, o bloco inteiro é pulado, e o programa continua depois dele.
 
 ```text
 se (condição)
@@ -185,7 +185,7 @@ Fim do boletim.
 
 ## 6.4 Condicional composta: se ... senao
 
-Muitas vezes há **dois** caminhos, e exatamente um deles deve ser seguido: aprovado **ou** reprovado, par **ou** ímpar. Para isso existe o **`senao`**, que vem logo depois do bloco do `se`:
+Muitas vezes há dois caminhos, e exatamente um deles deve ser seguido: aprovado ou reprovado, par ou ímpar. Para isso existe o `senao`, que vem logo depois do bloco do `se`:
 
 ```text
 se (condição)
@@ -282,7 +282,7 @@ Faltaram 1.0 pontos na média.
 | `senao` | "Caso contrário". Não tem condição própria: é o caminho de quem respondeu **não**. |
 | Bloco do `senao` | Pode ter vários comandos. Aqui, mostra também quanto faltou, com uma conta dentro do `escreva`. |
 
-> **Atenção:** o `senao` **nunca** tem condição. `senao (media < 7)` é erro. A condição do `senao` é, automaticamente, "a condição do `se` deu falso".
+> **Atenção:** o `senao` nunca tem condição. `senao (media < 7)` é erro. A condição do `senao` é, automaticamente, "a condição do `se` deu falso".
 
 ### Outro exemplo: o maior de dois números
 
@@ -322,15 +322,15 @@ programa
 | `senao` + `maior = b` | Se não, o maior é `b`. Repare que isso inclui o caso de **empate**: se `a` e `b` forem iguais, `a > b` é falso, e `maior` recebe `b`, que tem o mesmo valor. Resultado correto. |
 | `escreva(maior, "\n")` | Fora do `se`: mostra o resultado de qualquer um dos caminhos. |
 
-> **Dica:** perceba a técnica: o `se` não mostra nada, só **decide o valor** de uma variável. Depois, um único `escreva` mostra o resultado. Isso evita repetir o `escreva` nos dois caminhos e deixa o programa mais fácil de mudar.
+> **Dica:** perceba a técnica: o `se` não mostra nada, só decide o valor de uma variável. Depois, um único `escreva` mostra o resultado. Isso evita repetir o `escreva` nos dois caminhos e deixa o programa mais fácil de mudar.
 
 ---
 
 ## 6.5 Blocos e indentação
 
-Um **bloco** é um grupo de comandos entre `{` e `}`. Tudo que está dentro do bloco do `se` executa junto, ou não executa nada.
+Um bloco é um grupo de comandos entre `{` e `}`. Tudo que está dentro do bloco do `se` executa junto, ou não executa nada.
 
-O Portugol Studio aceita um `se` sem chaves quando o bloco tem **um único** comando:
+O Portugol Studio aceita um `se` sem chaves quando o bloco tem um único comando:
 
 ```portugol
 programa
@@ -345,9 +345,9 @@ programa
 }
 ```
 
-Mas cuidado: sem chaves, **só o primeiro comando** pertence ao `se`. O segundo `escreva`, mesmo recuado para a direita, ficaria **fora** do `se`. Por isso, neste livro, **usamos sempre chaves**, mesmo com um comando só. Assim, ao acrescentar um segundo comando mais tarde, você não cai nessa armadilha.
+Mas cuidado: sem chaves, só o primeiro comando pertence ao `se`. O segundo `escreva`, mesmo recuado para a direita, ficaria fora do `se`. Por isso, neste livro, usamos sempre chaves, mesmo com um comando só. Assim, ao acrescentar um segundo comando mais tarde, você não cai nessa armadilha.
 
-A **indentação** (o recuo) não muda o que o programa faz, mas mostra a estrutura para quem lê. Compare:
+A indentação (o recuo) não muda o que o programa faz, mas mostra a estrutura para quem lê. Compare:
 
 ```portugol
 programa
@@ -387,13 +387,13 @@ programa
 
 Os dois programas fazem a mesma coisa. Só o segundo dá para entender de relance.
 
-> **Dica:** sempre que abrir uma chave `{`, recue as linhas seguintes com **Tab**; ao fechar com `}`, volte o recuo. Se o seu programa estiver bagunçado, arrume a indentação antes de procurar erros: muitos erros aparecem sozinhos.
+> **Dica:** sempre que abrir uma chave `{`, recue as linhas seguintes com Tab; ao fechar com `}`, volte o recuo. Se o seu programa estiver bagunçado, arrume a indentação antes de procurar erros: muitos erros aparecem sozinhos.
 
 ---
 
 ## Testes de mesa
 
-Num programa com decisões, o teste de mesa ganha uma coluna para a **condição** e outra para o **caminho** seguido. E, para testar de verdade, é preciso executar o programa **mais de uma vez**: pelo menos uma entrada para cada caminho, mais a fronteira.
+Num programa com decisões, o teste de mesa ganha uma coluna para a condição e outra para o caminho seguido. E, para testar de verdade, é preciso executar o programa mais de uma vez: pelo menos uma entrada para cada caminho, mais a fronteira.
 
 ### Teste 1 – O Exemplo 6.2 com duas entradas diferentes
 
@@ -420,7 +420,7 @@ Num programa com decisões, o teste de mesa ganha uma coluna para a **condição
 | 6 | `escreva("Situação: REPROVADO\n")` | 6.0 | | `senao` | `Situação: REPROVADO` |
 | 7 | `escreva("Faltaram ", 7.0 - 6.0, ...)` | 6.0 | | `senao` | `Faltaram 1.0 pontos na média.` |
 
-**Execução C (fronteira):** notas `7.0`, `7.0`, `7.0`. A média é 7.0, `7.0 >= 7.0` é **verdadeiro**, e o resultado é APROVADO. Se o programa tivesse `media > MEDIA_MINIMA`, esse aluno seria reprovado injustamente. Só um teste na fronteira mostra isso.
+**Execução C (fronteira):** notas `7.0`, `7.0`, `7.0`. A média é 7.0, `7.0 >= 7.0` é verdadeiro, e o resultado é APROVADO. Se o programa tivesse `media > MEDIA_MINIMA`, esse aluno seria reprovado injustamente. Só um teste na fronteira mostra isso.
 
 ### Teste 2 – Maior de dois (Exemplo 6.3)
 
@@ -430,7 +430,7 @@ Num programa com decisões, o teste de mesa ganha uma coluna para a **condição
 | 2 | `2`, `9` | 2 | 9 | falso | `senao` | 9 | `9` |
 | 3 | `5`, `5` | 5 | 5 | falso | `senao` | 5 | `5` |
 
-A execução 3 é o **caso de empate**. Ela segue pelo `senao`, mas o resultado continua certo, porque `b` tem o mesmo valor de `a`.
+A execução 3 é o caso de empate. Ela segue pelo `senao`, mas o resultado continua certo, porque `b` tem o mesmo valor de `a`.
 
 ---
 
@@ -556,21 +556,21 @@ programa
 
 ### Aplicação
 
-**5.** Faça um programa que leia um número inteiro e diga se ele é **par** ou **ímpar**.
+**5.** Faça um programa que leia um número inteiro e diga se ele é par ou ímpar.
 
-**6.** Faça um programa que leia a idade de uma pessoa e diga se ela **pode** ou **não pode** tirar a carteira de motorista (idade mínima: 18 anos).
+**6.** Faça um programa que leia a idade de uma pessoa e diga se ela pode ou não pode tirar a carteira de motorista (idade mínima: 18 anos).
 
-**7.** A cantina dá 10% de desconto em compras **acima de** R$ 30.00. Faça um programa que leia o valor da compra e mostre o valor a pagar.
+**7.** A cantina dá 10% de desconto em compras acima de R$ 30.00. Faça um programa que leia o valor da compra e mostre o valor a pagar.
 
-**8.** Faça um programa que leia a quantidade de faltas de um aluno e o total de aulas do bimestre, e diga se ele está com frequência **suficiente** (pelo menos 75% de presença) ou **insuficiente**.
+**8.** Faça um programa que leia a quantidade de faltas de um aluno e o total de aulas do bimestre, e diga se ele está com frequência suficiente (pelo menos 75% de presença) ou insuficiente.
 
 **9.** Faça um programa que leia a senha digitada pelo usuário e mostre `Acesso liberado` se ela for igual a `"ifpi2026"`, ou `Senha incorreta`, caso contrário.
 
 ### Desafio
 
-**10.** Faça um programa que leia **três** números inteiros e mostre o maior deles. Use só `se ... senao` simples (sem colocar um `se` dentro de outro). Dica: use a técnica do Exemplo 6.3 duas vezes, com uma variável `maior`.
+**10.** Faça um programa que leia três números inteiros e mostre o maior deles. Use só `se ... senao` simples (sem colocar um `se` dentro de outro). Dica: use a técnica do Exemplo 6.3 duas vezes, com uma variável `maior`.
 
-**11.** O programa do Caio deve mostrar `Recuperação` ou `Aprovado` e, em seguida, `Boletim emitido` **para todos**. A Bia olhou a indentação e disse: "`Boletim emitido` só aparece para quem foi aprovado". Faça o teste de mesa com média 8.0 e depois com média 5.0 (trocando o valor na primeira linha), diga quem tem razão e reescreva o programa com chaves.
+**11.** O programa do Caio deve mostrar `Recuperação` ou `Aprovado` e, em seguida, `Boletim emitido` para todos. A Bia olhou a indentação e disse: "`Boletim emitido` só aparece para quem foi aprovado". Faça o teste de mesa com média 8.0 e depois com média 5.0 (trocando o valor na primeira linha), diga quem tem razão e reescreva o programa com chaves.
 
 ```portugol
 programa
@@ -589,7 +589,7 @@ programa
 
 **12.** Melhore o programa de troco da cantina (exercício 8 do capítulo 5): se o dinheiro entregue for menor que o total, mostre `Dinheiro insuficiente. Faltam R$ X`; caso contrário, mostre o troco.
 
-**13.** Uma forma de arredondar uma divisão inteira para cima sem usar decisões é somar 7 antes de dividir por 8: `(alunos + 7) / 8`. Reescreva o cálculo do número de pizzas do exercício 6 do capítulo 4 **sem esse truque**, usando `/`, `%` e um `se`. Faça o teste de mesa com 30 e com 32 alunos.
+**13.** Uma forma de arredondar uma divisão inteira para cima sem usar decisões é somar 7 antes de dividir por 8: `(alunos + 7) / 8`. Reescreva o cálculo do número de pizzas do exercício 6 do capítulo 4 sem esse truque, usando `/`, `%` e um `se`. Faça o teste de mesa com 30 e com 32 alunos.
 
 ---
 
@@ -597,11 +597,11 @@ programa
 
 ### Problema 1 – Elevador lotado
 
-O elevador do prédio da escola suporta no máximo **L** quilos. Três professores querem subir juntos, com seus materiais. Cada um sabe quanto pesa (com o material).
+O elevador do prédio da escola suporta no máximo L quilos. Três professores querem subir juntos, com seus materiais. Cada um sabe quanto pesa (com o material).
 
 - **Tarefa:** dizer se os três podem subir juntos sem passar do limite.
 - **Entrada:** quatro linhas. A primeira contém o inteiro L, o limite do elevador em quilos. As três seguintes contêm os inteiros P1, P2 e P3, o peso de cada professor.
-- **Saída:** uma linha com a letra `S` se o peso total for **menor ou igual** ao limite, ou `N` caso contrário.
+- **Saída:** uma linha com a letra `S` se o peso total for menor ou igual ao limite, ou `N` caso contrário.
 - **Restrições:** 1 ≤ L ≤ 1000; 1 ≤ P1, P2, P3 ≤ 300.
 
 | Exemplo | Entrada | Saída |
@@ -610,7 +610,7 @@ O elevador do prédio da escola suporta no máximo **L** quilos. Três professor
 | 2 | `200`<br>`80`<br>`90`<br>`70` | `N` |
 | 3 | `240`<br>`80`<br>`90`<br>`70` | `S` |
 
-> **Dica:** o exemplo 3 é a fronteira. Releia a saída: "menor **ou igual**".
+> **Dica:** o exemplo 3 é a fronteira. Releia a saída: "menor ou igual".
 
 ### Problema 2 – Par ou ímpar na hora do recreio
 
@@ -633,10 +633,10 @@ Na hora do recreio, Bia e Caio disputam a última coxinha no par ou ímpar. A Bi
 
 ## Resumo do capítulo
 
-- Uma **expressão relacional** compara dois valores e resulta em `verdadeiro` ou `falso`. Ela pode ser guardada numa variável `logico`.
+- Uma expressão relacional compara dois valores e resulta em `verdadeiro` ou `falso`. Ela pode ser guardada numa variável `logico`.
 - Os operadores relacionais são `>`, `<`, `>=`, `<=`, `==` (igual) e `!=` (diferente). Com cadeias, use só `==` e `!=`.
 - **`==` compara; `=` atribui.** Trocar um pelo outro é o erro mais comum.
 - `se (condição) { ... }` executa o bloco só quando a condição é verdadeira; caso contrário, pula o bloco.
 - `se (condição) { ... } senao { ... }` escolhe exatamente um de dois caminhos. O `senao` não tem condição.
-- Use **sempre chaves** nos blocos e mantenha a **indentação**: sem chaves, só o primeiro comando pertence ao `se`.
-- Teste um programa com decisão com **uma entrada para cada caminho** e com o **valor de fronteira**.
+- Use sempre chaves nos blocos e mantenha a indentação: sem chaves, só o primeiro comando pertence ao `se`.
+- Teste um programa com decisão com uma entrada para cada caminho e com o valor de fronteira.

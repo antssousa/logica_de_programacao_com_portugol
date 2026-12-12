@@ -7,7 +7,7 @@
 | 1 | `10` | verdadeiro: `x = 10 - 5` | 5 | falso (5 > 5 é falso) | `pequeno`<br>`5` |
 | 2 | `3` | falso: bloco pulado | 3 | falso | `pequeno`<br>`3` |
 
-A pegadinha está na execução 1: quem respondeu "grande" usou o valor **antigo** de `x`. O segundo `se` testa o valor **atual**, que já foi alterado pelo primeiro. E `5 > 5` é falso.
+A pegadinha está na execução 1: quem respondeu "grande" usou o valor antigo de `x`. O segundo `se` testa o valor atual, que já foi alterado pelo primeiro. E `5 > 5` é falso.
 
 **1.** a) `verdadeiro` b) `verdadeiro` c) `falso` d) `falso` e) `verdadeiro` (4 >= 4) f) `verdadeiro` (8 > 7) g) `verdadeiro` (7 % 2 = 1) h) `verdadeiro` (8 == 8)
 
@@ -15,7 +15,7 @@ A pegadinha está na execução 1: quem respondeu "grande" usou o valor **antigo
 
 **3.** a) `Menor de idade` b) `Maior de idade` (fronteira: 18 >= 18 é verdadeiro) c) `Menor de idade`
 
-**4.** `nota = 10` é uma **atribuição**: guarda 10 na variável `nota`, e é usada como comando. `nota == 10` é uma **comparação**: pergunta se `nota` vale 10 e resulta em `verdadeiro` ou `falso`; é usada em condições de `se`.
+**4.** `nota = 10` é uma atribuição: guarda 10 na variável `nota`, e é usada como comando. `nota == 10` é uma comparação: pergunta se `nota` vale 10 e resulta em `verdadeiro` ou `falso`; é usada em condições de `se`.
 
 **5.**
 
@@ -185,14 +185,14 @@ programa
 
 Comentário: a ideia de "supor que o primeiro é o maior e corrigir se aparecer um maior" vai ser muito usada com repetição e vetores, quando houver 30 ou 300 números em vez de 3.
 
-**11.** A Bia se enganou, e quem a enganou foi a indentação. Sem chaves, o `senao` controla só o **primeiro** comando depois dele; o `escreva("Boletim emitido\n")` está fora do `senao` e executa sempre:
+**11.** A Bia se enganou, e quem a enganou foi a indentação. Sem chaves, o `senao` controla só o primeiro comando depois dele; o `escreva("Boletim emitido\n")` está fora do `senao` e executa sempre:
 
 | Média | `media < 7`? | Comandos executados | Saída |
 | --- | --- | --- | --- |
 | 8.0 | falso | `escreva("Aprovado\n")`, `escreva("Boletim emitido\n")` | `Aprovado`<br>`Boletim emitido` |
 | 5.0 | verdadeiro | `escreva("Recuperação\n")`, `escreva("Boletim emitido\n")` | `Recuperação`<br>`Boletim emitido` |
 
-O programa **funciona**, como o teste mostra. O problema é a **indentação**: ela faz parecer que `Boletim emitido` pertence ao `senao`, e o próximo programador (ou o próprio Caio daqui a uma semana) vai se confundir. Versão corrigida, com chaves e indentação honesta:
+O programa funciona, como o teste mostra. O problema é a indentação: ela faz parecer que `Boletim emitido` pertence ao `senao`, e o próximo programador (ou o próprio Caio daqui a uma semana) vai se confundir. Versão corrigida, com chaves e indentação honesta:
 
 ```portugol
 programa

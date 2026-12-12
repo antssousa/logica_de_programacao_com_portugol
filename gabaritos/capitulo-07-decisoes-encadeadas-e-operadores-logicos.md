@@ -148,7 +148,7 @@ programa
 }
 ```
 
-Comentário: a validação vem **primeiro**. Se ela viesse por último, uma nota 15 pararia em `nota >= 9` e ganharia conceito A.
+Comentário: a validação vem primeiro. Se ela viesse por último, uma nota 15 pararia em `nota >= 9` e ganharia conceito A.
 
 **9.**
 
@@ -219,7 +219,7 @@ Comentário: é o Exemplo 7.3 sem o `e media < 7`, que era redundante. Quando a 
 | 2 | 30 | F | F | F | F |
 | 3 | 70 | F | V | F | V |
 
-Com `e`, a condição é **impossível**: nenhuma idade é menor que 12 e maior que 60 ao mesmo tempo, e todo mundo paga ônibus. O correto é `se (idade < 12 ou idade > 60)`, que dá a resposta certa nas três linhas.
+Com `e`, a condição é impossível: nenhuma idade é menor que 12 e maior que 60 ao mesmo tempo, e todo mundo paga ônibus. O correto é `se (idade < 12 ou idade > 60)`, que dá a resposta certa nas três linhas.
 
 **12.**
 
@@ -300,7 +300,7 @@ Teste de mesa com os quatro exemplos:
 | 3 | 2000 | V | F | V | `F ou V` = V | `S` |
 | 4 | 2027 | F | V | F | `F ou F` = F | `N` |
 
-Comentário: a regra em português tem uma "exceção da exceção". A condição traduz assim: "divisível por 4 **e não** por 100, **ou** divisível por 400". Os exemplos 2 e 3 são os que pegam quem esquece uma das partes.
+Comentário: a regra em português tem uma "exceção da exceção". A condição traduz assim: "divisível por 4 e não por 100, ou divisível por 400". Os exemplos 2 e 3 são os que pegam quem esquece uma das partes.
 
 **Problema 2.**
 

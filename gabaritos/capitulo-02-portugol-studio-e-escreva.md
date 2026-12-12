@@ -17,7 +17,7 @@ E
 | 4 | `// escreva("D\n")` | (nada muda: é comentário) | Linha 4, início |
 | 5 | `escreva("E")` | `A`<br>(linha em branco)<br>`BC`<br>`E▌` | Linha 4, depois de `E` |
 
-O detalhe que engana: no passo 2, o `\n` vem **antes** do `B`. Como o cursor já estava no começo da linha 2, esse `\n` deixa a linha 2 em branco. E como `"\nB"` não termina com `\n`, o `C` aparece colado no `B`.
+O detalhe que engana: no passo 2, o `\n` vem antes do `B`. Como o cursor já estava no começo da linha 2, esse `\n` deixa a linha 2 em branco. E como `"\nB"` não termina com `\n`, o `C` aparece colado no `B`.
 
 **1.**
 
@@ -35,7 +35,7 @@ As lacunas são `programa`, `funcao`, `inicio` e a chave `}` que fecha o program
 
 **2.** `\n` leva o cursor para o começo da linha de baixo, por exemplo `escreva("Linha 1\nLinha 2")`. `\t` leva o cursor até a próxima coluna de tabulação e serve para alinhar valores, por exemplo `escreva("Nome:\tBia")`. Nenhum dos dois aparece na tela como texto.
 
-**3.** a) Aparece: `Bom dia!`. b) Não aparece: começa com `//`, é comentário. c) Não aparece: está entre `/*` e `*/`. d) **Aparece**, e mostra `// isso não é comentário`: o `//` está **dentro das aspas**, então faz parte da cadeia. Dentro de uma cadeia, `//` e `/*` são só texto.
+**3.** a) Aparece: `Bom dia!`. b) Não aparece: começa com `//`, é comentário. c) Não aparece: está entre `/*` e `*/`. d) Aparece, e mostra `// isso não é comentário`: o `//` está dentro das aspas, então faz parte da cadeia. Dentro de uma cadeia, `//` e `/*` são só texto.
 
 **4.** a) Correta. b) Errada: `Escreva` com maiúscula; corrigindo, `escreva("Olá, turma!")`. c) Errada: falta fechar as aspas antes do parêntese; corrigindo, `escreva("Olá, turma!")`. d) Errada: faltam as aspas; corrigindo, `escreva("Olá, turma!")`. e) Correta, e ainda pula de linha no fim.
 
@@ -70,7 +70,7 @@ programa
 }
 ```
 
-Comentário: `Coxinha` e `Suco` são curtos, e um `\t` só os levaria para uma coluna antes da de `Pão de queijo`. Por isso eles usam **dois** `\t`. Se no seu console a tabulação tiver outro tamanho, ajuste a quantidade de `\t` até alinhar. Repare também que o preço é escrito com vírgula: dentro das aspas é só texto, e não um número.
+Comentário: `Coxinha` e `Suco` são curtos, e um `\t` só os levaria para uma coluna antes da de `Pão de queijo`. Por isso eles usam dois `\t`. Se no seu console a tabulação tiver outro tamanho, ajuste a quantidade de `\t` até alinhar. Repare também que o preço é escrito com vírgula: dentro das aspas é só texto, e não um número.
 
 **7.**
 
@@ -166,7 +166,7 @@ programa
 
 Comentário: o Portugol Studio provavelmente vai mostrar só um destes erros de cada vez. Corrija, execute e repita.
 
-**12.** Aparecem **5 linhas**, sendo duas em branco:
+**12.** Aparecem 5 linhas, sendo duas em branco:
 
 ```text
 
@@ -214,7 +214,7 @@ Saída:
   +-+--+-+
 ```
 
-Comentário: para mostrar **uma** barra invertida, escreve-se **duas** dentro das aspas (`\\`). Repare que a quebra de linha foi para um item separado do `escreva` (`"     /\\", "\n"`). Há um motivo: no Portugol Studio, uma `\\` encostada num `\n` dentro da mesma cadeia (`"/\\\n"`) é mal interpretada, e o console mostra os caracteres `\n` em vez de pular de linha. Separar os dois itens com vírgula resolve. Confira o desenho com um teste de mesa, linha por linha.
+Comentário: para mostrar uma barra invertida, escreve-se duas dentro das aspas (`\\`). Repare que a quebra de linha foi para um item separado do `escreva` (`"     /\\", "\n"`). Há um motivo: no Portugol Studio, uma `\\` encostada num `\n` dentro da mesma cadeia (`"/\\\n"`) é mal interpretada, e o console mostra os caracteres `\n` em vez de pular de linha. Separar os dois itens com vírgula resolve. Confira o desenho com um teste de mesa, linha por linha.
 
 ### Treino olímpico
 
@@ -269,4 +269,4 @@ programa
 | 2 | `escreva("    \| \|\n")` | `    \| \|` | Linha 6, início |
 | 3 | `escreva("   _\|_\|_\n  [_____]\n")` | `   _\|_\|_`<br>`  [_____]` | Linha 8, início |
 
-Comentário: o primeiro `escreva` mostra **quatro** linhas, porque a cadeia tem quatro `\n`. Os comentários `// taça`, `// haste` e `// base` não contam como comandos. Daria até para fazer com um único `escreva`, mas separar em partes deixa o código mais fácil de conferir.
+Comentário: o primeiro `escreva` mostra quatro linhas, porque a cadeia tem quatro `\n`. Os comentários `// taça`, `// haste` e `// base` não contam como comandos. Daria até para fazer com um único `escreva`, mas separar em partes deixa o código mais fácil de conferir.

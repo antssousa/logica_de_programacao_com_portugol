@@ -16,7 +16,7 @@ Ao final deste capítulo, você será capaz de:
 
 O Sistema de Notas da Turma 1A já faz bastante coisa: lê as notas, calcula a média, diz a situação do aluno. Mas cada tarefa está num programa separado, e a professora Helena precisa lembrar qual abrir.
 
-> — Eu queria abrir **um** programa só, e ele me perguntar o que eu quero fazer — pediu ela. — Tipo o menu do caixa eletrônico.
+> — Eu queria abrir um programa só, e ele me perguntar o que eu quero fazer — pediu ela. — Tipo o menu do caixa eletrônico.
 
 A Bia rabiscou a tela no caderno:
 
@@ -53,10 +53,10 @@ Compare as perguntas destas duas cadeias:
 | `senao se (media >= 5)` | `senao se (opcao == 2)` |
 | `senao se (frequencia < 75)` | `senao se (opcao == 3)` |
 
-Na cadeia A, cada pergunta é diferente: compara faixas, usa variáveis diferentes. Na cadeia B, **todas** as perguntas têm a mesma forma: "a variável `opcao` é **igual** a este valor?". Esse é o caso para o **`escolha`**:
+Na cadeia A, cada pergunta é diferente: compara faixas, usa variáveis diferentes. Na cadeia B, todas as perguntas têm a mesma forma: "a variável `opcao` é igual a este valor?". Esse é o caso para o `escolha`:
 
-- Uma **única** variável (ou expressão) é examinada.
-- Ela é comparada **por igualdade** com valores fixos.
+- Uma única variável (ou expressão) é examinada.
+- Ela é comparada por igualdade com valores fixos.
 - Cada valor leva a um caminho diferente.
 
 Quando a pergunta envolve faixas (`>=`, `<`), várias variáveis, ou `e`/`ou`, continue usando `se ... senao se`.
@@ -103,7 +103,7 @@ flowchart TD
     G --> H
 ```
 
-> **Dica:** o losango do fluxograma deixou de ter só duas saídas (verdadeiro/falso). O `escolha` é uma decisão de **várias saídas**, uma para cada valor.
+> **Dica:** o losango do fluxograma deixou de ter só duas saídas (verdadeiro/falso). O `escolha` é uma decisão de várias saídas, uma para cada valor.
 
 ---
 
@@ -195,7 +195,7 @@ Opção inválida.
 | `caso 0:` | Sair. Por enquanto, o programa termina de qualquer jeito depois de uma opção. |
 | `caso contrario:` | Pega qualquer número que não seja 0, 1, 2 ou 3. Como é o último, não precisa de `pare`. |
 
-> **Curiosidade:** o menu ainda tem um defeito: ele executa **uma** opção e o programa acaba. Um menu de verdade volta a aparecer até o usuário escolher "Sair". Para isso, falta a **repetição**, assunto dos capítulos 9 e 10. Lá, este mesmo menu vai passar a se repetir.
+> **Curiosidade:** o menu ainda tem um defeito: ele executa uma opção e o programa acaba. Um menu de verdade volta a aparecer até o usuário escolher "Sair". Para isso, falta a repetição, assunto dos capítulos 9 e 10. Lá, este mesmo menu vai passar a se repetir.
 
 **Exemplo 8.2 – Sabores de sorvete com caracter**
 
@@ -244,12 +244,12 @@ programa
 | `caso 'C':` seguido de `caso 'c':` | Dois casos **empilhados**, sem comandos entre eles: se o valor for `'C'`, o programa começa ali, não encontra `pare` e "desce" para o `caso 'c'`, executando os comandos dele. Assim, maiúscula e minúscula levam ao mesmo resultado. |
 | `pare` | Só depois dos comandos do sabor. |
 
-> **Atenção:** o `escolha` do Portugol Studio só aceita valores dos tipos **`inteiro`** e **`caracter`**. Com `real` ou `cadeia`, aparece o erro "Tipos incompatíveis! O comando escolha espera uma expressão do tipo inteiro ou caracter". Para comparar cadeias, use `se ... senao se` com `==`.
+> **Atenção:** o `escolha` do Portugol Studio só aceita valores dos tipos `inteiro` e `caracter`. Com `real` ou `cadeia`, aparece o erro "Tipos incompatíveis! O comando escolha espera uma expressão do tipo inteiro ou caracter". Para comparar cadeias, use `se ... senao se` com `==`.
 
 ### Regras dos valores de caso
 
-- Cada `caso` tem **um** valor. `caso 1, 2:` não funciona; para dois valores levarem ao mesmo lugar, empilhe os casos, como no Exemplo 8.2.
-- Dois casos com o **mesmo** valor (dois `caso 1:`) são erro de compilação.
+- Cada `caso` tem um valor. `caso 1, 2:` não funciona; para dois valores levarem ao mesmo lugar, empilhe os casos, como no Exemplo 8.2.
+- Dois casos com o mesmo valor (dois `caso 1:`) são erro de compilação.
 - O valor do caso precisa ser do mesmo tipo da variável examinada: `caso '1':` (caracter) não combina com `escolha` de um `inteiro`.
 
 ---
@@ -314,7 +314,7 @@ Com a opção `2` e o valor `1.5`, a saída é `1.5 kg = 1500.0 g`.
 | `valor * 100` | A conta é feita direto dentro do `escreva`. |
 | `caso contrario` | Se a opção for inválida, o programa nem pede o valor. |
 
-> **Dica:** uma variação comum é ler o valor **antes** do `escolha` e, dentro dos casos, só fazer a conta. Funciona quando a pergunta é a mesma para todas as opções.
+> **Dica:** uma variação comum é ler o valor antes do `escolha` e, dentro dos casos, só fazer a conta. Funciona quando a pergunta é a mesma para todas as opções.
 
 ---
 
@@ -362,7 +362,7 @@ Execução com `lugar = 1`:
 | 7 | `escreva("Medalha de bronze\n")` | 1 | `Medalha de bronze` |
 | 8 | `pare`: sai do `escolha` | 1 | |
 
-O campeão recebeu as três medalhas. Repare: o `caso` só indica **onde começar**. Depois de entrar, o programa segue linha a linha até encontrar um `pare` ou o fim do `escolha`. Os valores dos outros casos **não são testados** no caminho.
+O campeão recebeu as três medalhas. Repare: o `caso` só indica onde começar. Depois de entrar, o programa segue linha a linha até encontrar um `pare` ou o fim do `escolha`. Os valores dos outros casos não são testados no caminho.
 
 Execuções com os outros valores:
 
@@ -391,7 +391,7 @@ Na linha 2, o teste de mesa entra em dois níveis: o `escolha` decide o caso, e,
 
 **1. Esquecer o pare.**
 O programa "vaza" para os casos de baixo (Teste 1).
-**Como corrigir:** termine cada caso com `pare`, menos o último. Quando você **quiser** que dois valores levem ao mesmo comando, empilhe os casos sem comandos entre eles, e deixe isso visível.
+**Como corrigir:** termine cada caso com `pare`, menos o último. Quando você quiser que dois valores levem ao mesmo comando, empilhe os casos sem comandos entre eles, e deixe isso visível.
 
 **2. Esquecer os dois-pontos.**
 `caso 1` em vez de `caso 1:`.
@@ -508,7 +508,7 @@ programa
 
 **8.** Faça um programa com o menu: 1 – área do quadrado, 2 – área do retângulo, 3 – área do triângulo. Depois da opção, leia as medidas necessárias para aquela figura e mostre a área.
 
-**9.** Faça um programa que leia a nota de 0 a 10 **inteira** de um aluno e mostre o conceito com `escolha`: 10 e 9 = `A`; 8 e 7 = `B`; 6 e 5 = `C`; de 0 a 4 = `D`; outro valor = `Nota inválida`.
+**9.** Faça um programa que leia a nota de 0 a 10 inteira de um aluno e mostre o conceito com `escolha`: 10 e 9 = `A`; 8 e 7 = `B`; 6 e 5 = `C`; de 0 a 4 = `D`; outro valor = `Nota inválida`.
 
 ### Desafio
 
@@ -516,7 +516,7 @@ programa
 
 **11.** Explique por que o `escolha` não é uma boa escolha para o Problema 3 do capítulo 7 (desempate do campeonato), mas é ótima para o Problema 1 deste capítulo (calculadora de bolso).
 
-**12.** O Caio quis aproveitar o "vazamento" do `escolha` de propósito. Ele quer um programa que, dado o número do mês (1 a 12), mostre **quantos meses faltam** para acabar o ano, escrevendo um `*` para cada um. Complete e corrija o programa abaixo, explique por que o vazamento ajuda aqui e mostre o teste de mesa para o mês 10.
+**12.** O Caio quis aproveitar o "vazamento" do `escolha` de propósito. Ele quer um programa que, dado o número do mês (1 a 12), mostre quantos meses faltam para acabar o ano, escrevendo um `*` para cada um. Complete e corrija o programa abaixo, explique por que o vazamento ajuda aqui e mostre o teste de mesa para o mês 10.
 
 ```portugol
 programa
@@ -546,7 +546,7 @@ programa
 
 ### Problema 1 – Calculadora de bolso
 
-A calculadora do Caio quebrou na véspera da prova, e ele resolveu programar uma. Ela trabalha só com números inteiros: a divisão dá o **quociente inteiro**.
+A calculadora do Caio quebrou na véspera da prova, e ele resolveu programar uma. Ela trabalha só com números inteiros: a divisão dá o quociente inteiro.
 
 - **Tarefa:** calcular o resultado de uma operação entre dois inteiros.
 - **Entrada:** três linhas. A primeira contém o inteiro A. A segunda contém um caractere: `+`, `-`, `*` ou `/`. A terceira contém o inteiro B.
@@ -580,10 +580,10 @@ O calendário da secretaria numera os dias da semana de 1 a 7, começando no dom
 
 ## Resumo do capítulo
 
-- O `escolha` examina **um** valor e o compara por **igualdade** com vários casos. É a alternativa ao `senao se` quando todas as perguntas são "a variável é igual a X?".
+- O `escolha` examina um valor e o compara por igualdade com vários casos. É a alternativa ao `senao se` quando todas as perguntas são "a variável é igual a X?".
 - Forma: `escolha (variável) { caso valor: comandos pare ... caso contrario: comandos }`.
-- O `caso` indica **onde começar**; o `pare` indica **onde sair**. Sem `pare`, a execução "vaza" para os casos de baixo.
-- Casos **empilhados** (sem comandos entre eles) levam vários valores ao mesmo bloco.
+- O `caso` indica onde começar; o `pare` indica onde sair. Sem `pare`, a execução "vaza" para os casos de baixo.
+- Casos empilhados (sem comandos entre eles) levam vários valores ao mesmo bloco.
 - O `caso contrario` trata os valores que não estão em nenhum caso: use-o para avisar sobre opção inválida.
-- No Portugol Studio, o `escolha` aceita só **`inteiro`** e **`caracter`**. Faixas, reais, cadeias e condições com `e`/`ou` continuam com `se`.
+- No Portugol Studio, o `escolha` aceita só `inteiro` e `caracter`. Faixas, reais, cadeias e condições com `e`/`ou` continuam com `se`.
 - Um menu mostra as opções, lê a escolha, trata a opção inválida e tem uma opção de saída. Ele só vai repetir quando você aprender as estruturas de repetição.

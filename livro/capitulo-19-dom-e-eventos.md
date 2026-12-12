@@ -18,17 +18,17 @@ A coordenação gostou do programa do ônibus da excursão (capítulo 5, refeito
 
 > — Ninguém aqui vai abrir o console para digitar `prompt`. Dá para ter uma página com dois campos e um botão?
 
-A Bia já sabia que o JavaScript nasceu para isso: rodar **dentro das páginas**. O Caio desconfiou:
+A Bia já sabia que o JavaScript nasceu para isso: rodar dentro das páginas. O Caio desconfiou:
 
 > — Mas como o programa "lê" o que está no campo? Não tem `prompt` nenhum...
 
-> — Não tem — disse a professora Helena. — Na página, quem manda é o usuário. O programa não pergunta nada: ele **espera** um clique e, quando o clique acontece, vai buscar os valores nos campos. É outra forma de pensar.
+> — Não tem — disse a professora Helena. — Na página, quem manda é o usuário. O programa não pergunta nada: ele espera um clique e, quando o clique acontece, vai buscar os valores nos campos. É outra forma de pensar.
 
 ---
 
 ## 19.1 HTML mínimo
 
-Uma página é um arquivo de texto com extensão `.html`, escrito em **HTML**, a linguagem que descreve o conteúdo da página. O HTML é feito de **elementos**, marcados por **tags** entre `<` e `>`:
+Uma página é um arquivo de texto com extensão `.html`, escrito em HTML, a linguagem que descreve o conteúdo da página. O HTML é feito de elementos, marcados por tags entre `<` e `>`:
 
 ```html
 <!DOCTYPE html>
@@ -71,7 +71,7 @@ Salve esse texto como `excursao.html` (no Bloco de Notas, escolha "Todos os arqu
 
 ## 19.2 DOM: encontrar e alterar elementos
 
-Quando o navegador abre a página, ele monta na memória uma "árvore" com todos os elementos, chamada **DOM** (*Document Object Model*). O JavaScript não mexe no arquivo `.html`: ele mexe nesse DOM, e o navegador redesenha a tela na hora.
+Quando o navegador abre a página, ele monta na memória uma "árvore" com todos os elementos, chamada DOM (*Document Object Model*). O JavaScript não mexe no arquivo `.html`: ele mexe nesse DOM, e o navegador redesenha a tela na hora.
 
 | Comando | O que faz |
 | --- | --- |
@@ -87,19 +87,19 @@ const N = Number(campoAlunos.value);
 document.querySelector("#resultado").textContent = "Você digitou " + N;
 ```
 
-> **Atenção:** `Number("")` é **0**, não `NaN`. Se o usuário clicar com o campo vazio, o programa vai achar que ele digitou zero. Por isso, confira `campo.value === ""` antes de converter.
+> **Atenção:** `Number("")` é 0, não `NaN`. Se o usuário clicar com o campo vazio, o programa vai achar que ele digitou zero. Por isso, confira `campo.value === ""` antes de converter.
 
 ---
 
 ## 19.3 Eventos: reagir ao clique
 
-Um **evento** é algo que acontece na página: um clique, uma tecla, o mouse passando. Com `addEventListener`, você diz ao navegador: "quando acontecer tal evento neste elemento, execute esta função".
+Um evento é algo que acontece na página: um clique, uma tecla, o mouse passando. Com `addEventListener`, você diz ao navegador: "quando acontecer tal evento neste elemento, execute esta função".
 
 ```javascript nao-executar
 botao.addEventListener("click", calcular);
 ```
 
-Repare: `calcular` vai **sem parênteses**. Você não está chamando a função agora; está **entregando** a função ao navegador, para que ele a chame a cada clique. Com parênteses, `calcular()` executaria uma vez, no carregamento, e o botão não faria nada depois (erro comum 3).
+Repare: `calcular` vai sem parênteses. Você não está chamando a função agora; está entregando a função ao navegador, para que ele a chame a cada clique. Com parênteses, `calcular()` executaria uma vez, no carregamento, e o botão não faria nada depois (erro comum 3).
 
 **Exemplo 19.1 – A calculadora do ônibus**
 
@@ -146,7 +146,7 @@ Repare: `calcular` vai **sem parênteses**. Você não está chamando a função
 </html>
 ```
 
-Digitando 90 e 40 e clicando em **Calcular**, a `div` passa a mostrar `São necessários 3 ônibus.`
+Digitando 90 e 40 e clicando em Calcular, a `div` passa a mostrar `São necessários 3 ônibus.`
 
 **Explicação linha a linha:**
 
@@ -161,13 +161,13 @@ Digitando 90 e 40 e clicando em **Calcular**, a `div` passa a mostrar `São nece
 | `resultado.textContent = ...` | O "escreva" da página: substitui o texto da `div`. Cada clique **troca** o texto, não acrescenta. |
 | `botao.addEventListener("click", calcular);` | Liga o clique à função. Esta linha executa uma vez, quando a página carrega; depois disso, o programa fica **esperando**. |
 
-> **Curiosidade:** o programa da página não tem um "fim" como o `inicio` do Portugol. Depois de executar o `<script>`, ele fica parado, e só volta a executar quando um evento acontece. Esse jeito de programar se chama **programação orientada a eventos**, e é como funcionam praticamente todos os aplicativos com botões, do celular ao caixa eletrônico.
+> **Curiosidade:** o programa da página não tem um "fim" como o `inicio` do Portugol. Depois de executar o `<script>`, ele fica parado, e só volta a executar quando um evento acontece. Esse jeito de programar se chama programação orientada a eventos, e é como funcionam praticamente todos os aplicativos com botões, do celular ao caixa eletrônico.
 
 ---
 
 ## 19.4 Um pouco de CSS
 
-O **CSS** é a linguagem que descreve a **aparência** da página: cores, tamanhos, espaçamentos. Ele vai num elemento `<style>`, dentro do `<head>`:
+O CSS é a linguagem que descreve a aparência da página: cores, tamanhos, espaçamentos. Ele vai num elemento `<style>`, dentro do `<head>`:
 
 ```html nao-executar
 <style>
@@ -210,7 +210,7 @@ O JavaScript também pode mudar o estilo: `resultado.style.color = "red";` deixa
 
 ## Testes de mesa
 
-Numa página, o teste de mesa acompanha o **DOM**: o que está nos campos e o que aparece na `div` depois de cada ação do usuário.
+Numa página, o teste de mesa acompanha o DOM: o que está nos campos e o que aparece na `div` depois de cada ação do usuário.
 
 ### Teste 1 – A calculadora a cada clique (Exemplo 19.1)
 
@@ -223,7 +223,7 @@ Numa página, o teste de mesa acompanha o **DOM**: o que está nos campos e o qu
 | 5 | troca 40 por 0 e clica | `"90"` | `"0"` | C < 1 | `Os valores precisam ser maiores que zero.` |
 | 6 | troca 0 por 30 e clica | `"90"` | `"30"` | N = 90, C = 30, ônibus = 3 | `São necessários 3 ônibus.` |
 
-Repare no passo 3: digitar **não** muda a `div`. Só o clique executa `calcular`.
+Repare no passo 3: digitar não muda a `div`. Só o clique executa `calcular`.
 
 ### Teste 2 – Um contador de cliques
 
@@ -271,7 +271,7 @@ Cliques: Chegou, Chegou, Chegou, Zerar, Chegou.
 | 5 | Zerar | `zerar` | 0 | `Presentes: 0` |
 | 6 | Chegou | `chegou` | 1 | `Presentes: 1` |
 
-A variável `presentes` é declarada **fora** das funções, por isso **guarda o valor entre um clique e outro**. É a variável global do capítulo 15. Se fosse declarada dentro de `chegou`, voltaria a 0 a cada clique, e a página mostraria sempre `Presentes: 1`.
+A variável `presentes` é declarada fora das funções, por isso guarda o valor entre um clique e outro. É a variável global do capítulo 15. Se fosse declarada dentro de `chegou`, voltaria a 0 a cada clique, e a página mostraria sempre `Presentes: 1`.
 
 ---
 
@@ -286,12 +286,12 @@ Com o `<script>` no `<head>`, o `querySelector` executa antes de os campos exist
 **Como corrigir:** `<script>` no fim do `body`.
 
 **3. Chamar a função no addEventListener.**
-`botao.addEventListener("click", calcular());` executa `calcular` uma vez, no carregamento, e entrega ao navegador o **resultado** (`undefined`), não a função. O botão não faz nada.
+`botao.addEventListener("click", calcular());` executa `calcular` uma vez, no carregamento, e entrega ao navegador o resultado (`undefined`), não a função. O botão não faz nada.
 **Como corrigir:** `addEventListener("click", calcular)`, sem parênteses.
 
 **4. Ler o value fora da função.**
 `const N = Number(campoAlunos.value);` no início do script lê o campo quando a página abre, ainda vazio: N fica 0 para sempre.
-**Como corrigir:** leia os valores **dentro** da função do evento.
+**Como corrigir:** leia os valores dentro da função do evento.
 
 **5. Esquecer a conversão.**
 `campoAlunos.value + 1` com 90 no campo dá `"901"`. É o `"7" + "8"` do capítulo 16.
@@ -306,14 +306,14 @@ A `div` não tem `value`; o texto que o usuário digita num `input` não fica em
 **Como corrigir:** `input` → `value`; `div`, `p`, `h1` → `textContent`.
 
 **8. Repetir o mesmo id em dois elementos.**
-O `querySelector` devolve só o **primeiro**; o segundo nunca é encontrado.
+O `querySelector` devolve só o primeiro; o segundo nunca é encontrado.
 **Como corrigir:** cada `id` é único na página.
 
 ---
 
 ## Para pensar
 
-A Bia queria mostrar o **histórico** de cálculos: cada clique acrescentaria uma linha nova, sem apagar as anteriores. Ela trocou
+A Bia queria mostrar o histórico de cálculos: cada clique acrescentaria uma linha nova, sem apagar as anteriores. Ela trocou
 
 ```javascript nao-executar
 resultado.textContent = "São necessários " + onibus + " ônibus.";
@@ -353,23 +353,23 @@ document.querySelector("#botao").addEventListener("click", mostrar());
 
 ### Aplicação
 
-**5.** Faça uma página com um campo de nome e um botão **Cumprimentar**, que mostra `Olá, <nome>!` numa `div`. Com o campo vazio, mostre `Digite seu nome.`
+**5.** Faça uma página com um campo de nome e um botão Cumprimentar, que mostra `Olá, <nome>!` numa `div`. Com o campo vazio, mostre `Digite seu nome.`
 
 **6.** Faça a página da média: três campos de nota e um botão; a `div` mostra a média com uma casa decimal (use `toFixed(1)`, que devolve o número como texto com uma casa).
 
 **7.** Acrescente ao exercício 6 a situação do aluno (Aprovado, Recuperação, Reprovado) e deixe o texto verde para aprovado e vermelho para reprovado, com `style.color`.
 
-**8.** Faça um conversor de temperatura com um campo e **dois** botões: "Para Fahrenheit" e "Para Celsius". Cada botão tem a sua função.
+**8.** Faça um conversor de temperatura com um campo e dois botões: "Para Fahrenheit" e "Para Celsius". Cada botão tem a sua função.
 
 **9.** Faça o placar de um jogo do recreio: dois botões "+1 Time A" e "+1 Time B" e uma `div` com o placar no formato `A 2 x 1 B`.
 
 ### Desafio
 
-**10.** Faça a página do jogo de adivinhação: o número é sorteado quando a página carrega; a cada clique em **Chutar**, a `div` mostra "Mais alto", "Mais baixo" ou "Acertou em N tentativas!".
+**10.** Faça a página do jogo de adivinhação: o número é sorteado quando a página carrega; a cada clique em Chutar, a `div` mostra "Mais alto", "Mais baixo" ou "Acertou em N tentativas!".
 
-**11.** Faça uma página de lista de compras: um campo e um botão **Adicionar** que guarda o item num array e mostra, numa `div`, todos os itens separados por vírgula e a quantidade.
+**11.** Faça uma página de lista de compras: um campo e um botão Adicionar que guarda o item num array e mostra, numa `div`, todos os itens separados por vírgula e a quantidade.
 
-**12.** Em vez de um botão, use o evento `"input"` do campo, que acontece a cada tecla: faça uma página que mostra o dobro do número **enquanto** o usuário digita.
+**12.** Em vez de um botão, use o evento `"input"` do campo, que acontece a cada tecla: faça uma página que mostra o dobro do número enquanto o usuário digita.
 
 **13.** A coordenação quer que, depois do cálculo do ônibus, o campo de alunos fique vazio e pronto para o próximo cálculo. Pesquise o que fazem `campo.value = ""` e `campo.focus()` e acrescente isso ao Exemplo 19.1.
 
@@ -377,7 +377,7 @@ document.querySelector("#botao").addEventListener("click", mostrar());
 
 ## Treino olímpico
 
-Numa página, a "entrada" é o que o usuário digita nos campos, e a "saída" é o texto exato que aparece na área de resultado depois do clique. Os enunciados abaixo seguem esse formato, e o seu programa deve produzir a saída **exatamente** como mostrada, como faria um juiz automático que testa a página.
+Numa página, a "entrada" é o que o usuário digita nos campos, e a "saída" é o texto exato que aparece na área de resultado depois do clique. Os enunciados abaixo seguem esse formato, e o seu programa deve produzir a saída exatamente como mostrada, como faria um juiz automático que testa a página.
 
 ### Problema 1 – Ano bissexto na página
 
@@ -421,9 +421,9 @@ Numa página, a "entrada" é o que o usuário digita nos campos, e a "saída" é
 
 ## Resumo do capítulo
 
-- A página tem três camadas: **HTML** (o conteúdo), **CSS** (a aparência) e **JavaScript** (o comportamento).
+- A página tem três camadas: HTML (o conteúdo), CSS (a aparência) e JavaScript (o comportamento).
 - `document.querySelector("#id")` encontra um elemento; `input.value` lê o que foi digitado (sempre texto); `elemento.textContent = ...` escreve na tela.
-- `botao.addEventListener("click", funcao)` liga um clique a uma função, passada **sem parênteses**. O programa fica esperando os eventos.
-- Leia os campos **dentro** da função do evento; confira o campo vazio antes do `Number`, porque `Number("")` é 0.
-- Variáveis que precisam durar entre um clique e outro ficam **fora** das funções.
+- `botao.addEventListener("click", funcao)` liga um clique a uma função, passada sem parênteses. O programa fica esperando os eventos.
+- Leia os campos dentro da função do evento; confira o campo vazio antes do `Number`, porque `Number("")` é 0.
+- Variáveis que precisam durar entre um clique e outro ficam fora das funções.
 - O teste de mesa de uma página acompanha, passo a passo, cada ação do usuário e o que muda no DOM.
