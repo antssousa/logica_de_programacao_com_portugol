@@ -270,13 +270,16 @@ programa
 
 | Linha | O que faz |
 | --- | --- |
-| `programa` e a primeira `{` | Abrem o programa. Tudo que o Portugol Studio vai executar fica dentro dessas chaves. |
-| `funcao inicio()` e a segunda `{` | Marcam o ponto de partida: o computador começa a executar daqui. |
+| `programa` | Avisa que aqui começa um programa. |
+| `{` | Abre o bloco do programa. Tudo que o Portugol Studio vai executar fica entre esta chave e a última. |
+| `funcao inicio()` | Marca o ponto de partida: o computador começa a executar daqui. |
+| `{` | Abre o bloco da função `inicio`. |
 | `// Por enquanto...` | Um **comentário**: texto para quem lê o código. O computador ignora. |
 | `real nota1 = 6.5, nota2 = 8.0, nota3 = 9.5` | Cria três "gavetas" chamadas `nota1`, `nota2` e `nota3`, que guardam números com vírgula (`real`), e coloca as notas nelas. Faz o papel da **entrada**. |
 | `real media = (nota1 + nota2 + nota3) / 3` | Soma as três notas, divide por 3 e guarda o resultado em `media`. É o **processamento**. Os parênteses fazem a soma acontecer antes da divisão. |
 | `escreva("A média da Bia é ", media, "\n")` | Mostra o texto, depois o valor de `media`, e pula uma linha (`\n`). É a **saída**. |
-| `}` e `}` | Fecham, na ordem, a função `inicio` e o programa. |
+| `}` | Fecha o bloco da função `inicio`. |
+| `}` | Fecha o bloco do programa. |
 
 Ao executar, o Portugol Studio mostra no console:
 
