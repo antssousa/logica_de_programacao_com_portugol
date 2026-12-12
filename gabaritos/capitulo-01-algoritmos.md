@@ -12,7 +12,12 @@
 
 Quem respondeu "8 e 2" usou o valor antigo de `a` (5) no passo 4. Mas no passo 3 o `a` já passou a valer 8. Um nome guarda só o último valor que recebeu. Repare também que os valores de `a` e `b` foram trocados (5 e 3 viraram 8 e 5, e um passo `a <- a - b` completaria a troca: `a` voltaria a 3). Guarde essa ideia: ela volta quando você estudar variáveis, no capítulo 3.
 
-**1.** a) Sim: passos finitos, bem definidos e com resultado (o miojo pronto). b) Não: não diz quais passos seguir; não é bem definido. c) Sim: passos ordenados com um resultado (o móvel montado). d) Não: os números naturais não acabam, então o algoritmo nunca terminaria; não é finito.
+**1.**
+
+a) Sim: passos finitos, bem definidos e com resultado (o miojo pronto).
+b) Não: não diz quais passos seguir; não é bem definido.
+c) Sim: passos ordenados com um resultado (o móvel montado).
+d) Não: os números naturais não acabam, então o algoritmo nunca terminaria; não é finito.
 
 **2.**
 
@@ -22,7 +27,12 @@ Quem respondeu "8 e 2" usou o valor antigo de `a` (5) no passo 4. Mas no passo 3
 | b) Celsius → Fahrenheit | Temperatura em °C | F = C × 1,8 + 32 | Temperatura em °F |
 | c) Gols no campeonato | Gols de cada jogo | Somar os gols de todos os jogos | Total de gols |
 
-**3.** a) Início ou fim. b) Receber ou mostrar um dado. c) Calcular ou guardar um valor. d) Fazer uma pergunta de sim ou não.
+**3.**
+
+a) Início ou fim.
+b) Receber ou mostrar um dado.
+c) Calcular ou guardar um valor.
+d) Fazer uma pergunta de sim ou não.
 
 **4.** O dedo sai pela seta Sim, porque 7.0 é maior ou igual a 7. A tela mostra Aprovada.
 
@@ -36,7 +46,13 @@ Quem respondeu "8 e 2" usou o valor antigo de `a` (5) no passo 4. Mas no passo 3
 
 Comentário: 7.0 é o valor de fronteira. Se o fluxograma tivesse `media > 7` por engano, a Bia com 7.0 iria para a recuperação. Esse tipo de erro só aparece quando se testa exatamente o limite.
 
-**5.** a) C. b) I. c) I. d) I. e) C.
+**5.**
+
+a) C.
+b) I.
+c) I.
+d) I.
+e) C.
 
 Comentário: no item c, o interpretador executa as primeiras linhas normalmente e só para quando chega à linha com erro. No item e, o compilador confere o programa inteiro antes de gerar o executável, então um único erro impede tudo.
 

@@ -12,11 +12,35 @@
 
 No passo 4, `x` já vale 2 (recebeu o valor de `y` no passo 2), então `z` recebe 2, e não 1. O valor 1 se perdeu no passo 2. E como o `escreva` não coloca espaço entre os itens, os três números saem grudados.
 
-**1.** a) `inteiro`: não existe meio aluno. b) `real`: preço tem centavos. c) `cadeia`: é texto. d) `logico`: sim ou não. e) `cadeia`: ninguém faz conta com telefone, e ele pode ter parênteses e hífen. f) `caracter`: um único caractere. g) `real`: pode ser 27.5 graus, ou negativa. h) `cadeia`: não se faz conta com CEP, e ele tem hífen e pode começar com zero.
+**1.**
 
-**2.** Válidos: a) `notaFinal`, e) `nota_2` e g) `totalDeGols`. Inválidos: b) começa com número, use `nota2`; c) tem espaço, use `notaFinal`; d) tem acento, use `media`; f) `real` é palavra da linguagem, use `valorReal`; h) tem `ç` e hífen, use `precoLanche`.
+a) `inteiro`: não existe meio aluno.
+b) `real`: preço tem centavos.
+c) `cadeia`: é texto.
+d) `logico`: sim ou não.
+e) `cadeia`: ninguém faz conta com telefone, e ele pode ter parênteses e hífen.
+f) `caracter`: um único caractere.
+g) `real`: pode ser 27.5 graus, ou negativa.
+h) `cadeia`: não se faz conta com CEP, e ele tem hífen e pode começar com zero.
 
-**3.** a) `15.0` é um valor real: o Portugol Studio mostra um aviso de que o valor será truncado. Aqui o resultado até seria 15, mas o certo é escrever o valor no tipo da variável: `inteiro idade = 15`. b) faltam aspas: `cadeia turma = "1A"`. c) vírgula decimal: `real altura = 1.72`. d) aspas duplas: `caracter conceito = 'B'`. e) com aspas vira texto: `logico aprovado = falso`.
+**2.**
+
+a) `notaFinal`: válido.
+b) inválido, começa com número; use `nota2`.
+c) inválido, tem espaço; use `notaFinal`.
+d) inválido, tem acento; use `media`.
+e) `nota_2`: válido.
+f) inválido, `real` é palavra da linguagem; use `valorReal`.
+g) `totalDeGols`: válido.
+h) inválido, tem `ç` e hífen; use `precoLanche`.
+
+**3.**
+
+a) `15.0` é um valor real: o Portugol Studio mostra um aviso de que o valor será truncado. Aqui o resultado até seria 15, mas o certo é escrever o valor no tipo da variável: `inteiro idade = 15`.
+b) faltam aspas: `cadeia turma = "1A"`.
+c) vírgula decimal: `real altura = 1.72`.
+d) aspas duplas: `caracter conceito = 'B'`.
+e) com aspas vira texto: `logico aprovado = falso`.
 
 **4.** `escreva(turma)` mostra o conteúdo da variável: `1A`. `escreva("turma")` mostra o texto `turma`, porque está entre aspas.
 

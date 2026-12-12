@@ -483,19 +483,38 @@ Pergunta extra: o que muda em `r3` se a linha for `r3 = (a + b) / 2.0`?
 
 **1.** Calcule o valor de cada expressão, considerando que todos os números sem ponto são `inteiro`:
 
-a) `17 / 5` b) `17 % 5` c) `17.0 / 5` d) `5 / 17` e) `5 % 17` f) `100 % 10` g) `9 / 2 * 2` h) `9 * 2 / 2`
+a) `17 / 5`
+b) `17 % 5`
+c) `17.0 / 5`
+d) `5 / 17`
+e) `5 % 17`
+f) `100 % 10`
+g) `9 / 2 * 2`
+h) `9 * 2 / 2`
 
 **2.** Calcule, mostrando a ordem das operações:
 
-a) `3 + 4 * 2` b) `(3 + 4) * 2` c) `20 / 4 / 5` d) `20 / (4 / 2)` e) `10 - 2 - 3` f) `10 - (2 - 3)`
+a) `3 + 4 * 2`
+b) `(3 + 4) * 2`
+c) `20 / 4 / 5`
+d) `20 / (4 / 2)`
+e) `10 - 2 - 3`
+f) `10 - (2 - 3)`
 
 **3.** Reescreva cada linha usando um atalho (`++`, `--`, `+=`, `-=`, `*=`, `/=`):
 
-a) `pontos = pontos + 10` b) `vidas = vidas - 1` c) `saldo = saldo - 25` d) `nivel = nivel + 1` e) `bonus = bonus * 3`
+a) `pontos = pontos + 10`
+b) `vidas = vidas - 1`
+c) `saldo = saldo - 25`
+d) `nivel = nivel + 1`
+e) `bonus = bonus * 3`
 
 **4.** Diga o que é mostrado em cada `escreva`:
 
-a) `escreva("2" + "2")` b) `escreva(2 + 2)` c) `escreva("2 + 2")` d) `escreva("Soma: " + (2 + 2))`
+a) `escreva("2" + "2")`
+b) `escreva(2 + 2)`
+c) `escreva("2 + 2")`
+d) `escreva("Soma: " + (2 + 2))`
 
 ### Aplicação
 

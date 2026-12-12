@@ -411,7 +411,10 @@ E se o usuário digitar `10` e `10`? Que "superpoder" este programa tem?
 
 **1.** Para cada dado, escreva a declaração da variável e o par `escreva` + `leia` adequado:
 
-a) a idade do usuário b) o preço de um produto c) o nome da cidade d) o tamanho da camiseta (P, M ou G)
+a) a idade do usuário
+b) o preço de um produto
+c) o nome da cidade
+d) o tamanho da camiseta (P, M ou G)
 
 **2.** O programa abaixo tem a ordem dos comandos embaralhada. Reorganize-o para que funcione corretamente.
 
@@ -426,7 +429,12 @@ escreva("Digite um número: ")
 
 **4.** Para cada par (tipo da variável, valor digitado), diga se a leitura funciona:
 
-a) `inteiro`, `42` b) `inteiro`, `4.2` c) `real`, `42` d) `cadeia`, `42` e) `caracter`, `AB` f) `logico`, `verdadeiro`
+a) `inteiro`, `42`
+b) `inteiro`, `4.2`
+c) `real`, `42`
+d) `cadeia`, `42`
+e) `caracter`, `AB`
+f) `logico`, `verdadeiro`
 
 ### Aplicação
 

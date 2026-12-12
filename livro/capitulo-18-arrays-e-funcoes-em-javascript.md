@@ -357,9 +357,18 @@ console.log(x);
 
 ### Fixação
 
-**1.** Traduza para JavaScript: a) `inteiro v[5] = {3, 1, 4, 1, 5}` b) `escreva(v[2])` c) o laço que mostra todos os elementos de `v`, um por linha.
+**1.** Traduza para JavaScript:
 
-**2.** Diga o valor de cada expressão, com `const v = [10, 20, 30];`: a) `v.length` b) `v[3]` c) `v[v.length - 1]` d) `v.join("-")`
+a) `inteiro v[5] = {3, 1, 4, 1, 5}`
+b) `escreva(v[2])`
+c) o laço que mostra todos os elementos de `v`, um por linha.
+
+**2.** Diga o valor de cada expressão, com `const v = [10, 20, 30];`:
+
+a) `v.length`
+b) `v[3]`
+c) `v[v.length - 1]`
+d) `v.join("-")`
 
 **3.** Reescreva como função de seta: `function quadrado(n) { return n * n; }`.
 

@@ -9,7 +9,12 @@
 
 Qual é a "certa" depende do que a escola decide: na primeira, cada aluno pesa igual; na segunda, cada nota. É uma decisão que vira requisito.
 
-**1.** a) não conferível b) conferível c) conferível d) não conferível (seria conferível com um número: "deve mostrar o boletim em menos de 1 segundo").
+**1.**
+
+a) não conferível
+b) conferível
+c) conferível
+d) não conferível (seria conferível com um número: "deve mostrar o boletim em menos de 1 segundo").
 
 **2.** 6.9 (ou um valor logo abaixo de 7), 7 exatamente e 7.1. O 7 é o mais importante: ele separa `>` de `>=`.
 

@@ -447,11 +447,16 @@ programa {
 
 **1.** Responda com suas palavras:
 
-a) Para que serve o `pare`? b) Quando o `caso contrario` é executado? c) Com quais tipos de variável o `escolha` funciona no Portugol Studio?
+a) Para que serve o `pare`?
+b) Quando o `caso contrario` é executado?
+c) Com quais tipos de variável o `escolha` funciona no Portugol Studio?
 
 **2.** Para cada situação, diga se é melhor usar `escolha` ou `se ... senao se`, e por quê:
 
-a) mostrar o nome do mês a partir do número (1 a 12) b) classificar a temperatura em frio, agradável ou quente c) mostrar o preço do lanche a partir do código `'X'`, `'Y'` ou `'Z'` d) dizer se o aluno está aprovado com média e frequência
+a) mostrar o nome do mês a partir do número (1 a 12)
+b) classificar a temperatura em frio, agradável ou quente
+c) mostrar o preço do lanche a partir do código `'X'`, `'Y'` ou `'Z'`
+d) dizer se o aluno está aprovado com média e frequência
 
 **3.** Reescreva com `escolha`:
 

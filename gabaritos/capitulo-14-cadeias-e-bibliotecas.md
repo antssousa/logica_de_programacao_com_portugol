@@ -12,7 +12,15 @@
 
 Sem a linha do `caixa_baixa`, `Arara` daria 2, porque `'A'` é diferente de `'a'`.
 
-**1.** a) 9.0 b) 3.0 c) 7.9 d) 15 (o espaço conta) e) `'l'` (H=0, e=1, l=2) f) `"Notas"` g) 24
+**1.**
+
+a) 9.0
+b) 3.0
+c) 7.9
+d) 15 (o espaço conta)
+e) `'l'` (H=0, e=1, l=2)
+f) `"Notas"`
+g) 24
 
 **2.** `inclua biblioteca Texto --> t`, e a chamada fica `t.caixa_alta(turma)`.
 

@@ -335,9 +335,19 @@ Nos exercícios, escreva a página completa: HTML, `<script>` e, se quiser, CSS.
 
 ### Fixação
 
-**1.** Para cada item, diga se é HTML, CSS ou JavaScript: a) `<button id="ok">OK</button>` b) `color: red;` c) `document.querySelector("#ok")` d) `<div id="saida"></div>` e) `#saida { font-weight: bold; }`
+**1.** Para cada item, diga se é HTML, CSS ou JavaScript:
 
-**2.** Qual é o valor de `x` em cada caso, se o campo `#idade` contém o texto `17`? a) `const x = document.querySelector("#idade").value;` b) `const x = Number(document.querySelector("#idade").value) + 1;` c) `const x = document.querySelector("#idade").value + 1;`
+a) `<button id="ok">OK</button>`
+b) `color: red;`
+c) `document.querySelector("#ok")`
+d) `<div id="saida"></div>`
+e) `#saida { font-weight: bold; }`
+
+**2.** Qual é o valor de `x` em cada caso, se o campo `#idade` contém o texto `17`?
+
+a) `const x = document.querySelector("#idade").value;`
+b) `const x = Number(document.querySelector("#idade").value) + 1;`
+c) `const x = document.querySelector("#idade").value + 1;`
 
 **3.** Encontre os três erros:
 

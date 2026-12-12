@@ -33,9 +33,20 @@ As lacunas são `programa`, `funcao`, `inicio` e a chave `}` que fecha o program
 
 **2.** `\n` leva o cursor para o começo da linha de baixo, por exemplo `escreva("Linha 1\nLinha 2")`. `\t` leva o cursor até a próxima coluna de tabulação e serve para alinhar valores, por exemplo `escreva("Nome:\tBia")`. Nenhum dos dois aparece na tela como texto.
 
-**3.** a) Aparece: `Bom dia!`. b) Não aparece: começa com `//`, é comentário. c) Não aparece: está entre `/*` e `*/`. d) Aparece, e mostra `// isso não é comentário`: o `//` está dentro das aspas, então faz parte da cadeia. Dentro de uma cadeia, `//` e `/*` são só texto.
+**3.**
 
-**4.** a) Correta. b) Errada: `Escreva` com maiúscula; corrigindo, `escreva("Olá, turma!")`. c) Errada: falta fechar as aspas antes do parêntese; corrigindo, `escreva("Olá, turma!")`. d) Errada: faltam as aspas; corrigindo, `escreva("Olá, turma!")`. e) Correta, e ainda pula de linha no fim.
+a) Aparece: `Bom dia!`.
+b) Não aparece: começa com `//`, é comentário.
+c) Não aparece: está entre `/*` e `*/`.
+d) Aparece, e mostra `// isso não é comentário`: o `//` está dentro das aspas, então faz parte da cadeia. Dentro de uma cadeia, `//` e `/*` são só texto.
+
+**4.**
+
+a) Correta.
+b) Errada: `Escreva` com maiúscula; corrigindo, `escreva("Olá, turma!")`.
+c) Errada: falta fechar as aspas antes do parêntese; corrigindo, `escreva("Olá, turma!")`.
+d) Errada: faltam as aspas; corrigindo, `escreva("Olá, turma!")`.
+e) Correta, e ainda pula de linha no fim.
 
 **5.** Resposta possível:
 

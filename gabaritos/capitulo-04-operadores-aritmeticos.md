@@ -19,13 +19,40 @@
 
 `r1` e `r3` são `real`, mas as contas foram feitas só com inteiros, então a parte decimal se perdeu antes de chegar à variável. E `2 % 7 = 2`: quando o dividendo é menor que o divisor, o quociente é 0 e o resto é o próprio dividendo. Com `r3 = (a + b) / 2.0`, a divisão passa a ser real, e `r3` vale `4.5`.
 
-**1.** a) `3` b) `2` c) `3.4` d) `0` e) `5` f) `0` g) `8` (primeiro `9 / 2 = 4`, depois `4 * 2 = 8`) h) `9` (primeiro `9 * 2 = 18`, depois `18 / 2 = 9`). Os itens g e h mostram que, com divisão inteira, a ordem das operações muda o resultado.
+**1.**
 
-**2.** a) `4 * 2 = 8`; `3 + 8 = 11`. b) `3 + 4 = 7`; `7 * 2 = 14`. c) `20 / 4 = 5`; `5 / 5 = 1` (da esquerda para a direita). d) `4 / 2 = 2`; `20 / 2 = 10`. e) `10 - 2 = 8`; `8 - 3 = 5`. f) `2 - 3 = -1`; `10 - (-1) = 11`.
+a) `3`
+b) `2`
+c) `3.4`
+d) `0`
+e) `5`
+f) `0`
+g) `8` (primeiro `9 / 2 = 4`, depois `4 * 2 = 8`)
+h) `9` (primeiro `9 * 2 = 18`, depois `18 / 2 = 9`). Os itens g e h mostram que, com divisão inteira, a ordem das operações muda o resultado.
 
-**3.** a) `pontos += 10` b) `vidas--` (ou `vidas -= 1`) c) `saldo -= 25` d) `nivel++` e) `bonus *= 3`
+**2.**
 
-**4.** a) `22`: são textos, e o `+` junta. b) `4`: são números, e o `+` soma. c) `2 + 2`: está entre aspas, é só texto. d) `Soma: 4`: os parênteses fazem a soma primeiro, e depois o 4 é juntado ao texto.
+a) `4 * 2 = 8`; `3 + 8 = 11`.
+b) `3 + 4 = 7`; `7 * 2 = 14`.
+c) `20 / 4 = 5`; `5 / 5 = 1` (da esquerda para a direita).
+d) `4 / 2 = 2`; `20 / 2 = 10`.
+e) `10 - 2 = 8`; `8 - 3 = 5`.
+f) `2 - 3 = -1`; `10 - (-1) = 11`.
+
+**3.**
+
+a) `pontos += 10`
+b) `vidas--` (ou `vidas -= 1`)
+c) `saldo -= 25`
+d) `nivel++`
+e) `bonus *= 3`
+
+**4.**
+
+a) `22`: são textos, e o `+` junta.
+b) `4`: são números, e o `+` soma.
+c) `2 + 2`: está entre aspas, é só texto.
+d) `Soma: 4`: os parênteses fazem a soma primeiro, e depois o 4 é juntado ao texto.
 
 **5.**
 

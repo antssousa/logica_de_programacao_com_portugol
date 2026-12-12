@@ -449,7 +449,13 @@ programa {
 
 **1.** Diga o resultado de cada chamada (considere `mat`, `tx` e `tp` incluídos):
 
-a) `mat.potencia(3.0, 2.0)` b) `mat.raiz(27.0, 3.0)` c) `mat.arredondar(7.85, 1)` d) `tx.numero_caracteres("Portugol Studio")` e) `tx.obter_caracter("Helena", 2)` f) `tx.extrair_subtexto("Sistema de Notas", 11, 16)` g) `tp.cadeia_para_inteiro("12", 10) * 2`
+a) `mat.potencia(3.0, 2.0)`
+b) `mat.raiz(27.0, 3.0)`
+c) `mat.arredondar(7.85, 1)`
+d) `tx.numero_caracteres("Portugol Studio")`
+e) `tx.obter_caracter("Helena", 2)`
+f) `tx.extrair_subtexto("Sistema de Notas", 11, 16)`
+g) `tp.cadeia_para_inteiro("12", 10) * 2`
 
 **2.** Escreva a linha de `inclua` para usar a biblioteca `Texto` com o apelido `t`. Como fica a chamada de `caixa_alta` com esse apelido?
 

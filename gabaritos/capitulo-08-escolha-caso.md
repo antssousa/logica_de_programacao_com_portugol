@@ -9,9 +9,18 @@
 
 Na execução 2, o `caso 4` não tem `pare`, e o programa desce até o `caso contrario`, mesmo o valor sendo 4. Lembre: o `caso contrario` não "testa" nada; ele é só mais um ponto de entrada, e quem já está dentro passa por ele.
 
-**1.** a) Faz o programa sair do `escolha`, sem executar os casos de baixo. b) Quando o valor examinado não é igual a nenhum dos casos (ou quando o programa "vaza" de um caso sem `pare` até ele). c) `inteiro` e `caracter`.
+**1.**
 
-**2.** a) `escolha`: um valor comparado por igualdade com 12 números. b) `se ... senao se`: são faixas de valores. c) `escolha`: um `caracter` comparado com valores fixos. d) `se`: há duas variáveis e comparações com `>=`.
+a) Faz o programa sair do `escolha`, sem executar os casos de baixo.
+b) Quando o valor examinado não é igual a nenhum dos casos (ou quando o programa "vaza" de um caso sem `pare` até ele).
+c) `inteiro` e `caracter`.
+
+**2.**
+
+a) `escolha`: um valor comparado por igualdade com 12 números.
+b) `se ... senao se`: são faixas de valores.
+c) `escolha`: um `caracter` comparado com valores fixos.
+d) `se`: há duas variáveis e comparações com `>=`.
 
 **3.**
 

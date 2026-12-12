@@ -672,7 +672,14 @@ h) CEP
 
 **2.** Quais destes nomes de variável são válidos no Portugol Studio? Para os inválidos, explique o problema e sugira um nome válido.
 
-a) `notaFinal` b) `2nota` c) `nota final` d) `média` e) `nota_2` f) `real` g) `totalDeGols` h) `preço-lanche`
+a) `notaFinal`
+b) `2nota`
+c) `nota final`
+d) `média`
+e) `nota_2`
+f) `real`
+g) `totalDeGols`
+h) `preço-lanche`
 
 **3.** Encontre o erro em cada declaração e corrija:
 

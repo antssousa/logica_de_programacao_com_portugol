@@ -353,15 +353,25 @@ if (Number(x)) {
 
 **1.** Traduza para JavaScript:
 
-a) `se (idade >= 18 e possuiCarteira == 'S')` b) `enquanto (nao achou)` c) `para (inteiro i = 10; i >= 0; i -= 2)` d) `faca { leia(n) } enquanto (n < 0)`
+a) `se (idade >= 18 e possuiCarteira == 'S')`
+b) `enquanto (nao achou)`
+c) `para (inteiro i = 10; i >= 0; i -= 2)`
+d) `faca { leia(n) } enquanto (n < 0)`
 
 **2.** Diga `true` ou `false`:
 
-a) `5 === 5` b) `"5" === 5` c) `"5" == 5` d) `5 !== "5"` e) `true && false || true` f) `!(3 > 2)`
+a) `5 === 5`
+b) `"5" === 5`
+c) `"5" == 5`
+d) `5 !== "5"`
+e) `true && false || true`
+f) `!(3 > 2)`
 
 **3.** Quantas vezes cada laço executa o bloco?
 
-a) `for (let i = 0; i < 4; i++)` b) `let k = 10; while (k < 5) { k++; }` c) `let k = 10; do { k++; } while (k < 5);`
+a) `for (let i = 0; i < 4; i++)`
+b) `let k = 10; while (k < 5) { k++; }`
+c) `let k = 10; do { k++; } while (k < 5);`
 
 **4.** Traduza para JavaScript o `escolha` de turnos do exercício 7 do capítulo 8 (`M`, `T`, `N`, maiúsculas ou minúsculas). Dica: com texto, não é preciso `Number`.
 

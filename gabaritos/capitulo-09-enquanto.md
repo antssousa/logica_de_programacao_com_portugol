@@ -12,9 +12,20 @@
 
 O programa calcula o fatorial de 4: 4 × 3 × 2 × 1 = 24. Repare que o `resultado` começa em 1, e não em 0: num acumulador de produtos, o valor neutro é 1 (multiplicar por 0 estragaria tudo).
 
-**1.** a) 10 b) 10 c) 0 (a condição já começa falsa) d) 10
+**1.**
 
-**2.** a) acumulador b) contador c) flag d) acumulador (soma de 3 em 3, mas o valor somado poderia variar) e) contador
+a) 10
+b) 10
+c) 0 (a condição já começa falsa)
+d) 10
+
+**2.**
+
+a) acumulador
+b) contador
+c) flag
+d) acumulador (soma de 3 em 3, mas o valor somado poderia variar)
+e) contador
 
 **3.**
 
