@@ -260,7 +260,7 @@ programa
 
 Comentário: sem mensagens e sem rótulo na saída. A precedência garante que a multiplicação é feita antes da subtração.
 
-### Problemas estilo olimpíada
+### Treino olímpico
 
 **Problema 1.**
 

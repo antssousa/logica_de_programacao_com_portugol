@@ -619,7 +619,7 @@ programa
 
 ---
 
-## Problemas estilo olimpíada
+## Treino olímpico
 
 Muitos problemas de olimpíada são corrigidos por um **juiz automático**: um programa que compara a saída do seu programa com a saída esperada, **caractere por caractere**. Uma letra maiúscula no lugar de minúscula, um espaço a mais no fim da linha ou um `\n` faltando bastam para a resposta ser considerada errada. Estes dois problemas treinam exatamente isso. Como você ainda não sabe ler dados do teclado, eles não têm entrada: a saída é sempre a mesma.
 

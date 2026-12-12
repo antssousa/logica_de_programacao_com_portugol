@@ -596,7 +596,7 @@ programa
 
 ---
 
-## Problemas estilo olimpíada
+## Treino olímpico
 
 ### Problema 1 – Soma até o zero
 

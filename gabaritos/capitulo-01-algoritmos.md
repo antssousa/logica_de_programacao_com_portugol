@@ -184,7 +184,7 @@ flowchart TD
 
 Sem os parênteses, o algoritmo calcularia `2 * p1 + (3 * p2 / 5)` = 10 + 6 = 16.0, uma nota impossível. É o mesmo erro do Caio no Teste 3.
 
-### Problemas estilo olimpíada
+### Treino olímpico
 
 **Problema 1.** São necessárias **7 travessias**:
 

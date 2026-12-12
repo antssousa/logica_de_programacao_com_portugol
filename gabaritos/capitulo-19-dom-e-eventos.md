@@ -225,7 +225,7 @@ campoAlunos.focus();
 
 Atribuir ao `value` troca o que está no campo; `focus()` coloca o cursor nele, para o usuário já digitar o próximo número.
 
-### Problemas estilo olimpíada
+### Treino olímpico
 
 **Problema 1.**
 

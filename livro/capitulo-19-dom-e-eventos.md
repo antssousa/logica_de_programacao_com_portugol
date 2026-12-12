@@ -375,7 +375,7 @@ document.querySelector("#botao").addEventListener("click", mostrar());
 
 ---
 
-## Problemas estilo olimpíada
+## Treino olímpico
 
 Numa página, a "entrada" é o que o usuário digita nos campos, e a "saída" é o texto exato que aparece na área de resultado depois do clique. Os enunciados abaixo seguem esse formato, e o seu programa deve produzir a saída **exatamente** como mostrada, como faria um juiz automático que testa a página.
 

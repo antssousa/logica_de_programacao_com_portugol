@@ -413,7 +413,7 @@ programa
 
 Comentário: é o artilheiro do capítulo 12 (guardar a **posição** do maior), aplicado a cada coluna da matriz.
 
-### Problemas estilo olimpíada
+### Treino olímpico
 
 **Problema 1.**
 

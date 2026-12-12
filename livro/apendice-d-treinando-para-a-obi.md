@@ -1,6 +1,6 @@
 # Apêndice D – Como treinar para olimpíadas de programação
 
-Desde o capítulo 1, todo capítulo terminou com problemas "estilo olimpíada": uma história, uma tarefa, a entrada, a saída, as restrições e exemplos. Este apêndice explica de onde vem esse formato, como funciona a principal olimpíada de programação do Brasil e como usar os problemas do livro para treinar.
+Desde o capítulo 1, todo capítulo terminou com uma seção de **Treino olímpico**, com problemas que trazem uma história, uma tarefa, a entrada, a saída, as restrições e exemplos. Este apêndice explica de onde vem esse formato, como funciona a principal olimpíada de programação do Brasil e como usar os problemas do livro para treinar.
 
 > **Atenção:** as regras de uma olimpíada mudam de um ano para outro. As informações abaixo foram conferidas no site oficial da OBI em dezembro de 2026. Antes de se inscrever, leia o regulamento do ano no site oficial.
 

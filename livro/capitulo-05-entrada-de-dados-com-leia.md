@@ -486,7 +486,7 @@ programa
 
 ---
 
-## Problemas estilo olimpíada
+## Treino olímpico
 
 A partir deste capítulo, os problemas têm **entrada de verdade**: o seu programa lê os valores com `leia`, sem mensagens, e mostra só o que é pedido. Teste cada exemplo digitando a entrada no console.
 

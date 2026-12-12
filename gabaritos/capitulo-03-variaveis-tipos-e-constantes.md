@@ -180,7 +180,7 @@ programa
 }
 ```
 
-### Problemas estilo olimpíada
+### Treino olímpico
 
 **Problema 1.**
 

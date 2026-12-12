@@ -20,11 +20,11 @@
 6. Erros comuns (sempre cometidos pelo Caio)
 7. Para pensar: prever o resultado antes de executar
 8. **Exercícios sugeridos:** pelo menos 12, em três níveis (fixação, aplicação e desafio)
-9. **Problemas estilo olimpíada:** 2 ou 3 por capítulo, no formato da OBI
+9. **Treino olímpico:** 2 ou 3 problemas por capítulo, no formato da OBI
 10. Resumo em tópicos
 11. Gabarito comentado, publicado à parte (fora do livro), incluindo a solução e um teste de mesa de cada problema olímpico
 
-### Formato dos problemas estilo olimpíada
+### Formato dos problemas do Treino olímpico
 
 Cada problema traz:
 
@@ -119,7 +119,7 @@ Nos capítulos 1 a 4, que ainda não têm `leia`, os desafios são de lógica ou
 - **Situação-problema:** o sistema de notas passa a pedir as notas pelo teclado.
 - **Códigos explicados:** boletim com leitura; o mesmo programa no formato de olimpíada.
 - **Testes de mesa:** leitura de três notas e cálculo da média.
-- **Problemas estilo olimpíada:** *Ônibus da excursão* (dados N alunos e a capacidade C, quantos ônibus são necessários); *Troco na cantina* (menor número de moedas usando `/` e `%`).
+- **Treino olímpico:** *Ônibus da excursão* (dados N alunos e a capacidade C, quantos ônibus são necessários); *Troco na cantina* (menor número de moedas usando `/` e `%`).
 - **Material de apoio:** Ex 22 a Ex 26; Exerc 10 a 12; Exercícios02 – Entrada e saída.
 
 ---
@@ -135,7 +135,7 @@ Nos capítulos 1 a 4, que ainda não têm `leia`, os desafios são de lógica ou
 - **Situação-problema:** o sistema diz se a Bia está aprovada (média ≥ 7) ou não.
 - **Códigos explicados:** aprovado ou reprovado; maior de dois números.
 - **Testes de mesa:** o mesmo programa com duas entradas diferentes, mostrando qual caminho foi seguido.
-- **Problemas estilo olimpíada:** *Elevador lotado* (o peso total cabe no limite?); *Par ou ímpar na hora do recreio* (quem ganha a disputa).
+- **Treino olímpico:** *Elevador lotado* (o peso total cabe no limite?); *Par ou ímpar na hora do recreio* (quem ganha a disputa).
 - **Material de apoio:** Ex 27 a Ex 37; Exerc 13 a 20; Aula03 – Estruturas de seleção.
 
 ### Capítulo 7 – Decisões encadeadas, aninhadas e operadores lógicos (16 p.)
@@ -147,7 +147,7 @@ Nos capítulos 1 a 4, que ainda não têm `leia`, os desafios são de lógica ou
 - **Situação-problema:** aprovado, recuperação ou reprovado, agora considerando também a frequência.
 - **Códigos explicados:** situação final com nota e frequência; versão aninhada e versão com `e`.
 - **Testes de mesa:** tabela-verdade de uma condição composta; quatro alunos passando pelo mesmo programa.
-- **Problemas estilo olimpíada:** *Ano bissexto*; *Triângulo* (os três lados formam um triângulo? equilátero, isósceles ou escaleno?); *Desempate do campeonato* (pontos, depois saldo, depois gols marcados).
+- **Treino olímpico:** *Ano bissexto*; *Triângulo* (os três lados formam um triângulo? equilátero, isósceles ou escaleno?); *Desempate do campeonato* (pontos, depois saldo, depois gols marcados).
 - **Material de apoio:** Ex 38 a Ex 46; Exerc 21 a 28.
 
 ### Capítulo 8 – Escolha/caso: menus e opções (12 p.)
@@ -158,7 +158,7 @@ Nos capítulos 1 a 4, que ainda não têm `leia`, os desafios são de lógica ou
 - **Situação-problema:** o sistema ganha um menu (1 – lançar notas, 2 – ver situação, 0 – sair).
 - **Códigos explicados:** menu do sistema de notas; sabores de sorvete com `caracter`.
 - **Testes de mesa:** o que acontece quando se esquece o `pare`.
-- **Problemas estilo olimpíada:** *Calculadora de bolso* (ler dois números e um operador `+ - * /`); *Dia da semana* (número de 1 a 7 para o nome do dia).
+- **Treino olímpico:** *Calculadora de bolso* (ler dois números e um operador `+ - * /`); *Dia da semana* (número de 1 a 7 para o nome do dia).
 - **Material de apoio:** Ex 47 e Ex 48; Exerc 29 a 31.
 
 ---
@@ -174,7 +174,7 @@ Nos capítulos 1 a 4, que ainda não têm `leia`, os desafios são de lógica ou
 - **Situação-problema:** calcular a média de uma turma inteira, sem saber quantos alunos virão.
 - **Códigos explicados:** média da turma com sentinela; contagem de multados no radar.
 - **Testes de mesa:** acumulador volta a volta; laço que nunca termina (e por quê).
-- **Problemas estilo olimpíada:** *Soma até o zero*; *Sequência de Collatz* (quantos passos até chegar a 1); *Dígitos* (quantos dígitos e qual a soma deles).
+- **Treino olímpico:** *Soma até o zero*; *Sequência de Collatz* (quantos passos até chegar a 1); *Dígitos* (quantos dígitos e qual a soma deles).
 - **Material de apoio:** Ex 55 a Ex 57; Exerc 37 a 40; Aula04 – Estruturas de repetição.
 
 ### Capítulo 10 – A estrutura faca-enquanto: menus e validação (12 p.)
@@ -185,7 +185,7 @@ Nos capítulos 1 a 4, que ainda não têm `leia`, os desafios são de lógica ou
 - **Situação-problema:** o menu do sistema de notas passa a se repetir, e notas inválidas são recusadas.
 - **Códigos explicados:** menu com `faca-enquanto`; validação de nota.
 - **Testes de mesa:** usuário que digita duas notas inválidas antes da válida.
-- **Problemas estilo olimpíada:** *Senha do cofre* (quantas tentativas até acertar); *Caixa eletrônico* (menor número de cédulas para um saque).
+- **Treino olímpico:** *Senha do cofre* (quantas tentativas até acertar); *Caixa eletrônico* (menor número de cédulas para um saque).
 - **Material de apoio:** Ex 58 a Ex 61; Exerc 41 e 42.
 
 ### Capítulo 11 – A estrutura para e laços aninhados (18 p.)
@@ -197,7 +197,7 @@ Nos capítulos 1 a 4, que ainda não têm `leia`, os desafios são de lógica ou
 - **Situação-problema:** a turma tem exatamente 35 alunos; mostrar a maior e a menor média.
 - **Códigos explicados:** tabuada; maior e menor média; tabuleiro com laços aninhados.
 - **Testes de mesa:** variável `i` a cada volta; laço aninhado com `i` e `j`.
-- **Problemas estilo olimpíada:** *Número primo*; *Tabuleiro de xadrez* (desenhar um tabuleiro N×N com `#` e `.`); *Maior sequência crescente* (tamanho da maior sequência de notas que só sobem).
+- **Treino olímpico:** *Número primo*; *Tabuleiro de xadrez* (desenhar um tabuleiro N×N com `#` e `.`); *Maior sequência crescente* (tamanho da maior sequência de notas que só sobem).
 - **Material de apoio:** Ex 49 a Ex 54; Exerc 32 a 36; Exercícios05 – Repetições; Aula04.5 – Revisão. Laços aninhados: **novo**.
 
 ---
@@ -214,7 +214,7 @@ Nos capítulos 1 a 4, que ainda não têm `leia`, os desafios são de lógica ou
 - **Situação-problema:** guardar as notas da turma para listar quem ficou acima da média.
 - **Códigos explicados:** notas acima da média; artilheiro do time com vetores paralelos.
 - **Testes de mesa:** vetor sendo preenchido posição por posição; busca de um valor.
-- **Problemas estilo olimpíada:** *Eleição do grêmio* (contar votos com vetor de contagem); *Lista invertida*; *Quem esperou mais na fila*.
+- **Treino olímpico:** *Eleição do grêmio* (contar votos com vetor de contagem); *Lista invertida*; *Quem esperou mais na fila*.
 - **Material de apoio:** Ex 62 a Ex 68; Exerc 43 a 46; Aula05 – Vetores; Exercícios06 – Vetores (com resolvidos).
 
 ### Capítulo 13 – Matrizes (12 p.)
@@ -225,7 +225,7 @@ Nos capítulos 1 a 4, que ainda não têm `leia`, os desafios são de lógica ou
 - **Situação-problema:** notas dos 4 bimestres de cada aluno e a média final.
 - **Códigos explicados:** boletim em matriz; mapa de poltronas do teatro.
 - **Testes de mesa:** soma por linha em uma matriz 3×4.
-- **Problemas estilo olimpíada:** *Campo minado* (contar as minas vizinhas de cada casa); *Quadrado mágico* (todas as linhas, colunas e diagonais têm a mesma soma?).
+- **Treino olímpico:** *Campo minado* (contar as minas vizinhas de cada casa); *Quadrado mágico* (todas as linhas, colunas e diagonais têm a mesma soma?).
 - **Material de apoio:** Ex 69 a Ex 72; Exerc 47 e 48.
 
 ### Capítulo 14 – Cadeias e bibliotecas do Portugol Studio (10 p.)
@@ -237,7 +237,7 @@ Nos capítulos 1 a 4, que ainda não têm `leia`, os desafios são de lógica ou
 - **Situação-problema:** arredondar médias e padronizar os nomes dos alunos em maiúsculas.
 - **Códigos explicados:** nomes em maiúsculas; jogo de adivinhação com número sorteado.
 - **Testes de mesa:** percorrendo uma cadeia caractere por caractere.
-- **Problemas estilo olimpíada:** *Palíndromo*; *Cifra de César*; *Contando vogais*.
+- **Treino olímpico:** *Palíndromo*; *Cifra de César*; *Contando vogais*.
 - **Material de apoio:** Ex 73. Restante **novo**.
 
 ### Capítulo 15 – Funções e passagem de parâmetros (18 p.)
@@ -251,7 +251,7 @@ Nos capítulos 1 a 4, que ainda não têm `leia`, os desafios são de lógica ou
 - **Situação-problema:** o sistema de notas é reorganizado em `lerNotas`, `calcularMedia` e `mostrarSituacao`.
 - **Códigos explicados:** sistema de notas com funções; biscoitos por valor (Ex 83) e por referência (Ex 84) lado a lado.
 - **Testes de mesa:** pilha de chamadas de uma função; valor da variável antes e depois da passagem por referência.
-- **Problemas estilo olimpíada:** *MDC pelo algoritmo de Euclides*; *Primos gêmeos* (com a função `ehPrimo`); *Ordenar três números* (com troca por referência).
+- **Treino olímpico:** *MDC pelo algoritmo de Euclides*; *Primos gêmeos* (com a função `ehPrimo`); *Ordenar três números* (com troca por referência).
 - **Material de apoio:** Ex 74 a Ex 85; Exerc 49 a 55; Aula06 – Funções; Exercícios07 – Funções (com resolvidos).
 
 ---
@@ -334,7 +334,7 @@ Os gabaritos comentados não fazem parte do livro: ficam na pasta `gabaritos/` d
 | Pós-textuais | — | 14 |
 | **Total** | **20** | **300** |
 
-**Conteúdo previsto:** cerca de 40 códigos explicados, 30 testes de mesa, 240 exercícios sugeridos e 45 problemas e desafios estilo olimpíada (37 em Portugol e 8 retomados em JavaScript).
+**Conteúdo previsto:** cerca de 40 códigos explicados, 30 testes de mesa, 240 exercícios sugeridos e 45 problemas e desafios de treino olímpico (37 em Portugol e 8 retomados em JavaScript).
 
 ---
 

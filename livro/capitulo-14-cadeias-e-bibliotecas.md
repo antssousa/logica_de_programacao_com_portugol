@@ -511,7 +511,7 @@ a) `mat.potencia(3.0, 2.0)` b) `mat.raiz(27.0, 3.0)` c) `mat.arredondar(7.85, 1)
 
 ---
 
-## Problemas estilo olimpíada
+## Treino olímpico
 
 ### Problema 1 – Palíndromo
 

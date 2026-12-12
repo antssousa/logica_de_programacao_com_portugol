@@ -283,7 +283,7 @@ programa
 
 São 3 × 4 = 12 linhas. Com 2 sobremesas, seriam três laços aninhados e 3 × 4 × 2 = 24 combinações. Esse é o **princípio multiplicativo** da análise combinatória.
 
-### Problemas estilo olimpíada
+### Treino olímpico
 
 **Problema 1.**
 

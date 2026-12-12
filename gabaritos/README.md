@@ -1,6 +1,6 @@
 # Gabaritos comentados
 
-As respostas dos exercícios sugeridos, do "Para pensar" e dos problemas estilo olimpíada de cada capítulo. Elas não fazem parte do livro impresso e são publicadas à parte.
+As respostas dos exercícios sugeridos, do "Para pensar" e do Treino olímpico de cada capítulo. Elas não fazem parte do livro impresso e são publicadas à parte.
 
 Cada arquivo tem o mesmo nome do capítulo em `livro/`. O verificador (`python3 scripts/verificar_capitulo.py`) confere se todo exercício e todo problema do capítulo tem resposta aqui.
 

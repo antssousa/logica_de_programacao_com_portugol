@@ -47,7 +47,7 @@ CAPITULO_MINIMO = (
     "### Fixação\n\n" + "".join(f"**{i}.** e\n" for i in range(1, 5)) +
     "\n### Aplicação\n\n" + "".join(f"**{i}.** e\n" for i in range(5, 9)) +
     "\n### Desafio\n\n" + "".join(f"**{i}.** e\n" for i in range(9, 13)) +
-    "\n## Problemas estilo olimpíada\n\n" + PROBLEMA.format(n=1) + PROBLEMA.format(n=2) +
+    "\n## Treino olímpico\n\n" + PROBLEMA.format(n=1) + PROBLEMA.format(n=2) +
     "## Resumo do capítulo\n\n- Texto.\n\n"
     "## Gabarito comentado\n\n" + "".join(f"**{i}.** r\n" for i in range(1, 13)) +
     "\n" + SOLUCAO.format(n=1) + SOLUCAO.format(n=2)
@@ -140,8 +140,8 @@ class TestModeloDeCapitulo(unittest.TestCase):
         self.assertIn("exercícios sem resposta no gabarito: [12]", verificar_texto(texto))
 
     def test_falta_secao_olimpiada(self):
-        texto = CAPITULO_MINIMO.replace("## Problemas estilo olimpíada", "## Outros")
-        self.assertIn("falta a seção 'Problemas estilo olimpíada'", verificar_texto(texto))
+        texto = CAPITULO_MINIMO.replace("## Treino olímpico", "## Outros")
+        self.assertIn("falta a seção 'Treino olímpico'", verificar_texto(texto))
 
     def test_um_problema_so(self):
         texto = CAPITULO_MINIMO.replace(PROBLEMA.format(n=2), "")

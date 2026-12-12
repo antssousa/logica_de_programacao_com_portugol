@@ -319,7 +319,7 @@ programa
 | 3 | 30 | 0 | 3 |
 | 4 | 3 | 3 | 0 |
 
-### Problemas estilo olimpíada
+### Treino olímpico
 
 **Problema 1.**
 

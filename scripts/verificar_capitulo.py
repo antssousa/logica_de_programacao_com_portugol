@@ -12,14 +12,14 @@ em gabaritos/capitulo-NN-tema.md (mesmo nome de arquivo).
 
 O que é conferido (modelo de 11 itens do sumário):
   * as seções do modelo, nesta ordem: objetivos, situação-problema, testes de
-    mesa, erros comuns, para pensar, exercícios sugeridos, problemas estilo
-    olimpíada e resumo;
+    mesa, erros comuns, para pensar, exercícios sugeridos, seção Treino
+    olímpico e resumo;
   * nenhuma seção de gabarito dentro do capítulo;
   * de 3 a 5 objetivos de aprendizagem;
   * pelo menos 2 tabelas de teste de mesa (coluna 'Passo');
   * pelo menos 12 exercícios, nos três níveis (fixação, aplicação, desafio),
     todos com resposta no arquivo de gabarito;
-  * 2 ou 3 problemas estilo olimpíada, cada um com tarefa, entrada, saída,
+  * 2 ou 3 problemas no Treino olímpico, cada um com tarefa, entrada, saída,
     restrições e tabela de exemplos, e com solução e teste de mesa no gabarito;
   * os blocos de código do arquivo de gabarito, com as mesmas regras;
   * blocos ```portugol (menos os marcados ```portugol erro) com a estrutura programa { funcao inicio() { ... } },
@@ -38,7 +38,7 @@ SECOES = [
     ("Erros comuns", r"^## Erros comuns"),
     ("Para pensar", r"^## Para pensar"),
     ("Exercícios sugeridos", r"^## Exercícios"),
-    ("Problemas estilo olimpíada", r"^## Problemas (no )?estilo olimpíada"),
+    ("Treino olímpico", r"^## Treino olímpico"),
     ("Resumo do capítulo", r"^## Resumo"),
 ]
 
@@ -201,7 +201,7 @@ def verificar_olimpiada(texto, gabarito):
     problemas = list(zip(partes[1::2], partes[2::2]))
     minimo, maximo = PROBLEMAS_OLIMPIADA
     if not minimo <= len(problemas) <= maximo:
-        erros.append(f"são {len(problemas)} problemas estilo olimpíada "
+        erros.append(f"são {len(problemas)} problemas no Treino olímpico "
                      f"(o modelo pede {minimo} ou {maximo})")
     for numero, corpo in problemas:
         for campo in CAMPOS_OLIMPIADA:

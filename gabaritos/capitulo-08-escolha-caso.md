@@ -432,7 +432,7 @@ programa
 
 Comentário: o programa supõe que o jogador 2 digitou uma letra válida. Validar as duas jogadas com `e`/`ou` é uma boa melhoria.
 
-### Problemas estilo olimpíada
+### Treino olímpico
 
 **Problema 1.**
 

@@ -374,7 +374,7 @@ programa
 
 Saída: `mmc(12, 18) = 36`. Comentário: a conta foi escrita como `a / mdc(a, b) * b` (dividindo **antes** de multiplicar) para não estourar o limite do `inteiro` com números grandes. Como `a` é divisível pelo MDC, a divisão é exata.
 
-### Problemas estilo olimpíada
+### Treino olímpico
 
 **Problema 1.**
 

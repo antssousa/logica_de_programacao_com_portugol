@@ -588,7 +588,7 @@ a) `nao (idade >= 18 e possuiCarteira == 'S')` b) `nao (turno == 'M' ou turno ==
 
 ---
 
-## Problemas estilo olimpíada
+## Treino olímpico
 
 ### Problema 1 – Ano bissexto
 

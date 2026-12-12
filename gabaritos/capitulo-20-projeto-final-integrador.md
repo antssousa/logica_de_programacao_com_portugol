@@ -111,7 +111,7 @@ e, no boletim, `alunos[i].nome`, `alunos[i].media`, `alunos[i].situacao`. Um arr
 
 **13.** Resposta pessoal. Confira se cada requisito é conferível e se cada um tem pelo menos um caso de teste.
 
-### Problemas estilo olimpíada
+### Treino olímpico
 
 **Problema 1.**
 

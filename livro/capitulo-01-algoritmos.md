@@ -476,7 +476,7 @@ fim
 
 ---
 
-## Problemas estilo olimpíada
+## Treino olímpico
 
 Nas olimpíadas de programação, como a OBI (Olimpíada Brasileira de Informática), cada problema vem num formato fixo: uma história, a **tarefa**, a descrição exata da **entrada** e da **saída**, as **restrições** (os limites) e exemplos que a sua resposta precisa reproduzir **exatamente**. Repare que é o esquema entrada, processamento e saída da seção 1.3.
 

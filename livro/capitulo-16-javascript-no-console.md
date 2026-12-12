@@ -406,7 +406,7 @@ console.log(x, typeof x);
 
 ---
 
-## Problemas estilo olimpíada
+## Treino olímpico
 
 Os dois problemas do capítulo 5, agora em JavaScript. Os enunciados são os mesmos; a leitura de cada linha da entrada é feita com um `prompt()`.
 

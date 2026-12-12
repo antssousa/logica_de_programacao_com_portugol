@@ -275,7 +275,7 @@ programa
 
 Comentário: esta versão é mais fácil de entender que o truque `(alunos + 7) / 8`. As duas estão certas.
 
-### Problemas estilo olimpíada
+### Treino olímpico
 
 **Problema 1.**
 

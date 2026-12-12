@@ -389,7 +389,7 @@ a) `for (let i = 0; i < 4; i++)` b) `let k = 10; while (k < 5) { k++; }` c) `let
 
 ---
 
-## Problemas estilo olimpíada
+## Treino olímpico
 
 Três problemas já resolvidos em Portugol, agora em JavaScript. Os enunciados completos estão nos capítulos de origem.
 
