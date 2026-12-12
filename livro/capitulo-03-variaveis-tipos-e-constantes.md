@@ -5,8 +5,8 @@
 Ao final deste capítulo, você será capaz de:
 
 1. Explicar o que é uma variável usando a analogia das gavetas da memória.
-2. Escolher o tipo adequado (`inteiro`, `real`, `caracter`, `cadeia` ou `logico`) para cada dado de um problema.
-3. Declarar variáveis e constantes com nomes válidos e atribuir valores a elas.
+2. Escolher o tipo adequado (`inteiro`, `real`, `caracter`, `cadeia` ou `logico`) para cada dado de um problema e comparar a tipagem do Portugol com a de outras linguagens.
+3. Declarar variáveis e constantes com nomes válidos, seguindo um padrão de nomenclatura, e atribuir valores a elas.
 4. Mostrar o valor de variáveis no console, misturando-as com texto no `escreva`.
 5. Acompanhar, num teste de mesa, como o valor de cada variável muda a cada atribuição.
 
@@ -128,10 +128,59 @@ O nome de uma variável é um identificador. As regras do Portugol Studio são:
 Além das regras, há boas práticas:
 
 - **Nomes que dizem o que guardam.** `nota1` é melhor que `n1`; `anoNascimento` é muito melhor que `x`.
-- **camelCase** para nomes compostos: a primeira palavra em minúscula e as seguintes começando com maiúscula, como uma "corcova de camelo": `anoNascimento`, `nomeDoAluno`, `precoDaCoxinha`.
+- **Um padrão só para os nomes compostos**, como você vai ver a seguir.
 - O Portugol Studio diferencia maiúsculas de minúsculas: `nota`, `Nota` e `NOTA` seriam três variáveis diferentes. Escolha um jeito e mantenha.
 
 > **Atenção:** declare cada variável uma vez só. Declarar `real nota1` duas vezes na mesma função é erro: seria como pregar duas etiquetas iguais em gavetas diferentes.
+
+### Padrões de nomenclatura
+
+O Caio aprendeu as regras e reescreveu o programa da situação-problema. Agora ele roda, mas a professora Helena franziu a testa ao ler as declarações:
+
+```portugol
+programa {
+	funcao inicio() {
+		cadeia nomedaaluna = "Beatriz"
+		real Nota1 = 6.5
+		real nota_2 = 8.0
+		real n3 = 9.5
+		real x = 7.0
+	}
+}
+```
+
+> — Todos os nomes são válidos, Caio. Mas cada um foi escrito de um jeito, e eu não sei o que é esse `x`. Daqui a uma semana, nem você vai saber.
+
+Como o nome não pode ter espaço, quem programa precisa de outro jeito de mostrar onde cada palavra começa. Com o tempo, surgiram alguns padrões, cada um com um apelido:
+
+| Padrão | Como se escreve | Exemplo | Onde é comum |
+| --- | --- | --- | --- |
+| camelCase | Primeira palavra em minúscula, as outras começando com maiúscula, como as corcovas de um camelo | `anoNascimento` | Variáveis e funções em JavaScript e Java |
+| snake_case | Tudo em minúscula, com `_` entre as palavras, como uma cobra rastejando | `ano_nascimento` | Variáveis e funções em Python |
+| PascalCase | Todas as palavras começando com maiúscula | `AnoNascimento` | Nomes de bibliotecas do Portugol, como `Matematica` (capítulo 14), e de classes em várias linguagens |
+| Maiúsculas com `_` | Tudo em maiúscula, com `_` entre as palavras | `MEDIA_MINIMA` | Constantes, em quase todas as linguagens (seção 3.5) |
+
+Neste livro, os códigos em Portugol seguem duas regras: variáveis em camelCase (`nota1`, `anoNascimento`, `precoDaCoxinha`) e constantes em maiúsculas com `_` (`MEDIA_MINIMA`). As funções, que chegam no capítulo 15, também usam camelCase. Nos capítulos de JavaScript, o padrão continua o mesmo, porque é a convenção da própria comunidade JavaScript.
+
+Por que vale a pena seguir um padrão, se o Portugol Studio aceita qualquer nome válido?
+
+- **Leitura.** Um programa é lido muito mais vezes do que é escrito. Com um padrão só, o olho reconhece os nomes sem esforço, e o próprio jeito de escrever já informa algo: tudo em maiúscula quer dizer "este valor não muda".
+- **Trabalho em equipe.** Num projeto com várias pessoas, a equipe combina um padrão antes de começar. Se cada um escreve de um jeito, aparecem `notaFinal`, `notafinal` e `nota_final` no mesmo programa, e, como o Portugol diferencia maiúsculas de minúsculas, os dois primeiros já são variáveis diferentes. É um erro difícil de enxergar.
+- **Convenções de cada linguagem.** Cada linguagem tem o seu costume. Em Python, a comunidade usa snake_case; em JavaScript e Java, camelCase. Quem segue o costume da linguagem escreve código que qualquer programador daquela linguagem lê sem estranhar.
+
+Veja alguns nomes ruins e uma versão melhor de cada um. Todos os nomes ruins da tabela são válidos: o problema é a leitura, e não o Portugol Studio.
+
+| Nome ruim | O que há de errado | Nome melhor |
+| --- | --- | --- |
+| `x`, `aaa`, `coisa` | Não dizem o que guardam | `idade`, `totalDeAlunos` |
+| `n3` | Abreviação que só o autor entende | `nota3` |
+| `nomedaaluna` | Palavras grudadas, difíceis de separar | `nomeDaAluna` |
+| `Nota1` | Fora do padrão do livro: maiúscula inicial fica para bibliotecas | `nota1` |
+| `nota_2` ao lado de `nota1` | Dois padrões no mesmo programa | `nota2` |
+| `mediaMinima`, para um valor fixo | Constante escrita como variável | `MEDIA_MINIMA` |
+| `quantidadeDeAlunosDaTurma` | Longo demais: cansa de ler e de digitar | `totalAlunos` |
+
+> **Dica:** um bom teste é ler o nome em voz alta para um colega. Se ele entende o que a variável guarda sem ver o resto do código, o nome está bom.
 
 ---
 
@@ -358,6 +407,96 @@ Quem nasceu em 2011 faz 15 anos em 2026.
 
 ---
 
+## 3.7 Tipagem em outras linguagens
+
+O primo do Caio, aquele que faz faculdade e programa em Python (capítulo 1), viu a ficha da Bia e estranhou:
+
+> — Para que escrever `inteiro`, `real`, `cadeia`? Em Python eu escrevo `idade = 15` e pronto.
+
+A professora Helena aproveitou a deixa:
+
+> — Cada linguagem trata os tipos de um jeito. Duas perguntas ajudam a comparar: quando o tipo é conferido? E o que a linguagem faz quando você mistura tipos diferentes numa conta?
+
+Esta seção é só um primeiro contato com essas ideias. Você vai voltar a elas no capítulo 16, quando começar a programar em JavaScript.
+
+### Estática ou dinâmica
+
+Na tipagem estática, o tipo pertence à variável: ele é definido na declaração e não muda mais. A gaveta `inteiro` aceita só inteiros, do começo ao fim do programa, e o erro de tipo aparece antes de o programa rodar. O Portugol é assim, e também linguagens muito usadas no mercado, como Java e C.
+
+```portugol erro
+programa {
+	funcao inicio() {
+		inteiro idade = 15
+		idade = "quinze"
+	}
+}
+```
+
+O Portugol Studio nem começa a executar: a gaveta é de `inteiro`, e `"quinze"` é uma `cadeia`.
+
+Na tipagem dinâmica, o tipo pertence ao valor, e não à variável. A mesma variável pode guardar um número agora e um texto depois, e não se escreve o tipo na declaração. Python e JavaScript são assim. Em Python, o mesmo programa roda sem reclamar:
+
+```python
+idade = 15
+print(type(idade))
+idade = "quinze"
+print(type(idade))
+```
+
+```text
+<class 'int'>
+<class 'str'>
+```
+
+O comando `type` mostra o tipo do valor guardado naquele momento: primeiro `int` (inteiro), depois `str` (texto).
+
+Nenhuma das duas é melhor em tudo. A tipagem estática funciona como uma rede de proteção: muitos erros aparecem antes de o programa rodar. A dinâmica deixa o código mais curto e flexível, mas alguns erros só aparecem durante a execução, às vezes bem longe da linha que os causou.
+
+### Forte ou fraca
+
+A segunda pergunta é sobre misturar tipos. Na tipagem chamada forte, a linguagem se recusa a fazer uma conta com tipos que não combinam. Na tipagem chamada fraca, ela converte um dos valores por conta própria e segue em frente.
+
+O exemplo clássico é somar o texto `"5"` com o número `1`. Em Python:
+
+```python
+print("5" + 1)
+```
+
+A execução para, e a mensagem de erro termina assim:
+
+```text
+TypeError: can only concatenate str (not "int") to str
+```
+
+O Python para o programa com um erro de tipo: ele não sabe se você queria juntar textos ou somar números, então prefere não adivinhar. Por isso costuma ser chamado de linguagem de tipagem forte. Já o JavaScript adivinha:
+
+```javascript
+console.log("5" + 1);
+console.log("5" - 1);
+```
+
+```text
+51
+4
+```
+
+No primeiro caso, o JavaScript transformou o `1` em texto e juntou os dois: `"51"`. No segundo, como `-` só faz sentido com números, ele transformou o `"5"` em número: `4`. Esse comportamento é o motivo de o JavaScript ser chamado de linguagem de tipagem fraca.
+
+> **Atenção:** os termos forte e fraca são usados de forma pouco rigorosa. Não existe uma definição única, e duas pessoas podem classificar a mesma linguagem de jeitos diferentes. O próprio Portugol, que reclama de tantas misturas, junta texto e número com `+`, como você vai ver no capítulo 4. Estática e dinâmica, por outro lado, têm um sentido bem mais preciso.
+
+| Linguagem | Estática ou dinâmica? | Exemplo do que acontece |
+| --- | --- | --- |
+| Portugol | Estática | `inteiro idade = "quinze"` é erro antes de rodar. |
+| Java e C | Estática | O tipo é escrito na declaração, como no Portugol. |
+| Python | Dinâmica (costuma ser chamada de forte) | `"5" + 1` é erro de tipo durante a execução. |
+| JavaScript | Dinâmica (costuma ser chamada de fraca) | `"5" + 1` dá `"51"`, sem aviso. |
+
+> — Então foi por isso que a senhora começou pelo Portugol? — perguntou a Bia.
+
+> — Foi. Ele reclama cedo, e quem está aprendendo precisa que alguém reclame cedo.
+
+---
+
 ## Testes de mesa
 
 Agora há variáveis, e o teste de mesa volta a ser como o do capítulo 1: uma coluna para cada variável e uma linha para cada comando. Uma célula vazia significa que a variável ainda não recebeu valor; quando uma variável recebe um valor novo, o antigo é riscado da memória (na tabela, ele simplesmente é trocado).
@@ -490,6 +629,10 @@ Mesmo com o nome certo, `nomeDaAluna = "Beatriz"` sozinho é erro: a gaveta não
 `real média`.
 **Como corrigir:** `real media`. Acento só dentro das aspas.
 
+**11. Escrever o mesmo nome de dois jeitos.**
+`real notaFinal = 8.0` e, mais abaixo, `escreva(notafinal)`. Para o Portugol Studio, são nomes diferentes, e ele avisa: "A variável \"notafinal\" não foi declarada neste escopo".
+**Como corrigir:** siga um padrão só (neste livro, camelCase) e copie o nome exatamente como foi declarado.
+
 ---
 
 ## Para pensar
@@ -598,6 +741,28 @@ programa {
 }
 ```
 
+**14.** O programa abaixo funciona, mas os nomes não ajudam ninguém a entendê-lo. Reescreva-o seguindo o padrão de nomenclatura do livro (camelCase para variáveis, maiúsculas com `_` para constantes), sem mudar o que ele mostra na tela. Depois, explique cada troca de nome.
+
+```portugol
+programa {
+	funcao inicio() {
+		const inteiro minimo = 10
+		cadeia P = "Coxinha"
+		inteiro q1 = 40
+		inteiro Vendidas = 25
+		inteiro x
+		x = q1 - Vendidas
+		escreva(P, ": restam ", x, " unidades (mínimo ", minimo, ")\n")
+	}
+}
+```
+
+**15.** Sem executar, diga o que acontece em cada caso, em Python e em JavaScript. Depois, use as respostas para explicar a diferença entre tipagem forte e fraca.
+
+a) `"10" + 5`
+b) `"10" - 5`
+c) guardar `3` numa variável e, na linha seguinte, guardar `"três"` na mesma variável
+
 ---
 
 ## Treino olímpico
@@ -644,9 +809,11 @@ Na aula de Educação Física, três alunos estão sentados em três cadeiras, g
 - Uma variável é uma gaveta da memória com nome, tipo e valor. Ela guarda só o último valor recebido.
 - Os tipos básicos são `inteiro`, `real` (ponto decimal), `caracter` (aspas simples, um caractere), `cadeia` (aspas duplas, texto) e `logico` (`verdadeiro` ou `falso`).
 - **Declarar** é criar a gaveta: tipo seguido do nome. Variáveis do mesmo tipo podem ser declaradas juntas, separadas por vírgula.
-- Nomes começam com letra, não têm espaço nem acento, não podem ser palavras da linguagem e devem dizer o que guardam. Use camelCase para nomes compostos.
+- Nomes começam com letra, não têm espaço nem acento, não podem ser palavras da linguagem e devem dizer o que guardam.
+- Os padrões de nomenclatura mais comuns são camelCase, snake_case, PascalCase e maiúsculas com `_`. Neste livro, variáveis usam camelCase e constantes usam maiúsculas com `_`. Seguir um padrão só facilita a leitura e o trabalho em equipe.
 - **Atribuição** (`=`, lido "recebe") calcula o lado direito e guarda o resultado na variável da esquerda. Atribuir uma variável a outra copia o valor.
 - **Constantes** (`const`) têm valor fixo, definido na declaração, e por convenção são escritas em MAIÚSCULAS.
 - No `escreva`, variáveis vão sem aspas e podem ser misturadas com textos, separadas por vírgula. Os espaços entre os itens precisam estar dentro das aspas.
 - Para trocar os valores de duas variáveis, use uma variável auxiliar.
+- Na tipagem estática (Portugol, Java, C), o tipo pertence à variável e é conferido antes de rodar; na dinâmica (Python, JavaScript), pertence ao valor e pode mudar. Forte e fraca dizem se a linguagem recusa ou converte misturas como `"5" + 1`, mas são termos pouco rigorosos.
 - No teste de mesa, uma coluna por variável e uma linha por comando mostram a memória mudando passo a passo.

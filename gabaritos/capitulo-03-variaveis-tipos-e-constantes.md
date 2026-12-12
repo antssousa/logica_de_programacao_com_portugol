@@ -166,6 +166,44 @@ programa {
 }
 ```
 
+**14.** Resposta possível:
+
+```portugol
+programa {
+	funcao inicio() {
+		const inteiro ESTOQUE_MINIMO = 10
+		cadeia produto = "Coxinha"
+		inteiro estoqueInicial = 40
+		inteiro vendidas = 25
+		inteiro restantes
+		restantes = estoqueInicial - vendidas
+		escreva(produto, ": restam ", restantes, " unidades (mínimo ", ESTOQUE_MINIMO, ")\n")
+	}
+}
+```
+
+Saída, igual à do original: `Coxinha: restam 15 unidades (mínimo 10)`.
+
+| Nome antigo | Nome novo | Motivo |
+| --- | --- | --- |
+| `minimo` | `ESTOQUE_MINIMO` | É uma constante, então vai em maiúsculas com `_`. E "mínimo de quê?": o nome novo responde. |
+| `P` | `produto` | Uma letra só não diz nada, e a maiúscula foge do padrão. |
+| `q1` | `estoqueInicial` | Abreviação que só o autor entende. |
+| `Vendidas` | `vendidas` | Variável começa com minúscula no camelCase. |
+| `x` | `restantes` | Diz o que a conta calcula. |
+
+Outros nomes servem, desde que digam o que guardam e sigam o mesmo padrão.
+
+**15.**
+
+| Caso | Python | JavaScript |
+| --- | --- | --- |
+| a) `"10" + 5` | Erro de tipo (`TypeError`): não junta texto com número. | `"105"`: transforma o 5 em texto e junta. |
+| b) `"10" - 5` | Erro de tipo (`TypeError`). | `5`: como `-` só vale para números, transforma o `"10"` em número. |
+| c) `3`, depois `"três"` | Funciona: a variável passa a guardar um texto. | Funciona do mesmo jeito (com `let`). |
+
+O caso c mostra que as duas linguagens têm tipagem dinâmica: o tipo vai junto com o valor, e a variável aceita valores de tipos diferentes. Os casos a e b mostram a diferença entre forte e fraca: o Python se recusa a misturar texto e número (por isso costuma ser chamado de forte), e o JavaScript converte um dos valores por conta própria (por isso costuma ser chamado de fraco). No Portugol, o caso c seria erro de compilação, porque a tipagem é estática.
+
 ### Treino olímpico
 
 **Problema 1.**

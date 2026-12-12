@@ -90,10 +90,11 @@ Nos capítulos 1 a 4, que ainda não têm `leia`, os desafios são de lógica ou
 ### Capítulo 3 – Variáveis, tipos e constantes (14 p.)
 3.1 Memória como um armário de gavetas etiquetadas
 3.2 Tipos: `inteiro`, `real`, `caracter`, `cadeia`, `logico`
-3.3 Declaração e regras de nomes (sem acento, sem espaço, camelCase)
+3.3 Declaração, regras de nomes (sem acento, sem espaço) e padrões de nomenclatura (camelCase, snake_case, PascalCase, maiúsculas para constantes)
 3.4 Atribuição: valor fixo e valor de outra variável
 3.5 Constantes com `const`
 3.6 Mostrando variáveis com `escreva`
+3.7 Tipagem em outras linguagens: estática e dinâmica, forte e fraca (Portugol, Java, C, Python, JavaScript)
 - **Situação-problema:** guardar nome, turma e três notas da Bia.
 - **Códigos explicados:** ficha do aluno; cálculo da idade pelo ano de nascimento.
 - **Testes de mesa:** sequência de atribuições; troca de valores entre duas variáveis.
