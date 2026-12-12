@@ -4,7 +4,7 @@
 
 | Passo | Condição | Avaliação | Resultado |
 | --- | --- | --- | --- |
-| 1 | `x` | um texto **não vazio** conta como verdadeiro | `A` aparece |
+| 1 | `x` | um texto não vazio conta como verdadeiro | `A` aparece |
 | 2 | `x == false` | o `==` converte os dois para número: `0 == 0` | `B` aparece |
 | 3 | `x === "0"` | mesmo tipo e mesmo valor | `C` aparece |
 | 4 | `Number(x)` | `Number("0")` é 0, e 0 conta como falso | `D` não aparece |

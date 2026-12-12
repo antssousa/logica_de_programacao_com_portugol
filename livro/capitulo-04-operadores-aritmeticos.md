@@ -99,8 +99,8 @@ Sobra(m) 1 fatia(s).
 | Linha | O que faz |
 | --- | --- |
 | `inteiro fatias = 7` e `inteiro pessoas = 2` | Os dois operandos são inteiros. Isso decide como a divisão vai funcionar. |
-| `porPessoa = fatias / pessoas` | Divisão entre inteiros: 7 / 2 = **3** (o 0.5 é descartado). |
-| `sobra = fatias % pessoas` | O operador `%` (lê-se "resto" ou "módulo") devolve o **resto** da divisão inteira: 7 % 2 = **1**. |
+| `porPessoa = fatias / pessoas` | Divisão entre inteiros: 7 / 2 = 3 (o 0.5 é descartado). |
+| `sobra = fatias % pessoas` | O operador `%` (lê-se "resto" ou "módulo") devolve o resto da divisão inteira: 7 % 2 = 1. |
 | `escreva(...)` | Mostra os dois resultados. |
 
 Basta um dos operandos ser `real` para a divisão ser real, com parte decimal:

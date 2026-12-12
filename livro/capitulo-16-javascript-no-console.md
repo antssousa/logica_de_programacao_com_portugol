@@ -105,7 +105,7 @@ string number boolean
 | Linha | O que faz |
 | --- | --- |
 | `const MEDIA_MINIMA = 7.0;` | Constante: tentar mudar o valor depois dá erro (`TypeError: Assignment to constant variable`). |
-| `let nome = "Bia";` | Variável. O tipo (`string`) vem do **valor**, não da declaração. |
+| `let nome = "Bia";` | Variável. O tipo (`string`) vem do valor, não da declaração. |
 | `let aprovada = nota >= MEDIA_MINIMA;` | Uma comparação dá `true` ou `false`, como no Portugol. |
 | `typeof` | Operador que diz o tipo atual de um valor. |
 
@@ -180,7 +180,7 @@ As duas notas são textos, `"7"` e `"8"`, e o `+` entre textos concatena (capít
 | Função | O que faz | Exemplos |
 | --- | --- | --- |
 | `Number(texto)` | converte o texto inteiro em número | `Number("7.5")` → 7.5; `Number("8")` → 8; `Number("abc")` → `NaN` |
-| `parseInt(texto)` | lê um **inteiro** do começo do texto | `parseInt("7.9")` → 7; `parseInt("12 alunos")` → 12; `parseInt("abc")` → `NaN` |
+| `parseInt(texto)` | lê um inteiro do começo do texto | `parseInt("7.9")` → 7; `parseInt("12 alunos")` → 12; `parseInt("abc")` → `NaN` |
 | `parseFloat(texto)` | lê um número real do começo do texto | `parseFloat("7.5 pontos")` → 7.5 |
 
 `NaN` significa *Not a Number* ("não é um número"): é o resultado de uma conversão impossível. Qualquer conta com `NaN` dá `NaN`.
@@ -257,9 +257,9 @@ Média mínima para aprovação: 7
 | Linha | O que faz |
 | --- | --- |
 | Sem `programa` e sem `funcao inicio()` | Em JavaScript, os comandos do arquivo executam de cima para baixo, direto. |
-| `const nome = prompt("Nome do aluno:");` | A mensagem que era um `escreva` antes do `leia` vai **dentro** do `prompt`. O nome fica como texto, e é isso que queremos. |
+| `const nome = prompt("Nome do aluno:");` | A mensagem que era um `escreva` antes do `leia` vai dentro do `prompt`. O nome fica como texto, e é isso que queremos. |
 | `const nota1 = Number(prompt("1ª nota:"));` | Lê o texto e converte em número na mesma linha. As notas não mudam depois de lidas, então são `const`. |
-| `const media = (nota1 + nota2 + nota3) / 3;` | O processamento é **idêntico** ao do Portugol, letra por letra. |
+| `const media = (nota1 + nota2 + nota3) / 3;` | O processamento é idêntico ao do Portugol, letra por letra. |
 | `console.log("Notas:", nota1, "\|", ...)` | Cada vírgula vira um espaço na saída. |
 | Saída `8` e `7` | O JavaScript não mostra o `.0`. A média continua sendo 8. |
 
@@ -276,7 +276,7 @@ O Exemplo 16.1 com as entradas `Caio`, `5`, `7` e `9`. Nas colunas, o valor de c
 | Passo | Comando (JavaScript) | Valor em Portugol | Valor em JavaScript | Tipo em JavaScript |
 | --- | --- | --- | --- | --- |
 | 1 | `nome = prompt(...)` | `"Caio"` (cadeia) | `"Caio"` | string |
-| 2 | `prompt("1ª nota:")` | – | `"5"` | **string** |
+| 2 | `prompt("1ª nota:")` | – | `"5"` | string |
 | 3 | `nota1 = Number(...)` | 5.0 (real) | 5 | number |
 | 4 | `nota2 = Number(...)` | 7.0 (real) | 7 | number |
 | 5 | `nota3 = Number(...)` | 9.0 (real) | 9 | number |

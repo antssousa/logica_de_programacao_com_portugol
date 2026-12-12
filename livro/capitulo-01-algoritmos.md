@@ -52,7 +52,7 @@ Nos três casos há uma sequência de passos que, seguida na ordem certa, leva a
 
 Veja o que cada palavra em destaque quer dizer:
 
-| Característica | O que significa | Exemplo do que **não** pode |
+| Característica | O que significa | Exemplo do que não pode |
 | --- | --- | --- |
 | Finito | O algoritmo precisa terminar em algum momento. | "Mexa a massa para sempre." |
 | Bem definido | Cada passo tem um único jeito de ser entendido. | "Coloque um pouco de sal." Quanto é "um pouco"? |
@@ -80,10 +80,10 @@ Antes de escrever qualquer algoritmo, você precisa entender o problema. O pensa
 
 | Etapa | O que é | No quarto bagunçado | Na média do bimestre |
 | --- | --- | --- | --- |
-| **Decomposição** | Quebrar um problema grande em partes menores. | Arrumar a cama, guardar a roupa, varrer o chão. | Obter as notas, somar, dividir, mostrar o resultado. |
-| **Reconhecimento de padrões** | Perceber o que se repete ou se parece com algo que você já resolveu. | Toda roupa vai para o mesmo lugar: dobrar e guardar. | Toda nota é tratada igual: entra na soma. |
-| **Abstração** | Ignorar os detalhes que não importam para resolver o problema. | Não importa a cor da camiseta para guardá-la. | Não importa a matéria nem o nome da prova, só o valor de cada nota. |
-| **Algoritmo** | Escrever os passos na ordem certa. | 1. Arrumar a cama. 2. Guardar a roupa. 3. Varrer. | 1. Obter as notas. 2. Somar. 3. Dividir por 3. 4. Mostrar. |
+| Decomposição | Quebrar um problema grande em partes menores. | Arrumar a cama, guardar a roupa, varrer o chão. | Obter as notas, somar, dividir, mostrar o resultado. |
+| Reconhecimento de padrões | Perceber o que se repete ou se parece com algo que você já resolveu. | Toda roupa vai para o mesmo lugar: dobrar e guardar. | Toda nota é tratada igual: entra na soma. |
+| Abstração | Ignorar os detalhes que não importam para resolver o problema. | Não importa a cor da camiseta para guardá-la. | Não importa a matéria nem o nome da prova, só o valor de cada nota. |
+| Algoritmo | Escrever os passos na ordem certa. | 1. Arrumar a cama. 2. Guardar a roupa. 3. Varrer. | 1. Obter as notas. 2. Somar. 3. Dividir por 3. 4. Mostrar. |
 
 > **Dica:** se um problema parece grande demais, a primeira pergunta é sempre: "em que partes menores eu consigo quebrar isso?". Essa é a decomposição, e ela vai acompanhar você no livro inteiro.
 
@@ -172,11 +172,11 @@ O fluxograma é o algoritmo desenhado. Cada tipo de passo tem um símbolo, e set
 
 | Símbolo | Nome | Para que serve |
 | --- | --- | --- |
-| Retângulo de cantos arredondados (oval) | Terminal | Marca o **início** e o **fim** |
-| Paralelogramo | Entrada/Saída | **Ler** um dado ou **mostrar** um resultado |
-| Retângulo | Processamento | Fazer uma **conta** ou guardar um valor |
-| Losango | Decisão | Fazer uma **pergunta** de sim ou não |
-| Seta | Fluxo | Indica **qual é o próximo passo** |
+| Retângulo de cantos arredondados (oval) | Terminal | Marca o início e o fim |
+| Paralelogramo | Entrada/Saída | Ler um dado ou mostrar um resultado |
+| Retângulo | Processamento | Fazer uma conta ou guardar um valor |
+| Losango | Decisão | Fazer uma pergunta de sim ou não |
+| Seta | Fluxo | Indica qual é o próximo passo |
 
 **Exemplo 3 – Média do bimestre (fluxograma)**
 
@@ -241,9 +241,9 @@ Uma linguagem de programação tem, como o português:
 
 | No português | Na programação |
 | --- | --- |
-| **Vocabulário:** as palavras que existem ("comer", "andar") | **Comandos:** `escreva`, `leia`, `se` |
-| **Gramática:** a ordem e a pontuação certas | **Sintaxe:** onde vão os parênteses, as chaves, as aspas |
-| **Sentido:** "O teclado almoçou a tela" está gramaticalmente certo, mas não faz sentido | **Semântica:** o programa pode estar escrito certo e mesmo assim fazer a coisa errada |
+| Vocabulário: as palavras que existem ("comer", "andar") | Comandos: `escreva`, `leia`, `se` |
+| Gramática: a ordem e a pontuação certas | Sintaxe: onde vão os parênteses, as chaves, as aspas |
+| Sentido: "O teclado almoçou a tela" está gramaticalmente certo, mas não faz sentido | Semântica: o programa pode estar escrito certo e mesmo assim fazer a coisa errada |
 
 Neste livro você vai usar duas linguagens:
 
@@ -270,10 +270,10 @@ programa {
 | --- | --- |
 | `programa {` | Avisa que aqui começa um programa e abre o bloco dele. Tudo que o Portugol Studio vai executar fica entre esta chave e a última. |
 | `funcao inicio() {` | Marca o ponto de partida (o computador começa a executar daqui) e abre o bloco da função `inicio`. |
-| `// Por enquanto...` | Um **comentário**: texto para quem lê o código. O computador ignora. |
-| `real nota1 = 6.5, nota2 = 8.0, nota3 = 9.5` | Cria três "gavetas" chamadas `nota1`, `nota2` e `nota3`, que guardam números com vírgula (`real`), e coloca as notas nelas. Faz o papel da **entrada**. |
-| `real media = (nota1 + nota2 + nota3) / 3` | Soma as três notas, divide por 3 e guarda o resultado em `media`. É o **processamento**. Os parênteses fazem a soma acontecer antes da divisão. |
-| `escreva("A média da Bia é ", media, "\n")` | Mostra o texto, depois o valor de `media`, e pula uma linha (`\n`). É a **saída**. |
+| `// Por enquanto...` | Um comentário: texto para quem lê o código. O computador ignora. |
+| `real nota1 = 6.5, nota2 = 8.0, nota3 = 9.5` | Cria três "gavetas" chamadas `nota1`, `nota2` e `nota3`, que guardam números com vírgula (`real`), e coloca as notas nelas. Faz o papel da entrada. |
+| `real media = (nota1 + nota2 + nota3) / 3` | Soma as três notas, divide por 3 e guarda o resultado em `media`. É o processamento. Os parênteses fazem a soma acontecer antes da divisão. |
+| `escreva("A média da Bia é ", media, "\n")` | Mostra o texto, depois o valor de `media`, e pula uma linha (`\n`). É a saída. |
 | `}` | Fecha o bloco da função `inicio`. |
 | `}` | Fecha o bloco do programa. |
 

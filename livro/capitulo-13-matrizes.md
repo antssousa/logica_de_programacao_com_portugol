@@ -37,9 +37,9 @@ O boletim, como matriz `notas`, fica assim:
 
 | | coluna 0 | coluna 1 | coluna 2 | coluna 3 |
 | --- | --- | --- | --- | --- |
-| **linha 0** (Bia) | 8.0 | 9.0 | 7.5 | 9.5 |
-| **linha 1** (Caio) | 5.0 | 6.5 | 7.0 | 8.0 |
-| **linha 2** (Davi) | 7.0 | 7.0 | 8.0 | 6.0 |
+| linha 0 (Bia) | 8.0 | 9.0 | 7.5 | 9.5 |
+| linha 1 (Caio) | 5.0 | 6.5 | 7.0 | 8.0 |
+| linha 2 (Davi) | 7.0 | 7.0 | 8.0 | 6.0 |
 
 `notas[1][2]` é a nota do Caio (linha 1) no 3º bimestre (coluna 2): 7.0.
 
@@ -86,8 +86,8 @@ Caio, 1º bimestre (corrigida): 6.0
 | Linha | O que faz |
 | --- | --- |
 | `real notas[ALUNOS][BIMESTRES]` | Matriz de 3 linhas e 4 colunas: 12 reais. Os tamanhos são constantes, como no vetor. |
-| `= { {...}, {...}, {...} }` | Inicialização: uma lista de **linhas**, cada linha com sua lista de valores entre chaves. |
-| `notas[1][2]` | Primeiro o índice da **linha**, depois o da **coluna**. Cada par de colchetes separado. |
+| `= { {...}, {...}, {...} }` | Inicialização: uma lista de linhas, cada linha com sua lista de valores entre chaves. |
+| `notas[1][2]` | Primeiro o índice da linha, depois o da coluna. Cada par de colchetes separado. |
 | `notas[1][0] = 6.0` | Cada elemento se comporta como uma variável comum. |
 
 > **Atenção:** a ordem é sempre [linha][coluna]. Trocar a ordem (`notas[2][1]` quando queria `notas[1][2]`) não dá erro se os dois índices forem válidos: o programa simplesmente pega o valor errado. E, numa matriz 3 × 4, `notas[3][1]` é erro de execução (a linha 3 não existe).
@@ -147,7 +147,7 @@ Davi	7.0	7.0	8.0	6.0	7.0
 
 | Linha | O que faz |
 | --- | --- |
-| `cadeia nomes[ALUNOS]` | Um vetor paralelo às **linhas** da matriz: `nomes[a]` é o dono da linha `a`. |
+| `cadeia nomes[ALUNOS]` | Um vetor paralelo às linhas da matriz: `nomes[a]` é o dono da linha `a`. |
 | `para (inteiro a = 0; a < ALUNOS; a++)` | Laço de fora: uma volta por aluno (linha). |
 | `para (inteiro b = 0; b < BIMESTRES; b++)` | Laço de dentro: uma volta por bimestre (coluna). |
 | `leia(notas[a][b])` | Preenche a matriz na ordem de leitura de um texto: linha 0 inteira, depois linha 1... |
@@ -199,9 +199,9 @@ Repare que o acesso continua sendo `notas[a][b]`, com a linha primeiro. O que mu
 
 | Para somar... | Laço de fora | Laço de dentro | Zerar a soma |
 | --- | --- | --- | --- |
-| Cada **linha** | linhas | colunas | no início de cada linha |
-| Cada **coluna** | colunas | linhas | no início de cada coluna |
-| A matriz **inteira** | linhas | colunas | uma vez, antes de tudo |
+| Cada linha | linhas | colunas | no início de cada linha |
+| Cada coluna | colunas | linhas | no início de cada coluna |
+| A matriz inteira | linhas | colunas | uma vez, antes de tudo |
 
 ### Diagonais
 
@@ -209,8 +209,8 @@ Numa matriz quadrada (mesmo número de linhas e colunas), há duas diagonais:
 
 | Diagonal | Elementos (matriz 3 × 3) | Regra |
 | --- | --- | --- |
-| **Principal** | `[0][0]`, `[1][1]`, `[2][2]` | linha **==** coluna |
-| **Secundária** | `[0][2]`, `[1][1]`, `[2][0]` | linha **+** coluna **==** N − 1 |
+| Principal | `[0][0]`, `[1][1]`, `[2][2]` | linha == coluna |
+| Secundária | `[0][2]`, `[1][1]`, `[2][0]` | linha + coluna == N − 1 |
 
 Para percorrer uma diagonal, um laço basta: na principal, o elemento da volta `i` é `m[i][i]`; na secundária, `m[i][N - 1 - i]`.
 
@@ -262,8 +262,8 @@ Total de poltronas livres: 15
 | Linha | O que faz |
 | --- | --- |
 | `caracter mapa[FILEIRAS][POLTRONAS]` | Matriz de caracteres: qualquer tipo serve. |
-| `livres = 0` dentro do laço de fora | Contador **por linha**. |
-| `totalLivres = totalLivres + livres` | Acumulador **geral**, alimentado ao fim de cada linha. |
+| `livres = 0` dentro do laço de fora | Contador por linha. |
+| `totalLivres = totalLivres + livres` | Acumulador geral, alimentado ao fim de cada linha. |
 | `se (mapa[f][p] == 'L')` | Contador condicional (capítulo 9) dentro de laços aninhados. |
 
 ---

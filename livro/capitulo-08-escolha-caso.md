@@ -83,7 +83,7 @@ escolha (variável) {
 | Parte | Papel |
 | --- | --- |
 | `escolha (opcao)` | Diz qual valor será examinado. Os parênteses são obrigatórios. |
-| `caso 1:` | "Se o valor for 1, comece a executar a partir daqui." Repare nos **dois-pontos** depois do valor. |
+| `caso 1:` | "Se o valor for 1, comece a executar a partir daqui." Repare nos dois-pontos depois do valor. |
 | `pare` | "Saia do `escolha` agora." Sem ele, o programa continua executando os casos de baixo (seção 8.5). |
 | `caso contrario:` | Executado quando o valor não é igual a nenhum dos casos. É opcional e, por convenção, vem por último. |
 
@@ -184,7 +184,7 @@ Opção inválida.
 | Os `escreva` do início | Desenham o menu. |
 | `leia(opcao)` | O usuário digita o número da opção. |
 | `escolha (opcao)` | Examina o valor digitado. |
-| `caso 1:` ... `pare` | Um caso pode ter **vários comandos**: leituras, contas, saídas. Não precisa de chaves; o bloco vai do `caso` até o `pare`. |
+| `caso 1:` ... `pare` | Um caso pode ter vários comandos: leituras, contas, saídas. Não precisa de chaves; o bloco vai do `caso` até o `pare`. |
 | `caso 2:` | Dentro de um caso pode haver um `se ... senao` (ou qualquer outro comando). |
 | `caso 0:` | Sair. Por enquanto, o programa termina de qualquer jeito depois de uma opção. |
 | `caso contrario:` | Pega qualquer número que não seja 0, 1, 2 ou 3. Como é o último, não precisa de `pare`. |
@@ -231,8 +231,8 @@ programa {
 
 | Linha | O que faz |
 | --- | --- |
-| `caracter sabor` | O `escolha` funciona com `caracter`. Os valores dos casos ficam entre **aspas simples**. |
-| `caso 'C':` seguido de `caso 'c':` | Dois casos **empilhados**, sem comandos entre eles: se o valor for `'C'`, o programa começa ali, não encontra `pare` e "desce" para o `caso 'c'`, executando os comandos dele. Assim, maiúscula e minúscula levam ao mesmo resultado. |
+| `caracter sabor` | O `escolha` funciona com `caracter`. Os valores dos casos ficam entre aspas simples. |
+| `caso 'C':` seguido de `caso 'c':` | Dois casos empilhados, sem comandos entre eles: se o valor for `'C'`, o programa começa ali, não encontra `pare` e "desce" para o `caso 'c'`, executando os comandos dele. Assim, maiúscula e minúscula levam ao mesmo resultado. |
 | `pare` | Só depois dos comandos do sabor. |
 
 > **Atenção:** o `escolha` do Portugol Studio só aceita valores dos tipos `inteiro` e `caracter`. Com `real` ou `cadeia`, aparece o erro "Tipos incompatíveis! O comando escolha espera uma expressão do tipo inteiro ou caracter". Para comparar cadeias, use `se ... senao se` com `==`.
@@ -298,7 +298,7 @@ Com a opção `2` e o valor `1.5`, a saída é `1.5 kg = 1500.0 g`.
 | Linha | O que faz |
 | --- | --- |
 | `leia(opcao)` | Primeira leitura: qual conversão. |
-| `leia(valor)` dentro de cada caso | A segunda leitura só acontece **depois** de saber a opção, porque a pergunta muda ("Metros:", "Quilos:", "Horas:"). |
+| `leia(valor)` dentro de cada caso | A segunda leitura só acontece depois de saber a opção, porque a pergunta muda ("Metros:", "Quilos:", "Horas:"). |
 | `valor * 100` | A conta é feita direto dentro do `escreva`. |
 | `caso contrario` | Se a opção for inválida, o programa nem pede o valor. |
 

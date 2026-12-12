@@ -66,10 +66,10 @@ Média no boletim: 6.6
 
 | Linha | O que faz |
 | --- | --- |
-| `inclua biblioteca Matematica --> mat` | Fica **dentro** de `programa`, **antes** de `funcao inicio()`. Diz: "vou usar a biblioteca `Matematica` e vou chamá-la de `mat`". |
-| `mat.arredondar(media, 1)` | Chama a função `arredondar` da biblioteca `mat`: apelido, **ponto**, nome da função, parênteses com os valores. |
-| `media` e `1` | Os **parâmetros** (ou argumentos): os valores que a função precisa receber. Aqui, o número e a quantidade de casas decimais. |
-| O resultado | A função **devolve** um valor (6.6), que pode ser mostrado, guardado numa variável ou usado numa conta. |
+| `inclua biblioteca Matematica --> mat` | Fica dentro de `programa`, antes de `funcao inicio()`. Diz: "vou usar a biblioteca `Matematica` e vou chamá-la de `mat`". |
+| `mat.arredondar(media, 1)` | Chama a função `arredondar` da biblioteca `mat`: apelido, ponto, nome da função, parênteses com os valores. |
+| `media` e `1` | Os parâmetros (ou argumentos): os valores que a função precisa receber. Aqui, o número e a quantidade de casas decimais. |
+| O resultado | A função devolve um valor (6.6), que pode ser mostrado, guardado numa variável ou usado numa conta. |
 
 > **Dica:** o apelido é escolhido por você. `mat`, `m`, `matematica` funcionam. Escolha algo curto, já que ele vai aparecer em toda chamada. Neste livro, usamos sempre `mat`, `tx`, `u` e `tp`.
 
@@ -193,7 +193,7 @@ MARIA CLARA é o aluno 1
 
 | Linha | O que faz |
 | --- | --- |
-| `nomes[i] = tx.caixa_alta(nomes[i])` | Lê o nome e, em seguida, substitui pela versão em maiúsculas. A função **não altera** a cadeia original: ela devolve uma cadeia nova, que precisa ser guardada. |
+| `nomes[i] = tx.caixa_alta(nomes[i])` | Lê o nome e, em seguida, substitui pela versão em maiúsculas. A função não altera a cadeia original: ela devolve uma cadeia nova, que precisa ser guardada. |
 | `procurado = tx.caixa_alta(procurado)` | O valor procurado também é padronizado. Agora, os dois lados da comparação estão no mesmo formato. |
 | `nomes[i] == procurado` | A comparação de cadeias do capítulo 6, sem a armadilha das maiúsculas. |
 
@@ -235,7 +235,7 @@ Com `ana beatriz souza`, a saída é `Iniciais: ABS`.
 
 | Linha | O que faz |
 | --- | --- |
-| `iniciais = ""` | Uma cadeia **vazia**: o "zero" das cadeias, ponto de partida de um acumulador de texto. |
+| `iniciais = ""` | Uma cadeia vazia: o "zero" das cadeias, ponto de partida de um acumulador de texto. |
 | `anterior = ' '` | Faz de conta que antes da primeira letra havia um espaço, para que a primeira letra conte como inicial. |
 | `i < tx.numero_caracteres(nome)` | O laço vai da posição 0 até o tamanho − 1. |
 | `c = tx.obter_caracter(nome, i)` | O caractere da posição atual. |
@@ -248,7 +248,7 @@ Com `ana beatriz souza`, a saída é `Iniciais: ABS`.
 
 | Função | O que faz | Exemplo |
 | --- | --- | --- |
-| `sorteia(min, max)` | sorteia um inteiro entre min e max, **incluindo os dois** | `u.sorteia(1, 6)` (um dado) |
+| `sorteia(min, max)` | sorteia um inteiro entre min e max, incluindo os dois | `u.sorteia(1, 6)` (um dado) |
 | `aguarde(ms)` | pausa o programa por ms milissegundos | `u.aguarde(1000)` (1 segundo) |
 | `numero_elementos(vetor)` | tamanho de um vetor | `u.numero_elementos(notas)` |
 

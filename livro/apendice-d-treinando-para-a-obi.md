@@ -14,8 +14,8 @@ Ela tem duas modalidades:
 
 | Modalidade | Como é a prova | Níveis e quem participa |
 | --- | --- | --- |
-| **Iniciação** | No papel, com questões de múltipla escolha de lógica e raciocínio. Não precisa saber programar. | Júnior: 4º e 5º anos do Ensino Fundamental. Nível 1: 6º e 7º anos. Nível 2: 8º e 9º anos. |
-| **Programação** | No computador. Você escreve programas que são corrigidos automaticamente. | Mirim (novo em 2026): até o 7º ano do Ensino Fundamental. Júnior: 8º e 9º anos. Nível 1: até o 1º ano do Ensino Médio. Nível 2: até o 3º ano do Ensino Médio. Sênior: 4º ano do Ensino Técnico e quem cursa pela primeira vez o 1º ano da graduação. |
+| Iniciação | No papel, com questões de múltipla escolha de lógica e raciocínio. Não precisa saber programar. | Júnior: 4º e 5º anos do Ensino Fundamental. Nível 1: 6º e 7º anos. Nível 2: 8º e 9º anos. |
+| Programação | No computador. Você escreve programas que são corrigidos automaticamente. | Mirim (novo em 2026): até o 7º ano do Ensino Fundamental. Júnior: 8º e 9º anos. Nível 1: até o 1º ano do Ensino Médio. Nível 2: até o 3º ano do Ensino Médio. Sênior: 4º ano do Ensino Técnico e quem cursa pela primeira vez o 1º ano da graduação. |
 
 Cada estudante participa de uma só modalidade e um só nível. A competição tem várias fases, da escola até a fase nacional, e as melhores pontuações recebem medalhas. Os melhores colocados podem ser convidados para os treinamentos e as seletivas das olimpíadas internacionais de informática.
 
@@ -29,13 +29,13 @@ Na prova de 2026 do Nível Júnior, por exemplo, foram 2 horas para 3 tarefas, c
 
 | Regra | O que significa para você |
 | --- | --- |
-| **Linguagens** | As provas de 2026 aceitaram C, C++, Pascal, Java, JavaScript e Python 3. **Portugol não é aceito.** Por isso este livro termina em JavaScript. |
-| **Entrada e saída padrão** | O programa lê do teclado e escreve na tela, como o `leia` e o `escreva`. Não se usam arquivos nem interface gráfica. |
-| **Nada de mensagens** | A correção é feita por um programa que compara a sua saída com a resposta certa, caractere por caractere. Um `"Digite N: "` a mais deixa a resposta **errada**. |
-| **Casos de teste secretos** | O programa roda com várias entradas além dos exemplos do enunciado. Passar nos exemplos não garante nota. |
-| **Limite de tempo** | Cada caso tem um tempo máximo. Um programa certo, mas lento demais nas entradas grandes, perde pontos. |
-| **Subtarefas** | A tarefa é dividida em partes, cada uma com restrições menores. Resolver só os casos pequenos já garante parte dos pontos. |
-| **Várias submissões** | Você pode enviar até 50 vezes por tarefa. Vale a melhor nota de cada subtarefa. |
+| Linguagens | As provas de 2026 aceitaram C, C++, Pascal, Java, JavaScript e Python 3. Portugol não é aceito. Por isso este livro termina em JavaScript. |
+| Entrada e saída padrão | O programa lê do teclado e escreve na tela, como o `leia` e o `escreva`. Não se usam arquivos nem interface gráfica. |
+| Nada de mensagens | A correção é feita por um programa que compara a sua saída com a resposta certa, caractere por caractere. Um `"Digite N: "` a mais deixa a resposta errada. |
+| Casos de teste secretos | O programa roda com várias entradas além dos exemplos do enunciado. Passar nos exemplos não garante nota. |
+| Limite de tempo | Cada caso tem um tempo máximo. Um programa certo, mas lento demais nas entradas grandes, perde pontos. |
+| Subtarefas | A tarefa é dividida em partes, cada uma com restrições menores. Resolver só os casos pequenos já garante parte dos pontos. |
+| Várias submissões | Você pode enviar até 50 vezes por tarefa. Vale a melhor nota de cada subtarefa. |
 
 > **Dica:** leia as restrições antes de começar. Elas dizem o tamanho das entradas e, portanto, quão rápido o programa precisa ser. Com N até 100, quase qualquer solução serve. Com N até 1 000 000, dois laços aninhados de 1 até N (capítulo 11) são lentos demais.
 
@@ -84,7 +84,7 @@ console.log(Math.floor((N + C - 1) / C));
 
 | Trecho | O que faz |
 | --- | --- |
-| `require("fs").readFileSync(0, "utf8")` | Lê **toda** a entrada de uma vez, como um texto só. O `0` é a entrada padrão. |
+| `require("fs").readFileSync(0, "utf8")` | Lê toda a entrada de uma vez, como um texto só. O `0` é a entrada padrão. |
 | `.trim()` | Tira espaços e quebras de linha do começo e do fim. |
 | `.split(/\s+/)` | Separa o texto em pedaços em cada espaço ou quebra de linha. Assim tanto faz se os números vieram na mesma linha ou em linhas separadas. |
 | `.map(Number)` | Converte cada pedaço em número, como o `Number(prompt())` fazia um por um. |
@@ -111,11 +111,11 @@ Com a entrada `90` e `40`, as três versões mostram `3`. Para testar a versão 
 
 | Site | O que tem |
 | --- | --- |
-| **OBI, seção "Pratique"** (`olimpiada.ic.unicamp.br/pratique`) | Problemas das provas anteriores, separados por modalidade e nível, e as provas em PDF. É o primeiro lugar para treinar. |
-| **OBI, seções "Estude" e "Ementas"** | Materiais de estudo e o conteúdo esperado em cada nível. |
-| **NEPS Academy** (`neps.academy`) | Juiz on-line em português, com muitos problemas de provas da OBI e cursos. Você envia o código e recebe a correção na hora. |
-| **beecrowd** (`beecrowd.com`) | Juiz on-line com milhares de problemas em português, organizados por assunto e dificuldade. |
-| **NOIC** (`noic.com.br`) | Roteiro de estudos e guias gratuitos para a OBI, feitos por ex-olímpicos. |
+| OBI, seção "Pratique" (`olimpiada.ic.unicamp.br/pratique`) | Problemas das provas anteriores, separados por modalidade e nível, e as provas em PDF. É o primeiro lugar para treinar. |
+| OBI, seções "Estude" e "Ementas" | Materiais de estudo e o conteúdo esperado em cada nível. |
+| NEPS Academy (`neps.academy`) | Juiz on-line em português, com muitos problemas de provas da OBI e cursos. Você envia o código e recebe a correção na hora. |
+| beecrowd (`beecrowd.com`) | Juiz on-line com milhares de problemas em português, organizados por assunto e dificuldade. |
+| NOIC (`noic.com.br`) | Roteiro de estudos e guias gratuitos para a OBI, feitos por ex-olímpicos. |
 
 > **Atenção:** não copie soluções da internet para "passar" um problema. O juiz aceita, mas você não aprende. Se travar, faça o teste de mesa (capítulo 1), resolva um caso menor à mão e só depois procure uma dica.
 

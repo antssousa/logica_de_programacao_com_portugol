@@ -36,7 +36,7 @@ Um requisito é uma frase que descreve algo que o sistema deve fazer, de um jeit
 | R1 | Lançar um aluno com nome, três notas (de 0 a 10) e frequência (de 0 a 100%). |
 | R2 | Recusar o lançamento, com uma mensagem clara, se o nome estiver vazio ou algum número estiver fora da faixa. |
 | R3 | Calcular a média do aluno: a média aritmética das três notas. |
-| R4 | Definir a situação: frequência abaixo de 75% é **Reprovado por falta**; senão, média a partir de 7 é **Aprovado**, a partir de 5 é **Recuperação**, abaixo de 5 é **Reprovado por nota**. |
+| R4 | Definir a situação: frequência abaixo de 75% é Reprovado por falta; senão, média a partir de 7 é Aprovado, a partir de 5 é Recuperação, abaixo de 5 é Reprovado por nota. |
 | R5 | Mostrar o boletim da turma: uma linha por aluno, com nome, média (uma casa decimal) e situação, na ordem do lançamento. |
 | R6 | Mostrar o resumo: quantidade de alunos, média da turma, quantos em cada situação e o nome de quem teve a maior média. |
 | R7 | Atualizar o boletim e o resumo a cada lançamento, sem recarregar a página. |
@@ -100,7 +100,7 @@ Com a lógica testada, o plano da página é uma tabela de "de → para":
 
 | Parte | Em Portugol | Na página |
 | --- | --- | --- |
-| Entrada (R1) | `leia(...)` | cinco `input` e um botão **Lançar** |
+| Entrada (R1) | `leia(...)` | cinco `input` e um botão Lançar |
 | Validação (R2) | `faca...enquanto` repetindo a leitura | `if` no clique; mensagem numa `div` e `return` |
 | Média e situação (R3, R4) | `funcao media`, `funcao situacao` | as mesmas funções, traduzidas |
 | Dados da turma | vetores `nomes`, `medias`, `situacoes` com tamanho fixo | arrays com `push` |
@@ -301,16 +301,16 @@ As mesmas saídas do Portugol: a tradução não mudou a lógica.
 
 | Trecho | O que faz |
 | --- | --- |
-| `<pre id="boletim">` | O `pre` mostra o texto **como está**, respeitando as quebras de linha `"\n"`. Numa `div`, as linhas apareceriam todas juntas. |
+| `<pre id="boletim">` | O `pre` mostra o texto como está, respeitando as quebras de linha `"\n"`. Numa `div`, as linhas apareceriam todas juntas. |
 | `placeholder="Nota 1"` | O texto cinza que aparece no campo vazio, para o usuário saber o que digitar. |
 | Etapa 1 | `media` e `situacao` são cópias diretas das funções em Portugol, sem tipos. |
-| Etapa 2 | Três **arrays paralelos**: a posição `i` de cada um fala do mesmo aluno, como os vetores do capítulo 12. |
-| `boletim()` | Monta o texto inteiro com um acumulador de texto e o **devolve**; quem decide onde mostrar é `atualizar`. |
+| Etapa 2 | Três arrays paralelos: a posição `i` de cada um fala do mesmo aluno, como os vetores do capítulo 12. |
+| `boletim()` | Monta o texto inteiro com um acumulador de texto e o devolve; quem decide onde mostrar é `atualizar`. |
 | `contar(s)` | Conta quantas vezes a situação `s` aparece: é o exercício 7 do capítulo 18. |
-| `resumo()` | Soma e "maior" num só laço. `melhor` guarda o **índice** da maior média, para depois pegar o nome. Com `>` estrito, no empate fica o primeiro lançado. |
+| `resumo()` | Soma e "maior" num só laço. `melhor` guarda o índice da maior média, para depois pegar o nome. Com `>` estrito, no empate fica o primeiro lançado. |
 | `lerNumero(id, minimo, maximo)` | Lê, confere vazio e faixa, e devolve o número ou `NaN` para "inválido". Evita repetir a mesma validação quatro vezes. |
-| `Number.isNaN(n1)` | A forma certa de testar `NaN`. `n1 === NaN` é **sempre** `false`, porque `NaN` não é igual nem a si mesmo. |
-| `return;` nos `if` | Se algo é inválido, mostra a mensagem e sai, **sem** lançar o aluno (R2). |
+| `Number.isNaN(n1)` | A forma certa de testar `NaN`. `n1 === NaN` é sempre `false`, porque `NaN` não é igual nem a si mesmo. |
+| `return;` nos `if` | Se algo é inválido, mostra a mensagem e sai, sem lançar o aluno (R2). |
 | `atualizar()` | Redesenha boletim e resumo a cada lançamento (R7). |
 
 > **Curiosidade:** separar "calcular" (`boletim`, `resumo`, que devolvem texto) de "mostrar" (`atualizar`, que mexe no DOM) é comum em sistemas grandes, e a vantagem aparece já aqui: as funções de cálculo podem ser testadas no console, sem página nenhuma.
@@ -329,7 +329,7 @@ Para cada requisito, pelo menos um caso de teste:
 | T2 | nome vazio | R2 | `Digite o nome do aluno.`, nada lançado |
 | T3 | nota 11 | R2 | `As notas devem estar entre 0 e 10.` |
 | T4 | frequência 120 | R2 | `A frequência deve estar entre 0 e 100.` |
-| T5 | notas 7, 7 e 7, frequência 75 | R4, limites | `Aprovado` (7 e 75 estão **dentro**) |
+| T5 | notas 7, 7 e 7, frequência 75 | R4, limites | `Aprovado` (7 e 75 estão dentro) |
 | T6 | notas 5, 5 e 5, frequência 74 | R4, limites | `Reprovado por falta` |
 | T7 | notas 0, 0 e 0, frequência 100 | R1, limite | `Reprovado por nota`; nota 0 é válida |
 

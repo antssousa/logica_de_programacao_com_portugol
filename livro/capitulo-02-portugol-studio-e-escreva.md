@@ -77,10 +77,10 @@ A tela de programação tem quatro áreas principais:
 
 | Área | Para que serve |
 | --- | --- |
-| **1. Editor** | O espaço grande onde você escreve o código. As palavras da linguagem aparecem coloridas. |
-| **2. Barra de botões** | Executar (triângulo verde), depurar (executar passo a passo), parar, salvar, salvar como. |
-| **3. Console** | A parte de baixo da tela. É aqui que aparece o que o programa **mostra** e onde o usuário vai **digitar** quando o programa pedir. |
-| **4. Árvore de símbolos** (inspetor) | Painel lateral que lista as partes do programa: funções, variáveis, constantes. Ainda vai ficar quase vazio, mas será útil a partir do capítulo 3. |
+| 1. Editor | O espaço grande onde você escreve o código. As palavras da linguagem aparecem coloridas. |
+| 2. Barra de botões | Executar (triângulo verde), depurar (executar passo a passo), parar, salvar, salvar como. |
+| 3. Console | A parte de baixo da tela. É aqui que aparece o que o programa mostra e onde o usuário vai digitar quando o programa pedir. |
+| 4. Árvore de símbolos (inspetor) | Painel lateral que lista as partes do programa: funções, variáveis, constantes. Ainda vai ficar quase vazio, mas será útil a partir do capítulo 3. |
 
 Mais dois detalhes que ajudam no dia a dia:
 
@@ -112,7 +112,7 @@ Pense numa escola:
 | --- | --- | --- |
 | `programa` | Avisa que o arquivo é um programa em Portugol. | Não |
 | `{` no fim da linha de `programa` | Abre o bloco do programa. | Não |
-| `funcao` | Palavra que declara uma **função** (um bloco de comandos com nome). | Não |
+| `funcao` | Palavra que declara uma função (um bloco de comandos com nome). | Não |
 | `inicio` | Nome da função por onde a execução começa. Precisa ser exatamente `inicio`, sem acento. | Não |
 | `()` | Parênteses obrigatórios depois do nome de toda função. | Não |
 | `{` no fim da linha de `funcao inicio()` | Abre o bloco da função. | Não |
@@ -149,7 +149,7 @@ Olá, mundo!
 | --- | --- |
 | `programa {` | Diz ao Portugol Studio que começa aqui um programa e abre o bloco dele. |
 | `funcao inicio() {` | Declara a função `inicio`, o ponto de partida da execução, e abre o bloco dela. |
-| `escreva("Olá, mundo!")` | Mostra no console exatamente o que está entre as aspas: `Olá, mundo!`. As aspas **não** aparecem. |
+| `escreva("Olá, mundo!")` | Mostra no console exatamente o que está entre as aspas: `Olá, mundo!`. As aspas não aparecem. |
 | `}` | Fecha a função `inicio`. Quando a execução chega aqui, o programa termina. |
 | `}` | Fecha o programa. |
 
@@ -191,8 +191,8 @@ Dentro das aspas, a barra invertida `\` seguida de uma letra forma um código es
 
 | Código | Nome | O que faz |
 | --- | --- | --- |
-| `\n` | Quebra de linha (*new line*) | Leva o cursor para o **começo da linha de baixo**, como a tecla Enter. |
-| `\t` | Tabulação (*tab*) | Leva o cursor para a **próxima coluna de tabulação**, como a tecla Tab. Serve para alinhar colunas. |
+| `\n` | Quebra de linha (*new line*) | Leva o cursor para o começo da linha de baixo, como a tecla Enter. |
+| `\t` | Tabulação (*tab*) | Leva o cursor para a próxima coluna de tabulação, como a tecla Tab. Serve para alinhar colunas. |
 
 Corrigindo o Exemplo 2.2:
 
@@ -272,7 +272,7 @@ Bimestre:       1º
 | `escreva("====...====\n")` | Mostra a linha de `=` e pula para a linha de baixo. |
 | `escreva("   BOLETIM ESCOLAR - TURMA 1A\n")` | Os três espaços no começo fazem parte da cadeia: são eles que "centralizam" o título dentro da moldura. |
 | `escreva("Disciplina:\tLógica de Programação\n")` | Mostra `Disciplina:`, salta até a próxima coluna de tabulação, mostra o nome da disciplina e pula de linha. |
-| `escreva("Bimestre:\t1º\n")` | `Bimestre:` é mais curto que `Disciplina:`, mas o `\t` salta para a **mesma coluna**. Por isso o `1º` fica alinhado com `Helena`. |
+| `escreva("Bimestre:\t1º\n")` | `Bimestre:` é mais curto que `Disciplina:`, mas o `\t` salta para a mesma coluna. Por isso o `1º` fica alinhado com `Helena`. |
 
 > **Atenção:** o tamanho do salto do `\t` depende do console (normalmente 4 ou 8 posições). Se um rótulo for maior que o salto, ele empurra o valor para a coluna seguinte e o alinhamento se perde. Quando a saída tem que ser exata, letra por letra (como nas olimpíadas), prefira espaços.
 
@@ -340,7 +340,7 @@ Ele tem dois erros:
 | Linha | Problema | Correção |
 | --- | --- | --- |
 | 5 | Falta fechar o parêntese depois da cadeia. | `escreva("Turma 1A\n")` |
-| 6 | O parêntese ficou **dentro** das aspas, então a cadeia não foi fechada. | `escreva("Professora Helena\n")` |
+| 6 | O parêntese ficou dentro das aspas, então a cadeia não foi fechada. | `escreva("Professora Helena\n")` |
 
 O Portugol Studio mostra um erro por vez, na ordem em que encontra. Corrija o primeiro, execute de novo e veja se aparece outro.
 
