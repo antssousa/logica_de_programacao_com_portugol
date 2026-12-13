@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 585 236" width="117.0mm" height="47.2mm" font-family="DejaVu Sans, Liberation Sans, sans-serif" xml:space="preserve">
+<rect width="585" height="236" fill="#fff"/>
+<defs><marker id="seta" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#000"/></marker><pattern id="hachura" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="#fff"/><line x1="0" y1="0" x2="0" y2="8" stroke="#000" stroke-width="1.6"/></pattern><pattern id="pontos" width="7" height="7" patternUnits="userSpaceOnUse"><rect width="7" height="7" fill="#fff"/><circle cx="3.5" cy="3.5" r="1.2" fill="#000"/></pattern></defs>
+<circle cx="105" cy="110" r="85" fill="#fff" stroke="#000" stroke-width="2.5"/>
+<path d="M105.0,35.0 L105.0,25.0" fill="none" stroke="#000" stroke-width="2"/>
+<path d="M113.36227706141227,30.438248370538133 L113.88491937775055,25.465638893696777" fill="none" stroke="#000" stroke-width="0.8"/>
+<path d="M121.63293526542076,31.74819194129556 L122.67249371950956,26.85745393762653" fill="none" stroke="#000" stroke-width="0.8"/>
+<path d="M129.72135954999578,33.91547869638772 L131.26644452187054,29.160196114911955" fill="none" stroke="#000" stroke-width="0.8"/>
+<path d="M137.53893144606403,36.91636338859193 L139.57261466144303,32.348636100378926" fill="none" stroke="#000" stroke-width="0.8"/>
+<path d="M142.5,45.0480947161671 L147.5,36.38784067832272" fill="none" stroke="#000" stroke-width="2"/>
+<path d="M152.02282018339787,45.278640450004204 L154.9617464448602,41.23355547812946" fill="none" stroke="#000" stroke-width="0.8"/>
+<path d="M158.53044850870867,50.548413961808464 L161.87610154050296,46.83268983442149" fill="none" stroke="#000" stroke-width="0.8"/>
+<path d="M164.45158603819152,56.46955149129134 L168.1673101655785,53.12389845949705" fill="none" stroke="#000" stroke-width="0.8"/>
+<path d="M169.72135954999578,62.977179816602145 L173.76644452187054,60.03825355513978" fill="none" stroke="#000" stroke-width="0.8"/>
+<path d="M169.9519052838329,72.5 L178.6121593216773,67.5" fill="none" stroke="#000" stroke-width="2"/>
+<path d="M178.08363661140805,77.46106855393597 L182.65136389962106,75.42738533855697" fill="none" stroke="#000" stroke-width="0.8"/>
+<path d="M181.0845213036123,85.2786404500042 L185.83980388508803,83.73355547812947" fill="none" stroke="#000" stroke-width="0.8"/>
+<path d="M183.25180805870446,93.36706473457926 L188.14254606237347,92.32750628049045" fill="none" stroke="#000" stroke-width="0.8"/>
+<path d="M184.56175162946187,101.63772293858773 L189.5343611063032,101.11508062224945" fill="none" stroke="#000" stroke-width="0.8"/>
+<path d="M180.0,110.0 L190.0,110.0" fill="none" stroke="#000" stroke-width="2"/>
+<path d="M184.56175162946187,118.36227706141227 L189.5343611063032,118.88491937775055" fill="none" stroke="#000" stroke-width="0.8"/>
+<path d="M183.25180805870446,126.63293526542074 L188.14254606237347,127.67249371950955" fill="none" stroke="#000" stroke-width="0.8"/>
+<path d="M181.0845213036123,134.72135954999578 L185.83980388508803,136.26644452187054" fill="none" stroke="#000" stroke-width="0.8"/>
+<path d="M178.08363661140805,142.53893144606403 L182.65136389962106,144.57261466144303" fill="none" stroke="#000" stroke-width="0.8"/>
+<path d="M169.9519052838329,147.5 L178.6121593216773,152.5" fill="none" stroke="#000" stroke-width="2"/>
+<path d="M169.72135954999578,157.02282018339787 L173.76644452187054,159.9617464448602" fill="none" stroke="#000" stroke-width="0.8"/>
+<path d="M164.45158603819152,163.53044850870867 L168.1673101655785,166.87610154050296" fill="none" stroke="#000" stroke-width="0.8"/>
+<path d="M158.53044850870867,169.45158603819152 L161.87610154050296,173.1673101655785" fill="none" stroke="#000" stroke-width="0.8"/>
+<path d="M152.02282018339787,174.72135954999578 L154.9617464448602,178.76644452187054" fill="none" stroke="#000" stroke-width="0.8"/>
+<path d="M142.5,174.9519052838329 L147.5,183.61215932167727" fill="none" stroke="#000" stroke-width="2"/>
+<path d="M137.53893144606403,183.08363661140805 L139.57261466144303,187.65136389962106" fill="none" stroke="#000" stroke-width="0.8"/>
+<path d="M129.72135954999578,186.0845213036123 L131.26644452187054,190.83980388508803" fill="none" stroke="#000" stroke-width="0.8"/>
+<path d="M121.63293526542076,188.25180805870446 L122.67249371950956,193.14254606237347" fill="none" stroke="#000" stroke-width="0.8"/>
+<path d="M113.36227706141227,189.56175162946187 L113.88491937775055,194.5343611063032" fill="none" stroke="#000" stroke-width="0.8"/>
+<path d="M105.0,185.0 L105.0,195.0" fill="none" stroke="#000" stroke-width="2"/>
+<path d="M96.63772293858771,189.56175162946187 L96.11508062224945,194.5343611063032" fill="none" stroke="#000" stroke-width="0.8"/>
+<path d="M88.36706473457926,188.25180805870446 L87.32750628049045,193.14254606237347" fill="none" stroke="#000" stroke-width="0.8"/>
+<path d="M80.27864045000422,186.0845213036123 L78.73355547812947,190.83980388508806" fill="none" stroke="#000" stroke-width="0.8"/>
+<path d="M72.46106855393597,183.08363661140805 L70.42738533855697,187.65136389962106" fill="none" stroke="#000" stroke-width="0.8"/>
+<path d="M67.50000000000001,174.9519052838329 L62.50000000000002,183.6121593216773" fill="none" stroke="#000" stroke-width="2"/>
+<path d="M57.97717981660216,174.72135954999578 L55.03825355513979,178.76644452187054" fill="none" stroke="#000" stroke-width="0.8"/>
+<path d="M51.46955149129134,169.45158603819152 L48.12389845949705,173.1673101655785" fill="none" stroke="#000" stroke-width="0.8"/>
+<path d="M45.54841396180848,163.53044850870867 L41.83268983442151,166.87610154050296" fill="none" stroke="#000" stroke-width="0.8"/>
+<path d="M40.27864045000422,157.02282018339787 L36.233555478129475,159.96174644486024" fill="none" stroke="#000" stroke-width="0.8"/>
+<path d="M40.0480947161671,147.5 L31.387840678322704,152.5" fill="none" stroke="#000" stroke-width="2"/>
+<path d="M31.916363388591947,142.53893144606403 L27.34863610037894,144.57261466144303" fill="none" stroke="#000" stroke-width="0.8"/>
+<path d="M28.915478696387723,134.7213595499958 L24.160196114911955,136.26644452187054" fill="none" stroke="#000" stroke-width="0.8"/>
+<path d="M26.748191941295545,126.63293526542074 L21.857453937626516,127.67249371950955" fill="none" stroke="#000" stroke-width="0.8"/>
+<path d="M25.438248370538133,118.3622770614123 L20.465638893696777,118.88491937775056" fill="none" stroke="#000" stroke-width="0.8"/>
+<path d="M30.0,110.00000000000001 L20.0,110.00000000000001" fill="none" stroke="#000" stroke-width="2"/>
+<path d="M25.438248370538133,101.63772293858771 L20.465638893696777,101.11508062224945" fill="none" stroke="#000" stroke-width="0.8"/>
+<path d="M26.74819194129556,93.36706473457923 L21.85745393762653,92.32750628049044" fill="none" stroke="#000" stroke-width="0.8"/>
+<path d="M28.91547869638771,85.27864045000422 L24.16019611491194,83.73355547812949" fill="none" stroke="#000" stroke-width="0.8"/>
+<path d="M31.916363388591932,77.46106855393597 L27.348636100378926,75.42738533855697" fill="none" stroke="#000" stroke-width="0.8"/>
+<path d="M40.0480947161671,72.5 L31.387840678322718,67.5" fill="none" stroke="#000" stroke-width="2"/>
+<path d="M40.27864045000419,62.97717981660216 L36.23355547812946,60.03825355513979" fill="none" stroke="#000" stroke-width="0.8"/>
+<path d="M45.548413961808464,56.46955149129134 L41.83268983442149,53.12389845949705" fill="none" stroke="#000" stroke-width="0.8"/>
+<path d="M51.46955149129135,50.54841396180845 L48.123898459497056,46.83268983442148" fill="none" stroke="#000" stroke-width="0.8"/>
+<path d="M57.97717981660214,45.27864045000422 L55.038253555139775,41.233555478129475" fill="none" stroke="#000" stroke-width="0.8"/>
+<path d="M67.49999999999997,45.04809471616713 L62.499999999999964,36.38784067832273" fill="none" stroke="#000" stroke-width="2"/>
+<path d="M72.461068553936,36.91636338859192 L70.427385338557,32.34863610037891" fill="none" stroke="#000" stroke-width="0.8"/>
+<path d="M80.27864045000419,33.91547869638772 L78.73355547812946,29.160196114911955" fill="none" stroke="#000" stroke-width="0.8"/>
+<path d="M88.36706473457922,31.74819194129556 L87.32750628049041,26.85745393762653" fill="none" stroke="#000" stroke-width="0.8"/>
+<path d="M96.63772293858773,30.438248370538133 L96.11508062224947,25.465638893696763" fill="none" stroke="#000" stroke-width="0.8"/>
+<path d="M105,110 L137.9089653438087,91.0" fill="none" stroke="#000" stroke-width="6"/>
+<path d="M105,110 L105,40" fill="none" stroke="#000" stroke-width="2.5"/>
+<circle cx="105" cy="110" r="5" fill="#000" stroke="#000" stroke-width="1.5"/>
+<text x="105" y="212" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="12" text-anchor="middle" fill="#000" font-weight="bold">hora = laço de fora</text>
+<text x="105" y="228" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="12" text-anchor="middle" fill="#000">minutos = laço de dentro</text>
+<text x="395" y="22" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" text-anchor="middle" fill="#000" font-style="italic">para cada i, j vai de 1 a 5</text>
+<text x="275" y="52" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="12" text-anchor="middle" fill="#000">j=1</text>
+<text x="325" y="52" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="12" text-anchor="middle" fill="#000">j=2</text>
+<text x="375" y="52" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="12" text-anchor="middle" fill="#000">j=3</text>
+<text x="425" y="52" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="12" text-anchor="middle" fill="#000">j=4</text>
+<text x="475" y="52" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="12" text-anchor="middle" fill="#000">j=5</text>
+<text x="225" y="92" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" text-anchor="middle" fill="#000" font-weight="bold">i=1</text>
+<rect x="253" y="64" width="44" height="40" rx="0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="275.0" y="88.9" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="14" text-anchor="middle" fill="#000">1</text>
+<rect x="303" y="64" width="44" height="40" rx="0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="325.0" y="88.9" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="14" text-anchor="middle" fill="#000">2</text>
+<rect x="353" y="64" width="44" height="40" rx="0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="375.0" y="88.9" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="14" text-anchor="middle" fill="#000">3</text>
+<rect x="403" y="64" width="44" height="40" rx="0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="425.0" y="88.9" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="14" text-anchor="middle" fill="#000">4</text>
+<rect x="453" y="64" width="44" height="40" rx="0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="475.0" y="88.9" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="14" text-anchor="middle" fill="#000">5</text>
+<path d="M255,110 L495,110" fill="none" stroke="#000" stroke-width="1" marker-end="url(#seta)"/>
+<path d="M501,84 C535,94 535,124 501,132" fill="none" stroke="#000" stroke-width="1.2" marker-end="url(#seta)"/>
+<text x="225" y="142" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" text-anchor="middle" fill="#000" font-weight="bold">i=2</text>
+<rect x="253" y="114" width="44" height="40" rx="0" fill="#e6e6e6" stroke="#000" stroke-width="1.5"/>
+<text x="275.0" y="138.9" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="14" text-anchor="middle" fill="#000">2</text>
+<rect x="303" y="114" width="44" height="40" rx="0" fill="#e6e6e6" stroke="#000" stroke-width="1.5"/>
+<text x="325.0" y="138.9" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="14" text-anchor="middle" fill="#000">4</text>
+<rect x="353" y="114" width="44" height="40" rx="0" fill="#e6e6e6" stroke="#000" stroke-width="1.5"/>
+<text x="375.0" y="138.9" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="14" text-anchor="middle" fill="#000">6</text>
+<rect x="403" y="114" width="44" height="40" rx="0" fill="#e6e6e6" stroke="#000" stroke-width="1.5"/>
+<text x="425.0" y="138.9" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="14" text-anchor="middle" fill="#000">8</text>
+<rect x="453" y="114" width="44" height="40" rx="0" fill="#e6e6e6" stroke="#000" stroke-width="1.5"/>
+<text x="475.0" y="138.9" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="14" text-anchor="middle" fill="#000">10</text>
+<path d="M255,160 L495,160" fill="none" stroke="#000" stroke-width="1" marker-end="url(#seta)"/>
+<path d="M501,134 C535,144 535,174 501,182" fill="none" stroke="#000" stroke-width="1.2" marker-end="url(#seta)"/>
+<text x="225" y="192" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" text-anchor="middle" fill="#000" font-weight="bold">i=3</text>
+<rect x="253" y="164" width="44" height="40" rx="0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="275.0" y="188.9" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="14" text-anchor="middle" fill="#000">3</text>
+<rect x="303" y="164" width="44" height="40" rx="0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="325.0" y="188.9" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="14" text-anchor="middle" fill="#000">6</text>
+<rect x="353" y="164" width="44" height="40" rx="0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="375.0" y="188.9" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="14" text-anchor="middle" fill="#000">9</text>
+<rect x="403" y="164" width="44" height="40" rx="0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="425.0" y="188.9" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="14" text-anchor="middle" fill="#000">12</text>
+<rect x="453" y="164" width="44" height="40" rx="0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="475.0" y="188.9" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="14" text-anchor="middle" fill="#000">15</text>
+<path d="M255,210 L495,210" fill="none" stroke="#000" stroke-width="1" marker-end="url(#seta)"/>
+<text x="537" y="132" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="11" text-anchor="start" fill="#000">\n</text>
+<text x="537" y="146" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="11" text-anchor="start" fill="#000">i++</text>
+<text x="537" y="160" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="11" text-anchor="start" fill="#000">j = 1</text>
+</svg>

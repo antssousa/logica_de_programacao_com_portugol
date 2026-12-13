@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 585 255" width="117.0mm" height="51.0mm" font-family="DejaVu Sans, Liberation Sans, sans-serif" xml:space="preserve">
+<rect width="585" height="255" fill="#fff"/>
+<defs><marker id="seta" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#000"/></marker><pattern id="hachura" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="#fff"/><line x1="0" y1="0" x2="0" y2="8" stroke="#000" stroke-width="1.6"/></pattern><pattern id="pontos" width="7" height="7" patternUnits="userSpaceOnUse"><rect width="7" height="7" fill="#fff"/><circle cx="3.5" cy="3.5" r="1.2" fill="#000"/></pattern></defs>
+<polygon points="63.5,106.0 126.5,106.0 121.25,160 68.75,160" fill="#bbb" stroke="#000" stroke-width="0" stroke-linejoin="round"/>
+<text x="95.0" y="142" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="15" text-anchor="middle" fill="#000" font-weight="bold">9.0</text>
+<polygon points="60,70 130,70 121.25,160 68.75,160" fill="none" stroke="#000" stroke-width="2" stroke-linejoin="round"/>
+<text x="95.0" y="182" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="14" text-anchor="middle" fill="#000" font-weight="bold">nota1</text>
+<polygon points="253.5,106.0 316.5,106.0 311.25,160 258.75,160" fill="#bbb" stroke="#000" stroke-width="0" stroke-linejoin="round"/>
+<text x="285.0" y="142" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="15" text-anchor="middle" fill="#000" font-weight="bold">6.0</text>
+<polygon points="250,70 320,70 311.25,160 258.75,160" fill="none" stroke="#000" stroke-width="2" stroke-linejoin="round"/>
+<text x="285.0" y="182" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="14" text-anchor="middle" fill="#000" font-weight="bold">nota2</text>
+<polygon points="440,70 510,70 501.25,160 448.75,160" fill="none" stroke="#000" stroke-width="2" stroke-linejoin="round"/>
+<text x="475.0" y="182" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="14" text-anchor="middle" fill="#000" font-weight="bold">aux</text>
+<path d="M95,62 C120,10 440,10 475,62" fill="none" stroke="#000" stroke-width="1.5" marker-end="url(#seta)"/>
+<circle cx="285" cy="22" r="11" fill="#000" stroke="#000" stroke-width="1.5"/>
+<text x="285" y="27" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" text-anchor="middle" fill="#fff" font-weight="bold">1</text>
+<path d="M285,188 C270,215 110,215 95,188" fill="none" stroke="#000" stroke-width="1.5" marker-end="url(#seta)"/>
+<circle cx="190" cy="210" r="11" fill="#000" stroke="#000" stroke-width="1.5"/>
+<text x="190" y="215" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" text-anchor="middle" fill="#fff" font-weight="bold">2</text>
+<path d="M475,188 C460,215 300,215 285,188" fill="none" stroke="#000" stroke-width="1.5" marker-end="url(#seta)"/>
+<circle cx="380" cy="210" r="11" fill="#000" stroke="#000" stroke-width="1.5"/>
+<text x="380" y="215" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="14" text-anchor="middle" fill="#fff" font-weight="bold">3</text>
+<text x="292" y="245" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" text-anchor="middle" fill="#000">1: aux = nota1     2: nota1 = nota2     3: nota2 = aux</text>
+</svg>

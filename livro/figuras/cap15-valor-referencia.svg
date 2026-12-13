@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 585 290" width="117.0mm" height="58.0mm" font-family="DejaVu Sans, Liberation Sans, sans-serif" xml:space="preserve">
+<rect width="585" height="290" fill="#fff"/>
+<defs><marker id="seta" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#000"/></marker><pattern id="hachura" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="#fff"/><line x1="0" y1="0" x2="0" y2="8" stroke="#000" stroke-width="1.6"/></pattern><pattern id="pontos" width="7" height="7" patternUnits="userSpaceOnUse"><rect width="7" height="7" fill="#fff"/><circle cx="3.5" cy="3.5" r="1.2" fill="#000"/></pattern></defs>
+<path d="M292,10 L292,280" fill="none" stroke="#000" stroke-width="1" stroke-dasharray="6 4"/>
+<text x="146" y="20" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" text-anchor="middle" fill="#000" font-weight="bold">Por valor</text>
+<text x="146" y="38" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="11" text-anchor="middle" fill="#000">comerPorValor(pote)</text>
+<text x="60" y="70" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="12" text-anchor="middle" fill="#000" font-style="italic">inicio</text>
+<rect x="28" y="82" width="62" height="12" rx="3" fill="#bbb" stroke="#000" stroke-width="1.5"/>
+<rect x="22" y="92" width="74" height="78" rx="10" fill="#e6e6e6" stroke="#000" stroke-width="2"/>
+<text x="59.0" y="140" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="18" text-anchor="middle" fill="#000" font-weight="bold">10</text>
+<text x="59" y="196" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" text-anchor="middle" fill="#000" font-weight="bold">pote</text>
+<rect x="150" y="58" width="130" height="160" rx="6" fill="none" stroke="#000" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="215" y="76" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="11" text-anchor="middle" fill="#000" font-style="italic">comerPorValor</text>
+<rect x="184" y="98" width="62" height="12" rx="3" fill="#bbb" stroke="#000" stroke-width="1.5"/>
+<rect x="178" y="108" width="74" height="78" rx="10" fill="#fff" stroke="#000" stroke-width="2"/>
+<text x="215.0" y="138" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="15" text-anchor="middle" fill="#000">10</text>
+<path d="M201.0,133 L229.0,133" fill="none" stroke="#000" stroke-width="2"/>
+<text x="215.0" y="168" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="18" text-anchor="middle" fill="#000" font-weight="bold">7</text>
+<text x="215" y="206" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="12" text-anchor="middle" fill="#000" font-weight="bold">biscoitos</text>
+<path d="M98,130 C125,130 150,140 176,140" fill="none" stroke="#000" stroke-width="1.5" marker-end="url(#seta)"/>
+<text x="135" y="122" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="11" text-anchor="middle" fill="#000" font-style="italic">cópia</text>
+<text x="146" y="244.0" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="12" text-anchor="middle" fill="#000">a função come da cópia:</text>
+<text x="146" y="259.6" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="12" text-anchor="middle" fill="#000">pote continua com 10</text>
+<text x="438" y="20" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" text-anchor="middle" fill="#000" font-weight="bold">Por referência</text>
+<text x="438" y="38" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="11" text-anchor="middle" fill="#000">comerPorReferencia(pote)</text>
+<text x="360" y="70" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="12" text-anchor="middle" fill="#000" font-style="italic">inicio</text>
+<rect x="326" y="82" width="62" height="12" rx="3" fill="#bbb" stroke="#000" stroke-width="1.5"/>
+<rect x="320" y="92" width="74" height="78" rx="10" fill="#e6e6e6" stroke="#000" stroke-width="2"/>
+<text x="357.0" y="122" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="15" text-anchor="middle" fill="#000">10</text>
+<path d="M343.0,117 L371.0,117" fill="none" stroke="#000" stroke-width="2"/>
+<text x="357.0" y="152" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="18" text-anchor="middle" fill="#000" font-weight="bold">7</text>
+<text x="357" y="196" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" text-anchor="middle" fill="#000" font-weight="bold">pote</text>
+<rect x="440" y="58" width="135" height="160" rx="6" fill="none" stroke="#000" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="508" y="76" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="11" text-anchor="middle" fill="#000" font-style="italic">comerPorReferencia</text>
+<rect x="458" y="112" width="100" height="30" rx="4" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="508" y="132" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="12" text-anchor="middle" fill="#000" font-weight="bold">&amp;biscoitos</text>
+<path d="M458,127 C430,127 420,130 396,130" fill="none" stroke="#000" stroke-width="2" marker-end="url(#seta)"/>
+<text x="508" y="170.0" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="11" text-anchor="middle" fill="#000" font-style="italic">outro nome</text>
+<text x="508" y="184.3" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="11" text-anchor="middle" fill="#000" font-style="italic">para o pote</text>
+<text x="438" y="244.0" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="12" text-anchor="middle" fill="#000">a função come do pote de</text>
+<text x="438" y="259.6" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="12" text-anchor="middle" fill="#000">verdade: pote fica com 7</text>
+</svg>

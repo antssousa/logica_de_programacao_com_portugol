@@ -110,6 +110,8 @@ programa {
 | `senao se (media >= 5)` | Só é testada se a primeira deu falso. Ou seja, quando o programa chega aqui, já sabe que a média é menor que 7. Por isso não precisa escrever "média maior ou igual a 5 e menor que 7". |
 | `senao` | Quem chegou aqui respondeu "não" às duas perguntas: média menor que 5. |
 
+![Figura 7.1 – As três faixas do Exemplo 7.1: cada média cai em exatamente uma.](figuras/cap07-regua-faixas.svg)
+
 > **Dica:** a ordem das condições importa. Se você trocar e perguntar primeiro `media >= 5`, um aluno com média 9 responde "sim" a essa pergunta e recebe `Recuperação`, porque a cadeia para na primeira verdadeira. Em faixas de valores, comece pela faixa mais alta (com `>=`) ou pela mais baixa (com `<`), e siga em ordem.
 
 ---
@@ -174,6 +176,8 @@ Os operadores lógicos combinam condições, formando uma condição composta. O
 | `e` | as duas coisas | as duas condições são verdadeiras | `media >= 5 e media < 7` |
 | `ou` | pelo menos uma | pelo menos uma das condições é verdadeira | `turno == 'M' ou turno == 'T'` |
 | `nao` | o contrário | a condição é falsa | `nao (media >= 7)` |
+
+![Figura 7.2 – Os operadores lógicos como interruptores: e liga em série; ou, em paralelo.](figuras/cap07-interruptores.svg)
 
 **Exemplo 7.3 – Situação final, versão com operadores lógicos**
 

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 585 170" width="117.0mm" height="34.0mm" font-family="DejaVu Sans, Liberation Sans, sans-serif" xml:space="preserve">
+<rect width="585" height="170" fill="#fff"/>
+<defs><marker id="seta" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#000"/></marker><pattern id="hachura" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="#fff"/><line x1="0" y1="0" x2="0" y2="8" stroke="#000" stroke-width="1.6"/></pattern><pattern id="pontos" width="7" height="7" patternUnits="userSpaceOnUse"><rect width="7" height="7" fill="#fff"/><circle cx="3.5" cy="3.5" r="1.2" fill="#000"/></pattern></defs>
+<rect x="330" y="12" width="90" height="130" rx="0" fill="#e6e6e6" stroke="#000" stroke-width="0"/>
+<text x="195" y="30" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="14" text-anchor="middle" fill="#000" font-weight="bold">0</text>
+<text x="285" y="30" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="14" text-anchor="middle" fill="#000" font-weight="bold">1</text>
+<text x="375" y="30" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="14" text-anchor="middle" fill="#000" font-weight="bold">2</text>
+<text x="465" y="30" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="14" text-anchor="middle" fill="#000" font-weight="bold">3</text>
+<text x="138" y="30" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="12" text-anchor="end" fill="#000" font-style="italic">índice</text>
+<text x="138" y="66" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="15" text-anchor="end" fill="#000" font-weight="bold">nomes</text>
+<rect x="150" y="42" width="90" height="40" rx="0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="195.0" y="67.25" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" text-anchor="middle" fill="#000">Bia</text>
+<rect x="240" y="42" width="90" height="40" rx="0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="285.0" y="67.25" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" text-anchor="middle" fill="#000">Caio</text>
+<rect x="330" y="42" width="90" height="40" rx="0" fill="#bbb" stroke="#000" stroke-width="1.5"/>
+<text x="375.0" y="67.25" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" text-anchor="middle" fill="#000">Davi</text>
+<rect x="420" y="42" width="90" height="40" rx="0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="465.0" y="67.25" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="15" text-anchor="middle" fill="#000">Eva</text>
+<text x="138" y="120" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="15" text-anchor="end" fill="#000" font-weight="bold">gols</text>
+<rect x="150" y="96" width="90" height="40" rx="0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="195.0" y="121.25" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="15" text-anchor="middle" fill="#000">7</text>
+<rect x="240" y="96" width="90" height="40" rx="0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="285.0" y="121.25" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="15" text-anchor="middle" fill="#000">3</text>
+<rect x="330" y="96" width="90" height="40" rx="0" fill="#bbb" stroke="#000" stroke-width="1.5"/>
+<text x="375.0" y="121.25" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="15" text-anchor="middle" fill="#000">9</text>
+<rect x="420" y="96" width="90" height="40" rx="0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="465.0" y="121.25" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="15" text-anchor="middle" fill="#000">5</text>
+<text x="375" y="164" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="13" text-anchor="middle" fill="#000">nomes[2] e gols[2]: o mesmo jogador</text>
+</svg>

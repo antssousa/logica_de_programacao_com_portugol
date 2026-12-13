@@ -349,6 +349,8 @@ Execução com `lugar = 1`:
 
 O campeão recebeu as três medalhas. Repare: o `caso` só indica onde começar. Depois de entrar, o programa segue linha a linha até encontrar um `pare` ou o fim do `escolha`. Os valores dos outros casos não são testados no caminho.
 
+![Figura 8.1 – Sem pare, a execução desce de um caso para o seguinte.](figuras/cap08-cascata-sem-pare.svg)
+
 Execuções com os outros valores:
 
 | Execução | lugar | Começa em | Para em | Saída |

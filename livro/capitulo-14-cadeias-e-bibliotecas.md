@@ -231,6 +231,8 @@ programa {
 
 Com `ana beatriz souza`, a saída é `Iniciais: ABS`.
 
+![Figura 14.1 – Uma cadeia é uma sequência de caracteres numerados a partir de 0, como um vetor.](figuras/cap14-cadeia-indices.svg)
+
 **Explicação linha a linha:**
 
 | Linha | O que faz |

@@ -123,6 +123,8 @@ Nota registrada: 7.5
 | Quando usar | Quando pode ser que o bloco não deva executar nenhuma vez (lista vazia, sentinela digitado de cara) | Quando o bloco precisa acontecer pelo menos uma vez (menu, pedido de dado, jogada) |
 | Leitura em voz alta | "Enquanto a condição valer, faça isto." | "Faça isto; e repita enquanto a condição valer." |
 
+![Figura 10.1 – Onde fica o teste: antes do bloco (enquanto) ou depois (faca-enquanto).](figuras/cap10-enquanto-x-faca.svg)
+
 **Exemplo 10.2 – A mesma condição, resultados diferentes**
 
 ```portugol

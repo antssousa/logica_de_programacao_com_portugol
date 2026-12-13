@@ -34,6 +34,8 @@ O que falta é uma variável que guarde muitos valores e cujos valores possam se
 
 Imagine um armário de escaninhos na sala dos professores: uma única peça, com várias portinhas numeradas. Para guardar a prova do aluno 7, você abre o escaninho 7. Para olhar todas, você percorre do primeiro ao último.
 
+![Figura 12.1 – Um vetor é como um armário de escaninhos: um nome só e portinhas numeradas.](figuras/cap12-escaninhos.svg)
+
 Um vetor é isso: um conjunto de variáveis do mesmo tipo, com um nome só, em que cada elemento é identificado por um número chamado índice.
 
 | Variáveis soltas | Vetor |
@@ -79,9 +81,7 @@ Soma das duas primeiras: 14.5
 
 Visualmente, o vetor `notas` fica assim na memória:
 
-| Índice | 0 | 1 | 2 | 3 |
-| --- | --- | --- | --- | --- |
-| `notas[índice]` | 8.5 | 6.0 | 9.5 | 7.0 |
+![Figura 12.2 – O vetor notas do Exemplo 12.1: tamanho 4, índices de 0 a 3.](figuras/cap12-vetor-indices.svg)
 
 **Explicação linha a linha:**
 
@@ -282,10 +282,7 @@ O truque é o valor `-1`, um índice impossível: se `posicao` continuar −1 de
 
 Um vetor só guarda valores de um tipo. Para guardar o nome e a nota de cada aluno, usamos dois vetores do mesmo tamanho, em que a mesma posição se refere ao mesmo aluno: `nomes[2]` e `notas[2]` são do terceiro aluno. São os vetores paralelos.
 
-| Índice | 0 | 1 | 2 | 3 |
-| --- | --- | --- | --- | --- |
-| `nomes` | Bia | Caio | Davi | Eva |
-| `gols` | 7 | 3 | 9 | 5 |
+![Figura 12.3 – Vetores paralelos: a mesma posição fala do mesmo jogador.](figuras/cap12-vetores-paralelos.svg)
 
 **Exemplo 12.5 – O artilheiro do time**
 

@@ -73,6 +73,8 @@ Salve esse texto como `excursao.html` (no Bloco de Notas, escolha "Todos os arqu
 
 Quando o navegador abre a página, ele monta na memória uma "árvore" com todos os elementos, chamada DOM (*Document Object Model*). O JavaScript não mexe no arquivo `.html`: ele mexe nesse DOM, e o navegador redesenha a tela na hora.
 
+![Figura 19.1 – A árvore DOM da página da excursão e o que cada elemento com id vira na tela.](figuras/cap19-arvore-dom.svg)
+
 | Comando | O que faz |
 | --- | --- |
 | `document.querySelector("#alunos")` | Devolve o elemento com `id="alunos"`. O `#` indica que é um `id`. |
@@ -147,6 +149,8 @@ Repare: `calcular` vai sem parênteses. Você não está chamando a função ago
 ```
 
 Digitando 90 e 40 e clicando em Calcular, a `div` passa a mostrar `São necessários 3 ônibus.`
+
+![Figura 19.2 – O que acontece a cada clique: evento, função, DOM atualizado.](figuras/cap19-evento-clique.svg)
 
 **Explicação linha a linha:**
 

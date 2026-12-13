@@ -215,6 +215,8 @@ Aprovado
 | `retorne (a + b + c) / 3` | O `retorne` aceita uma expressão inteira. |
 | `funcao mostrarSituacao(real media)` | Sem tipo: não devolve nada, só mostra. |
 
+![Figura 15.1 – Uma função com retorno funciona como uma máquina: entram os parâmetros, sai o valor.](figuras/cap15-funcao-maquina.svg)
+
 Agora, a `inicio` lê como um resumo do programa: lê três notas válidas, calcula a média, mostra a situação. Os detalhes ficam nas funções. E a mudança do meio ponto que custou uma tarde ao Caio? Seria em uma linha, a condição do `enquanto` dentro de `lerNotaValida`.
 
 ### Regras do retorne
@@ -347,6 +349,8 @@ Depois de comerPorReferencia: 7 biscoitos
 | `funcao comerPorReferencia(inteiro &biscoitos)` | Por referência: o `&` faz `biscoitos` ser o próprio `pote`, com outro nome. É o pote de verdade. |
 | `biscoitos = biscoitos - 3` em `comerPorReferencia` | Muda o pote de verdade: depois da chamada, `pote` vale 7. |
 
+![Figura 15.2 – O pote de biscoitos: por valor a função recebe uma cópia; por referência, o próprio pote.](figuras/cap15-valor-referencia.svg)
+
 Quando usar cada uma:
 
 | Use... | Quando... | Exemplo |
@@ -445,6 +449,8 @@ Entradas: `8.0`, `11`, `9.0`, `7.0`.
 | 10 | inicio | `media` recebe 8.0 | media = 8.0 | |
 | 11 | inicio → mostrarSituacao | `escreva(...)`, `se (media >= 7.0)` | media = 8.0 (cópia) | |
 | 12 | inicio | fim | | |
+
+![Figura 15.3 – A pilha de chamadas do Exemplo 15.3, em seis momentos.](figuras/cap15-pilha-chamadas.svg)
 
 Repare em três coisas: cada chamada de `lerNotaValida` tem o seu `nota`, que nasce na chamada e some no retorno; os parâmetros `a`, `b` e `c` são cópias de `n1`, `n2` e `n3`; e o `media` de `mostrarSituacao` é outra variável, apesar do mesmo nome da `media` da `inicio`.
 

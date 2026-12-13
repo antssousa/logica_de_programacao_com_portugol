@@ -50,13 +50,11 @@ Quando um programa roda, ele usa a memória do computador para guardar os dados 
 
 Uma variável é exatamente isso: uma gaveta da memória, com nome, tipo e valor.
 
-| Gaveta (variável) | Tipo | Valor guardado |
-| --- | --- | --- |
-| `nome` | cadeia (texto) | `"Beatriz"` |
-| `idade` | inteiro | `15` |
-| `nota1` | real | `6.5` |
+![Figura 3.1 – Variáveis como gavetas: cada uma tem nome (etiqueta), tipo e um valor dentro.](figuras/cap03-armario-gavetas.svg)
 
 O nome "variável" vem do fato de que o valor pode variar durante a execução: a gaveta `nota1` pode começar com `6.5` e, mais adiante, receber `7.0`.
+
+![Figura 3.2 – A cada atribuição, o valor novo entra e o antigo é descartado.](figuras/cap03-atribuicao.svg)
 
 > **Atenção:** a gaveta guarda só o último valor. Você já viu isso no "Para pensar" do capítulo 1: depois de `a <- a + b`, o valor antigo de `a` não existe mais.
 
@@ -555,6 +553,8 @@ programa {
 | 5 | `escreva(...)` | 6.0 | 6.0 | `6.0 6.0` |
 
 O 9.0 sumiu! No passo 3, ele foi substituído por 6.0, e não há mais nenhuma gaveta que se lembre dele. A Bia resolveu com uma variável auxiliar, que guarda uma cópia antes de o valor ser perdido. É como trocar o conteúdo de dois copos: você precisa de um terceiro copo vazio.
+
+![Figura 3.3 – A troca com um terceiro copo: a ordem dos três passos é o que salva o 9.0.](figuras/cap03-troca-copos.svg)
 
 ```portugol
 programa {

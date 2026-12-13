@@ -17,6 +17,12 @@ const pub = path.join(raiz, 'publicacao');
 const build = path.join(pub, 'build');
 const figs = path.join(build, 'figuras');
 fs.mkdirSync(figs, { recursive: true });
+// Figuras desenhadas (livro/figuras/*.svg e *.png): o Markdown aponta para
+// figuras/<nome>, então basta copiá-las para build/figuras.
+const figLivro = path.join(raiz, 'livro', 'figuras');
+if (fs.existsSync(figLivro)) {
+  for (const f of fs.readdirSync(figLivro)) fs.copyFileSync(path.join(figLivro, f), path.join(figs, f));
+}
 
 const livro = path.join(raiz, 'livro');
 const lista = [
