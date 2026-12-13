@@ -161,7 +161,7 @@ O Caio alterou só a linha 0, mas a linha 1 mudou junto! O `fill(linha)` não co
 
 | Portugol | JavaScript |
 | --- | --- |
-| `funcao real media(real a, real b) { retorne (a + b) / 2 }` | `function media(a, b) { return (a + b) / 2 }` |
+| `funcao real media(real a, real b) {`<br>`  retorne (a + b) / 2`<br>`}` | `function media(a, b) {`<br>`  return (a + b) / 2`<br>`}` |
 | `funcao vazio mostrar(cadeia s) { ... }` | `function mostrar(s) { ... }` |
 | tipo de retorno e dos parâmetros | não se escreve |
 

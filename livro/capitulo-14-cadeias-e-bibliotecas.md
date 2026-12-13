@@ -81,15 +81,15 @@ Para descobrir todas as funções de uma biblioteca, use a Ajuda do Portugol Stu
 
 ## 14.2 Biblioteca Matematica
 
-| Função | O que faz | Exemplo | Resultado |
-| --- | --- | --- | --- |
-| `potencia(base, expoente)` | base elevada ao expoente | `mat.potencia(2.0, 10.0)` | 1024.0 |
-| `raiz(radicando, indice)` | raiz de índice dado | `mat.raiz(16.0, 2.0)` | 4.0 |
-| `arredondar(numero, casas)` | arredonda para N casas | `mat.arredondar(6.625, 1)` | 6.6 |
-| `valor_absoluto(numero)` | módulo (sem sinal) | `mat.valor_absoluto(-3.0)` | 3.0 |
-| `maior_numero(a, b)` | o maior dos dois | `mat.maior_numero(7.0, 9.5)` | 9.5 |
-| `menor_numero(a, b)` | o menor dos dois | `mat.menor_numero(7.0, 9.5)` | 7.0 |
-| `PI` (constante) | o número π | `mat.PI` | 3.141592653589793 |
+| Função e exemplo | O que faz | Resultado |
+| --- | --- | --- |
+| `potencia(base, expoente)`<br>`mat.potencia(2.0, 10.0)` | base elevada ao expoente | 1024.0 |
+| `raiz(radicando, indice)`<br>`mat.raiz(16.0, 2.0)` | raiz de índice dado | 4.0 |
+| `arredondar(numero, casas)`<br>`mat.arredondar(6.625, 1)` | arredonda para N casas | 6.6 |
+| `valor_absoluto(numero)`<br>`mat.valor_absoluto(-3.0)` | módulo (sem sinal) | 3.0 |
+| `maior_numero(a, b)`<br>`mat.maior_numero(7.0, 9.5)` | o maior dos dois | 9.5 |
+| `menor_numero(a, b)`<br>`mat.menor_numero(7.0, 9.5)` | o menor dos dois | 7.0 |
+| `PI` (constante)<br>`mat.PI` | o número π | 3.141592653589793 |
 
 Todas trabalham com `real` e devolvem `real`. Se você passar um `inteiro`, o Portugol Studio converte automaticamente (e mostra um aviso). Se guardar o resultado num `inteiro`, ele é truncado, como no capítulo 3.
 
@@ -124,15 +124,15 @@ Repare que uma chamada pode estar dentro de outra: `mat.raiz(mat.potencia(...) +
 
 ## 14.3 Biblioteca Texto
 
-| Função | O que faz | Exemplo | Resultado |
-| --- | --- | --- | --- |
-| `numero_caracteres(cad)` | tamanho da cadeia | `tx.numero_caracteres("Bia")` | 3 |
-| `caixa_alta(cad)` | tudo em maiúsculas | `tx.caixa_alta("maria clara")` | `"MARIA CLARA"` |
-| `caixa_baixa(cad)` | tudo em minúsculas | `tx.caixa_baixa("CAIO")` | `"caio"` |
-| `obter_caracter(cad, i)` | o caractere da posição i | `tx.obter_caracter("Caio", 0)` | `'C'` |
-| `extrair_subtexto(cad, ini, fim)` | trecho de ini até antes de fim | `tx.extrair_subtexto("Portugol", 0, 4)` | `"Port"` |
-| `posicao_texto(busca, cad, ini)` | onde `busca` aparece em `cad`, a partir de ini (−1 se não aparece) | `tx.posicao_texto("tu", "Portugol", 0)` | 3 |
-| `substituir(cad, de, para)` | troca todas as ocorrências | `tx.substituir("1A-2025", "2025", "2026")` | `"1A-2026"` |
+| Função e exemplo | O que faz | Resultado |
+| --- | --- | --- |
+| `numero_caracteres(cad)`<br>`tx.numero_caracteres("Bia")` | tamanho da cadeia | 3 |
+| `caixa_alta(cad)`<br>`tx.caixa_alta("maria clara")` | tudo em maiúsculas | `"MARIA CLARA"` |
+| `caixa_baixa(cad)`<br>`tx.caixa_baixa("CAIO")` | tudo em minúsculas | `"caio"` |
+| `obter_caracter(cad, i)`<br>`tx.obter_caracter("Caio", 0)` | o caractere da posição i | `'C'` |
+| `extrair_subtexto(cad, ini, fim)`<br>`tx.extrair_subtexto("Portugol", 0, 4)` | trecho de ini até antes de fim | `"Port"` |
+| `posicao_texto(busca, cad, ini)`<br>`tx.posicao_texto("tu", "Portugol", 0)` | onde `busca` aparece em `cad`, a partir de ini (−1 se não aparece) | 3 |
+| `substituir(cad, de, para)`<br>`tx.substituir("1A-2025", "2025", "2026")` | troca todas as ocorrências | `"1A-2026"` |
 
 Uma cadeia funciona como um vetor de caracteres: as posições começam em 0 e vão até o tamanho − 1. A diferença é que não se escreve `nome[0]` (o Portugol Studio recusa); usa-se `tx.obter_caracter(nome, 0)`.
 
@@ -300,13 +300,13 @@ A cada execução, o número secreto é outro. A única mudança em relação ao
 
 Às vezes um número chega como cadeia: o usuário digitou `"42"` num campo de texto, ou o número faz parte de um código como `"1A-2026"`. Para fazer contas, é preciso convertê-lo.
 
-| Função | O que faz | Exemplo | Resultado |
-| --- | --- | --- | --- |
-| `cadeia_e_inteiro(cad, 10)` | a cadeia representa um inteiro? | `tp.cadeia_e_inteiro("4x", 10)` | `falso` |
-| `cadeia_para_inteiro(cad, 10)` | converte cadeia em inteiro | `tp.cadeia_para_inteiro("42", 10)` | 42 |
-| `cadeia_para_real(cad)` | converte cadeia em real | `tp.cadeia_para_real("7.5")` | 7.5 |
-| `caracter_para_inteiro(c)` | converte um dígito em número | `tp.caracter_para_inteiro('7')` | 7 |
-| `inteiro_para_cadeia(n, 10)` | converte inteiro em cadeia | `tp.inteiro_para_cadeia(2026, 10)` | `"2026"` |
+| Função e exemplo | O que faz | Resultado |
+| --- | --- | --- |
+| `cadeia_e_inteiro(cad, 10)`<br>`tp.cadeia_e_inteiro("4x", 10)` | a cadeia representa um inteiro? | `falso` |
+| `cadeia_para_inteiro(cad, 10)`<br>`tp.cadeia_para_inteiro("42", 10)` | converte cadeia em inteiro | 42 |
+| `cadeia_para_real(cad)`<br>`tp.cadeia_para_real("7.5")` | converte cadeia em real | 7.5 |
+| `caracter_para_inteiro(c)`<br>`tp.caracter_para_inteiro('7')` | converte um dígito em número | 7 |
+| `inteiro_para_cadeia(n, 10)`<br>`tp.inteiro_para_cadeia(2026, 10)` | converte inteiro em cadeia | `"2026"` |
 
 O `10` nas funções de inteiro é a base de numeração (decimal). Com 2, a cadeia seria lida em binário.
 

@@ -376,16 +376,16 @@ Resultado: 8. Os dois cuidados: `10 / 4` é `2` (e não 2.5), porque os dois sã
 
 O programa do Exemplo 4.4, com `totalSegundos = 7384`:
 
-| Passo | Comando | totalSegundos | horas | resto | minutos | segundos | Saída |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | `inteiro totalSegundos = 7384` | 7384 | | | | | |
-| 2 | `horas = totalSegundos / 3600` | 7384 | 2 | | | | |
-| 3 | `resto = totalSegundos % 3600` | 7384 | 2 | 184 | | | |
-| 4 | `minutos = resto / 60` | 7384 | 2 | 184 | 3 | | |
-| 5 | `segundos = resto % 60` | 7384 | 2 | 184 | 3 | 4 | |
-| 6 | os dois `escreva` | 7384 | 2 | 184 | 3 | 4 | `7384 segundos = 2h 3min 4s` |
+| Passo | Comando | totalSegundos | horas | resto | minutos | segundos |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | `inteiro totalSegundos = 7384` | 7384 | | | | |
+| 2 | `horas = totalSegundos / 3600` | 7384 | 2 | | | |
+| 3 | `resto = totalSegundos % 3600` | 7384 | 2 | 184 | | |
+| 4 | `minutos = resto / 60` | 7384 | 2 | 184 | 3 | |
+| 5 | `segundos = resto % 60` | 7384 | 2 | 184 | 3 | 4 |
+| 6 | os dois `escreva` | 7384 | 2 | 184 | 3 | 4 |
 
-Conferência: 2 × 3600 + 3 × 60 + 4 = 7200 + 180 + 4 = 7384. Bateu. Essa "conta de volta" é a melhor forma de conferir uma conversão.
+Os dois `escreva` mostram `7384 segundos = 2h 3min 4s`. Conferência: 2 × 3600 + 3 × 60 + 4 = 7200 + 180 + 4 = 7384. Bateu. Essa "conta de volta" é a melhor forma de conferir uma conversão.
 
 ### Teste 3 – Atualizando uma variável
 
