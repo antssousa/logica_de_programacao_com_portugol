@@ -32,11 +32,17 @@ Opção:
 O Caio já tinha a resposta pronta, com o que aprendeu no capítulo 7:
 
 ```text
-se (opcao == 1) { ... }
-senao se (opcao == 2) { ... }
-senao se (opcao == 3) { ... }
-senao se (opcao == 0) { ... }
-senao { ... }
+se (opcao == 1) {
+	...
+} senao se (opcao == 2) {
+	...
+} senao se (opcao == 3) {
+	...
+} senao se (opcao == 0) {
+	...
+} senao {
+	...
+}
 ```
 
 > — Funciona — disse a professora. — Mas olhe quantas vezes você escreveu `opcao ==`. Quando a pergunta é sempre "qual é o valor desta variável?", existe uma estrutura feita sob medida para isso.
@@ -139,8 +145,7 @@ programa {
 				leia(media)
 				se (media >= MEDIA_MINIMA) {
 					escreva("Aprovado\n")
-				}
-				senao {
+				} senao {
 					escreva("Não aprovado\n")
 				}
 				pare
@@ -469,11 +474,9 @@ programa {
 		leia(turma)
 		se (turma == 1) {
 			escreva("Turma 1A\n")
-		}
-		senao se (turma == 2) {
+		} senao se (turma == 2) {
 			escreva("Turma 1B\n")
-		}
-		senao {
+		} senao {
 			escreva("Turma não encontrada\n")
 		}
 	}

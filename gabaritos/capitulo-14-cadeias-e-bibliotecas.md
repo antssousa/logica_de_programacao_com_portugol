@@ -123,8 +123,7 @@ programa {
 		espaco = tx.posicao_texto(" ", nome, 0)
 		se (espaco == -1) {
 			escreva("Primeiro nome: ", nome, "\n")
-		}
-		senao {
+		} senao {
 			escreva("Primeiro nome: ", tx.extrair_subtexto(nome, 0, espaco), "\n")
 		}
 	}
@@ -211,8 +210,7 @@ programa {
 
 		se (tx.numero_caracteres(senha) >= 8 e temDigito e temMaiuscula) {
 			escreva("Senha forte\n")
-		}
-		senao {
+		} senao {
 			se (tx.numero_caracteres(senha) < 8) {
 				escreva("Falta: pelo menos 8 caracteres\n")
 			}
@@ -284,8 +282,7 @@ programa {
 
 		se (palindromo) {
 			escreva("S\n")
-		}
-		senao {
+		} senao {
 			escreva("N\n")
 		}
 	}
@@ -323,8 +320,7 @@ programa {
 			posicao = tx.posicao_texto(letra, alfabeto, 0)
 			se (posicao == -1) {
 				cifrada = cifrada + letra
-			}
-			senao {
+			} senao {
 				cifrada = cifrada + tx.obter_caracter(alfabeto, (posicao + K) % 26)
 			}
 		}

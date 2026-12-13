@@ -188,8 +188,7 @@ programa {
 			se (i == 1) {
 				maior = media
 				menor = media
-			}
-			senao {
+			} senao {
 				se (media > maior) {
 					maior = media
 				}

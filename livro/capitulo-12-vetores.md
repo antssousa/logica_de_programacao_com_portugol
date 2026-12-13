@@ -264,8 +264,7 @@ programa {
 
 		se (posicao != -1) {
 			escreva("Primeiro ", procurada, " encontrado: aluno ", posicao + 1, "\n")
-		}
-		senao {
+		} senao {
 			escreva("Nenhum aluno tirou ", procurada, "\n")
 		}
 	}

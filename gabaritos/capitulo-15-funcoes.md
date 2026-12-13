@@ -135,8 +135,7 @@ programa {
 		faca {
 			escreva("Valor (", minimo, " a ", maximo, "): ")
 			leia(valor)
-		}
-		enquanto (valor < minimo ou valor > maximo)
+		} enquanto (valor < minimo ou valor > maximo)
 		retorne valor
 	}
 }
@@ -264,8 +263,7 @@ programa {
 				caso contrario:
 					escreva("Opção inválida.\n")
 			}
-		}
-		enquanto (opcao != 0)
+		} enquanto (opcao != 0)
 	}
 
 	funcao inteiro mostrarMenuELerOpcao() {
@@ -283,16 +281,14 @@ programa {
 		faca {
 			escreva("Nota (0 a 10): ")
 			leia(nota)
-		}
-		enquanto (nota < 0 ou nota > 10)
+		} enquanto (nota < 0 ou nota > 10)
 		retorne nota
 	}
 
 	funcao mostrarMedia(real soma, inteiro quantidade) {
 		se (quantidade > 0) {
 			escreva("Média da turma: ", soma / quantidade, "\n")
-		}
-		senao {
+		} senao {
 			escreva("Nenhuma nota lançada ainda.\n")
 		}
 	}

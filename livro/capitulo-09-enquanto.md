@@ -202,8 +202,7 @@ programa {
 		se (quantidade > 0) {
 			escreva("Alunos: ", quantidade, "\n")
 			escreva("Média da turma: ", soma / quantidade, "\n")
-		}
-		senao {
+		} senao {
 			escreva("Nenhuma média foi digitada.\n")
 		}
 	}
