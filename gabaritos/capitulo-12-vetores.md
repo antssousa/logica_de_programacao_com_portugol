@@ -127,8 +127,7 @@ programa {
 
 		se (posicao != -1) {
 			escreva("Encontrado na posição ", posicao + 1, "\n")
-		}
-		senao {
+		} senao {
 			escreva("Não encontrado\n")
 		}
 	}
@@ -155,8 +154,7 @@ programa {
 			escreva(nomes[i], ": ")
 			se (medias[i] >= 7) {
 				escreva("Aprovado\n")
-			}
-			senao {
+			} senao {
 				escreva("Recuperação\n")
 			}
 		}

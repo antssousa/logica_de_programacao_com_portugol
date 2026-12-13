@@ -28,8 +28,7 @@ programa {
 
 		se (media >= 7) {
 			escreva("Aprovado\n")
-		}
-		senao {
+		} senao {
 			escreva("Reprovado\n")
 		}
 		se (media >= 5) {
@@ -57,11 +56,9 @@ Quando há mais de dois caminhos e só um deles pode acontecer, encadeamos as pe
 ```text
 se (condição 1) {
 	caminho 1
-}
-senao se (condição 2) {
+} senao se (condição 2) {
 	caminho 2
-}
-senao {
+} senao {
 	caminho de quando nenhuma condição foi verdadeira
 }
 ```
@@ -91,11 +88,9 @@ programa {
 
 		se (media >= 7) {
 			escreva("Aprovado\n")
-		}
-		senao se (media >= 5) {
+		} senao se (media >= 5) {
 			escreva("Recuperação\n")
-		}
-		senao {
+		} senao {
 			escreva("Reprovado\n")
 		}
 	}
@@ -107,8 +102,8 @@ programa {
 | Linha | O que faz |
 | --- | --- |
 | `se (media >= 7)` | Primeira pergunta. Se for verdadeira, mostra `Aprovado` e acabou: as outras perguntas nem são feitas. |
-| `senao se (media >= 5)` | Só é testada se a primeira deu falso. Ou seja, quando o programa chega aqui, já sabe que a média é menor que 7. Por isso não precisa escrever "média maior ou igual a 5 e menor que 7". |
-| `senao` | Quem chegou aqui respondeu "não" às duas perguntas: média menor que 5. |
+| `} senao se (media >= 5) {` | Fecha o bloco anterior e faz a segunda pergunta, que só é testada se a primeira deu falso. Ou seja, quando o programa chega aqui, já sabe que a média é menor que 7. Por isso não precisa escrever "média maior ou igual a 5 e menor que 7". |
+| `} senao {` | Quem chegou aqui respondeu "não" às duas perguntas: média menor que 5. |
 
 ![Figura 7.1 – As três faixas do Exemplo 7.1: cada média cai em exatamente uma.](figuras/cap07-regua-faixas.svg)
 
@@ -135,15 +130,12 @@ programa {
 
 		se (frequencia < FREQUENCIA_MINIMA) {
 			escreva("Reprovado por falta\n")
-		}
-		senao {
+		} senao {
 			se (media >= 7) {
 				escreva("Aprovado\n")
-			}
-			senao se (media >= 5) {
+			} senao se (media >= 5) {
 				escreva("Recuperação\n")
-			}
-			senao {
+			} senao {
 				escreva("Reprovado por nota\n")
 			}
 		}
@@ -157,7 +149,7 @@ programa {
 | --- | --- |
 | `se (frequencia < FREQUENCIA_MINIMA)` | A pergunta de fora: frequência é a regra mais forte, então vem primeiro. |
 | `escreva("Reprovado por falta\n")` | Quem faltou demais para aqui. A média nem é olhada. |
-| `senao {` | Abre o bloco de quem tem frequência suficiente. |
+| `} senao {` | Fecha o bloco do `se` de fora e abre o bloco de quem tem frequência suficiente. |
 | A cadeia `se` / `senao se` / `senao` de dentro | É o Exemplo 7.1 inteiro, colocado dentro do `senao`. Repare no recuo duplo: ele mostra que essas decisões só acontecem dentro do `senao`. |
 | `}` final | Fecha o `senao` de fora. Cada `{` tem o seu `}`. |
 
@@ -194,14 +186,11 @@ programa {
 
 		se (frequencia < FREQUENCIA_MINIMA) {
 			escreva("Reprovado por falta\n")
-		}
-		senao se (media >= 7) {
+		} senao se (media >= 7) {
 			escreva("Aprovado\n")
-		}
-		senao se (media >= 5 e media < 7) {
+		} senao se (media >= 5 e media < 7) {
 			escreva("Recuperação\n")
-		}
-		senao {
+		} senao {
 			escreva("Reprovado por nota\n")
 		}
 	}
@@ -276,8 +265,7 @@ programa {
 
 		se ((idade < 18 ou estudante == 'S') e terca == 'N') {
 			escreva("Paga meia-entrada\n")
-		}
-		senao {
+		} senao {
 			escreva("Paga o preço do dia\n")
 		}
 	}
@@ -303,8 +291,7 @@ programa {
 
 		se (alunos != 0 e pizzas * 8 / alunos >= 2) {
 			escreva("Cada aluno come pelo menos 2 fatias\n")
-		}
-		senao {
+		} senao {
 			escreva("Não dá para calcular ou não há fatias suficientes\n")
 		}
 	}
@@ -399,11 +386,9 @@ programa {
 
 		se (media >= 5) {
 			escreva("Recuperação\n")
-		}
-		senao se (media >= 7) {
+		} senao se (media >= 7) {
 			escreva("Aprovado\n")
-		}
-		senao {
+		} senao {
 			escreva("Reprovado\n")
 		}
 	}
@@ -521,11 +506,9 @@ programa {
 		leia(t)
 		se (t > 30) {
 			escreva("Quente\n")
-		}
-		senao se (t >= 20) {
+		} senao se (t >= 20) {
 			escreva("Agradável\n")
-		}
-		senao {
+		} senao {
 			escreva("Frio\n")
 		}
 	}

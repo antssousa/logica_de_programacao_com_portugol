@@ -134,11 +134,9 @@ programa {
 
 		se (media >= 6.0) {
 			escreva("Aprovado\n")
-		}
-		senao se (media >= 4.0) {
+		} senao se (media >= 4.0) {
 			escreva("Recuperação\n")
-		}
-		senao {
+		} senao {
 			escreva("Reprovado\n")
 		}
 
@@ -186,8 +184,7 @@ programa {
 		faca {
 			escreva(n, " ")
 			n = n + 2
-		}
-		enquanto (n < 6)
+		} enquanto (n < 6)
 		escreva("| ")
 
 		para (inteiro k = 3; k >= 1; k--) {

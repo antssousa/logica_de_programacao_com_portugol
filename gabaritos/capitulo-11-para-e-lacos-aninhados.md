@@ -277,8 +277,7 @@ programa {
 
 		se (primo) {
 			escreva("S\n")
-		}
-		senao {
+		} senao {
 			escreva("N\n")
 		}
 	}
@@ -314,8 +313,7 @@ programa {
 			para (inteiro coluna = 0; coluna < N; coluna++) {
 				se ((linha + coluna) % 2 == 0) {
 					escreva("#")
-				}
-				senao {
+				} senao {
 					escreva(".")
 				}
 			}
@@ -358,8 +356,7 @@ programa {
 			leia(nota)
 			se (nota > anterior) {
 				atual++
-			}
-			senao {
+			} senao {
 				atual = 1
 			}
 			se (atual > maior) {

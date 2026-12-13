@@ -147,8 +147,7 @@ programa {
 			para (inteiro j = 0; j < N; j++) {
 				se (i == j) {
 					m[i][j] = 1
-				}
-				senao {
+				} senao {
 					m[i][j] = 0
 				}
 				escreva(m[i][j], " ")
@@ -215,8 +214,7 @@ programa {
 
 		se (simetrica) {
 			escreva("Simétrica\n")
-		}
-		senao {
+		} senao {
 			escreva("Não é simétrica\n")
 		}
 	}
@@ -243,19 +241,16 @@ programa {
 		faca {
 			escreva("Fileira (1 a 4): ")
 			leia(fileira)
-		}
-		enquanto (fileira < 1 ou fileira > FILEIRAS)
+		} enquanto (fileira < 1 ou fileira > FILEIRAS)
 
 		faca {
 			escreva("Poltrona (1 a 6): ")
 			leia(poltrona)
-		}
-		enquanto (poltrona < 1 ou poltrona > POLTRONAS)
+		} enquanto (poltrona < 1 ou poltrona > POLTRONAS)
 
 		se (mapa[fileira - 1][poltrona - 1] == 'X') {
 			escreva("Poltrona ocupada!\n")
-		}
-		senao {
+		} senao {
 			mapa[fileira - 1][poltrona - 1] = 'X'
 			escreva("Reserva feita.\n")
 			para (inteiro f = 0; f < FILEIRAS; f++) {
@@ -312,8 +307,7 @@ programa {
 
 		se (venceu) {
 			escreva("X venceu\n")
-		}
-		senao {
+		} senao {
 			escreva("X não venceu\n")
 		}
 	}
@@ -377,8 +371,7 @@ programa {
 			para (inteiro j = 0; j < C; j++) {
 				se (campo[i][j] == 1) {
 					escreva("*")
-				}
-				senao {
+				} senao {
 					minas = 0
 					para (inteiro vi = i - 1; vi <= i + 1; vi++) {
 						para (inteiro vj = j - 1; vj <= j + 1; vj++) {
@@ -460,8 +453,7 @@ programa {
 
 		se (magico) {
 			escreva("S\n")
-		}
-		senao {
+		} senao {
 			escreva("N\n")
 		}
 	}

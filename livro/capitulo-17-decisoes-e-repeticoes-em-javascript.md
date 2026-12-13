@@ -32,8 +32,8 @@ O Caio, que já tinha sido pego pelo `"7" + "8"`, prestou atenção.
 | Portugol | JavaScript |
 | --- | --- |
 | `se (condição) { ... }` | `if (condição) { ... }` |
-| `senao { ... }` | `else { ... }` |
-| `senao se (condição) { ... }` | `else if (condição) { ... }` |
+| `} senao { ... }` | `} else { ... }` |
+| `} senao se (condição) { ... }` | `} else if (condição) { ... }` |
 | `e`, `ou`, `nao` | `&&`, `\|\|`, `!` |
 | `verdadeiro`, `falso` | `true`, `false` |
 
@@ -44,9 +44,9 @@ As regras são as mesmas: parênteses obrigatórios na condição, chaves nos bl
 | Portugol (capítulo 7) | JavaScript |
 | --- | --- |
 | `se (frequencia < FREQUENCIA_MINIMA) {` | `if (frequencia < FREQUENCIA_MINIMA) {` |
-| `senao se (media >= 7) {` | `} else if (media >= 7) {` |
-| `senao se (media >= 5 e media < 7) {` | `} else if (media >= 5 && media < 7) {` |
-| `senao {` | `} else {` |
+| `} senao se (media >= 7) {` | `} else if (media >= 7) {` |
+| `} senao se (media >= 5 e media < 7) {` | `} else if (media >= 5 && media < 7) {` |
+| `} senao {` | `} else {` |
 
 ```javascript
 const FREQUENCIA_MINIMA = 75

@@ -49,8 +49,7 @@ programa {
 
 		se (numero % 2 == 0) {
 			escreva(numero, " é par\n")
-		}
-		senao {
+		} senao {
 			escreva(numero, " é ímpar\n")
 		}
 	}
@@ -72,8 +71,7 @@ programa {
 
 		se (idade >= IDADE_MINIMA) {
 			escreva("Pode tirar a carteira.\n")
-		}
-		senao {
+		} senao {
 			escreva("Ainda não pode. Faltam ", IDADE_MINIMA - idade, " ano(s).\n")
 		}
 	}
@@ -120,8 +118,7 @@ programa {
 		escreva("Presença: ", presenca, "%\n")
 		se (presenca >= 75) {
 			escreva("Frequência suficiente\n")
-		}
-		senao {
+		} senao {
 			escreva("Frequência insuficiente\n")
 		}
 	}
@@ -142,8 +139,7 @@ programa {
 
 		se (senha == "ifpi2026") {
 			escreva("Acesso liberado\n")
-		}
-		senao {
+		} senao {
 			escreva("Senha incorreta\n")
 		}
 	}
@@ -197,8 +193,7 @@ programa {
 		real media = 8.0
 		se (media < 7) {
 			escreva("Recuperação\n")
-		}
-		senao {
+		} senao {
 			escreva("Aprovado\n")
 		}
 		escreva("Boletim emitido\n")
@@ -226,8 +221,7 @@ programa {
 
 		se (pago < total) {
 			escreva("Dinheiro insuficiente. Faltam R$ ", total - pago, "\n")
-		}
-		senao {
+		} senao {
 			escreva("Troco: R$ ", pago - total, "\n")
 		}
 	}
@@ -279,8 +273,7 @@ programa {
 
 		se (total <= L) {
 			escreva("S\n")
-		}
-		senao {
+		} senao {
 			escreva("N\n")
 		}
 	}
@@ -312,16 +305,14 @@ programa {
 		// etapa 1: a soma é par ou ímpar?
 		se ((B + C) % 2 == 0) {
 			resultado = 'P'
-		}
-		senao {
+		} senao {
 			resultado = 'I'
 		}
 
 		// etapa 2: o resultado é o que a Bia escolheu?
 		se (resultado == escolhaBia) {
 			escreva("Bia\n")
-		}
-		senao {
+		} senao {
 			escreva("Caio\n")
 		}
 	}

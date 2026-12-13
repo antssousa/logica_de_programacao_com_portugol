@@ -171,8 +171,7 @@ programa {
 
 		se (posicao != -1) {
 			escreva(procurado, " é o aluno ", posicao + 1, "\n")
-		}
-		senao {
+		} senao {
 			escreva(procurado, " não encontrado\n")
 		}
 	}
@@ -276,12 +275,10 @@ programa {
 
 			se (palpite < secreto) {
 				escreva("Mais alto\n")
-			}
-			senao se (palpite > secreto) {
+			} senao se (palpite > secreto) {
 				escreva("Mais baixo\n")
 			}
-		}
-		enquanto (palpite != secreto)
+		} enquanto (palpite != secreto)
 
 		escreva("Acertou em ", tentativas, " tentativa(s)!\n")
 	}

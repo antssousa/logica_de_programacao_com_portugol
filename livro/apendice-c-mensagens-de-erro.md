@@ -158,7 +158,7 @@ programa {
 > O token 'senao' não faz sentido neste local. O comando 'senao' deve ser utilizado com o comando 'se' [...]
 
 **Causa:** um `senao` sem `se` logo antes. Costuma acontecer quando sobra uma `}` a mais, ou quando há um comando entre a `}` do `se` e o `senao`.
-**Correção:** o `senao` vem imediatamente depois da `}` do bloco do `se`.
+**Correção:** o `senao` vem imediatamente depois da `}` do bloco do `se`, de preferência na mesma linha: `} senao {`.
 
 ### "O caracter ':' é necessário após o caso"
 

@@ -56,14 +56,11 @@ programa {
 
 		se (idade <= 10) {
 			escreva("Infantil\n")
-		}
-		senao se (idade <= 15) {
+		} senao se (idade <= 15) {
 			escreva("Juvenil\n")
-		}
-		senao se (idade <= 17) {
+		} senao se (idade <= 17) {
 			escreva("Júnior\n")
-		}
-		senao {
+		} senao {
 			escreva("Adulto\n")
 		}
 	}
@@ -83,11 +80,9 @@ programa {
 
 		se (numero > 0) {
 			escreva("positivo\n")
-		}
-		senao se (numero < 0) {
+		} senao se (numero < 0) {
 			escreva("negativo\n")
-		}
-		senao {
+		} senao {
 			escreva("zero\n")
 		}
 	}
@@ -109,8 +104,7 @@ programa {
 
 		se (coxinhas >= 3 e suco == 'S') {
 			escreva("Ganhou um bombom!\n")
-		}
-		senao {
+		} senao {
 			escreva("Sem bombom desta vez.\n")
 		}
 	}
@@ -129,17 +123,13 @@ programa {
 
 		se (nota < 0 ou nota > 10) {
 			escreva("Nota inválida\n")
-		}
-		senao se (nota >= 9) {
+		} senao se (nota >= 9) {
 			escreva("Conceito A\n")
-		}
-		senao se (nota >= 7) {
+		} senao se (nota >= 7) {
 			escreva("Conceito B\n")
-		}
-		senao se (nota >= 5) {
+		} senao se (nota >= 5) {
 			escreva("Conceito C\n")
-		}
-		senao {
+		} senao {
 			escreva("Conceito D\n")
 		}
 	}
@@ -160,8 +150,7 @@ programa {
 
 		se (letra == 'a' ou letra == 'e' ou letra == 'i' ou letra == 'o' ou letra == 'u') {
 			escreva("vogal\n")
-		}
-		senao {
+		} senao {
 			escreva("consoante\n")
 		}
 	}
@@ -183,14 +172,11 @@ programa {
 
 		se (frequencia < FREQUENCIA_MINIMA) {
 			escreva("Reprovado por falta\n")
-		}
-		senao se (media >= 7) {
+		} senao se (media >= 7) {
 			escreva("Aprovado\n")
-		}
-		senao se (media >= 5) {
+		} senao se (media >= 5) {
 			escreva("Recuperação\n")
-		}
-		senao {
+		} senao {
 			escreva("Reprovado por nota\n")
 		}
 	}
@@ -222,20 +208,15 @@ programa {
 
 		se (a < b e b < c) {
 			escreva(a, " ", b, " ", c, "\n")
-		}
-		senao se (a < c e c < b) {
+		} senao se (a < c e c < b) {
 			escreva(a, " ", c, " ", b, "\n")
-		}
-		senao se (b < a e a < c) {
+		} senao se (b < a e a < c) {
 			escreva(b, " ", a, " ", c, "\n")
-		}
-		senao se (b < c e c < a) {
+		} senao se (b < c e c < a) {
 			escreva(b, " ", c, " ", a, "\n")
-		}
-		senao se (c < a e a < b) {
+		} senao se (c < a e a < b) {
 			escreva(c, " ", a, " ", b, "\n")
-		}
-		senao {
+		} senao {
 			escreva(c, " ", b, " ", a, "\n")
 		}
 	}
@@ -263,8 +244,7 @@ programa {
 
 		se ((A % 4 == 0 e A % 100 != 0) ou A % 400 == 0) {
 			escreva("S\n")
-		}
-		senao {
+		} senao {
 			escreva("N\n")
 		}
 	}
@@ -295,14 +275,11 @@ programa {
 
 		se (A >= B + C ou B >= A + C ou C >= A + B) {
 			escreva("invalido\n")
-		}
-		senao se (A == B e B == C) {
+		} senao se (A == B e B == C) {
 			escreva("equilatero\n")
-		}
-		senao se (A == B ou B == C ou A == C) {
+		} senao se (A == B ou B == C ou A == C) {
 			escreva("isosceles\n")
-		}
-		senao {
+		} senao {
 			escreva("escaleno\n")
 		}
 	}
@@ -336,23 +313,17 @@ programa {
 
 		se (P1 > P2) {
 			escreva("A\n")
-		}
-		senao se (P2 > P1) {
+		} senao se (P2 > P1) {
 			escreva("B\n")
-		}
-		senao se (S1 > S2) {
+		} senao se (S1 > S2) {
 			escreva("A\n")
-		}
-		senao se (S2 > S1) {
+		} senao se (S2 > S1) {
 			escreva("B\n")
-		}
-		senao se (G1 > G2) {
+		} senao se (G1 > G2) {
 			escreva("A\n")
-		}
-		senao se (G2 > G1) {
+		} senao se (G2 > G1) {
 			escreva("B\n")
-		}
-		senao {
+		} senao {
 			escreva("jogo extra\n")
 		}
 	}
