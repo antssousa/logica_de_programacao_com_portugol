@@ -52,57 +52,6 @@ def simbolos():
 
 
 # ---------------------------------------------------------------- capítulo 2
-@figura("cap02-tela-portugol-studio")
-def tela_ps():
-    f = Fig(585, 360)
-    # janela
-    f.rect(5, 5, 575, 350, rx=6, sw=2)
-    f.rect(5, 5, 575, 26, fill=CINZA_CLARO, rx=6, sw=2)
-    f.text(292, 23, "Portugol Studio", size=13)
-    # abas
-    f.rect(52, 36, 150, 24, fill=BRANCO)
-    f.text(127, 53, "cabecalho_boletim.por", size=11, mono=True)
-    f.rect(206, 36, 30, 24, fill=CINZA_CLARO)
-    f.text(221, 53, "+", size=15, bold=True)
-    # barra de botões (coluna à esquerda)
-    f.rect(10, 64, 38, 190, fill=CINZA_CLARO)
-    f.poly([(22, 76), (22, 96), (39, 86)], fill=PRETO)  # executar
-    f.rect(19, 108, 20, 20, fill=BRANCO)
-    f.text(29, 123, "»", size=14, bold=True)  # depurar
-    f.rect(21, 140, 16, 16, fill=PRETO)  # parar
-    f.rect(19, 170, 20, 20, fill=BRANCO)
-    f.rect(23, 170, 12, 7, fill=CINZA)  # disquete
-    f.rect(19, 202, 20, 20, fill=BRANCO)
-    f.text(29, 217, "…", size=13)
-    # editor
-    f.rect(52, 64, 370, 190, fill=BRANCO)
-    f.rect(52, 64, 26, 190, fill=CINZA_CLARO)
-    cod = ["programa {", "    funcao inicio() {", '        escreva("Turma 1A\\n")', "    }", "}"]
-    for i, l in enumerate(cod):
-        f.text(65, 86 + i * 20, str(i + 1), size=11, mono=True)
-        f.text(86, 86 + i * 20, l, size=13, mono=True, anchor="start")
-    # árvore de símbolos
-    f.rect(426, 64, 148, 190, fill=BRANCO)
-    f.text(500, 82, "Símbolos", size=12, bold=True)
-    f.line(426, 90, 574, 90, sw=1)
-    f.text(440, 110, "▾ programa", size=12, anchor="start")
-    f.text(456, 130, "• inicio()", size=12, anchor="start")
-    # console
-    f.rect(10, 258, 564, 92, fill=BRANCO)
-    f.rect(10, 258, 80, 22, fill=CINZA_CLARO)
-    f.text(50, 274, "Console", size=12)
-    f.rect(90, 258, 92, 22, fill=BRANCO)
-    f.text(136, 274, "Mensagens", size=12)
-    f.text(22, 302, "Turma 1A", size=13, mono=True, anchor="start")
-    f.text(22, 322, "Programa finalizado.", size=13, mono=True, anchor="start")
-    # números das áreas
-    f.badge(240, 160, 1, r=13)
-    f.badge(29, 245, 2, r=13)
-    f.badge(540, 305, 3, r=13)
-    f.badge(500, 200, 4, r=13)
-    return f
-
-
 @figura("cap02-estrutura-programa")
 def estrutura():
     f = Fig(585, 250)

@@ -59,7 +59,9 @@ Você tem duas opções.
 
 ### Opção 2: usar no navegador
 
-Se você não pode instalar programas (no celular, num computador da biblioteca ou num Chromebook), use a versão web: <https://portugol.dev/>. Ela usa a mesma linguagem, roda no navegador e não precisa de instalação.
+Se você não pode instalar programas (no celular, num computador da biblioteca ou num Chromebook), use a versão web, o Portugol Webstudio: <https://portugol.dev/>. Ela usa a mesma linguagem, roda no navegador e não precisa de instalação. Na tela inicial, Novo arquivo abre o editor já com o esqueleto do programa que você vai conhecer na seção 2.3.
+
+![Figura 2.1 – O Portugol Webstudio, no navegador: a tela inicial e o editor com um arquivo novo.](figuras/cap02-webstudio.png){.captura}
 
 > **Dica:** na versão web, os programas ficam no navegador. Para não perder o que você fez, use a opção de salvar ou baixar o arquivo no fim de cada aula.
 
@@ -69,23 +71,25 @@ Se você não pode instalar programas (no celular, num computador da biblioteca 
 
 ## 2.2 Tour pela interface
 
-Ao abrir o Portugol Studio, você vê a tela inicial, com botões para criar um programa novo, abrir um arquivo salvo, ver exemplos e pedir ajuda. Clique em Programar (ou no + de nova aba) e o editor aparece com um programa pronto.
+Ao abrir o Portugol Studio, você vê a tela inicial, com botões para criar um arquivo novo, abrir um arquivo salvo, pedir ajuda e instalar plugins, e uma lista de exemplos prontos. Clique em Novo Arquivo (ou no + ao lado das abas) e o editor aparece com um programa pronto.
 
-![Figura 2.1 – Esquema da tela de programação do Portugol Studio, com as quatro áreas numeradas.](figuras/cap02-tela-portugol-studio.svg)
+![Figura 2.2 – A tela inicial do Portugol Studio 2.7.5.](figuras/cap02-studio-inicio.png){.captura .meia}
+
+![Figura 2.3 – A tela de programação do Portugol Studio, com as quatro áreas numeradas.](figuras/cap02-studio-editor.png){.captura}
 
 A tela de programação tem quatro áreas principais:
 
 | Área | Para que serve |
 | --- | --- |
 | 1. Editor | O espaço grande onde você escreve o código. As palavras da linguagem aparecem coloridas. |
-| 2. Barra de botões | Executar (triângulo verde), depurar (executar passo a passo), parar, salvar, salvar como. |
+| 2. Barra de botões | A coluna à esquerda: executar (o triângulo), depurar (executar passo a passo), parar, salvar, salvar como, abrir e ajuda. |
 | 3. Console | A parte de baixo da tela. É aqui que aparece o que o programa mostra e onde o usuário vai digitar quando o programa pedir. |
-| 4. Árvore de símbolos (inspetor) | Painel lateral que lista as partes do programa: funções, variáveis, constantes. Ainda vai ficar quase vazio, mas será útil a partir do capítulo 3. |
+| 4. Painel Utilitários | O painel à direita. Em cima, as bibliotecas (capítulo 14); embaixo, a árvore do programa, que lista funções, variáveis e constantes. Ainda vai ficar quase vazia, mas será útil a partir do capítulo 3. |
 
 Mais dois detalhes que ajudam no dia a dia:
 
 - Cada programa aberto fica numa aba, como num navegador. Se aparecer um `*` no nome da aba, o programa tem alterações não salvas.
-- Abaixo do console existe uma área de mensagens, onde o Portugol Studio avisa sobre erros no código (seção 2.7).
+- Ao lado da aba Console fica a aba Mensagens, onde o Portugol Studio avisa sobre erros no código (seção 2.7).
 
 > **Dica:** salve o programa logo no início (botão Salvar) com um nome sem espaço e sem acento, como `cabecalho_boletim.por`. Depois, salve de novo a cada alteração importante.
 
@@ -108,7 +112,7 @@ Pense numa escola:
 - `programa { ... }` é o prédio inteiro. Tudo que faz parte do programa fica dentro dessas chaves.
 - `funcao inicio() { ... }` é a sala onde a aula começa. Quando você clica em Executar, o computador vai direto para essa sala e executa, de cima para baixo, os comandos que estão dentro dela.
 
-![Figura 2.2 – O esqueleto do programa: um bloco dentro do outro.](figuras/cap02-estrutura-programa.svg)
+![Figura 2.4 – O esqueleto do programa: um bloco dentro do outro.](figuras/cap02-estrutura-programa.svg)
 
 | Parte | O que significa | Pode faltar? |
 | --- | --- | --- |
@@ -317,7 +321,7 @@ Esta também aparece.
 
 ## 2.7 Lendo mensagens de erro de sintaxe
 
-Lembra da sintaxe (capítulo 1)? São as regras de escrita da linguagem. Quando você quebra uma regra, o Portugol Studio não executa o programa: ele mostra uma mensagem na área de mensagens, abaixo do console, e marca a linha do problema no editor.
+Lembra da sintaxe (capítulo 1)? São as regras de escrita da linguagem. Quando você quebra uma regra, o Portugol Studio não executa o programa: ele mostra uma mensagem na aba Mensagens, ao lado do Console, e marca a linha do problema no editor.
 
 Toda mensagem de erro traz duas informações:
 

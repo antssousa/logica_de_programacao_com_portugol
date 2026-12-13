@@ -30,6 +30,7 @@ figure { margin: 0.9em 0 1.1em; }
 figure img { max-width: 100%; max-height: 120mm; }
 figcaption { font-family: "DejaVu Sans", "Liberation Sans", sans-serif; font-size: 8.5pt; margin-top: 0.4em; }
 img.captura { border: 0.6pt solid #555; }
+figure img.meia { max-width: 65%; }
 .titulo-livro { page-break-after: always; break-after: page; text-align: center; padding-top: 60mm; }
 .titulo-livro h1 { break-before: avoid; page-break-before: avoid; font-size: 22pt; }
 .titulo-livro h1, .titulo-livro p { text-align: center; }
