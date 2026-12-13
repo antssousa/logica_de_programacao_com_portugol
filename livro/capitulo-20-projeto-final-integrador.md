@@ -66,11 +66,9 @@ programa {
 	funcao cadeia situacao(real m, inteiro frequencia) {
 		se (frequencia < FREQUENCIA_MINIMA) {
 			retorne "Reprovado por falta"
-		}
-		senao se (m >= 7) {
+		} senao se (m >= 7) {
 			retorne "Aprovado"
-		}
-		senao se (m >= 5) {
+		} senao se (m >= 5) {
 			retorne "Recuperação"
 		}
 		retorne "Reprovado por nota"

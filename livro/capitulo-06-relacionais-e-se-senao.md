@@ -181,8 +181,7 @@ Muitas vezes há dois caminhos, e exatamente um deles deve ser seguido: aprovado
 ```text
 se (condição) {
 	comandos quando a condição é verdadeira
-}
-senao {
+} senao {
 	comandos quando a condição é falsa
 }
 ```
@@ -195,6 +194,8 @@ flowchart TD
     C --> D[Comandos depois]
     E --> D
 ```
+
+Neste livro, o `senao` fica na mesma linha da `}` que fecha o bloco do `se`: `} senao {`. Assim fica fácil ver que os dois blocos são partes do mesmo comando. O `senao se`, do próximo capítulo, segue a mesma regra: `} senao se (condição) {`.
 
 Agora o programa da Bia:
 
@@ -222,8 +223,7 @@ programa {
 		escreva(nome, ", sua média é ", media, ".\n")
 		se (media >= MEDIA_MINIMA) {
 			escreva("Situação: APROVADO\n")
-		}
-		senao {
+		} senao {
 			escreva("Situação: REPROVADO\n")
 			escreva("Faltaram ", MEDIA_MINIMA - media, " pontos na média.\n")
 		}
@@ -264,7 +264,7 @@ Faltaram 1.0 pontos na média.
 | `escreva(nome, ", sua média é ", media, ".\n")` | Fora do `se`: aparece para todo mundo. |
 | `se (media >= MEDIA_MINIMA)` | Pergunta: "a média é maior ou igual a 7?". |
 | Bloco do `se` | Executa só para quem respondeu sim. |
-| `senao` | "Caso contrário". Não tem condição própria: é o caminho de quem respondeu não. |
+| `} senao {` | Fecha o bloco do `se` e, na mesma linha, abre o do `senao`, o "caso contrário". O `senao` não tem condição própria: é o caminho de quem respondeu não. |
 | Bloco do `senao` | Pode ter vários comandos. Aqui, mostra também quanto faltou, com uma conta dentro do `escreva`. |
 
 > **Atenção:** o `senao` nunca tem condição. `senao (media < 7)` é erro. A condição do `senao` é, automaticamente, "a condição do `se` deu falso".
@@ -283,8 +283,7 @@ programa {
 
 		se (a > b) {
 			maior = a
-		}
-		senao {
+		} senao {
 			maior = b
 		}
 
@@ -300,7 +299,7 @@ programa {
 | `leia(a)` e `leia(b)` | Entrada no formato de olimpíada: sem mensagens. |
 | `se (a > b)` | "O primeiro é maior que o segundo?" |
 | `maior = a` | Se sim, o maior é `a`. |
-| `senao` + `maior = b` | Se não, o maior é `b`. Repare que isso inclui o caso de empate: se `a` e `b` forem iguais, `a > b` é falso, e `maior` recebe `b`, que tem o mesmo valor. Resultado correto. |
+| `} senao {` e `maior = b` | Se não, o maior é `b`. Repare que isso inclui o caso de empate: se `a` e `b` forem iguais, `a > b` é falso, e `maior` recebe `b`, que tem o mesmo valor. Resultado correto. |
 | `escreva(maior, "\n")` | Fora do `se`: mostra o resultado de qualquer um dos caminhos. |
 
 > **Dica:** perceba a técnica: o `se` não mostra nada, só decide o valor de uma variável. Depois, um único `escreva` mostra o resultado. Isso evita repetir o `escreva` nos dois caminhos e deixa o programa mais fácil de mudar.
@@ -334,8 +333,7 @@ programa {
 	inteiro idade = 15
 	se (idade >= 16) {
 	escreva("Pode votar.\n")
-	}
-	senao {
+	} senao {
 	escreva("Ainda não pode votar.\n")
 	}
 	}
@@ -348,8 +346,7 @@ programa {
 		inteiro idade = 15
 		se (idade >= 16) {
 			escreva("Pode votar.\n")
-		}
-		senao {
+		} senao {
 			escreva("Ainda não pode votar.\n")
 		}
 	}
@@ -469,8 +466,7 @@ programa {
 
 		se (x > 5) {
 			escreva("grande\n")
-		}
-		senao {
+		} senao {
 			escreva("pequeno\n")
 		}
 
@@ -520,8 +516,7 @@ programa {
 		leia(idade)
 		se (idade >= 18) {
 			escreva("Maior de idade\n")
-		}
-		senao {
+		} senao {
 			escreva("Menor de idade\n")
 		}
 	}

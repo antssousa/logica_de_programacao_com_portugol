@@ -282,8 +282,7 @@ programa {
 			leia(resultado)
 			se (resultado >= 1 e resultado <= faces) {
 				escreva("Valor possível\n")
-			}
-			senao {
+			} senao {
 				escreva("Valor impossível neste dado\n")
 			}
 		}
@@ -363,33 +362,27 @@ programa {
 			caso 'R':
 				se (j2 == 'R') {
 					escreva("Empate\n")
-				}
-				senao se (j2 == 'T') {
+				} senao se (j2 == 'T') {
 					escreva("Jogador 1 venceu\n")
-				}
-				senao {
+				} senao {
 					escreva("Jogador 2 venceu\n")
 				}
 				pare
 			caso 'P':
 				se (j2 == 'P') {
 					escreva("Empate\n")
-				}
-				senao se (j2 == 'R') {
+				} senao se (j2 == 'R') {
 					escreva("Jogador 1 venceu\n")
-				}
-				senao {
+				} senao {
 					escreva("Jogador 2 venceu\n")
 				}
 				pare
 			caso 'T':
 				se (j2 == 'T') {
 					escreva("Empate\n")
-				}
-				senao se (j2 == 'P') {
+				} senao se (j2 == 'P') {
 					escreva("Jogador 1 venceu\n")
-				}
-				senao {
+				} senao {
 					escreva("Jogador 2 venceu\n")
 				}
 				pare
@@ -429,8 +422,7 @@ programa {
 			caso '/':
 				se (B == 0) {
 					escreva("erro\n")
-				}
-				senao {
+				} senao {
 					escreva(A / B, "\n")
 				}
 				pare
