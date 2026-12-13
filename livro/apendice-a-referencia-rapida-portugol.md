@@ -134,11 +134,9 @@ programa {
 
 		se (media >= 6.0) {
 			escreva("Aprovado\n")
-		}
-		senao se (media >= 4.0) {
+		} senao se (media >= 4.0) {
 			escreva("Recuperação\n")
-		}
-		senao {
+		} senao {
 			escreva("Reprovado\n")
 		}
 

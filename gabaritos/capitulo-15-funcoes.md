@@ -291,8 +291,7 @@ programa {
 	funcao mostrarMedia(real soma, inteiro quantidade) {
 		se (quantidade > 0) {
 			escreva("Média da turma: ", soma / quantidade, "\n")
-		}
-		senao {
+		} senao {
 			escreva("Nenhuma nota lançada ainda.\n")
 		}
 	}

@@ -184,8 +184,7 @@ programa {
 		escreva("Média: ", media, "\n")
 		se (media >= MEDIA_MINIMA) {
 			escreva("Aprovado\n")
-		}
-		senao {
+		} senao {
 			escreva("Reprovado\n")
 		}
 	}

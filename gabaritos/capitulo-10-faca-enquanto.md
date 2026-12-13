@@ -104,8 +104,7 @@ programa {
 
 			se (palpite < SECRETO) {
 				escreva("Mais alto\n")
-			}
-			senao se (palpite > SECRETO) {
+			} senao se (palpite > SECRETO) {
 				escreva("Mais baixo\n")
 			}
 		}
@@ -192,8 +191,7 @@ programa {
 			leia(nota)
 			se (nota >= 0 e nota <= 10) {
 				notaValida = verdadeiro
-			}
-			senao {
+			} senao {
 				escreva("Nota inválida! Digite de novo.\n")
 			}
 		}
@@ -269,8 +267,7 @@ programa {
 						vendas--
 						escreva("Venda de R$ ", ultima, " desfeita.\n")
 						ultima = 0.0
-					}
-					senao {
+					} senao {
 						escreva("Nada para desfazer.\n")
 					}
 					pare
@@ -310,8 +307,7 @@ programa {
 
 		se (invertido == numero) {
 			escreva(numero, " é palíndromo\n")
-		}
-		senao {
+		} senao {
 			escreva(numero, " não é palíndromo\n")
 		}
 	}
@@ -373,17 +369,13 @@ programa {
 		faca {
 			se (V >= 100) {
 				V = V - 100
-			}
-			senao se (V >= 50) {
+			} senao se (V >= 50) {
 				V = V - 50
-			}
-			senao se (V >= 20) {
+			} senao se (V >= 20) {
 				V = V - 20
-			}
-			senao se (V >= 10) {
+			} senao se (V >= 10) {
 				V = V - 10
-			}
-			senao {
+			} senao {
 				V = V - 5
 			}
 			cedulas++

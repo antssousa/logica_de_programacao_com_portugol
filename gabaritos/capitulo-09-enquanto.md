@@ -74,8 +74,7 @@ programa {
 		enquanto (numero != 0) {
 			se (numero % 2 == 0) {
 				pares++
-			}
-			senao {
+			} senao {
 				impares++
 			}
 			leia(numero)
@@ -132,11 +131,9 @@ programa {
 		enquanto (media != -1) {
 			se (media >= 7) {
 				aprovados++
-			}
-			senao se (media >= 5) {
+			} senao se (media >= 5) {
 				recuperacao++
-			}
-			senao {
+			} senao {
 				reprovados++
 			}
 			leia(media)
@@ -193,8 +190,7 @@ programa {
 
 		se (maior != -1) {
 			escreva("Maior nota: ", maior, "\n")
-		}
-		senao {
+		} senao {
 			escreva("Nenhuma nota digitada.\n")
 		}
 	}
@@ -257,8 +253,7 @@ programa {
 
 		se (todosAprovados) {
 			escreva("Todos aprovados\n")
-		}
-		senao {
+		} senao {
 			escreva("Há alunos abaixo da média\n")
 		}
 	}
@@ -337,8 +332,7 @@ programa {
 		enquanto (N != 1) {
 			se (N % 2 == 0) {
 				N = N / 2
-			}
-			senao {
+			} senao {
 				N = 3 * N + 1
 			}
 			passos++

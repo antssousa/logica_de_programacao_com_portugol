@@ -199,8 +199,7 @@ programa {
 						se (soma / quantidade >= MEDIA_MINIMA) {
 							escreva("A turma está acima da média mínima.\n")
 						}
-					}
-					senao {
+					} senao {
 						escreva("Nenhuma nota lançada ainda.\n")
 					}
 					pare
@@ -303,8 +302,7 @@ programa {
 
 		se (resposta == 'S') {
 			escreva("Trabalho registrado.\n")
-		}
-		senao {
+		} senao {
 			escreva("Pendência registrada.\n")
 		}
 	}
