@@ -241,14 +241,12 @@ programa {
 		faca {
 			escreva("Fileira (1 a 4): ")
 			leia(fileira)
-		}
-		enquanto (fileira < 1 ou fileira > FILEIRAS)
+		} enquanto (fileira < 1 ou fileira > FILEIRAS)
 
 		faca {
 			escreva("Poltrona (1 a 6): ")
 			leia(poltrona)
-		}
-		enquanto (poltrona < 1 ou poltrona > POLTRONAS)
+		} enquanto (poltrona < 1 ou poltrona > POLTRONAS)
 
 		se (mapa[fileira - 1][poltrona - 1] == 'X') {
 			escreva("Poltrona ocupada!\n")

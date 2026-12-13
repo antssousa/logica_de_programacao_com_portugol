@@ -48,8 +48,7 @@ Funciona, mas o pedido da nota aparece duas vezes no código: uma antes do laço
 ```text
 faca {
 	comandos que se repetem
-}
-enquanto (condição)
+} enquanto (condição)
 ```
 
 Funciona assim:
@@ -57,6 +56,8 @@ Funciona assim:
 1. O programa executa o bloco.
 2. **Depois**, testa a condição.
 3. Se for verdadeira, volta ao passo 1. Se for falsa, segue em frente.
+
+O `enquanto` fica na mesma linha da `}` que fecha o bloco do `faca`, como o `senao` do capítulo 6. Assim fica claro que a condição pertence a esse bloco e não é o começo de um novo laço `enquanto`.
 
 ```mermaid
 flowchart TD
@@ -81,8 +82,7 @@ programa {
 			se (nota < 0 ou nota > 10) {
 				escreva("Nota inválida! Digite de novo.\n")
 			}
-		}
-		enquanto (nota < 0 ou nota > 10)
+		} enquanto (nota < 0 ou nota > 10)
 
 		escreva("Nota registrada: ", nota, "\n")
 	}
@@ -107,7 +107,7 @@ Nota registrada: 7.5
 | `faca` | Marca o início do laço. Não tem condição: o bloco começa a executar direto. |
 | `escreva` + `leia(nota)` | O pedido aparece uma vez só no código. |
 | `se (nota < 0 ou nota > 10)` | Mensagem de erro, só para quem digitou errado. A condição é a mesma do laço. |
-| `enquanto (nota < 0 ou nota > 10)` | Depois do bloco: "a nota está fora da faixa? Então repita". Repare que, aqui, o `enquanto` vem depois do `}`, e não tem bloco próprio. |
+| `} enquanto (nota < 0 ou nota > 10)` | Fecha o bloco e, na mesma linha, pergunta: "a nota está fora da faixa? Então repita". Repare que, aqui, o `enquanto` vem depois do `}`, e não tem bloco próprio. |
 | `escreva("Nota registrada: ", ...)` | Só chega aqui com uma nota entre 0 e 10. |
 
 > **Atenção:** a condição do `faca-enquanto` diz quando repetir, e não quando parar. Para validar, escreva a condição do valor inválido: "repita enquanto a nota for menor que 0 ou maior que 10". Um erro clássico é escrever a condição do valor válido (`nota >= 0 e nota <= 10`), o que repete justamente quando o usuário acerta.
@@ -142,8 +142,7 @@ programa {
 		faca {
 			escreva("faca-enquanto: ", x, "\n")
 			x++
-		}
-		enquanto (x < 5)
+		} enquanto (x < 5)
 	}
 }
 ```
@@ -187,8 +186,7 @@ programa {
 					faca {
 						escreva("Nota (0 a 10): ")
 						leia(nota)
-					}
-					enquanto (nota < 0 ou nota > 10)
+					} enquanto (nota < 0 ou nota > 10)
 					soma = soma + nota
 					quantidade++
 					escreva("Nota lançada. Total: ", quantidade, " nota(s).\n")
@@ -209,8 +207,7 @@ programa {
 				caso contrario:
 					escreva("Opção inválida.\n")
 			}
-		}
-		enquanto (opcao != 0)
+		} enquanto (opcao != 0)
 	}
 }
 ```
@@ -256,7 +253,7 @@ Até logo, professora!
 | `escolha (opcao)` | O mesmo `escolha` do capítulo 8, agora dentro de um laço. |
 | `faca { ... } enquanto (nota < 0 ou nota > 10)` no `caso 1` | Um laço dentro de outro: a validação da nota. Só sai dele com uma nota válida. |
 | `caso 2` | Usa o que foi acumulado nas voltas anteriores. O `se (quantidade > 0)` evita a divisão por zero. |
-| `enquanto (opcao != 0)` | "Repita o menu enquanto a opção não for sair." Com 0, o `caso 0` se despede e o laço termina. |
+| `} enquanto (opcao != 0)` | Fecha o laço do menu: "repita o menu enquanto a opção não for sair." Com 0, o `caso 0` se despede e o laço termina. |
 
 > **Curiosidade:** quase todo programa interativo que você usa (o caixa eletrônico, a máquina de refrigerante, o menu de um jogo) tem, no fundo, esta mesma estrutura: um laço que mostra opções, lê uma escolha, executa e volta, até o usuário sair. Os programadores chamam isso de laço principal (*main loop*).
 
@@ -271,8 +268,7 @@ faca {
 	pedir o dado
 	ler o dado
 	(opcional) avisar se estiver errado
-}
-enquanto (dado inválido)
+} enquanto (dado inválido)
 ```
 
 Exemplos de condições de dado inválido:
@@ -297,8 +293,7 @@ programa {
 		faca {
 			escreva("O aluno entregou o trabalho? (S/N) ")
 			leia(resposta)
-		}
-		enquanto (resposta != 'S' e resposta != 'N')
+		} enquanto (resposta != 'S' e resposta != 'N')
 
 		se (resposta == 'S') {
 			escreva("Trabalho registrado.\n")
@@ -398,8 +393,7 @@ programa {
 		faca {
 			leia(n)
 			soma = soma + n
-		}
-		enquanto (n != 0)
+		} enquanto (n != 0)
 
 		escreva(soma, "\n")
 	}
@@ -458,8 +452,7 @@ programa {
 		caracter r = 'S'
 		faca {
 			escreva("Continuar? (S/N) ")
-		}
-		enquanto (r != 'S' ou r != 'N')
+		} enquanto (r != 'S' ou r != 'N')
 	}
 }
 ```

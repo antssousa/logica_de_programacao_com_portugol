@@ -171,8 +171,7 @@ programa {
 		faca {
 			escreva("Nota ", numero, " (0 a 10): ")
 			leia(nota)
-		}
-		enquanto (nota < 0 ou nota > 10)
+		} enquanto (nota < 0 ou nota > 10)
 		retorne nota
 	}
 

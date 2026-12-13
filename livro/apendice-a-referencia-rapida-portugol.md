@@ -184,8 +184,7 @@ programa {
 		faca {
 			escreva(n, " ")
 			n = n + 2
-		}
-		enquanto (n < 6)
+		} enquanto (n < 6)
 		escreva("| ")
 
 		para (inteiro k = 3; k >= 1; k--) {

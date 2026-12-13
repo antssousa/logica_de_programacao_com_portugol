@@ -42,8 +42,7 @@ programa {
 		faca {
 			escreva("Idade (5 a 100): ")
 			leia(idade)
-		}
-		enquanto (idade < 5 ou idade > 100)
+		} enquanto (idade < 5 ou idade > 100)
 
 		escreva("Idade aceita: ", idade, "\n")
 	}
@@ -82,8 +81,7 @@ programa {
 				caso contrario:
 					escreva("Opção inválida.\n")
 			}
-		}
-		enquanto (opcao != 0)
+		} enquanto (opcao != 0)
 	}
 }
 ```
@@ -107,8 +105,7 @@ programa {
 			} senao se (palpite > SECRETO) {
 				escreva("Mais baixo\n")
 			}
-		}
-		enquanto (palpite != SECRETO)
+		} enquanto (palpite != SECRETO)
 
 		escreva("Acertou em ", tentativas, " tentativa(s)!\n")
 	}
@@ -128,8 +125,7 @@ programa {
 		faca {
 			escreva("Número de alunos (1 a 50): ")
 			leia(alunos)
-		}
-		enquanto (alunos < 1 ou alunos > 50)
+		} enquanto (alunos < 1 ou alunos > 50)
 
 		soma = 0.0
 		lidos = 0
@@ -137,8 +133,7 @@ programa {
 			faca {
 				escreva("Nota do aluno ", lidos + 1, ": ")
 				leia(nota)
-			}
-			enquanto (nota < 0 ou nota > 10)
+			} enquanto (nota < 0 ou nota > 10)
 			soma = soma + nota
 			lidos++
 		}
@@ -168,10 +163,8 @@ programa {
 			faca {
 				escreva("Deseja calcular outra média? (S/N) ")
 				leia(resposta)
-			}
-			enquanto (resposta != 'S' e resposta != 's' e resposta != 'N' e resposta != 'n')
-		}
-		enquanto (resposta == 'S' ou resposta == 's')
+			} enquanto (resposta != 'S' e resposta != 's' e resposta != 'N' e resposta != 'n')
+		} enquanto (resposta == 'S' ou resposta == 's')
 	}
 }
 ```
@@ -220,8 +213,7 @@ programa {
 		faca {
 			escreva("Continuar? (S/N) ")
 			leia(r)
-		}
-		enquanto (r != 'S' e r != 'N')
+		} enquanto (r != 'S' e r != 'N')
 		escreva("Resposta: ", r, "\n")
 	}
 }
@@ -252,8 +244,7 @@ programa {
 					faca {
 						escreva("Valor: R$ ")
 						leia(valor)
-					}
-					enquanto (valor <= 0)
+					} enquanto (valor <= 0)
 					total = total + valor
 					vendas++
 					ultima = valor
@@ -277,8 +268,7 @@ programa {
 				caso contrario:
 					escreva("Opção inválida.\n")
 			}
-		}
-		enquanto (opcao != 0)
+		} enquanto (opcao != 0)
 	}
 }
 ```
@@ -295,8 +285,7 @@ programa {
 		faca {
 			escreva("Número inteiro positivo: ")
 			leia(numero)
-		}
-		enquanto (numero <= 0)
+		} enquanto (numero <= 0)
 
 		copia = numero
 		invertido = 0
@@ -338,8 +327,7 @@ programa {
 		faca {
 			leia(T)
 			tentativas++
-		}
-		enquanto (T != S)
+		} enquanto (T != S)
 
 		escreva(tentativas, "\n")
 	}
@@ -379,8 +367,7 @@ programa {
 				V = V - 5
 			}
 			cedulas++
-		}
-		enquanto (V > 0)
+		} enquanto (V > 0)
 
 		escreva(cedulas, "\n")
 	}

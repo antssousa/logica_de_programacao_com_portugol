@@ -278,8 +278,7 @@ programa {
 			} senao se (palpite > secreto) {
 				escreva("Mais baixo\n")
 			}
-		}
-		enquanto (palpite != secreto)
+		} enquanto (palpite != secreto)
 
 		escreva("Acertou em ", tentativas, " tentativa(s)!\n")
 	}
