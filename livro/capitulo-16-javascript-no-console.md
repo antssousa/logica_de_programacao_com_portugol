@@ -67,7 +67,7 @@ Os programas deste livro foram escritos para funcionar nos dois lugares: no nave
 
 | Ideia | Portugol | JavaScript |
 | --- | --- | --- |
-| Estrutura do programa | `programa { funcao inicio() { ... } }` | nada: os comandos ficam soltos no arquivo |
+| Estrutura do programa | `programa {`<br>`  funcao inicio() { ... }`<br>`}` | nada: os comandos ficam soltos no arquivo |
 | Fim de comando | fim da linha | fim da linha (o `;` é opcional; neste livro, não usamos) |
 | Comentário | `// ...` e `/* ... */` | `// ...` e `/* ... */` (igual) |
 | Variável | `inteiro idade` | `let idade` |

@@ -8,58 +8,86 @@ Os blocos de JavaScript foram executados no Node.js 22, com `prompt()` simulado,
 
 ## B.1 Tabela geral
 
-| Ideia | Portugol | JavaScript | Capítulo |
-| --- | --- | --- | --- |
-| Estrutura | `programa { funcao inicio() { ... } }` | comandos soltos no arquivo | 16 |
-| Fim de comando | fim da linha (`;` é erro) | fim da linha (`;` opcional; neste livro, sem) | 16 |
-| Comentário | `//` e `/* */` | `//` e `/* */` | 16 |
-| Variável | `inteiro idade = 15` | `let idade = 15` | 16 |
-| Constante | `const real MEDIA = 6.0` | `const MEDIA = 6.0` | 16 |
-| Tipos numéricos | `inteiro`, `real` | `number` (um só) | 16 |
-| Texto | `cadeia`, `caracter` | `string` (um só) | 16 |
-| Lógico | `verdadeiro`, `falso` | `true`, `false` | 16 |
-| Saída | `escreva("Média: ", m, "\n")` | `console.log("Média:", m)` | 16 |
-| Entrada | `leia(nota)` | `nota = Number(prompt("Nota:"))` | 16 |
-| Divisão | `7 / 2` é `3` entre inteiros | `7 / 2` é `3.5`; inteira: `Math.floor(7 / 2)` | 16 |
-| Resto | `%` | `%` | 16 |
-| Igualdade | `==`, `!=` | `===`, `!==` | 17 |
-| Lógicos | `e`, `ou`, `nao` | `&&`, `\|\|`, `!` | 16 e 17 |
-| Decisão | `se (c) { } senao se (d) { } senao { }` | `if (c) { } else if (d) { } else { }` | 17 |
-| Escolha | `escolha (x) { caso 1: ... pare caso contrario: ... }` | `switch (x) { case 1: ... break; default: ... }` | 17 |
-| Enquanto | `enquanto (c) { }` | `while (c) { }` | 17 |
-| Faça-enquanto | `faca { } enquanto (c)` | `do { } while (c)` | 17 |
-| Para | `para (inteiro i = 0; i < n; i++) { }` | `for (let i = 0; i < n; i++) { }` | 17 |
-| Vetor | `real notas[4] = {8.0, 9.5, 5.0, 8.7}` | `const notas = [8.0, 9.5, 5.0, 8.7]` | 18 |
-| Tamanho do vetor | `u.numero_elementos(notas)` | `notas.length` | 18 |
-| Acrescentar no fim | não existe (tamanho fixo) | `notas.push(7.0)` | 18 |
-| Matriz | `inteiro m[2][3]` | `Array.from({ length: 2 }, () => [0, 0, 0])` | 18 |
-| Linhas e colunas | `u.numero_linhas(m)`, `u.numero_colunas(m)` | `m.length`, `m[0].length` | 18 |
-| Função com retorno | `funcao real media(real a, real b) { retorne ... }` | `function media(a, b) { return ... }` | 18 |
-| Função sem retorno | `funcao mostrar(cadeia t) { }` | `function mostrar(t) { }` | 18 |
-| Função de seta | não existe | `const dobro = (x) => x * 2` | 18 |
-| Por referência | `funcao trocar(inteiro &a, inteiro &b)` | não existe para números: devolva os valores (`[x, y] = [y, x]`) | 18 |
+| Ideia (capítulo) | Linguagem | Como se escreve |
+| --- | --- | --- |
+| Estrutura (16) | Portugol | `programa {`<br>`  funcao inicio() { ... }`<br>`}` |
+| | JavaScript | comandos soltos no arquivo |
+| Fim de comando (16) | Portugol | fim da linha (`;` é erro) |
+| | JavaScript | fim da linha (`;` opcional; neste livro, sem) |
+| Comentário (16) | Portugol | `//` e `/* */` |
+| | JavaScript | `//` e `/* */` |
+| Variável (16) | Portugol | `inteiro idade = 15` |
+| | JavaScript | `let idade = 15` |
+| Constante (16) | Portugol | `const real MEDIA = 6.0` |
+| | JavaScript | `const MEDIA = 6.0` |
+| Tipos numéricos (16) | Portugol | `inteiro`, `real` |
+| | JavaScript | `number` (um só) |
+| Texto (16) | Portugol | `cadeia`, `caracter` |
+| | JavaScript | `string` (um só) |
+| Lógico (16) | Portugol | `verdadeiro`, `falso` |
+| | JavaScript | `true`, `false` |
+| Saída (16) | Portugol | `escreva("Média: ", m, "\n")` |
+| | JavaScript | `console.log("Média:", m)` |
+| Entrada (16) | Portugol | `leia(nota)` |
+| | JavaScript | `nota = Number(prompt("Nota:"))` |
+| Divisão (16) | Portugol | `7 / 2` é `3` entre inteiros |
+| | JavaScript | `7 / 2` é `3.5`; inteira: `Math.floor(7 / 2)` |
+| Resto (16) | Portugol | `%` |
+| | JavaScript | `%` |
+| Igualdade (17) | Portugol | `==`, `!=` |
+| | JavaScript | `===`, `!==` |
+| Lógicos (16 e 17) | Portugol | `e`, `ou`, `nao` |
+| | JavaScript | `&&`, `\|\|`, `!` |
+| Decisão (17) | Portugol | `se (c) { }`<br>`senao se (d) { }`<br>`senao { }` |
+| | JavaScript | `if (c) { }`<br>`else if (d) { }`<br>`else { }` |
+| Escolha (17) | Portugol | `escolha (x) {`<br>`  caso 1: ... pare`<br>`  caso contrario: ...`<br>`}` |
+| | JavaScript | `switch (x) {`<br>`  case 1: ... break`<br>`  default: ...`<br>`}` |
+| Enquanto (17) | Portugol | `enquanto (c) { }` |
+| | JavaScript | `while (c) { }` |
+| Faça-enquanto (17) | Portugol | `faca { } enquanto (c)` |
+| | JavaScript | `do { } while (c)` |
+| Para (17) | Portugol | `para (inteiro i = 0; i < n; i++) { }` |
+| | JavaScript | `for (let i = 0; i < n; i++) { }` |
+| Vetor (18) | Portugol | `real notas[4] = {8.0, 9.5, 5.0, 8.7}` |
+| | JavaScript | `const notas = [8.0, 9.5, 5.0, 8.7]` |
+| Tamanho do vetor (18) | Portugol | `u.numero_elementos(notas)` |
+| | JavaScript | `notas.length` |
+| Acrescentar no fim (18) | Portugol | não existe (tamanho fixo) |
+| | JavaScript | `notas.push(7.0)` |
+| Matriz (18) | Portugol | `inteiro m[2][3]` |
+| | JavaScript | `Array.from({ length: 2 }, () => [0, 0, 0])` |
+| Linhas e colunas (18) | Portugol | `u.numero_linhas(m)`, `u.numero_colunas(m)` |
+| | JavaScript | `m.length`, `m[0].length` |
+| Função com retorno (18) | Portugol | `funcao real media(real a, real b) {`<br>`  retorne ...`<br>`}` |
+| | JavaScript | `function media(a, b) {`<br>`  return ...`<br>`}` |
+| Função sem retorno (18) | Portugol | `funcao mostrar(cadeia t) { }` |
+| | JavaScript | `function mostrar(t) { }` |
+| Função de seta (18) | Portugol | não existe |
+| | JavaScript | `const dobro = (x) => x * 2` |
+| Por referência (18) | Portugol | `funcao trocar(inteiro &a, inteiro &b)` |
+| | JavaScript | não existe para números: devolva os valores (`[x, y] = [y, x]`) |
 
 ---
 
 ## B.2 Bibliotecas e funções prontas
 
-| Portugol | JavaScript | Exemplo em JavaScript | Resultado |
-| --- | --- | --- | --- |
-| `mat.potencia(2.0, 10.0)` | `Math.pow(2, 10)` ou `2 ** 10` | `2 ** 10` | `1024` |
-| `mat.raiz(16.0, 2.0)` | `Math.sqrt(16)` | `Math.sqrt(16)` | `4` |
-| `mat.valor_absoluto(-3.0)` | `Math.abs(-3)` | `Math.abs(-3)` | `3` |
-| `mat.maior_numero(7.0, 9.5)` | `Math.max(7, 9.5)` | `Math.max(7, 9.5)` | `9.5` |
-| `mat.arredondar(6.625, 1)` | `Math.round(x * 10) / 10` | `Math.round(6.66 * 10) / 10` | `6.7` |
-| (para mostrar com 1 casa) | `x.toFixed(1)` (devolve texto) | `(8).toFixed(1)` | `"8.0"` |
-| `u.sorteia(1, 6)` | `Math.floor(Math.random() * 6) + 1` | | um inteiro de 1 a 6 |
-| `tx.numero_caracteres(c)` | `c.length` | `"Bia".length` | `3` |
-| `tx.caixa_alta(c)` | `c.toUpperCase()` | `"maria".toUpperCase()` | `"MARIA"` |
-| `tx.caixa_baixa(c)` | `c.toLowerCase()` | `"CAIO".toLowerCase()` | `"caio"` |
-| `tx.obter_caracter(c, i)` | `c[i]` | `"Caio"[0]` | `"C"` |
-| `tx.extrair_subtexto(c, 0, 4)` | `c.slice(0, 4)` | `"Portugol".slice(0, 4)` | `"Port"` |
-| `tx.posicao_texto("tu", c, 0)` | `c.indexOf("tu")` | `"Portugol".indexOf("tu")` | `3` |
-| `tp.cadeia_para_inteiro("42", 10)` | `parseInt("42")` | `parseInt("42")` | `42` |
-| `tp.cadeia_para_real("7.5")` | `Number("7.5")` | `Number("7.5")` | `7.5` |
+| Portugol | JavaScript | Resultado |
+| --- | --- | --- |
+| `mat.potencia(2.0, 10.0)` | `Math.pow(2, 10)` ou `2 ** 10` | `1024` |
+| `mat.raiz(16.0, 2.0)` | `Math.sqrt(16)` | `4` |
+| `mat.valor_absoluto(-3.0)` | `Math.abs(-3)` | `3` |
+| `mat.maior_numero(7.0, 9.5)` | `Math.max(7, 9.5)` | `9.5` |
+| `mat.arredondar(6.66, 1)` | `Math.round(6.66 * 10) / 10` | `6.7` |
+| (para mostrar com 1 casa) | `(8).toFixed(1)` | `"8.0"` (texto) |
+| `u.sorteia(1, 6)` | `Math.floor(Math.random() * 6) + 1` | um inteiro de 1 a 6 |
+| `tx.numero_caracteres("Bia")` | `"Bia".length` | `3` |
+| `tx.caixa_alta("maria")` | `"maria".toUpperCase()` | `"MARIA"` |
+| `tx.caixa_baixa("CAIO")` | `"CAIO".toLowerCase()` | `"caio"` |
+| `tx.obter_caracter("Caio", 0)` | `"Caio"[0]` | `"C"` |
+| `tx.extrair_subtexto("Caio", 0, 2)` | `"Caio".slice(0, 2)` | `"Ca"` |
+| `tx.posicao_texto("io", "Caio", 0)` | `"Caio".indexOf("io")` | `2` |
+| `tp.cadeia_para_inteiro("42", 10)` | `parseInt("42")` | `42` |
+| `tp.cadeia_para_real("7.5")` | `Number("7.5")` | `7.5` |
 
 > **Curiosidade:** em JavaScript, uma `string` aceita `c[i]` para ler um caractere, coisa que o Portugol Studio recusa. Mas não dá para trocar um caractere assim: `c[0] = "X"` não muda nada.
 

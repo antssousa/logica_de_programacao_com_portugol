@@ -307,18 +307,18 @@ Num programa com `leia`, o teste de mesa ganha uma coluna nova: Entrada digitada
 
 O programa do Exemplo 5.3, com as entradas `Caio`, `5.0`, `7.0` e `9.0` (média esperada: 7.0).
 
-| Passo | Comando | Entrada digitada | nome | nota1 | nota2 | nota3 | media | Saída na tela |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | `escreva("Nome do aluno: ")` | | | | | | | `Nome do aluno: ` |
-| 2 | `leia(nome)` | `Caio` | Caio | | | | | |
-| 3 | `escreva("1ª nota: ")` | | Caio | | | | | `1ª nota: ` |
-| 4 | `leia(nota1)` | `5.0` | Caio | 5.0 | | | | |
-| 5 | `escreva("2ª nota: ")` | | Caio | 5.0 | | | | `2ª nota: ` |
-| 6 | `leia(nota2)` | `7.0` | Caio | 5.0 | 7.0 | | | |
-| 7 | `escreva("3ª nota: ")` | | Caio | 5.0 | 7.0 | | | `3ª nota: ` |
-| 8 | `leia(nota3)` | `9.0` | Caio | 5.0 | 7.0 | 9.0 | | |
-| 9 | `media = (nota1 + nota2 + nota3) / 3` | | Caio | 5.0 | 7.0 | 9.0 | 7.0 | |
-| 10 | os `escreva` do boletim | | Caio | 5.0 | 7.0 | 9.0 | 7.0 | boletim com `Média: 7.0` |
+| Passo | Comando | Entrada digitada | nome | nota1 | nota2 | nota3 | media |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | `escreva("Nome do aluno: ")` | | | | | | |
+| 2 | `leia(nome)` | `Caio` | Caio | | | | |
+| 3 | `escreva("1ª nota: ")` | | Caio | | | | |
+| 4 | `leia(nota1)` | `5.0` | Caio | 5.0 | | | |
+| 5 | `escreva("2ª nota: ")` | | Caio | 5.0 | | | |
+| 6 | `leia(nota2)` | `7.0` | Caio | 5.0 | 7.0 | | |
+| 7 | `escreva("3ª nota: ")` | | Caio | 5.0 | 7.0 | | |
+| 8 | `leia(nota3)` | `9.0` | Caio | 5.0 | 7.0 | 9.0 | |
+| 9 | `media = (nota1 + nota2 + nota3) / 3` | | Caio | 5.0 | 7.0 | 9.0 | 7.0 |
+| 10 | os `escreva` do boletim | | Caio | 5.0 | 7.0 | 9.0 | 7.0 |
 
 Os passos 2, 4, 6 e 8 são os únicos em que uma variável recebe valor de fora. Repare que, entre um `leia` e outro, a tabela não muda: o `escreva` não mexe na memória.
 
