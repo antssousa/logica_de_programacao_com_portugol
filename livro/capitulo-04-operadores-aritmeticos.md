@@ -37,7 +37,7 @@ Média da Bia: 18.0
 
 > — Dezoito? — riu a Bia. — Eu sou boa, mas não tanto. A nota máxima é 10!
 
-O programa não tem erro de sintaxe: o Portugol Studio entendeu tudo. O erro é de semântica (capítulo 1): o programa faz uma conta diferente da que o Caio queria. Ele já tinha aparecido no teste de mesa do capítulo 1, e agora você vai entender a regra por trás dele, a precedência, e aprender a corrigi-lo. No caminho, vai descobrir que a divisão no computador tem mais surpresas do que parece.
+O programa não tem erro de sintaxe: o Portugol Studio entendeu tudo. O erro é de lógica (capítulo 1): cada operação tem um significado bem definido, mas a conta escrita não é a que o Caio queria. Ele já tinha aparecido no teste de mesa do capítulo 1, e agora você vai entender a regra por trás dele, a precedência, e aprender a corrigi-lo. No caminho, vai descobrir que a divisão no computador tem mais surpresas do que parece.
 
 ---
 

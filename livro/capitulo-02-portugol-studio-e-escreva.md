@@ -43,7 +43,7 @@ Não quebrou. Neste capítulo, você vai aprender a instalar e usar o Portugol S
 
 ## 2.1 Instalando o Portugol Studio
 
-O Portugol Studio é um ambiente de programação gratuito, feito na Universidade do Vale do Itajaí (Univali) para quem está aprendendo. Ele junta, num só programa, um editor (onde você escreve), um interpretador (que executa o que você escreveu) e um console (onde aparece o resultado).
+O Portugol Studio é um ambiente de programação gratuito, feito na Universidade do Vale do Itajaí (Univali) para quem está aprendendo. Ele junta, num só programa, um editor (onde você escreve), um núcleo que confere, traduz e executa o que você escreveu (seção 1.8) e um console (onde aparece o resultado).
 
 Você tem duas opções.
 
@@ -628,7 +628,7 @@ Para comemorar o título, a turma quer imprimir um troféu feito só com caracte
 
 ## Resumo do capítulo
 
-- O Portugol Studio junta editor, interpretador e console. Pode ser instalado (Windows, Linux, macOS) ou usado no navegador em <https://portugol.dev/>. Os arquivos terminam em `.por`.
+- O Portugol Studio junta editor, um núcleo que confere e executa o programa, e console. Pode ser instalado (Windows, Linux, macOS) ou usado no navegador em <https://portugol.dev/>. Os arquivos terminam em `.por`.
 - A interface tem editor, barra de botões (executar, parar, salvar), console e árvore de símbolos. Um `*` na aba indica alterações não salvas.
 - Todo programa tem a estrutura `programa { funcao inicio() { ... } }`. A execução começa em `inicio` e segue de cima para baixo.
 - `escreva("texto")` mostra o texto entre aspas no console, exatamente como está, e deixa o cursor logo depois do último caractere.

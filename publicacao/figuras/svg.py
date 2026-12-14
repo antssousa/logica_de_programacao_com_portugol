@@ -14,8 +14,9 @@ MONO = "DejaVu Sans Mono, Liberation Mono, monospace"
 
 
 class Fig:
-    def __init__(self, w=585, h=200):
-        self.w, self.h = w, h
+    def __init__(self, w=585, h=200, mm=0.2):
+        # mm: milímetros por unidade no tamanho impresso (0.2 = 585 unidades em 117 mm)
+        self.w, self.h, self.mm = w, h, mm
         self.els = []
 
     # --- primitivas ---
@@ -99,6 +100,6 @@ class Fig:
         corpo = "\n".join(self.els)
         return (
             f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {self.w} {self.h}" '
-            f'width="{self.w/5:.1f}mm" height="{self.h/5:.1f}mm" font-family="{SANS}" xml:space="preserve">\n'
+            f'width="{self.w*self.mm:.1f}mm" height="{self.h*self.mm:.1f}mm" font-family="{SANS}" xml:space="preserve">\n'
             f'<rect width="{self.w}" height="{self.h}" fill="#fff"/>\n{defs}\n{corpo}\n</svg>\n'
         )
