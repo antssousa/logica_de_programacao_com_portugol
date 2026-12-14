@@ -25,6 +25,9 @@ O que é conferido (modelo de 11 itens do sumário):
   * os blocos de código do arquivo de gabarito, com as mesmas regras;
   * blocos ```portugol (menos os marcados ```portugol erro) com a estrutura programa { funcao inicio() { ... } },
     chaves e aspas balanceadas e sem sintaxe de outras linguagens;
+  * blocos ```portugol trecho (pedaço de um programa, repetido para ser
+    explicado): linhas idênticas e seguidas às do último programa completo
+    que aparece antes dele;
   * blocos de código com a linguagem indicada.
 """
 
@@ -127,13 +130,26 @@ def caminho_do_gabarito(caminho):
     return PASTA_GABARITOS / Path(caminho).name
 
 
+def trecho_no_programa(trecho, programa):
+    """True se as linhas do trecho aparecem, iguais e seguidas, no programa."""
+    t, p = trecho.split("\n"), programa.split("\n")
+    return any(p[i:i + len(t)] == t for i in range(len(p) - len(t) + 1))
+
+
 def verificar_blocos(texto, prefixo=""):
     erros = []
+    ultimo_programa = None
     for lang, codigo, linha, marcas in blocos_de_codigo(texto):
         if not lang:
             erros.append(f"{prefixo}linha {linha}: bloco de código sem linguagem indicada")
+        elif lang == "portugol" and "trecho" in marcas:
+            if ultimo_programa is None or not trecho_no_programa(codigo, ultimo_programa):
+                erros.append(f"{prefixo}linha {linha}: trecho diferente do programa completo "
+                             "que vem antes dele")
         elif lang == "portugol" and "erro" not in marcas:
             erros.extend(prefixo + e for e in verificar_portugol(codigo, linha))
+        if lang == "portugol" and "trecho" not in marcas and "programa" in codigo:
+            ultimo_programa = codigo
     return erros
 
 
