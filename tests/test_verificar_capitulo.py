@@ -231,5 +231,27 @@ class TestBlocosPortugol(unittest.TestCase):
         self.assertTrue(any("sem linguagem" in e for e in verificar_texto(texto)))
 
 
+
+class TestTrechos(unittest.TestCase):
+    TRECHO_OK = "```portugol trecho\n\t\treal x = mat.raiz(16.0, 2.0)\n```\n"
+
+    def test_trecho_igual_ao_programa(self):
+        self.assertEqual(vc.verificar_blocos(PROGRAMA_OK + "\n" + self.TRECHO_OK), [])
+
+    def test_trecho_diferente(self):
+        trecho = self.TRECHO_OK.replace("16.0", "25.0")
+        erros = vc.verificar_blocos(PROGRAMA_OK + "\n" + trecho)
+        self.assertTrue(any("trecho diferente" in e for e in erros))
+
+    def test_trecho_com_recuo_diferente(self):
+        trecho = self.TRECHO_OK.replace("\t\treal", "\treal")
+        erros = vc.verificar_blocos(PROGRAMA_OK + "\n" + trecho)
+        self.assertTrue(any("trecho diferente" in e for e in erros))
+
+    def test_trecho_sem_programa_antes(self):
+        erros = vc.verificar_blocos(self.TRECHO_OK)
+        self.assertTrue(any("trecho diferente" in e for e in erros))
+
+
 if __name__ == "__main__":
     unittest.main()

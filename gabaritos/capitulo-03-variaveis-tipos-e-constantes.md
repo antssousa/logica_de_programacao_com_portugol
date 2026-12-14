@@ -1,5 +1,15 @@
 # Gabarito comentado – Capítulo 3 – Variáveis, tipos e constantes
 
+**Antes de seguir (Exemplo 3.1).**
+
+1. A linha mostraria `Turma:1A(turnoM)`, tudo grudado, porque o `escreva` não coloca espaço entre os itens.
+2. Nada muda na saída: a variável guarda `8.0` e a ficha continua mostrando `8.0`. Na aba Mensagens aparece o aviso de que o valor será convertido de "inteiro" para "real".
+
+**Antes de seguir (Exemplo 3.2).**
+
+1. O programa deixa de executar. O `escreva` usa `idade`, que foi declarada mas nunca recebeu valor, e o Portugol Studio mostra o erro `A variável "idade" não foi inicializada`.
+2. `Quem nasceu em 2015 faz 11 anos em 2026.`
+
 **Para pensar.** A saída é `232`, tudo junto.
 
 | Passo | Comando | x | y | z | Saída na tela |
@@ -18,10 +28,12 @@ a) `inteiro`: não existe meio aluno.
 b) `real`: preço tem centavos.
 c) `cadeia`: é texto.
 d) `logico`: sim ou não.
-e) `cadeia`: ninguém faz conta com telefone, e ele pode ter parênteses e hífen.
+e) `cadeia`: é um identificador, e não uma quantidade. Ninguém faz conta com telefone, e ele pode ter parênteses, hífen e zeros à esquerda.
 f) `caracter`: um único caractere.
 g) `real`: pode ser 27.5 graus, ou negativa.
-h) `cadeia`: não se faz conta com CEP, e ele tem hífen e pode começar com zero.
+h) `cadeia`: também é um identificador. Não se faz conta com CEP, e ele tem hífen e pode começar com zero.
+
+Outras respostas podem ser aceitas se a justificativa for coerente com o problema. Por exemplo, um programa que só registra temperaturas inteiras de um termômetro sem casas decimais poderia usar `inteiro` no item g.
 
 **Exercício 3.2**
 
@@ -33,14 +45,18 @@ e) `nota_2`: válido.
 f) inválido, `real` é palavra da linguagem; use `valorReal`.
 g) `totalDeGols`: válido.
 h) inválido, tem `ç` e hífen; use `precoLanche`.
+i) `_contador`: válido, porque um identificador pode começar com `_`. No padrão do livro, porém, o nome seria `contador`.
 
 **Exercício 3.3**
 
-a) `15.0` é um valor real: o Portugol Studio mostra um aviso de que o valor será truncado. Aqui o resultado até seria 15, mas o certo é escrever o valor no tipo da variável: `inteiro idade = 15`.
-b) faltam aspas: `cadeia turma = "1A"`.
-c) vírgula decimal: `real altura = 1.72`.
-d) aspas duplas: `caracter conceito = 'B'`.
-e) com aspas vira texto: `logico aprovado = falso`.
+a) aceita, com aviso. `15.0` é um valor `real`, e o Portugol Studio avisa que o valor será truncado. Aqui o resultado é 15 e nada se perde, mas o certo é escrever o valor no tipo da variável: `inteiro idade = 15`.
+b) erro que impede a execução: faltam aspas. `cadeia turma = "1A"`.
+c) erro que impede a execução: vírgula decimal. `real altura = 1.72`.
+d) erro que impede a execução: aspas duplas formam uma `cadeia`. `caracter conceito = 'B'`.
+e) erro que impede a execução: com aspas vira texto. `logico aprovado = falso`.
+f) aceita, com aviso de conversão de "inteiro" para "real". A variável guarda `7.0` e nada se perde. Para não ter aviso, escreva `real media = 7.0`.
+
+Comportamentos conferidos no Portugol Studio 2.7.5.
 
 **Exercício 3.4** `escreva(turma)` mostra o conteúdo da variável: `1A`. `escreva("turma")` mostra o texto `turma`, porque está entre aspas.
 
@@ -79,7 +95,7 @@ programa {
 }
 ```
 
-Comentário: o preço aparece como `5.5`, e não `5.50`, porque o zero no fim não muda o valor do número. Mostrar sempre duas casas decimais é possível com a biblioteca `Matematica`, que você vai conhecer no capítulo 14.
+Comentário: o preço aparece como `5.5`, e não `5.50`, porque o zero no fim não muda o valor do número. A formatação com duas casas decimais não é exigida neste capítulo.
 
 **Exercício 3.7**
 
@@ -89,7 +105,8 @@ programa {
 		const cadeia NOME_ESCOLA = "Escola Técnica Estadual"
 		const inteiro ANO_LETIVO = 2026
 
-		escreva("Bem-vindo à ", NOME_ESCOLA, "! Ano letivo de ", ANO_LETIVO, ".\n")
+		escreva("Bem-vindo à ", NOME_ESCOLA)
+		escreva("! Ano letivo de ", ANO_LETIVO, ".\n")
 	}
 }
 ```
@@ -107,13 +124,20 @@ programa {
 		idade = anoAtual - anoNascimento
 		faltam = 18 - idade
 
-		escreva("Você faz ", idade, " anos em ", anoAtual, ".\n")
-		escreva("Faltam ", faltam, " anos para você completar 18.\n")
+		escreva("Quem nasceu em ", anoNascimento, " faz ")
+		escreva(idade, " anos em ", anoAtual, ".\n")
+		escreva("Faltam ", faltam, " anos para o ano em que")
+		escreva(" essa pessoa completa 18.\n")
 	}
 }
 ```
 
-Saída com os valores acima: `Você faz 15 anos em 2026.` e `Faltam 3 anos para você completar 18.` Comentário: o programa não trata quem já tem 18 anos ou mais (a conta daria zero ou negativo). Isso exige uma decisão, assunto do capítulo 6.
+```saida
+Quem nasceu em 2011 faz 15 anos em 2026.
+Faltam 3 anos para o ano em que essa pessoa completa 18.
+```
+
+Comentário: o enunciado pede uma pessoa que completará menos de 18 anos no ano atual, porque, para quem já passou dos 18, a subtração daria zero ou um número negativo. Tratar esses casos exige uma decisão, assunto do capítulo 6. Outra conta correta é `faltam = (anoNascimento + 18) - anoAtual`.
 
 **Exercício 3.9** Saída: `Bia marcou 5 gols`.
 
@@ -177,7 +201,18 @@ programa {
 
 No fim, `a = 3` e `b = 5`: trocados. O truque é que, no passo 1, `a` guarda a soma dos dois, e a partir da soma dá para recuperar cada um. É o mesmo truque do "Para pensar" do capítulo 1. Na prática, a troca com auxiliar é mais usada: é mais fácil de ler e funciona com qualquer tipo, inclusive `cadeia`.
 
-**Exercício 3.13** Os quatro erros: (1) `Bia` sem aspas; (2) `"15"` com aspas numa variável `inteiro`; (3) `média` com acento e `8,0` com vírgula (o nome depois é usado sem acento, como `media`, o que também não bate com a declaração); (4) faltam os espaços dentro das aspas do `escreva`, e a saída ficaria `Biatem15anos e média8.0`. Programa corrigido:
+Para o professor: no Portugol Studio 2.7.5, `2147483647 + 1` dá `-2147483648` (o valor "dá a volta"). Mesmo assim, a troca por somas costuma dar certo nesse ambiente, porque a subtração "dá a volta" de novo. Em outras linguagens o comportamento muda. Não é preciso discutir isso com o aluno; basta a ressalva do enunciado.
+
+**Exercício 3.13** Os problemas são:
+
+1. `Bia` sem aspas: o Portugol Studio procura uma variável chamada `Bia`. Correção: `"Bia"`.
+2. `"15"` com aspas numa variável `inteiro`: tipos incompatíveis. Correção: `15`.
+3. `média` com acento: identificador inválido. Correção: `media`.
+4. `8,0` com vírgula: o separador decimal é o ponto. Correção: `8.0`.
+5. O `escreva` usa `media`, sem acento, que não é o nome declarado. Some quando o item 3 é corrigido.
+6. Faltam os espaços dentro das aspas do `escreva`: a saída ficaria `Biatem15anos e média8.0`.
+
+Quem contar o item 5 junto com o 3 chega a cinco problemas; as duas contagens estão certas. No Portugol Studio 2.7.5, a primeira execução só mostra os erros da linha 5 (o acento e a vírgula); os outros aparecem depois que eles são corrigidos. Programa corrigido:
 
 ```portugol
 programa {
@@ -185,7 +220,8 @@ programa {
 		cadeia nome = "Bia"
 		inteiro idade = 15
 		real media = 8.0
-		escreva(nome, " tem ", idade, " anos e média ", media, "\n")
+		escreva(nome, " tem ", idade)
+		escreva(" anos e média ", media, "\n")
 	}
 }
 ```
@@ -201,7 +237,8 @@ programa {
 		inteiro vendidas = 25
 		inteiro restantes
 		restantes = estoqueInicial - vendidas
-		escreva(produto, ": restam ", restantes, " unidades (mínimo ", ESTOQUE_MINIMO, ")\n")
+		escreva(produto, ": restam ", restantes, " unidades")
+		escreva(" (mínimo ", ESTOQUE_MINIMO, ")\n")
 	}
 }
 ```
@@ -216,7 +253,7 @@ Saída, igual à do original: `Coxinha: restam 15 unidades (mínimo 10)`.
 | `Vendidas` | `vendidas` | Variável começa com minúscula no camelCase. |
 | `x` | `restantes` | Diz o que a conta calcula. |
 
-Outros nomes servem, desde que digam o que guardam e sigam o mesmo padrão.
+Outros nomes servem, desde que digam o que guardam e sigam o mesmo padrão. Confira que a constante foi renomeada em todos os lugares em que aparece e que o cálculo e os valores ficaram iguais.
 
 **Exercício 3.15**
 
@@ -226,7 +263,7 @@ Outros nomes servem, desde que digam o que guardam e sigam o mesmo padrão.
 | b) `"10" - 5` | Erro de tipo (`TypeError`). | `5`: como `-` só vale para números, transforma o `"10"` em número. |
 | c) `3`, depois `"três"` | Funciona: a variável passa a guardar um texto. | Funciona do mesmo jeito (com `let`). |
 
-O caso c mostra que as duas linguagens têm tipagem dinâmica: o tipo vai junto com o valor, e a variável aceita valores de tipos diferentes. Os casos a e b mostram a diferença entre forte e fraca: o Python se recusa a misturar texto e número (por isso costuma ser chamado de forte), e o JavaScript converte um dos valores por conta própria (por isso costuma ser chamado de fraco). No Portugol, o caso c seria erro de compilação, porque a tipagem é estática.
+Os casos a e b mostram regras de conversão implícita diferentes: o Python não converte texto em número nem número em texto nessas operações e para com um erro de tipo; o JavaScript converte um dos valores por conta própria, e o resultado depende do operador (`+` junta textos, `-` faz conta). O caso c é outra questão: mostra que as duas linguagens têm tipagem dinâmica, em que o tipo está no valor e a mesma variável pode guardar valores de tipos diferentes. Relacionando: por causa de a e b, o Python costuma ser chamado de linguagem de tipagem forte e o JavaScript, de tipagem fraca, termos informais e sem definição única. No Portugol, o caso c seria erro de compilação, porque a tipagem é estática.
 
 ### Treino olímpico
 
@@ -289,4 +326,4 @@ programa {
 | 5 | `c3 = aux` | Bia | Caio | Ana | Ana | |
 | 6 | `escreva(...)` | Bia | Caio | Ana | Ana | `Bia Caio Ana` |
 
-Comentário: a ordem das atribuições importa. Se você fizesse `c2 = c3` antes de `c1 = c2`, o valor original de `c2` (`Bia`) se perderia e seria preciso uma segunda auxiliar. Com o exemplo 2, a saída é `Y Z X`.
+Comentário: a ordem das atribuições importa. Se você fizesse `c2 = c3` antes de `c1 = c2`, o valor original de `c2` (`Bia`) se perderia e seria preciso uma segunda auxiliar. Com o exemplo 2, a saída é `Y Z X`. Com o exemplo 3 (`Ana`, `Bia`, `Ana`), a auxiliar guarda `Ana`, e a saída é `Bia Ana Ana`: o programa não precisa saber que há nomes repetidos.

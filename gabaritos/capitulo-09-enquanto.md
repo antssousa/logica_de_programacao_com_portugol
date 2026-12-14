@@ -1,5 +1,25 @@
 # Gabarito comentado – Capítulo 9 – A estrutura enquanto: contadores, acumuladores e flags
 
+**Antes de seguir (Exemplo 9.1).**
+
+1. O `escreva` de dentro do laço executa 5 vezes, uma por volta. O de fora executa uma vez só, depois que a condição fica falsa.
+2. Trocar a condição por `contador >= 0`. A saída passa a ser `5... 4... 3... 2... 1... 0... Fogo!`.
+
+**Antes de seguir (Exemplo 9.2).**
+
+1. O laço passa a dar 6 voltas (contador 0 a 5) e pede 6 notas. A soma inclui as 6, mas a média continua dividida por 5, então sai errada.
+2. Quando o laço termina, `alunosLidos` vale exatamente 5, porque a condição só fica falsa nesse valor. Por isso as duas divisões dão o mesmo número. A versão com `alunosLidos` é melhor: se o 5 mudar na condição, a média continua certa.
+
+**Antes de seguir (Exemplo 9.3).**
+
+1. O laço nunca termina. A condição testa sempre o mesmo `8.0`, que nunca é o sentinela: o programa mostra a mensagem sem parar e a soma cresce de 8 em 8. É o "esqueceu de ler o próximo valor" da seção 9.5.
+2. Uma média 0 é possível. O aluno que tirou 0 encerraria a digitação, e os alunos seguintes ficariam de fora (Erro comum 9).
+
+**Antes de seguir (Exemplo 9.4).**
+
+1. Nos dois contadores, porque 110 é maior que 60. A flag também levanta, porque 110 é maior que 100.
+2. Não. A flag levanta no 110, mas o carro seguinte, a 61 km/h, cai no `senao` e a abaixa de novo. Ao fim do laço, ela vale `falso`. A flag passaria a dizer só se o último carro foi gravíssimo, e não se algum foi.
+
 **Para pensar.** A saída é `24`.
 
 | Passo | Volta | n | n > 1? | resultado |

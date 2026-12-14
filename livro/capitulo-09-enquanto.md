@@ -76,11 +76,15 @@ programa {
 	funcao inicio() {
 		inteiro contador
 
+		// inicialização: o valor de partida
 		contador = 5
+		// condição: testada antes de cada volta
 		enquanto (contador >= 1) {
 			escreva(contador, "... ")
+			// atualização: aproxima o laço do fim
 			contador = contador - 1
 		}
+		// fora do laço: executa uma vez só
 		escreva("Fogo!\n")
 	}
 }
@@ -90,19 +94,14 @@ programa {
 5... 4... 3... 2... 1... Fogo!
 ```
 
-**Explicação linha a linha:**
-
-| Linha | O que faz |
-| --- | --- |
-| `contador = 5` | Inicialização: o valor de partida, antes do laço. |
-| `enquanto (contador >= 1)` | A condição: testada antes de cada volta. |
-| `escreva(contador, "... ")` | O trabalho de cada volta. |
-| `contador = contador - 1` | A atualização: muda a variável da condição. Sem essa linha, o contador seria 5 para sempre, e o laço não terminaria. |
-| `escreva("Fogo!\n")` | Fora do laço: executa uma vez, depois que a condição fica falsa. |
-
-Todo laço controlado por uma variável tem essas três partes: inicialização, condição e atualização. Esqueça uma, e o laço não funciona.
+Os comentários marcam as três partes que todo laço controlado por uma variável tem: inicialização, condição e atualização. A atualização é a que mais se esquece. Sem a linha `contador = contador - 1`, o contador seria 5 para sempre, a condição nunca ficaria falsa e o programa não chegaria ao "Fogo!". Esqueça qualquer uma das três partes, e o laço não funciona.
 
 > **Dica:** o `enquanto` testa antes de entrar. Se a condição já começar falsa (por exemplo, `contador = 0`), o bloco não executa nenhuma vez, e o programa vai direto para "Fogo!".
+
+> **Antes de seguir:**
+>
+> 1. Quantas vezes o `escreva` de dentro do laço é executado? E o de fora?
+> 2. Que mudança na condição faria o programa mostrar também o `0...` antes do "Fogo!"?
 
 ---
 
@@ -155,16 +154,44 @@ Soma: 36.0
 Média: 7.2
 ```
 
-**Explicação linha a linha:**
+O programa tem três partes, e vale olhar uma de cada vez. A primeira prepara as variáveis:
 
-| Linha | O que faz |
-| --- | --- |
-| `alunosLidos = 0` e `soma = 0.0` | Inicialização do contador e do acumulador, fora do laço. |
-| `enquanto (alunosLidos < 5)` | Repete enquanto não tiver lido 5 alunos. Com `< 5` e começando em 0, são 5 voltas: 0, 1, 2, 3, 4. |
-| `escreva("Nota do aluno ", alunosLidos + 1, ": ")` | Mostra o número do aluno começando em 1, para o usuário. |
-| `soma = soma + nota` | O acumulador recebe a nota desta volta. |
-| `alunosLidos = alunosLidos + 1` | O contador anda: é a atualização que leva o laço ao fim. |
-| `soma / 5` | Depois do laço, a média. |
+```portugol trecho
+		inteiro alunosLidos
+		real nota, soma
+
+		alunosLidos = 0
+		soma = 0.0
+```
+
+O contador `alunosLidos` e o acumulador `soma` começam em zero, fora do laço. A variável `nota` não precisa de valor inicial, porque recebe um valor do `leia` antes de ser usada.
+
+A segunda parte é o laço. Cada volta lê uma nota e a processa:
+
+```portugol trecho
+		enquanto (alunosLidos < 5) {
+			escreva("Nota do aluno ", alunosLidos + 1, ": ")
+			leia(nota)
+			soma = soma + nota
+			alunosLidos = alunosLidos + 1
+		}
+```
+
+Como `alunosLidos` começa em 0 e a condição é `< 5`, o laço dá 5 voltas, com o contador valendo 0, 1, 2, 3 e 4. O `escreva` mostra `alunosLidos + 1` porque, para quem digita, o primeiro aluno é o 1, e não o 0. A última linha do bloco é a atualização: é ela que leva o laço ao fim.
+
+A terceira parte só executa quando o laço termina:
+
+```portugol trecho
+		escreva("Soma: ", soma, "\n")
+		escreva("Média: ", soma / 5, "\n")
+```
+
+Aqui a soma já tem as cinco notas, e a média é calculada uma única vez. Se essas duas linhas estivessem dentro das chaves, o programa mostraria uma soma parcial e uma média errada a cada aluno.
+
+> **Antes de seguir:**
+>
+> 1. O que muda na execução se a condição for `alunosLidos <= 5`?
+> 2. Depois do laço, `soma / 5` e `soma / alunosLidos` dão o mesmo resultado. Por quê?
 
 Este programa resolve o caso de uma turma de 5. Para 35 alunos, basta trocar o 5 (melhor ainda: usar uma constante ou ler a quantidade). Mas a professora disse que não sabe quantos alunos virão. Para isso, há outra técnica.
 
@@ -220,18 +247,48 @@ Alunos: 3
 Média da turma: 7.0
 ```
 
-**Explicação linha a linha:**
+As declarações do começo seguem o Exemplo 9.2: `quantidade` e `soma` começam em zero. A novidade é a constante `FIM`, que dá nome ao sentinela. Quem lê `media != FIM` entende o que o `-1` significa sem precisar adivinhar. O que muda de verdade está em três pontos. O primeiro é uma leitura antes do laço:
 
-| Linha | O que faz |
-| --- | --- |
-| `const real FIM = -1.0` | O sentinela, com nome. Fica claro o que o `-1` significa. |
-| Primeiro `leia(media)`, antes do laço | Leitura inicial: o `enquanto` precisa de um valor para testar já na primeira vez. |
-| `enquanto (media != FIM)` | "Enquanto o valor lido não for o aviso de fim." |
-| `soma = soma + media` e `quantidade = quantidade + 1` | Processa o valor que já foi lido. |
-| Segundo `leia(media)`, no fim do bloco | Lê o próximo valor, que será testado na condição. É a atualização deste laço. |
-| `se (quantidade > 0)` | Protege contra divisão por zero, caso a professora digite `-1` logo de cara. |
+```portugol trecho
+		escreva("Média do aluno (-1 para encerrar): ")
+		leia(media)
+```
+
+O `enquanto` testa a condição antes da primeira volta, então precisa de um valor já lido para comparar com `FIM`. Sem essa leitura, `media` não teria valor nenhum na hora do teste.
+
+O segundo ponto é a ordem dos comandos dentro do laço:
+
+```portugol trecho
+		enquanto (media != FIM) {
+			soma = soma + media
+			quantidade = quantidade + 1
+
+			escreva("Média do aluno (-1 para encerrar): ")
+			leia(media)
+		}
+```
+
+Primeiro o programa processa o valor que já foi lido; só depois lê o próximo. Esse segundo `leia`, no fim do bloco, é a atualização deste laço: ele traz o valor que será testado na próxima volta. Quando a professora digita `-1`, a condição fica falsa antes que o valor chegue à soma.
+
+O terceiro ponto vem depois do laço:
+
+```portugol trecho
+		se (quantidade > 0) {
+			escreva("Alunos: ", quantidade, "\n")
+			escreva("Média da turma: ", soma / quantidade, "\n")
+		} senao {
+			escreva("Nenhuma média foi digitada.\n")
+		}
+```
+
+Se a professora digitar `-1` logo de cara, o laço não dá nenhuma volta e `quantidade` continua 0. O `se` impede a divisão por zero e mostra um aviso no lugar da média.
 
 > **Atenção:** o sentinela não pode entrar na soma nem na contagem. Por isso o padrão é "ler antes do laço; dentro do laço, primeiro processar, depois ler o próximo". Se você inverter a ordem (ler e somar logo em seguida), o `-1` acaba somado. O Teste 2 mostra isso.
+
+> **Antes de seguir:**
+>
+> 1. O que acontece se você apagar o `leia(media)` de dentro do laço e digitar `8.0` na primeira leitura?
+> 2. Por que `0` seria um sentinela ruim para este programa?
 
 ### Flag
 
@@ -282,15 +339,50 @@ Multados: 3
 Atenção: houve infração gravíssima!
 ```
 
-**Explicação linha a linha:**
+As constantes `LIMITE` e `GRAVISSIMA` dão nome aos números da lei de trânsito. Depois delas vem a preparação:
 
-| Linha | O que faz |
-| --- | --- |
-| `houveGravissima = falso` | A flag começa "abaixada": até agora, nada aconteceu. |
-| `carros++` | Contador de todos os carros. |
-| `se (velocidade > LIMITE)` + `multados++` | Contador condicional: só conta quem passou do limite. Um `se` dentro do laço. |
-| `houveGravissima = verdadeiro` | A flag "levanta" e nunca mais abaixa, mesmo que os próximos carros sejam lentos. |
-| `se (houveGravissima)` | Depois do laço, a flag responde: "aconteceu pelo menos uma vez?". Como ela é `logico`, não precisa de `== verdadeiro`. |
+```portugol trecho
+		carros = 0
+		multados = 0
+		houveGravissima = falso
+```
+
+São dois contadores e uma flag. Os contadores começam em zero, como sempre. A flag começa "abaixada", com `falso`, porque até aqui nenhum carro passou acima de 100 km/h.
+
+O laço segue o padrão do sentinela, agora com `0` como aviso de fim, já que nenhum carro passa pelo radar parado:
+
+```portugol trecho
+		leia(velocidade)
+		enquanto (velocidade != 0) {
+			carros++
+			se (velocidade > LIMITE) {
+				multados++
+			}
+			se (velocidade > GRAVISSIMA) {
+				houveGravissima = verdadeiro
+			}
+			leia(velocidade)
+		}
+```
+
+Cada volta faz três coisas com a velocidade lida. O `carros++` conta todos os carros. O primeiro `se` é um contador condicional: só conta quem passou do limite. O segundo `se` levanta a flag. Repare que nenhuma linha volta a flag para `falso`. Depois de levantada, ela fica assim até o fim, mesmo que os carros seguintes sejam lentos.
+
+Por fim, a saída:
+
+```portugol trecho
+		escreva("Carros: ", carros, "\n")
+		escreva("Multados: ", multados, "\n")
+		se (houveGravissima) {
+			escreva("Atenção: houve infração gravíssima!\n")
+		}
+```
+
+Depois do laço, a flag responde à pergunta "aconteceu pelo menos uma vez?". Como ela já é `logico`, a condição é só `houveGravissima`, sem `== verdadeiro`.
+
+> **Antes de seguir:**
+>
+> 1. Um carro a 110 km/h entra em qual contador: `carros`, `multados` ou nos dois? E o que acontece com a flag?
+> 2. Suponha que o segundo `se` ganhasse um `senao` com `houveGravissima = falso`. Com as velocidades do exemplo, o aviso de infração gravíssima apareceria?
 
 Uma flag também pode controlar o laço. Por exemplo, para procurar o primeiro carro acima de 100 km/h e parar ali:
 

@@ -4,9 +4,9 @@
 
 Ao final deste capítulo, você será capaz de:
 
-1. Explicar o que é uma variável usando a analogia das gavetas da memória.
+1. Explicar o que é uma variável e diferenciar declaração, inicialização e atribuição.
 2. Escolher o tipo adequado (`inteiro`, `real`, `caracter`, `cadeia` ou `logico`) para cada dado de um problema e comparar a tipagem do Portugol com a de outras linguagens.
-3. Declarar variáveis e constantes com nomes válidos, seguindo um padrão de nomenclatura, e atribuir valores a elas.
+3. Declarar variáveis e constantes com nomes válidos, seguindo um padrão de nomenclatura.
 4. Mostrar o valor de variáveis no console, misturando-as com texto no `escreva`.
 5. Acompanhar, num teste de mesa, como o valor de cada variável muda a cada atribuição.
 
@@ -16,7 +16,7 @@ Ao final deste capítulo, você será capaz de:
 
 O cabeçalho do boletim do capítulo 2 ficou bonito, mas a professora Helena apontou um problema:
 
-> — Bia, o seu programa só serve para a turma 1A, no 1º bimestre. Se eu quiser o boletim de outra turma, vou ter que caçar cada texto no meio do código e trocar. E ainda falta o principal: as notas.
+> — Bia, o seu programa só serve para a Turma 1A, no 1º bimestre. Se eu quiser o boletim de outra turma, vou ter que caçar cada texto no meio do código e trocar. E ainda falta o principal: as notas.
 
 A Bia pensou um pouco:
 
@@ -36,27 +36,29 @@ programa {
 }
 ```
 
-O Portugol Studio encheu a tela de erros. Neste capítulo você vai descobrir por que nenhuma dessas três linhas funciona e como guardar, de forma correta, os dados da ficha da Bia: nome, turma e três notas.
+O Portugol Studio se recusou a executar o programa. Neste capítulo você vai descobrir por que nenhuma dessas três linhas está certa e como guardar, de forma correta, os dados da ficha da Bia: nome, turma e três notas.
 
 ---
 
 ## 3.1 Memória como um armário de gavetas
 
-Quando um programa roda, ele usa a memória do computador para guardar os dados com que está trabalhando. Imagine a memória como um armário cheio de gavetas:
+Quando um programa roda, ele usa a memória do computador para guardar os dados com que está trabalhando. Para acompanhar o que acontece com esses dados, podemos imaginar a memória como um armário cheio de gavetas:
 
 - cada gaveta tem uma etiqueta com um nome, como `nome` ou `nota1`;
-- cada gaveta só aceita um tipo de coisa: uma gaveta de meias não guarda livros;
-- cada gaveta guarda um valor por vez. Se você colocar algo novo, o que estava lá antes é jogado fora.
+- cada gaveta aceita um tipo de valor: a gaveta de uma nota guarda números, a de um nome guarda texto;
+- cada gaveta guarda um valor por vez. Quando um valor novo é colocado, ele substitui o anterior.
 
-Uma variável é exatamente isso: uma gaveta da memória, com nome, tipo e valor.
+Podemos imaginar uma variável dessa forma: uma gaveta identificada por um nome, associada a um tipo e capaz de armazenar um valor. A analogia vale para os tipos básicos deste capítulo e serve para acompanhar o estado do programa, isto é, o valor de cada variável a cada momento. Ela não descreve como a memória funciona por dentro, e nem precisa.
 
 ![Figura 3.1 – Variáveis como gavetas: cada uma tem nome (etiqueta), tipo e um valor dentro.](figuras/cap03-armario-gavetas.svg)
 
-O nome "variável" vem do fato de que o valor pode variar durante a execução: a gaveta `nota1` pode começar com `6.5` e, mais adiante, receber `7.0`.
+O nome "variável" vem do fato de que o valor pode variar durante a execução: `nota1` pode começar com `6.5` e, mais adiante, receber `7.0`.
 
-![Figura 3.2 – A cada atribuição, o valor novo entra e o antigo é descartado.](figuras/cap03-atribuicao.svg)
+Uma variável pode existir antes de receber o primeiro valor. Nesse intervalo, dizemos que ela está não inicializada: o programa sabe o nome e o tipo, mas ainda não há um valor que possa ser usado. Isso é diferente de guardar `0`, `falso` ou `""` (a cadeia vazia), que são valores como quaisquer outros. A Figura 3.2 mostra essa sequência: primeiro a variável é criada sem valor, depois recebe `6.5`, depois `7.0`.
 
-> **Atenção:** a gaveta guarda só o último valor. Você já viu isso no "Para pensar" do capítulo 1: depois de `a <- a + b`, o valor antigo de `a` não existe mais.
+![Figura 3.2 – A cada atribuição, o valor novo substitui o anterior na variável.](figuras/cap03-atribuicao.svg)
+
+> **Atenção:** a variável guarda só o último valor. Você já viu isso no "Para pensar" do capítulo 1: depois de `a <- a + b`, o valor antigo de `a` foi substituído. Ele só continua disponível se tiver sido copiado antes para outra variável.
 
 ---
 
@@ -66,25 +68,35 @@ Cada variável tem um tipo, que diz que espécie de valor ela pode guardar. O Po
 
 | Tipo | O que guarda | Exemplos de valores | Usado para |
 | --- | --- | --- | --- |
-| `inteiro` | Números sem parte decimal, positivos ou negativos | `15`, `0`, `-3`, `2026` | Idade, quantidade de alunos, ano, gols |
-| `real` | Números com parte decimal | `6.5`, `8.0`, `-0.75`, `1.80` | Notas, preços, altura, temperatura |
-| `caracter` | Um único caractere, entre aspas simples | `'A'`, `'M'`, `'7'`, `'?'` | Turno (`'M'`, `'T'`, `'N'`), tamanho de camiseta, conceito (`'A'`) |
-| `cadeia` | Um texto de qualquer tamanho, entre aspas duplas | `"Beatriz"`, `"1A"`, `""` | Nome, turma, endereço, e-mail |
-| `logico` | Só dois valores possíveis: `verdadeiro` ou `falso` | `verdadeiro`, `falso` | "Está matriculada?", "Pagou a cantina?" |
+| `inteiro` | Números inteiros: positivos, negativos ou zero | `15`, `0`, `-3`, `2026` | Idade, quantidade de alunos, ano, gols |
+| `real` | Números que podem ter parte fracionária | `6.5`, `8.0`, `-0.75`, `1.80` | Notas, preços, altura, temperatura |
+| `caracter` | Um único caractere, entre aspas simples | `'A'`, `'M'`, `'7'`, `'?'` | Turno (`'M'`, `'T'`, `'N'`), tamanho de camiseta, conceito |
+| `cadeia` | Uma sequência de caracteres, entre aspas duplas; pode ser vazia | `"Beatriz"`, `"1A"`, `""` | Nome, turma, endereço, e-mail |
+| `logico` | Um dos dois valores lógicos | `verdadeiro`, `falso` | "Está matriculada?", "Pagou a cantina?" |
 
-Três detalhes que confundem no começo:
+Repare que `8.0` também é um `real`: o tipo diz que o número pode ter parte fracionária, e não que ela precisa ser diferente de zero.
 
-- **O separador decimal é o ponto**, e não a vírgula: `6.5`, e não `6,5`. A vírgula, na programação, serve para separar coisas (como no `escreva("a", "b")`).
-- **`'A'` e `"A"` são diferentes:** com aspas simples é um `caracter`; com aspas duplas é uma `cadeia` que, por acaso, tem uma letra só.
-- **`"15"` não é número:** entre aspas, `15` é um texto formado pelos caracteres `1` e `5`. Você não consegue fazer contas com ele.
+Três detalhes confundem no começo.
 
-> **Dica:** para escolher o tipo, faça duas perguntas. "Vou fazer conta com isso?" Se não, provavelmente é `cadeia` (o número de telefone, por exemplo, é `cadeia`!). "Pode ter vírgula?" Se sim, é `real`; se nunca, é `inteiro`.
+- **O separador decimal é o ponto.** No código do Portugol Studio, escreve-se `6.5`, e não `6,5`. A vírgula tem outro papel: separa itens, como no `escreva("a", "b")`.
+- **`'A'` e `"A"` são diferentes.** Com aspas simples é um `caracter`; com aspas duplas é uma `cadeia` que, por acaso, tem uma letra só.
+- **`"15"` não é um número.** Entre aspas, `15` é um texto formado pelos caracteres `1` e `5`. Para fazer contas com ele, seria preciso convertê-lo em número, com a biblioteca `Tipos` do capítulo 14.
+
+Os dois tipos numéricos também têm limites. No Portugol Studio, um `inteiro` vai até 2147483647; e um `real` guarda os números com precisão limitada, por isso algumas contas podem sair com uma diferença mínima nas últimas casas decimais. Os programas deste livro ficam longe desses limites.
+
+### Como escolher o tipo
+
+Escolha o tipo pelo significado do dado. Se ele representa uma condição com duas respostas, use `logico`. Se representa um único símbolo, `caracter` pode ser apropriado. Se representa um texto ou um identificador, use `cadeia`. Para quantidades sem parte fracionária, use `inteiro`; para medidas e valores que podem ter parte fracionária, use `real`.
+
+Telefone e CEP são exemplos de identificadores: apesar de conterem dígitos, não representam quantidades, ninguém faz conta com eles, e podem começar com zero. Por isso, normalmente são guardados como `cadeia`.
+
+> **Dica:** a escolha depende do problema. Num programa da cantina, o preço pode ser `real`, e isso basta para os exemplos deste livro. Sistemas de bancos e lojas de verdade tomam outros cuidados com dinheiro, mas esse assunto fica para mais tarde.
 
 ---
 
 ## 3.3 Declarando variáveis e escolhendo nomes
 
-Antes de usar uma gaveta, você precisa criá-la. Isso se chama declarar a variável: escrever o tipo e, depois, o nome.
+Antes de usar uma variável, você precisa criá-la. Isso se chama declarar a variável: escrever o tipo e, depois, o nome.
 
 ```portugol
 programa {
@@ -109,7 +121,7 @@ programa {
 }
 ```
 
-Os dois programas fazem a mesma coisa: criam cinco gavetas vazias. Ainda não aparece nada na tela, porque não há nenhum `escreva`.
+Os dois programas fazem a mesma coisa: declaram cinco variáveis, todas ainda não inicializadas. Não aparece nada na tela, porque não há nenhum `escreva`. Também é possível declarar a variável já com um valor, como em `real nota1 = 6.5`. Isso se chama inicializar na declaração, e a seção 3.4 mostra os detalhes.
 
 ### Regras para os nomes
 
@@ -117,23 +129,19 @@ O nome de uma variável é um identificador. As regras do Portugol Studio são:
 
 | Regra | Válido | Inválido |
 | --- | --- | --- |
-| Começa com letra (ou `_`) | `nota1`, `_total` | `1nota` |
-| Depois, só letras, números e `_` | `nota_final`, `aluno2` | `nota-final`, `nota.final` |
+| Começa com letra ou com `_` | `nota1`, `_total` | `1nota` |
+| Depois, só letras, dígitos e `_` | `nota_final`, `aluno2` | `nota-final`, `nota.final` |
 | Sem espaço | `nomeAluno` | `nome aluno` |
 | Sem acento nem `ç` | `media`, `opcao` | `média`, `opção` |
 | Não pode ser palavra da linguagem | `valor` | `inteiro`, `real`, `programa`, `funcao`, `se` |
 
-Além das regras, há boas práticas:
+O Portugol Studio também diferencia maiúsculas de minúsculas: `nota`, `Nota` e `NOTA` seriam três variáveis diferentes.
 
-- **Nomes que dizem o que guardam.** `nota1` é melhor que `n1`; `anoNascimento` é muito melhor que `x`.
-- **Um padrão só para os nomes compostos**, como você vai ver a seguir.
-- O Portugol Studio diferencia maiúsculas de minúsculas: `nota`, `Nota` e `NOTA` seriam três variáveis diferentes. Escolha um jeito e mantenha.
-
-> **Atenção:** declare cada variável uma vez só. Declarar `real nota1` duas vezes na mesma função é erro: seria como pregar duas etiquetas iguais em gavetas diferentes.
+> **Atenção:** declare cada variável uma vez só. Declarar `real nota1` duas vezes na mesma função é erro: o Portugol Studio avisa que o símbolo "já foi declarado" e indica a linha da primeira declaração.
 
 ### Padrões de nomenclatura
 
-O Caio aprendeu as regras e reescreveu o programa da situação-problema. Agora ele roda, mas a professora Helena franziu a testa ao ler as declarações:
+O Caio aprendeu as regras e reescreveu o programa da situação-problema, já com valores. Agora ele roda, mas a professora Helena franziu a testa ao ler as declarações:
 
 ```portugol
 programa {
@@ -156,15 +164,11 @@ Como o nome não pode ter espaço, quem programa precisa de outro jeito de mostr
 | camelCase | Primeira palavra em minúscula, as outras começando com maiúscula, como as corcovas de um camelo | `anoNascimento` | Variáveis e funções em JavaScript e Java |
 | snake_case | Tudo em minúscula, com `_` entre as palavras, como uma cobra rastejando | `ano_nascimento` | Variáveis e funções em Python |
 | PascalCase | Todas as palavras começando com maiúscula | `AnoNascimento` | Nomes de bibliotecas do Portugol, como `Matematica` (capítulo 14), e de classes em várias linguagens |
-| Maiúsculas com `_` | Tudo em maiúscula, com `_` entre as palavras | `MEDIA_MINIMA` | Constantes, em quase todas as linguagens (seção 3.5) |
+| Maiúsculas com `_` | Tudo em maiúscula, com `_` entre as palavras | `MEDIA_MINIMA` | Constantes, numa convenção comum em várias linguagens (seção 3.5) |
 
-Neste livro, os códigos em Portugol seguem duas regras: variáveis em camelCase (`nota1`, `anoNascimento`, `precoDaCoxinha`) e constantes em maiúsculas com `_` (`MEDIA_MINIMA`). As funções, que chegam no capítulo 15, também usam camelCase. Nos capítulos de JavaScript, o padrão continua o mesmo, porque é a convenção da própria comunidade JavaScript.
+Neste livro, os códigos em Portugol seguem duas regras: variáveis em camelCase (`nota1`, `anoNascimento`, `precoDaCoxinha`) e constantes em maiúsculas com `_` (`MEDIA_MINIMA`). As funções, que chegam no capítulo 15, também usam camelCase, e os capítulos de JavaScript mantêm o mesmo padrão.
 
-Por que vale a pena seguir um padrão, se o Portugol Studio aceita qualquer nome válido?
-
-- **Leitura.** Um programa é lido muito mais vezes do que é escrito. Com um padrão só, o olho reconhece os nomes sem esforço, e o próprio jeito de escrever já informa algo: tudo em maiúscula quer dizer "este valor não muda".
-- **Trabalho em equipe.** Num projeto com várias pessoas, a equipe combina um padrão antes de começar. Se cada um escreve de um jeito, aparecem `notaFinal`, `notafinal` e `nota_final` no mesmo programa, e, como o Portugol diferencia maiúsculas de minúsculas, os dois primeiros já são variáveis diferentes. É um erro difícil de enxergar.
-- **Convenções de cada linguagem.** Cada linguagem tem o seu costume. Em Python, a comunidade usa snake_case; em JavaScript e Java, camelCase. Quem segue o costume da linguagem escreve código que qualquer programador daquela linguagem lê sem estranhar.
+Esses padrões são combinados por comunidades e equipes, e não impostos pela linguagem: o Portugol Studio aceita qualquer nome válido. Seguir um padrão só vale a pena porque facilita a leitura por outras pessoas e por você mesmo, semanas depois. E evita um erro difícil de enxergar: se aparecem `notaFinal` e `notafinal` no mesmo programa, são duas variáveis diferentes.
 
 Veja alguns nomes ruins e uma versão melhor de cada um. Todos os nomes ruins da tabela são válidos: o problema é a leitura, e não o Portugol Studio.
 
@@ -182,7 +186,7 @@ Veja alguns nomes ruins e uma versão melhor de cada um. Todos os nomes ruins da
 
 ---
 
-## 3.4 Atribuição: colocando valores nas gavetas
+## 3.4 Atribuição: colocando valores nas variáveis
 
 Para guardar um valor numa variável, usamos a atribuição, com o sinal `=`:
 
@@ -190,9 +194,22 @@ Para guardar um valor numa variável, usamos a atribuição, com o sinal `=`:
 nomeDaVariavel = valor
 ```
 
-Leia o `=` como "recebe": `nota1 = 6.5` se lê "nota1 recebe 6.5". É o mesmo que a seta `<-` do pseudocódigo do capítulo 1.
+No Portugol Studio, o sinal `=` representa uma atribuição. Leia-o como "recebe": `nota1 = 6.5` se lê "nota1 recebe 6.5". É o mesmo papel da seta `<-` do pseudocódigo do capítulo 1. Primeiro, o programa avalia a expressão do lado direito; depois, guarda o resultado na variável do lado esquerdo.
 
-> **Atenção:** o `=` da programação não é o "igual" da matemática. Na matemática, `x = x + 1` é impossível. Na programação, significa "calcule `x + 1` e guarde o resultado em `x`". O lado direito é calculado primeiro; o resultado vai para a variável do lado esquerdo.
+> **Atenção:** o `=` da atribuição não é o "igual" da matemática. Na matemática, `x = x + 1` é impossível. No Portugol Studio, significa somar 1 ao valor atual de `x` e guardar o resultado novamente em `x`. Para comparar se dois valores são iguais, o Portugol usa outro sinal, o `==`, que você vai usar a partir do capítulo 6.
+
+### Declaração, inicialização e atribuição
+
+Três operações aparecem o tempo todo nos programas, e vale a pena separá-las desde já:
+
+| Operação | Exemplo | O que acontece |
+| --- | --- | --- |
+| Declaração | `inteiro idade` | Cria a variável e define o tipo. Ela ainda não tem valor. |
+| Declaração com inicialização | `inteiro idade = 15` | Cria a variável e já dá o valor inicial. |
+| Atribuição | `idade = 16` | Guarda um valor numa variável que já existe. |
+| Uso do valor | `escreva(idade)` | Consulta o valor guardado, sem mudá-lo. |
+
+As duas primeiras linhas são formas alternativas de criar a mesma variável; num programa, você escolhe uma delas. A primeira atribuição de uma variável declarada sem valor também a inicializa. A ordem importa: uma variável só pode ser usada depois de declarada e de receber um valor.
 
 ### Atribuindo um valor fixo
 
@@ -207,6 +224,8 @@ programa {
 	}
 }
 ```
+
+As duas variáveis são declaradas sem valor e inicializadas nas duas atribuições seguintes.
 
 ### Declarando e atribuindo de uma vez
 
@@ -223,7 +242,7 @@ programa {
 
 ### Atribuindo o valor de outra variável
 
-O lado direito também pode ser outra variável. Nesse caso, o valor é copiado: as duas gavetas passam a ter o mesmo conteúdo, e cada uma continua independente.
+O lado direito também pode ser outra variável. Para os tipos básicos estudados aqui, atribuir o valor de uma variável a outra faz com que ambas tenham o mesmo valor naquele momento. Atribuições posteriores a uma delas não alteram automaticamente a outra.
 
 ```portugol
 programa {
@@ -231,32 +250,57 @@ programa {
 		real notaProva = 7.5
 		real notaRecuperacao
 
-		notaRecuperacao = notaProva   // copia 7.5 para notaRecuperacao
-		notaProva = 4.0               // muda só notaProva
+		// copia 7.5 para notaRecuperacao
+		notaRecuperacao = notaProva
+		// muda só notaProva
+		notaProva = 4.0
 	}
 }
 ```
 
-No fim, `notaProva` vale `4.0` e `notaRecuperacao` continua valendo `7.5`. Mudar uma gaveta não muda a outra.
+Um teste de mesa mostra o estado das duas variáveis depois de cada comando. Nesta tabela, uma célula vazia indica que a variável ainda não foi declarada, e `NI`, que ela foi declarada, mas não inicializada:
+
+| Comando | `notaProva` | `notaRecuperacao` |
+| --- | --- | --- |
+| `real notaProva = 7.5` | 7.5 | |
+| `real notaRecuperacao` | 7.5 | NI |
+| `notaRecuperacao = notaProva` | 7.5 | 7.5 |
+| `notaProva = 4.0` | 4.0 | 7.5 |
+
+No fim, `notaProva` vale `4.0` e `notaRecuperacao` continua valendo `7.5`. A cópia aconteceu na terceira linha, e mudar uma variável depois disso não muda a outra.
 
 ### Tipos combinando
 
-O valor precisa combinar com o tipo da gaveta:
+O valor precisa combinar com o tipo da variável. Quando não combina, o Portugol Studio faz uma de três coisas: aceita, aceita com um aviso (porque converte o valor) ou mostra um erro e não executa o programa. Os resultados abaixo são os do Portugol Studio 2.7.5:
 
-| Atribuição | Funciona? | Por quê |
+| Declaração | Resultado | Por quê |
 | --- | --- | --- |
-| `inteiro idade = 15` | Sim | Número inteiro em gaveta `inteiro`. |
-| `real nota = 8` | Sim | Um inteiro cabe numa gaveta `real`; ela passa a guardar `8.0`. |
-| `inteiro idade = 15.5` | Não como você espera | Um número com parte decimal não cabe inteiro numa gaveta `inteiro`. O Portugol Studio mostra um aviso ("o valor será truncado") e guarda só `15`: a parte decimal é cortada, sem arredondar. |
-| `cadeia turma = 1A` | Não | Faltam as aspas: `"1A"`. |
-| `caracter turno = "M"` | Não | Aspas duplas formam uma `cadeia`; para `caracter` use `'M'`. |
-| `logico pagou = "verdadeiro"` | Não | Com aspas é texto. O valor lógico é `verdadeiro`, sem aspas. |
+| `inteiro idade = 15` | Aceita | Valor inteiro em variável `inteiro`. |
+| `real nota = 8` | Aceita, com aviso | O inteiro `8` é convertido para `real`, e a variável guarda `8.0`. Nada se perde. |
+| `inteiro idade = 15.0` | Aceita, com aviso | `15.0` é um valor `real`. O Portugol Studio avisa que o valor será truncado; aqui o resultado é `15`, mas o certo é escrever `15`. |
+| `inteiro idade = 15.5` | Aceita, com aviso | O valor é truncado: a variável guarda `15`. A parte fracionária é descartada, sem arredondar. |
+| `inteiro idade = "15"` | Erro | Com aspas, `"15"` é uma `cadeia`. |
+| `cadeia turma = 1A` | Erro | Faltam as aspas: `"1A"`. |
+| `caracter turno = "M"` | Erro | Aspas duplas formam uma `cadeia`; para `caracter`, use `'M'`. |
+| `logico pagou = "verdadeiro"` | Erro | Com aspas é texto. O valor lógico é `verdadeiro`, sem aspas. |
+
+Um aviso não impede a execução, mas merece atenção. Os dois avisos da tabela aparecem assim na aba Mensagens, com a crase errada do próprio Portugol Studio:
+
+> O valor da expressão á direita da atribuição será automaticamente convertido de "inteiro" para "real"
+>
+> O valor da expressão á direita da atribuição será truncado
+
+O segundo é o mais traiçoeiro: o programa roda, e uma informação pode sumir sem que ninguém perceba. Evite atribuir um `real` a uma variável `inteiro`. E repare que a conversão muda o valor, não o tipo: depois de `inteiro idade = 15.5`, a variável `idade` continua sendo `inteiro` e guarda `15`.
+
+Já os erros aparecem com uma mensagem como esta, e o programa não começa a executar:
+
+> Tipos incompatíveis! Não é possível atribuir uma expressão do tipo "cadeia" à uma expressão do tipo "inteiro".
 
 ---
 
 ## 3.5 Constantes com const
 
-Alguns valores nunca mudam durante o programa. Na escola da Bia, a média para aprovação é sempre 7.0, e cada bimestre tem sempre 3 provas. Para esses casos existem as constantes: gavetas trancadas com cadeado, cujo valor é definido uma vez e não pode mais ser alterado.
+Alguns valores nunca mudam durante o programa. Na escola da Bia, a média para aprovação é sempre 7.0, e cada bimestre tem sempre 3 provas. Para esses casos existem as constantes: variáveis trancadas com cadeado, cujo valor é definido uma vez e não pode mais ser alterado.
 
 Declara-se uma constante com a palavra `const` antes do tipo, e o valor é obrigatório na declaração:
 
@@ -266,8 +310,10 @@ programa {
 		const real MEDIA_MINIMA = 7.0
 		const inteiro QUANTIDADE_PROVAS = 3
 
-		escreva("Para ser aprovado, é preciso média ", MEDIA_MINIMA, "\n")
-		escreva("O bimestre tem ", QUANTIDADE_PROVAS, " provas\n")
+		escreva("Para ser aprovado, é preciso média ")
+		escreva(MEDIA_MINIMA, "\n")
+		escreva("O bimestre tem ", QUANTIDADE_PROVAS)
+		escreva(" provas\n")
 	}
 }
 ```
@@ -277,13 +323,25 @@ Para ser aprovado, é preciso média 7.0
 O bimestre tem 3 provas
 ```
 
-Por convenção, nomes de constantes são escritos em maiúsculas, com as palavras separadas por `_`. Assim, só de olhar, você sabe que aquele valor não muda.
+Por convenção, nomes de constantes são escritos em maiúsculas, com as palavras separadas por `_`. Assim, só de olhar, você sabe que aquele valor não deve mudar. Mas quem impede a mudança é a palavra `const`, e não as maiúsculas. Este programa roda sem reclamar e mostra `20`:
+
+```portugol
+programa {
+	funcao inicio() {
+		inteiro TOTAL = 10
+		TOTAL = 20
+		escreva(TOTAL)
+	}
+}
+```
+
+Sem `const`, `TOTAL` é uma variável comum, só que com um nome que engana quem lê. Não é um modelo a seguir: no padrão do livro, uma variável vai em camelCase.
 
 Vantagens de usar constantes:
 
 - **Clareza:** `MEDIA_MINIMA` diz o que o número significa; um `7.0` solto no código, não.
 - **Manutenção:** se a escola mudar a média para 6.0, você troca uma linha, e não cada `7.0` espalhado pelo programa.
-- **Segurança:** se, por engano, o código tentar fazer `MEDIA_MINIMA = 5.0`, o Portugol Studio mostra um erro em vez de aceitar.
+- **Segurança:** se, por engano, o código tentar fazer `MEDIA_MINIMA = 5.0`, o Portugol Studio mostra um erro em vez de aceitar: "MEDIA_MINIMA" é uma constante, e portanto, não pode ter seu valor alterado após a inicialização.
 
 > **Curiosidade:** as constantes também podem ser declaradas fora da função `inicio`, logo depois de `programa {`. Assim, elas valem para o programa inteiro. Você vai usar isso quando o programa tiver várias funções, no capítulo 15.
 
@@ -309,7 +367,7 @@ Beatriz
 nome
 ```
 
-A diferença é toda das aspas: `nome` (sem aspas) é a gaveta, e o `escreva` mostra o que está dentro dela; `"nome"` (com aspas) é o texto n-o-m-e.
+A diferença é toda das aspas: `nome` (sem aspas) é a variável, e o `escreva` mostra o valor guardado nela; `"nome"` (com aspas) é o texto n-o-m-e.
 
 Como você viu no capítulo 2, o `escreva` aceita vários itens separados por vírgula. Agora eles podem misturar textos e variáveis:
 
@@ -332,38 +390,61 @@ programa {
 
 		// Ficha
 		escreva("===== FICHA DA ALUNA =====\n")
-		escreva("Nome:       ", nome, "\n")
-		escreva("Turma:      ", turma, " (turno ", turno, ")\n")
-		escreva("Idade:      ", idade, " anos\n")
+		escreva("Nome:        ", nome, "\n")
+		escreva("Turma:       ", turma)
+		escreva(" (turno ", turno, ")\n")
+		escreva("Idade:       ", idade, " anos\n")
 		escreva("Matriculada: ", matriculada, "\n")
-		escreva("Notas:      ", nota1, " | ", nota2, " | ", nota3, "\n")
+		escreva("Notas:       ", nota1, " | ")
+		escreva(nota2, " | ", nota3, "\n")
 	}
 }
 ```
 
 ```saida
 ===== FICHA DA ALUNA =====
-Nome:       Beatriz Souza
-Turma:      1A (turno M)
-Idade:      15 anos
+Nome:        Beatriz Souza
+Turma:       1A (turno M)
+Idade:       15 anos
 Matriculada: verdadeiro
-Notas:      6.5 | 8.0 | 9.5
+Notas:       6.5 | 8.0 | 9.5
 ```
 
-**Explicação linha a linha:**
+O programa tem duas partes: primeiro guarda os dados, depois mostra a ficha. A primeira parte começa pelos dados da aluna:
 
-| Linha | O que faz |
-| --- | --- |
-| `cadeia nome = "Beatriz Souza"` | Cria a gaveta `nome`, do tipo texto, e guarda o nome completo. |
-| `cadeia turma = "1A"` | Turma é `cadeia`, e não número: tem letra, e ninguém faz conta com ela. |
-| `caracter turno = 'M'` | Um único caractere, com aspas simples: `M` de manhã. |
-| `inteiro idade = 15` | Idade em anos completos: número sem vírgula. |
-| `logico matriculada = verdadeiro` | Uma resposta de sim ou não. `verdadeiro` vai sem aspas. |
-| `real nota1 = 6.5` (e as outras) | Notas podem ter parte decimal, então são `real`. Ponto no lugar da vírgula. |
-| `escreva("Nome:       ", nome, "\n")` | Três itens: o rótulo (texto fixo), o valor de `nome` e a quebra de linha. |
-| `escreva("Turma:      ", turma, " (turno ", turno, ")\n")` | Cinco itens, alternando texto e variáveis. Repare nos espaços dentro das aspas: o `escreva` não coloca espaço sozinho entre os itens. |
-| `escreva("Matriculada: ", matriculada, "\n")` | Uma variável `logico` aparece como `verdadeiro` ou `falso`. |
-| `escreva("Notas:      ", nota1, ...)` | `8.0` aparece com `.0`: o Portugol Studio sempre mostra um `real` com parte decimal. |
+```portugol trecho
+		cadeia nome = "Beatriz Souza"
+		cadeia turma = "1A"
+		caracter turno = 'M'
+		inteiro idade = 15
+		logico matriculada = verdadeiro
+```
+
+Cada dado recebeu o tipo que combina com o seu significado. O nome e a turma são do tipo `cadeia`: a turma tem um dígito, mas ninguém faz conta com ela. O turno é um único símbolo, então é `caracter`, com aspas simples. A idade em anos completos é `inteiro`. E a situação da matrícula tem só duas respostas possíveis, por isso é `logico`, com `verdadeiro` sem aspas. Todas as variáveis são declaradas e inicializadas na mesma linha.
+
+As notas podem ter parte fracionária, então são do tipo `real`, escritas com ponto:
+
+```portugol trecho
+		real nota1 = 6.5
+		real nota2 = 8.0
+		real nota3 = 9.5
+```
+
+A segunda parte mostra os valores. Veja as linhas da turma e da matrícula:
+
+```portugol trecho
+		escreva("Turma:       ", turma)
+		escreva(" (turno ", turno, ")\n")
+		escreva("Idade:       ", idade, " anos\n")
+		escreva("Matriculada: ", matriculada, "\n")
+```
+
+Os itens alternam textos fixos e variáveis. O `escreva` não coloca espaço sozinho entre os itens, por isso os espaços estão dentro das aspas: em `" (turno "`, há um espaço antes do parêntese e outro depois da palavra. Os rótulos têm todos a mesma largura, 13 caracteres contando os espaços, e é por isso que os valores começam na mesma coluna. A linha da turma foi dividida em dois `escreva` só para caber na página; como nenhum dos dois tem `\n` no meio, a saída fica numa linha só. A variável `logico` aparece na tela como `verdadeiro`, e o `real` `8.0` aparece com o `.0`.
+
+> **Antes de seguir:**
+>
+> 1. O que apareceria na tela se a linha da turma fosse `escreva("Turma:", turma, "(turno", turno, ")\n")`?
+> 2. Se a declaração da segunda nota fosse `real nota2 = 8`, o que mudaria na saída? E na aba Mensagens?
 
 ### Usando variáveis em contas simples
 
@@ -376,11 +457,19 @@ programa {
 	funcao inicio() {
 		inteiro anoAtual = 2026
 		inteiro anoNascimento = 2011
+		// declarada sem valor: vai receber o resultado
 		inteiro idade
 
+		// o lado direito é calculado primeiro: 15
 		idade = anoAtual - anoNascimento
 
-		escreva("Quem nasceu em ", anoNascimento, " faz ", idade, " anos em ", anoAtual, ".\n")
+		// um comando longo pode continuar na linha
+		// de baixo, depois de uma vírgula
+		escreva(
+			"Quem nasceu em ", anoNascimento,
+			" faz ", idade, " anos em ",
+			anoAtual, ".\n"
+		)
 	}
 }
 ```
@@ -389,15 +478,12 @@ programa {
 Quem nasceu em 2011 faz 15 anos em 2026.
 ```
 
-**Explicação linha a linha:**
+A variável `idade` é declarada sem valor, porque o valor dela ainda vai ser calculado. Na atribuição, o Portugol Studio calcula primeiro `anoAtual - anoNascimento` (2026 − 2011 = 15) e só então guarda o resultado em `idade`. O `escreva` mostra textos e três variáveis na mesma frase. Ele foi escrito em várias linhas para caber na página: o Portugol Studio aceita a quebra depois de uma vírgula ou do parêntese, e a saída continua numa linha só.
 
-| Linha | O que faz |
-| --- | --- |
-| `inteiro anoAtual = 2026` | Ano é número inteiro, e vamos fazer conta com ele. |
-| `inteiro anoNascimento = 2011` | Idem. |
-| `inteiro idade` | Gaveta criada vazia: o valor ainda vai ser calculado. |
-| `idade = anoAtual - anoNascimento` | O lado direito é calculado primeiro (2026 − 2011 = 15) e o resultado vai para `idade`. |
-| `escreva(...)` | Mostra textos e três variáveis na mesma frase. |
+> **Antes de seguir:**
+>
+> 1. O que acontece se a linha `idade = anoAtual - anoNascimento` for apagada?
+> 2. O que o programa mostra se `anoNascimento` começar valendo 2015?
 
 > **Dica:** "faz 15 anos em 2026" está certo, mas a pessoa pode ainda não ter feito aniversário. Para saber a idade exata, o programa precisaria do mês e do dia. Perceber esse tipo de detalhe é abstração (capítulo 1): decidir o que importa para o problema.
 
@@ -405,19 +491,19 @@ Quem nasceu em 2011 faz 15 anos em 2026.
 
 ## 3.7 Tipagem em outras linguagens
 
+Esta seção é um aprofundamento. Ela não é necessária para os próximos capítulos de Portugol, e você vai voltar a essas ideias no capítulo 16, quando começar a programar em JavaScript.
+
 O primo do Caio, aquele que faz faculdade e programa em Python (capítulo 1), viu a ficha da Bia e estranhou:
 
 > — Para que escrever `inteiro`, `real`, `cadeia`? Em Python eu escrevo `idade = 15` e pronto.
 
 A professora Helena aproveitou a deixa:
 
-> — Cada linguagem trata os tipos de um jeito. Duas perguntas ajudam a comparar: quando o tipo é conferido? E o que a linguagem faz quando você mistura tipos diferentes numa conta?
-
-Esta seção é só um primeiro contato com essas ideias. Você vai voltar a elas no capítulo 16, quando começar a programar em JavaScript.
+> — Cada linguagem trata os tipos de um jeito. Duas perguntas ajudam a comparar: quando os tipos são conferidos? E o que a linguagem faz quando você combina valores de tipos diferentes?
 
 ### Estática ou dinâmica
 
-Na tipagem estática, o tipo pertence à variável: ele é definido na declaração e não muda mais. A gaveta `inteiro` aceita só inteiros, do começo ao fim do programa, e o erro de tipo aparece antes de o programa rodar. O Portugol é assim, e também linguagens muito usadas no mercado, como Java e C.
+Em uma linguagem com tipagem estática, os tipos das variáveis e das expressões são analisados antes da execução. No Portugol Studio, uma variável declarada como `inteiro` mantém esse tipo. A linguagem pode permitir certas conversões de valores de outros tipos, como você viu na seção 3.4, mas o tipo declarado não muda, e muitas incompatibilidades são detectadas antes de o programa executar. Java e C também têm tipagem estática.
 
 ```portugol erro
 programa {
@@ -428,9 +514,9 @@ programa {
 }
 ```
 
-O Portugol Studio nem começa a executar: a gaveta é de `inteiro`, e `"quinze"` é uma `cadeia`.
+O Portugol Studio nem começa a executar: a variável é `inteiro`, e `"quinze"` é uma `cadeia`.
 
-Na tipagem dinâmica, o tipo pertence ao valor, e não à variável. A mesma variável pode guardar um número agora e um texto depois, e não se escreve o tipo na declaração. Python e JavaScript são assim. Em Python, o mesmo programa roda sem reclamar:
+Em linguagens com tipagem dinâmica, como Python e JavaScript, o tipo está associado ao valor, e uma mesma variável pode passar a guardar valores de tipos diferentes durante a execução. Em Python, o programa equivalente roda sem reclamar:
 
 ```python
 idade = 15
@@ -444,15 +530,13 @@ print(type(idade))
 <class 'str'>
 ```
 
-O comando `type` mostra o tipo do valor guardado naquele momento: primeiro `int` (inteiro), depois `str` (texto).
+A função `type()` mostra o tipo do valor guardado naquele momento: primeiro `int` (inteiro), depois `str` (texto).
 
-Nenhuma das duas é melhor em tudo. A tipagem estática funciona como uma rede de proteção: muitos erros aparecem antes de o programa rodar. A dinâmica deixa o código mais curto e flexível, mas alguns erros só aparecem durante a execução, às vezes bem longe da linha que os causou.
+Escrever o tipo na declaração não é o que define a tipagem estática: algumas linguagens estáticas descobrem o tipo sozinhas, sem que ele seja escrito. O que importa é quando a conferência acontece. Nenhuma das duas formas é melhor em tudo. A tipagem estática funciona como uma rede de proteção, porque muitos erros aparecem antes de o programa rodar. A dinâmica deixa o código mais curto e flexível, mas alguns erros só aparecem durante a execução, às vezes bem longe da linha que os causou.
 
-### Forte ou fraca
+### Conversões implícitas: forte ou fraca
 
-A segunda pergunta é sobre misturar tipos. Na tipagem chamada forte, a linguagem se recusa a fazer uma conta com tipos que não combinam. Na tipagem chamada fraca, ela converte um dos valores por conta própria e segue em frente.
-
-O exemplo clássico é somar o texto `"5"` com o número `1`. Em Python:
+As linguagens também diferem nas regras para combinar valores de tipos distintos. Algumas operações exigem tipos compatíveis; outras fazem conversões implícitas, isto é, convertem um dos valores sem que o programa peça. O exemplo clássico é somar o texto `"5"` com o número `1`. Em Python:
 
 ```python
 print("5" + 1)
@@ -464,7 +548,7 @@ A execução para, e a mensagem de erro termina assim:
 TypeError: can only concatenate str (not "int") to str
 ```
 
-O Python para o programa com um erro de tipo: ele não sabe se você queria juntar textos ou somar números, então prefere não adivinhar. Por isso costuma ser chamado de linguagem de tipagem forte. Já o JavaScript adivinha:
+No Python, o `+` entre um texto e um número não tem regra de conversão: o resultado é um erro de tipo. Isso não quer dizer que o Python nunca converta nada: `5 + 1.5` dá `6.5`, porque ele converte o inteiro para somar com o número fracionário. No JavaScript, as regras são outras:
 
 ```javascript
 console.log("5" + 1)
@@ -476,16 +560,16 @@ console.log("5" - 1)
 4
 ```
 
-No primeiro caso, o JavaScript transformou o `1` em texto e juntou os dois: `"51"`. No segundo, como `-` só faz sentido com números, ele transformou o `"5"` em número: `4`. Esse comportamento é o motivo de o JavaScript ser chamado de linguagem de tipagem fraca.
+No primeiro caso, o JavaScript converteu o `1` em texto e juntou os dois: o resultado é a cadeia `"51"`. No segundo, como o `-` só trabalha com números, ele converteu o `"5"` em número, e o resultado é o número `4`.
 
-> **Atenção:** os termos forte e fraca são usados de forma pouco rigorosa. Não existe uma definição única, e duas pessoas podem classificar a mesma linguagem de jeitos diferentes. O próprio Portugol, que reclama de tantas misturas, junta texto e número com `+`, como você vai ver no capítulo 4. Estática e dinâmica, por outro lado, têm um sentido bem mais preciso.
+Por causa dessas regras, Python costuma ser descrito como uma linguagem de tipagem forte, e JavaScript, como uma linguagem de tipagem fraca. Esses termos não têm uma definição única, e duas pessoas podem classificar a mesma linguagem de jeitos diferentes. Eles também não significam que uma linguagem nunca faz conversões implícitas, ou que sempre as faz. E essa classificação é independente da outra: Python e JavaScript são as duas dinâmicas. O próprio Portugol, que recusa tantas combinações, junta texto e número com `+`, como você vai ver no capítulo 4.
 
-| Linguagem | Estática ou dinâmica? | Exemplo do que acontece |
+| Linguagem | Quando confere os tipos | Exemplo do que acontece |
 | --- | --- | --- |
-| Portugol | Estática | `inteiro idade = "quinze"` é erro antes de rodar. |
-| Java e C | Estática | O tipo é escrito na declaração, como no Portugol. |
-| Python | Dinâmica (costuma ser chamada de forte) | `"5" + 1` é erro de tipo durante a execução. |
-| JavaScript | Dinâmica (costuma ser chamada de fraca) | `"5" + 1` dá `"51"`, sem aviso. |
+| Portugol | Antes de executar (estática) | `inteiro idade = "quinze"` é erro antes de rodar. |
+| Java e C | Antes de executar (estática) | O tipo da variável fica fixo, como no Portugol. |
+| Python | Durante a execução (dinâmica) | `"5" + 1` é erro de tipo durante a execução. |
+| JavaScript | Durante a execução (dinâmica) | `"5" + 1` dá `"51"`, sem aviso. |
 
 > — Então foi por isso que a senhora começou pelo Portugol? — perguntou a Bia.
 
@@ -495,7 +579,7 @@ No primeiro caso, o JavaScript transformou o `1` em texto e juntou os dois: `"51
 
 ## Testes de mesa
 
-Agora há variáveis, e o teste de mesa volta a ser como o do capítulo 1: uma coluna para cada variável e uma linha para cada comando. Uma célula vazia significa que a variável ainda não recebeu valor; quando uma variável recebe um valor novo, o antigo é riscado da memória (na tabela, ele simplesmente é trocado).
+Agora há variáveis, e o teste de mesa volta a ser como o do capítulo 1: uma coluna para cada variável e uma linha para cada comando, com o estado de todas as variáveis depois daquele comando. A legenda é a mesma da seção 3.4: uma célula vazia indica que a variável ainda não foi declarada, e `NI`, que ela foi declarada, mas não inicializada. Quando uma variável recebe um valor novo, a tabela mostra só o novo valor.
 
 ### Teste 1 – Sequência de atribuições
 
@@ -515,7 +599,7 @@ programa {
 | Passo | Comando | a | b | Saída na tela |
 | --- | --- | --- | --- | --- |
 | 1 | `inteiro a = 4` | 4 | | |
-| 2 | `inteiro b` | 4 | (sem valor) | |
+| 2 | `inteiro b` | 4 | NI | |
 | 3 | `b = a` | 4 | 4 | |
 | 4 | `a = 10` | 10 | 4 | |
 | 5 | `b = b + a` | 10 | 14 | |
@@ -550,9 +634,11 @@ programa {
 | 4 | `nota2 = nota1` | 6.0 | 6.0 | |
 | 5 | `escreva(...)` | 6.0 | 6.0 | `6.0 6.0` |
 
-O 9.0 sumiu! No passo 3, ele foi substituído por 6.0, e não há mais nenhuma gaveta que se lembre dele. A Bia resolveu com uma variável auxiliar, que guarda uma cópia antes de o valor ser perdido. É como trocar o conteúdo de dois copos: você precisa de um terceiro copo vazio.
+O 9.0 se perdeu: no passo 3, ele foi substituído por 6.0, e nenhuma outra variável tinha uma cópia dele. A Bia resolveu com uma variável auxiliar, que guarda uma cópia antes de o valor ser substituído. É como trocar o conteúdo de dois copos: você precisa de um terceiro copo.
 
-![Figura 3.3 – A troca com um terceiro copo: a ordem dos três passos é o que salva o 9.0.](figuras/cap03-troca-copos.svg)
+![Figura 3.3 – A troca com um terceiro copo. Cada seta é uma cópia do valor, e a ordem dos três passos é o que salva o 9.0.](figuras/cap03-troca-copos.svg)
+
+Na figura, como nos programas, cada seta copia um valor: a variável de origem continua com o que tinha até receber outro valor.
 
 ```portugol
 programa {
@@ -561,75 +647,125 @@ programa {
 		real nota2 = 6.0
 		real aux
 
-		aux = nota1     // guarda o 9.0 num lugar seguro
-		nota1 = nota2   // agora pode sobrescrever nota1
+		aux = nota1     // guarda uma cópia do 9.0
+		nota1 = nota2   // agora pode substituir nota1
 		nota2 = aux     // e recuperar o 9.0
 		escreva(nota1, " ", nota2, "\n")
 	}
 }
 ```
 
-| Passo | Comando | nota1 | nota2 | aux | Saída na tela |
+| Passo | Comando | nota1 | nota2 | aux | Saída |
 | --- | --- | --- | --- | --- | --- |
 | 1 | `real nota1 = 9.0` | 9.0 | | | |
 | 2 | `real nota2 = 6.0` | 9.0 | 6.0 | | |
-| 3 | `real aux` | 9.0 | 6.0 | (sem valor) | |
+| 3 | `real aux` | 9.0 | 6.0 | NI | |
 | 4 | `aux = nota1` | 9.0 | 6.0 | 9.0 | |
 | 5 | `nota1 = nota2` | 6.0 | 6.0 | 9.0 | |
 | 6 | `nota2 = aux` | 6.0 | 9.0 | 9.0 | |
 | 7 | `escreva(...)` | 6.0 | 9.0 | 9.0 | `6.0 9.0` |
 
-Agora sim: as notas foram trocadas. A troca com auxiliar é uma das técnicas mais usadas da programação. Ela volta nos problemas de olimpíada deste capítulo e, mais tarde, na ordenação de vetores.
+Agora sim: as notas foram trocadas. A troca com auxiliar é uma das técnicas mais usadas da programação. Ela volta nos problemas do Treino olímpico deste capítulo e, mais tarde, na ordenação de vetores.
 
 ---
 
 ## Erros comuns
 
-O programa do Caio da situação-problema tinha três erros. Eles e mais alguns:
+Os erros deste capítulo são de três espécies. Alguns impedem a execução: o Portugol Studio mostra uma mensagem na aba Mensagens e nem começa. Outros geram só um aviso: o programa roda, mas algo pode ter mudado sem você perceber. E há os que o Portugol Studio não vê, porque o programa está correto para ele: a saída é que sai diferente do esperado.
+
+Comece pelo programa do Caio da situação-problema. Com as três linhas, o Portugol Studio mostra uma única mensagem, sobre a vírgula da linha 4, e para ali. Corrigida essa linha, aparecem as mensagens da linha 3. Veja esse caso isolado:
+
+```portugol erro numerado
+programa {
+	funcao inicio() {
+		nome da aluna = "Beatriz"
+	}
+}
+```
+
+Ao executar, o Portugol Studio mostra cinco mensagens, todas da linha 3. Entre elas:
+
+```saida
+A variável "nome" não foi declarada neste escopo.
+A variável "da" não foi declarada neste escopo.
+A variável "aluna" não foi declarada neste escopo.
+```
+
+As outras duas dizem que uma expressão "não faz sentido se estiver sozinha no código". As mensagens parecem estranhas, mas contam o que aconteceu. O espaço separa as palavras, então o Portugol Studio leu três nomes soltos, `nome`, `da` e `aluna`, e não encontrou nenhuma variável com esses nomes. A expressão "neste escopo" quer dizer "neste trecho do programa": o nome precisa ter sido declarado num lugar que esse trecho enxerga. O capítulo 15 explica o escopo em detalhes. A correção junta as palavras e declara a variável com o tipo:
+
+```portugol
+programa {
+	funcao inicio() {
+		cadeia nomeDaAluna = "Beatriz"
+	}
+}
+```
+
+### Erros que impedem a execução
 
 **1. Nome de variável com espaço.**
-`nome da aluna = "Beatriz"`. O Portugol Studio lê `nome`, depois `da`, depois `aluna`, e não entende nada.
+`nome da aluna = "Beatriz"`. É o caso que você acabou de ver.
 **Como corrigir:** junte as palavras em camelCase: `nomeDaAluna`.
 
 **2. Usar a variável sem declará-la.**
-Mesmo com o nome certo, `nomeDaAluna = "Beatriz"` sozinho é erro: a gaveta não foi criada.
+Mesmo com o nome certo, `nomeDaAluna = "Beatriz"` sozinho é erro: a variável não foi criada. A mensagem é a mesma do caso anterior: `A variável "nomeDaAluna" não foi declarada neste escopo.`
 **Como corrigir:** declare antes, com o tipo: `cadeia nomeDaAluna = "Beatriz"`.
 
 **3. Usar uma variável que ainda não recebeu valor.**
-`inteiro total` seguido de `escreva(total)`. O Portugol Studio não executa e avisa: "A variável \"total\" não foi inicializada".
+`inteiro total` seguido de `escreva(total)`. O Portugol Studio não executa, e a mensagem começa assim: `A variável "total" não foi inicializada. Você deve inicializar a variável antes de poder utilizá-la no programa.`
 **Como corrigir:** dê um valor à variável (na declaração ou numa atribuição) antes de usá-la.
 
 **4. Vírgula no lugar do ponto decimal.**
-`nota1 = 6,5`. Para o Portugol Studio, a vírgula separa coisas: ele entende "6" e depois um "5" sobrando.
+`nota1 = 6,5`. Para o Portugol Studio, a vírgula separa itens, e um `5` solto depois dela não faz sentido.
 **Como corrigir:** `nota1 = 6.5`.
 
-**5. Colocar aspas no nome da variável.**
-`escreva("nome")` mostra a palavra `nome`, e não `Beatriz`.
-**Como corrigir:** variável vai sem aspas: `escreva(nome)`. Texto fixo vai com aspas.
+**5. Tipo errado para o valor.**
+`caracter turma = "1A"`, `cadeia idade = 15`, `inteiro idade = "15"`. A mensagem começa com `Tipos incompatíveis!`.
+**Como corrigir:** `"1A"` tem dois caracteres, então é `cadeia`; idade é número, então é `inteiro`, sem aspas.
 
-**6. Tipo errado para o valor.**
-`inteiro altura = 1.65`, `caracter turma = "1A"`, `cadeia idade = 15`. O primeiro é o mais traiçoeiro: o programa roda, só com um aviso, e a altura vira `1`.
-**Como corrigir:** altura tem vírgula, então é `real`; `"1A"` tem dois caracteres, então é `cadeia`; idade é número, então é `inteiro` (e sem aspas).
-
-**7. Esquecer os espaços entre os itens do escreva.**
-`escreva("Idade:", idade, "anos")` mostra `Idade:15anos`.
-**Como corrigir:** coloque os espaços dentro das aspas: `escreva("Idade: ", idade, " anos")`.
-
-**8. Trocar dois valores sem auxiliar.**
-É o erro do Teste 2: `a = b` seguido de `b = a` deixa as duas variáveis com o mesmo valor.
-**Como corrigir:** use uma terceira variável: `aux = a`, `a = b`, `b = aux`.
-
-**9. Tentar mudar uma constante.**
+**6. Tentar mudar uma constante.**
 `MEDIA_MINIMA = 6.0` mais abaixo no código dá erro.
 **Como corrigir:** se o valor precisa mudar durante o programa, ele é uma variável, e não uma constante. Se ele mudou só porque a regra da escola mudou, altere o valor na declaração da constante.
 
-**10. Escrever acento em nome de variável.**
+**7. Escrever acento em nome de variável.**
 `real média`.
-**Como corrigir:** `real media`. Acento só dentro das aspas.
+**Como corrigir:** `real media`. Não use acentos nem `ç` em identificadores. Textos entre aspas e comentários podem ter acentos à vontade.
 
-**11. Escrever o mesmo nome de dois jeitos.**
-`real notaFinal = 8.0` e, mais abaixo, `escreva(notafinal)`. Para o Portugol Studio, são nomes diferentes, e ele avisa: "A variável \"notafinal\" não foi declarada neste escopo".
+**8. Escrever o mesmo nome de dois jeitos.**
+`real notaFinal = 8.0` e, mais abaixo, `escreva(notafinal)`. Para o Portugol Studio, são nomes diferentes, e ele avisa: `A variável "notafinal" não foi declarada neste escopo.`
 **Como corrigir:** siga um padrão só (neste livro, camelCase) e copie o nome exatamente como foi declarado.
+
+### Avisos
+
+**9. Guardar um real numa variável inteiro.**
+`inteiro altura = 1.65`. O programa roda, só com o aviso de que o valor será truncado, e a altura vira `1`.
+**Como corrigir:** altura pode ter parte fracionária, então é `real`.
+
+### Erros na saída ou na lógica
+
+**10. Colocar aspas no nome da variável.**
+`escreva("nome")` mostra a palavra `nome`, e não `Beatriz`.
+**Como corrigir:** variável vai sem aspas: `escreva(nome)`. Texto fixo vai com aspas.
+
+**11. Esquecer os espaços entre os itens do escreva.**
+`escreva("Idade:", idade, "anos")` mostra `Idade:15anos`.
+**Como corrigir:** coloque os espaços dentro das aspas: `escreva("Idade: ", idade, " anos")`.
+
+**12. Trocar dois valores com duas atribuições.**
+É o erro do Teste 2. Estas duas linhas deixam as duas variáveis com o mesmo valor:
+
+```text
+a = b
+b = a
+```
+
+**Como corrigir:** use uma terceira variável e três atribuições, nesta ordem:
+
+```text
+aux = a
+a = b
+b = aux
+```
 
 ---
 
@@ -655,43 +791,67 @@ Duas perguntas para guiar: no comando `z = x`, quanto vale `x`, 1 ou 2? E o `esc
 
 ## Exercícios sugeridos
 
+Nos exercícios deste capítulo, os valores das variáveis são escritos no próprio código: a leitura pelo teclado só aparece no capítulo 5.
+
 ### Fixação
 
-**Exercício 3.1** Para cada dado, escolha o tipo mais adequado (`inteiro`, `real`, `caracter`, `cadeia` ou `logico`) e justifique:
+**Exercício 3.1** Para cada dado, escolha o tipo mais adequado (`inteiro`, `real`, `caracter`, `cadeia` ou `logico`) e justifique pelo significado do dado:
 
 a) quantidade de alunos da turma
+
 b) preço de um salgado
+
 c) nome da escola
+
 d) a resposta para "o aluno é bolsista?"
+
 e) número de telefone com DDD
+
 f) tamanho de uma camiseta (P, M ou G)
+
 g) temperatura da cidade
+
 h) CEP
 
 **Exercício 3.2** Quais destes nomes de variável são válidos no Portugol Studio? Para os inválidos, explique o problema e sugira um nome válido.
 
 a) `notaFinal`
+
 b) `2nota`
+
 c) `nota final`
+
 d) `média`
+
 e) `nota_2`
+
 f) `real`
+
 g) `totalDeGols`
+
 h) `preço-lanche`
 
-**Exercício 3.3** Encontre o erro em cada declaração e corrija:
+i) `_contador`
+
+**Exercício 3.3** Analise cada declaração. Diga se ela é válida, se pode produzir um aviso ou uma conversão indesejada, ou se contém um erro que impede a execução. Quando necessário, reescreva a declaração com o tipo e a forma de escrever o valor mais adequados ao dado.
 
 a) `inteiro idade = 15.0`
+
 b) `cadeia turma = 1A`
+
 c) `real altura = 1,72`
+
 d) `caracter conceito = "B"`
+
 e) `logico aprovado = "falso"`
+
+f) `real media = 7`
 
 **Exercício 3.4** Explique a diferença entre `escreva(turma)` e `escreva("turma")`. O que cada um mostra se `turma` guarda `"1A"`?
 
 ### Aplicação
 
-**Exercício 3.5** Faça um programa que declare variáveis para o seu nome, sua idade, sua altura e a resposta para "gosta de jogos?", atribua valores a elas e mostre tudo numa ficha, uma informação por linha.
+**Exercício 3.5** Faça um programa que declare variáveis para o seu nome, sua idade, sua altura e a resposta para "gosta de jogos?", atribua valores a elas no próprio código e mostre tudo numa ficha, uma informação por linha.
 
 **Exercício 3.6** A cantina quer um programa com as informações de um produto. Declare variáveis para o nome (`"Coxinha"`), o preço (`5.50`), o código do produto (`17`) e se ele está disponível (`verdadeiro`), e mostre:
 
@@ -701,9 +861,17 @@ Preço: R$ 5.5
 Disponível: verdadeiro
 ```
 
-**Exercício 3.7** Faça um programa com duas constantes, `NOME_ESCOLA` e `ANO_LETIVO`, e mostre a frase `Bem-vindo à <nome da escola>! Ano letivo de <ano>.` usando as constantes.
+O preço aparece como `5.5`: para o Portugol Studio, `5.50` e `5.5` são o mesmo número, e ele não mostra o zero do fim. Mostrar sempre duas casas decimais não é exigido neste capítulo.
 
-**Exercício 3.8** Adapte o Exemplo 3.2 para mostrar também quantos anos faltam para você completar 18 anos. Use uma terceira variável, `faltam`, e uma subtração.
+**Exercício 3.7** Faça um programa com duas constantes, `NOME_ESCOLA` e `ANO_LETIVO`, e mostre uma frase neste modelo:
+
+```text
+Bem-vindo à <nome da escola>! Ano letivo de <ano>.
+```
+
+Os trechos entre `< >` não são impressos: eles marcam o lugar dos valores das constantes. Escolha você o nome da escola e o ano.
+
+**Exercício 3.8** Adapte o Exemplo 3.2 para uma pessoa que completará menos de 18 anos no ano atual. Acrescente uma variável chamada `faltam` e, usando uma subtração, mostre quantos anos faltam para o ano em que ela completará 18 anos. Use apenas o ano de nascimento e o ano atual, como no exemplo original.
 
 **Exercício 3.9** Faça o teste de mesa do programa abaixo e escreva a saída.
 
@@ -733,7 +901,9 @@ b = a - b
 a = a - b
 ```
 
-**Exercício 3.13** O programa abaixo deveria mostrar `Bia tem 15 anos e média 8.0`, mas tem quatro erros. Encontre-os e corrija.
+Esta técnica funciona para os valores apresentados. A soma intermediária, porém, pode ultrapassar o limite de um `inteiro`, e o que acontece nesse caso depende da linguagem e do ambiente. Em programas comuns, prefira a troca com auxiliar, que é mais clara.
+
+**Exercício 3.13** O programa abaixo deveria exibir `Bia tem 15 anos e média 8.0`, mas contém problemas de sintaxe, de tipos e de formatação da saída. Identifique e corrija todos eles, mantendo os dados apresentados.
 
 ```portugol erro
 programa {
@@ -757,15 +927,18 @@ programa {
 		inteiro Vendidas = 25
 		inteiro x
 		x = q1 - Vendidas
-		escreva(P, ": restam ", x, " unidades (mínimo ", minimo, ")\n")
+		escreva(P, ": restam ", x, " unidades")
+		escreva(" (mínimo ", minimo, ")\n")
 	}
 }
 ```
 
-**Exercício 3.15** Sem executar, diga o que acontece em cada caso, em Python e em JavaScript. Depois, use as respostas para explicar a diferença entre tipagem forte e fraca.
+**Exercício 3.15** Este exercício é sobre a seção 3.7, de aprofundamento. Sem executar, indique o que acontece em cada situação no Python e no JavaScript. Nos itens a e b, explique as diferenças nas regras de conversão implícita de tipos. No item c, explique a relação do comportamento com a tipagem dinâmica. Ao final, relacione os dois primeiros itens ao uso informal dos termos tipagem forte e tipagem fraca.
 
 a) `"10" + 5`
+
 b) `"10" - 5`
+
 c) guardar `3` numa variável e, na linha seguinte, guardar `"três"` na mesma variável
 
 ---
@@ -789,7 +962,7 @@ No ensaio da apresentação de fim de ano, a professora Helena guardou a posiç�
 | 2 | `esquerda = "Ana"`, `direita = "Ana"` | `Ana Ana` |
 | 3 | `esquerda = "Davi"`, `direita = "Eva"` | `Eva Davi` |
 
-> **Dica:** o exemplo 2 parece bobo, mas é um "caso de borda": a troca precisa funcionar mesmo quando os dois valores são iguais.
+> **Dica:** o exemplo 2 pode parecer trivial, mas é um "caso de borda": a troca precisa funcionar mesmo quando os dois valores são iguais.
 
 ### Problema 2 – Rodízio das cadeiras
 
@@ -798,12 +971,13 @@ Na aula de Educação Física, três alunos estão sentados em três cadeiras, g
 - **Tarefa:** fazer o rodízio nas variáveis e mostrar quem ficou em cada cadeira.
 - **Entrada:** não há leitura. O programa começa com `cadeia c1`, `cadeia c2` e `cadeia c3` com os nomes do exemplo.
 - **Saída:** uma linha com os valores de `c1`, `c2` e `c3` depois do rodízio, separados por um espaço, terminada com quebra de linha.
-- **Restrições:** os nomes têm de 1 a 20 letras, sem espaço; use no máximo uma variável auxiliar.
+- **Restrições:** os nomes têm de 1 a 20 letras, sem espaço; use no máximo uma variável auxiliar; o rodízio precisa mudar os valores das variáveis (não vale só mudar a ordem no `escreva`).
 
 | Exemplo | Entrada (valores iniciais) | Saída |
 | --- | --- | --- |
 | 1 | `c1 = "Ana"`, `c2 = "Bia"`, `c3 = "Caio"` | `Bia Caio Ana` |
 | 2 | `c1 = "X"`, `c2 = "Y"`, `c3 = "Z"` | `Y Z X` |
+| 3 | `c1 = "Ana"`, `c2 = "Bia"`, `c3 = "Ana"` | `Bia Ana Ana` |
 
 > **Dica:** qual valor seria perdido primeiro? Guarde só ele na auxiliar.
 
@@ -811,14 +985,14 @@ Na aula de Educação Física, três alunos estão sentados em três cadeiras, g
 
 ## Resumo do capítulo
 
-- Uma variável é uma gaveta da memória com nome, tipo e valor. Ela guarda só o último valor recebido.
-- Os tipos básicos são `inteiro`, `real` (ponto decimal), `caracter` (aspas simples, um caractere), `cadeia` (aspas duplas, texto) e `logico` (`verdadeiro` ou `falso`).
-- **Declarar** é criar a gaveta: tipo seguido do nome. Variáveis do mesmo tipo podem ser declaradas juntas, separadas por vírgula.
-- Nomes começam com letra, não têm espaço nem acento, não podem ser palavras da linguagem e devem dizer o que guardam.
-- Os padrões de nomenclatura mais comuns são camelCase, snake_case, PascalCase e maiúsculas com `_`. Neste livro, variáveis usam camelCase e constantes usam maiúsculas com `_`. Seguir um padrão só facilita a leitura e o trabalho em equipe.
-- **Atribuição** (`=`, lido "recebe") calcula o lado direito e guarda o resultado na variável da esquerda. Atribuir uma variável a outra copia o valor.
-- **Constantes** (`const`) têm valor fixo, definido na declaração, e por convenção são escritas em MAIÚSCULAS.
-- No `escreva`, variáveis vão sem aspas e podem ser misturadas com textos, separadas por vírgula. Os espaços entre os itens precisam estar dentro das aspas.
-- Para trocar os valores de duas variáveis, use uma variável auxiliar.
-- Na tipagem estática (Portugol, Java, C), o tipo pertence à variável e é conferido antes de rodar; na dinâmica (Python, JavaScript), pertence ao valor e pode mudar. Forte e fraca dizem se a linguagem recusa ou converte misturas como `"5" + 1`, mas são termos pouco rigorosos.
-- No teste de mesa, uma coluna por variável e uma linha por comando mostram a memória mudando passo a passo.
+- Uma variável tem um nome e, no Portugol Studio, um tipo; o valor dela pode mudar durante a execução. Ela guarda só o último valor recebido. A analogia da gaveta ajuda a acompanhar esse estado.
+- Os tipos básicos são `inteiro`, `real` (pode ter parte fracionária; escreve-se com ponto), `caracter` (um caractere, entre aspas simples), `cadeia` (sequência de caracteres, entre aspas duplas) e `logico` (`verdadeiro` ou `falso`). O tipo se escolhe pelo significado do dado: telefone e CEP, por exemplo, são `cadeia`.
+- Declarar é criar a variável (tipo seguido do nome); inicializar é dar o primeiro valor, na declaração ou numa atribuição; atribuir é guardar um valor numa variável que já existe. Uma variável não inicializada não pode ser usada, e isso é diferente de valer `0`, `falso` ou `""`.
+- Identificadores começam com letra ou `_`, seguidos de letras, dígitos ou `_`; não têm espaço nem acento e não podem ser palavras da linguagem. Maiúsculas e minúsculas fazem diferença.
+- Neste livro, variáveis usam camelCase e constantes usam maiúsculas com `_`. Essa é uma convenção de nomenclatura: quem impede a mudança de uma constante é a palavra `const`.
+- A atribuição (`=`, lida "recebe") calcula o lado direito e guarda o resultado na variável da esquerda. Para os tipos básicos, atribuir uma variável a outra copia o valor naquele momento.
+- Quando o valor não combina com o tipo, o Portugol Studio aceita com aviso (como `real nota = 8` ou `inteiro idade = 15.5`, que é truncado para `15`) ou mostra um erro e não executa (como `inteiro idade = "15"`).
+- No `escreva`, variáveis vão sem aspas e podem ser misturadas com textos, separadas por vírgula. O `escreva` não coloca espaços entre os itens.
+- No teste de mesa, uma coluna por variável e uma linha por comando mostram o estado do programa passo a passo. Variável não declarada e variável não inicializada são situações diferentes.
+- Para trocar os valores de duas variáveis, a técnica recomendada é a variável auxiliar.
+- Na tipagem estática (Portugol, Java, C), os tipos são conferidos antes da execução e o tipo da variável não muda; na dinâmica (Python, JavaScript), o tipo está no valor. As regras de conversão implícita são outra questão: forte e fraca são termos informais para descrevê-las.
