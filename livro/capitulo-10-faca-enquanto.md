@@ -91,7 +91,7 @@ programa {
 
 Com as entradas `75`, `-2` e `7.5`:
 
-```text
+```saida
 Nota (0 a 10): 75
 Nota inválida! Digite de novo.
 Nota (0 a 10): -2
@@ -147,7 +147,7 @@ programa {
 }
 ```
 
-```text
+```saida
 faca-enquanto: 10
 ```
 
@@ -214,7 +214,7 @@ programa {
 
 Uma sessão com as entradas `1`, `8`, `1`, `75`, `6`, `2`, `0`:
 
-```text
+```saida
 
 === SISTEMA DE NOTAS - TURMA 1A ===
 1 - Lançar nota
@@ -406,45 +406,45 @@ programa {
 
 ### Fixação
 
-**1.** Quantas vezes o bloco é executado?
+**Exercício 10.1** Quantas vezes o bloco é executado?
 
 a) `x = 1` e `faca { x++ } enquanto (x < 5)`
 b) `x = 10` e `faca { x++ } enquanto (x < 5)`
 c) `x = 10` e `enquanto (x < 5) { x++ }`
 
-**2.** Escreva a condição de dado inválido para:
+**Exercício 10.2** Escreva a condição de dado inválido para:
 
 a) mês de 1 a 12
 b) letra do turno `M`, `T` ou `N`
 c) quantidade de pizzas entre 1 e 20
 d) senha com exatamente 4 dígitos (de 1000 a 9999)
 
-**3.** Diga se é melhor usar `enquanto` ou `faca-enquanto`, e por quê:
+**Exercício 10.3** Diga se é melhor usar `enquanto` ou `faca-enquanto`, e por quê:
 
 a) mostrar o menu de um jogo
 b) somar as compras de um cliente, que pode não ter comprado nada
 c) pedir a idade até ela ser válida
 d) ler médias até o sentinela -1
 
-**4.** O que está errado neste trecho? `faca { leia(opcao) } enquanto (opcao < 0 ou opcao > 3);`
+**Exercício 10.4** O que está errado neste trecho? `faca { leia(opcao) } enquanto (opcao < 0 ou opcao > 3);`
 
 ### Aplicação
 
-**5.** Faça um programa que peça a idade de um aluno e repita a pergunta enquanto a idade estiver fora do intervalo de 5 a 100. No fim, mostre a idade aceita.
+**Exercício 10.5** Faça um programa que peça a idade de um aluno e repita a pergunta enquanto a idade estiver fora do intervalo de 5 a 100. No fim, mostre a idade aceita.
 
-**6.** Faça um programa com menu repetido: 1 – somar dois números, 2 – multiplicar dois números, 0 – sair. Cada operação lê os dois números e mostra o resultado.
+**Exercício 10.6** Faça um programa com menu repetido: 1 – somar dois números, 2 – multiplicar dois números, 0 – sair. Cada operação lê os dois números e mostra o resultado.
 
-**7.** Faça um jogo de adivinhação: o número secreto é 42 (fixo no código). O usuário tenta até acertar; a cada erro, o programa diz `Mais alto` ou `Mais baixo`. No fim, mostre em quantas tentativas ele acertou.
+**Exercício 10.7** Faça um jogo de adivinhação: o número secreto é 42 (fixo no código). O usuário tenta até acertar; a cada erro, o programa diz `Mais alto` ou `Mais baixo`. No fim, mostre em quantas tentativas ele acertou.
 
-**8.** Faça um programa que leia o número de alunos de uma turma (validado entre 1 e 50) e, em seguida, leia a nota de cada aluno (cada nota validada entre 0 e 10). Mostre a média da turma.
+**Exercício 10.8** Faça um programa que leia o número de alunos de uma turma (validado entre 1 e 50) e, em seguida, leia a nota de cada aluno (cada nota validada entre 0 e 10). Mostre a média da turma.
 
-**9.** Faça um programa que pergunte `Deseja calcular outra média? (S/N)` ao final de cada cálculo de média de duas notas e só pare quando o usuário responder `N`. Aceite também `s` e `n` minúsculos.
+**Exercício 10.9** Faça um programa que pergunte `Deseja calcular outra média? (S/N)` ao final de cada cálculo de média de duas notas e só pare quando o usuário responder `N`. Aceite também `s` e `n` minúsculos.
 
 ### Desafio
 
-**10.** Reescreva o Exemplo 10.1 usando apenas `enquanto` (sem `faca`), sem repetir o `escreva` do pedido da nota. Dica: use uma flag `logico notaValida` que começa falsa.
+**Exercício 10.10** Reescreva o Exemplo 10.1 usando apenas `enquanto` (sem `faca`), sem repetir o `escreva` do pedido da nota. Dica: use uma flag `logico notaValida` que começa falsa.
 
-**11.** O Caio fez a validação da resposta abaixo e o programa nunca termina, qualquer que seja a letra digitada. Faça a tabela-verdade da condição para as entradas `S`, `N` e `X` e corrija.
+**Exercício 10.11** O Caio fez a validação da resposta abaixo e o programa nunca termina, qualquer que seja a letra digitada. Faça a tabela-verdade da condição para as entradas `S`, `N` e `X` e corrija.
 
 ```portugol infinito
 programa {
@@ -457,9 +457,9 @@ programa {
 }
 ```
 
-**12.** Faça um programa de "caixa da cantina" com menu: 1 – registrar venda (lê o valor, validado como maior que 0), 2 – ver total e número de vendas, 3 – desfazer a última venda, 0 – fechar o caixa (mostra o resumo final). Pense: que informação você precisa guardar para conseguir desfazer a última venda?
+**Exercício 10.12** Faça um programa de "caixa da cantina" com menu: 1 – registrar venda (lê o valor, validado como maior que 0), 2 – ver total e número de vendas, 3 – desfazer a última venda, 0 – fechar o caixa (mostra o resumo final). Pense: que informação você precisa guardar para conseguir desfazer a última venda?
 
-**13.** Um número é palíndromo quando se lê igual de trás para frente (121, 4554, 7). Faça um programa que leia um inteiro positivo (validado) e diga se ele é palíndromo. Dica: monte o número invertido com o truque `n % 10` e `n / 10` do capítulo 9 e compare com o original.
+**Exercício 10.13** Um número é palíndromo quando se lê igual de trás para frente (121, 4554, 7). Faça um programa que leia um inteiro positivo (validado) e diga se ele é palíndromo. Dica: monte o número invertido com o truque `n % 10` e `n / 10` do capítulo 9 e compare com o original.
 
 ---
 

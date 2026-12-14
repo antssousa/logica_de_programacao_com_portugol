@@ -71,7 +71,7 @@ programa {
 }
 ```
 
-```text
+```saida
 Caio, 3º bimestre: 7.0
 Davi, 1º bimestre: 7.0
 Caio, 1º bimestre (corrigida): 6.0
@@ -132,7 +132,7 @@ programa {
 
 Com as notas da tabela da situação-problema, o boletim fica:
 
-```text
+```saida
 Aluno	1º	2º	3º	4º	Média
 Bia	8.0	9.0	7.5	9.5	8.5
 Caio	5.0	6.5	7.0	8.0	6.625
@@ -147,7 +147,7 @@ Davi	7.0	7.0	8.0	6.0	7.0
 | `para (inteiro a = 0; a < ALUNOS; a++)` | Laço de fora: uma volta por aluno (linha). |
 | `para (inteiro b = 0; b < BIMESTRES; b++)` | Laço de dentro: uma volta por bimestre (coluna). |
 | `leia(notas[a][b])` | Preenche a matriz na ordem de leitura de um texto: linha 0 inteira, depois linha 1... |
-| `soma = 0.0` | Dentro do laço de fora, antes do de dentro: cada aluno começa sua soma do zero (o mesmo cuidado do exercício 12 do capítulo 11). |
+| `soma = 0.0` | Dentro do laço de fora, antes do de dentro: cada aluno começa sua soma do zero (o mesmo cuidado do Exercício 11.12). |
 | `escreva(soma / BIMESTRES, "\n")` | Depois do laço de dentro: a média da linha, e a quebra de linha do boletim. |
 | Os `"\t"` | Tabulações (capítulo 2) alinham as colunas do boletim. |
 
@@ -184,7 +184,7 @@ programa {
 }
 ```
 
-```text
+```saida
 Média da turma no 1º bimestre: 6.666666666666667
 Média da turma no 2º bimestre: 7.5
 Média da turma no 3º bimestre: 7.5
@@ -244,7 +244,7 @@ programa {
 }
 ```
 
-```text
+```saida
 Fileira 1: X X L L X X  (2 livres)
 Fileira 2: L X X X X L  (2 livres)
 Fileira 3: L L L X L L  (5 livres)
@@ -368,7 +368,7 @@ programa {
 
 ### Fixação
 
-**1.** Considere `inteiro m[3][3] = {{1, 2, 3}, {4, 5, 6}, {7, 8, 9}}`. Diga o valor de:
+**Exercício 13.1** Considere `inteiro m[3][3] = {{1, 2, 3}, {4, 5, 6}, {7, 8, 9}}`. Diga o valor de:
 
 a) `m[0][0]`
 b) `m[2][1]`
@@ -376,38 +376,38 @@ c) `m[1][2]`
 d) `m[1][1] + m[2][2]`
 e) `m[3][0]`
 
-**2.** Para a matriz do exercício 1, liste os elementos:
+**Exercício 13.2** Para a matriz do Exercício 13.1, liste os elementos:
 
 a) da linha 1;
 b) da coluna 2;
 c) da diagonal principal;
 d) da diagonal secundária.
 
-**3.** Quantos elementos tem uma matriz declarada como `real temperaturas[7][24]`? O que cada linha e cada coluna poderiam representar?
+**Exercício 13.3** Quantos elementos tem uma matriz declarada como `real temperaturas[7][24]`? O que cada linha e cada coluna poderiam representar?
 
-**4.** Escreva a declaração com inicialização de uma matriz 2 × 3 de caracteres com a primeira linha `'a'`, `'b'`, `'c'` e a segunda `'d'`, `'e'`, `'f'`.
+**Exercício 13.4** Escreva a declaração com inicialização de uma matriz 2 × 3 de caracteres com a primeira linha `'a'`, `'b'`, `'c'` e a segunda `'d'`, `'e'`, `'f'`.
 
 ### Aplicação
 
-**5.** Faça um programa que leia uma matriz 3 × 3 de inteiros e mostre a soma de todos os elementos e o maior elemento.
+**Exercício 13.5** Faça um programa que leia uma matriz 3 × 3 de inteiros e mostre a soma de todos os elementos e o maior elemento.
 
-**6.** Faça um programa que leia uma matriz 4 × 4 e mostre a soma da diagonal principal e a da diagonal secundária.
+**Exercício 13.6** Faça um programa que leia uma matriz 4 × 4 e mostre a soma da diagonal principal e a da diagonal secundária.
 
-**7.** Uma loja registra as vendas de 3 vendedores (linhas) nos 5 dias úteis (colunas). Faça um programa que leia a matriz e mostre o total de cada vendedor e o total de cada dia.
+**Exercício 13.7** Uma loja registra as vendas de 3 vendedores (linhas) nos 5 dias úteis (colunas). Faça um programa que leia a matriz e mostre o total de cada vendedor e o total de cada dia.
 
-**8.** Faça um programa que crie a matriz identidade 5 × 5 (1 na diagonal principal, 0 no resto) e a mostre.
+**Exercício 13.8** Faça um programa que crie a matriz identidade 5 × 5 (1 na diagonal principal, 0 no resto) e a mostre.
 
-**9.** Faça um programa que leia uma matriz 3 × 4 e mostre quantos elementos são negativos e em que posições (linha e coluna, começando em 1) eles estão.
+**Exercício 13.9** Faça um programa que leia uma matriz 3 × 4 e mostre quantos elementos são negativos e em que posições (linha e coluna, começando em 1) eles estão.
 
 ### Desafio
 
-**10.** Faça um programa que leia uma matriz 4 × 4 e diga se ela é simétrica, isto é, se `m[i][j] == m[j][i]` para todos os `i` e `j`.
+**Exercício 13.10** Faça um programa que leia uma matriz 4 × 4 e diga se ela é simétrica, isto é, se `m[i][j] == m[j][i]` para todos os `i` e `j`.
 
-**11.** No teatro do Exemplo 13.4, faça um programa que leia uma fileira e uma poltrona (numeradas a partir de 1) e reserve a poltrona: se estiver livre, marque com `'X'` e mostre o mapa atualizado; se estiver ocupada, avise. Valide a fileira e a poltrona.
+**Exercício 13.11** No teatro do Exemplo 13.4, faça um programa que leia uma fileira e uma poltrona (numeradas a partir de 1) e reserve a poltrona: se estiver livre, marque com `'X'` e mostre o mapa atualizado; se estiver ocupada, avise. Valide a fileira e a poltrona.
 
-**12.** O jogo da velha pode ser representado por uma matriz 3 × 3 de caracteres (`'X'`, `'O'` ou `'.'` para vazio). Faça um programa que leia um tabuleiro (9 caracteres, linha por linha) e diga se o `X` venceu (três `X` numa linha, coluna ou diagonal).
+**Exercício 13.12** O jogo da velha pode ser representado por uma matriz 3 × 3 de caracteres (`'X'`, `'O'` ou `'.'` para vazio). Faça um programa que leia um tabuleiro (9 caracteres, linha por linha) e diga se o `X` venceu (três `X` numa linha, coluna ou diagonal).
 
-**13.** Faça um programa que leia uma matriz 3 × 4 com as notas do boletim e mostre, para cada bimestre, o nome do aluno com a maior nota (use o vetor `nomes` paralelo às linhas, como no Exemplo 13.2).
+**Exercício 13.13** Faça um programa que leia uma matriz 3 × 4 com as notas do boletim e mostre, para cada bimestre, o nome do aluno com a maior nota (use o vetor `nomes` paralelo às linhas, como no Exemplo 13.2).
 
 ---
 

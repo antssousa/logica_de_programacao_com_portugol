@@ -13,24 +13,24 @@
 
 `b = a` não copia o array: dá um segundo nome ao mesmo array. Já `y = x` copia o número. É a mesma regra das funções: números são copiados, arrays são compartilhados. Para copiar um array de verdade, use `const b = [...a]` (o `...` "espalha" os elementos de `a` dentro de um array novo).
 
-**1.**
+**Exercício 18.1**
 
 a) `const v = [3, 1, 4, 1, 5]`
 b) `console.log(v[2])`
 c) `for (const x of v) { console.log(x) }`
 
-**2.**
+**Exercício 18.2**
 
 a) 3
 b) `undefined`
 c) 30
 d) `"10-20-30"`
 
-**3.** `const quadrado = (n) => n * n`
+**Exercício 18.3** `const quadrado = (n) => n * n`
 
-**4.** A saída é `2 3 5 0 0`. A primeira chamada acrescenta um 0 e devolve 2; a segunda acrescenta outro e devolve 3. Como o array é compartilhado, `lista` termina com `[5, 0, 0]`.
+**Exercício 18.4** A saída é `2 3 5 0 0`. A primeira chamada acrescenta um 0 e devolve 2; a segunda acrescenta outro e devolve 3. Como o array é compartilhado, `lista` termina com `[5, 0, 0]`.
 
-**5.**
+**Exercício 18.5**
 
 ```javascript
 const nomes = []
@@ -48,7 +48,7 @@ for (let i = nomes.length - 1; i >= 0; i--) {
 
 Com `Ana`, `Bia`, `Caio` e `fim`, a saída é `Total: 3`, `Caio`, `Bia` e `Ana`.
 
-**6.**
+**Exercício 18.6**
 
 ```javascript
 function maior(v) {
@@ -66,7 +66,7 @@ console.log(maior([7, 2, 9, 4]))
 
 A saída é `9`. Comentário: começar com `m = v[0]`, e não com `m = 0`, faz a função funcionar também com números negativos, como no capítulo 12.
 
-**7.**
+**Exercício 18.7**
 
 ```javascript
 function contar(v, x) {
@@ -84,7 +84,7 @@ console.log(contar([3, 1, 4, 1, 5], 1))
 
 A saída é `2`.
 
-**8.**
+**Exercício 18.8**
 
 ```javascript
 const notas = [
@@ -108,7 +108,7 @@ for (let i = 0; i < notas.length; i++) {
 
 A saída é `Aluno 1 média 8`, `Aluno 2 média 5` e `Aluno 3 média 9`. Comentário: `m[i]` é a linha inteira, um array comum, então pode ser percorrido com `for...of`. No Portugol, `m[1]` sozinho era erro.
 
-**9.**
+**Exercício 18.9**
 
 ```javascript
 function ordenarPar(a, b) {
@@ -130,7 +130,7 @@ console.log(ordenarTres(9, 2, 5).join(" "))
 
 A saída é `2 5 9`. Comentário: é exatamente a sequência de trocas do Problema 3 do capítulo 15; só muda o jeito de "trocar".
 
-**10.**
+**Exercício 18.10**
 
 ```javascript
 const N = Number(prompt())
@@ -148,7 +148,7 @@ console.log(invertida.join(" "))
 
 Com 4, 10, 20, 30 e 40, a saída é `40 30 20 10`.
 
-**11.**
+**Exercício 18.11**
 
 ```javascript
 const N = Number(prompt())
@@ -189,7 +189,7 @@ console.log(magico ? "S" : "N")
 
 Com o exemplo 1 do capítulo 13, a saída é `S`; com o exemplo 2, `N`.
 
-**12.**
+**Exercício 18.12**
 
 ```javascript
 function ehPrimo(n) {
@@ -219,7 +219,7 @@ if (!achou) {
 
 Com 20, a saída é `3 5`, `5 7`, `11 13` e `17 19`; com 4, `nenhum`. Comentário: em JavaScript, um `return` dentro do `for` é permitido e encerra a função na hora, como no Portugol.
 
-**13.** `v = new Array(...)` faz o parâmetro `v` apontar para um array novo; o array de quem chamou não é tocado. É diferente de alterar os elementos do array recebido. Correção:
+**Exercício 18.13** `v = new Array(...)` faz o parâmetro `v` apontar para um array novo; o array de quem chamou não é tocado. É diferente de alterar os elementos do array recebido. Correção:
 
 ```javascript
 function zerarTudo(v) {

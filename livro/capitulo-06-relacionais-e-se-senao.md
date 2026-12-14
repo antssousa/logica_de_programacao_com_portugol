@@ -66,7 +66,7 @@ programa {
 }
 ```
 
-```text
+```saida
 Aprovado? verdadeiro
 Média é 10? falso
 ```
@@ -148,7 +148,7 @@ programa {
 
 Com média `4.0`:
 
-```text
+```saida
 Média do aluno: 4.0
 Atenção: média muito baixa!
 Procure a coordenação.
@@ -157,7 +157,7 @@ Fim do boletim.
 
 Com média `8.0`:
 
-```text
+```saida
 Média do aluno: 8.0
 Fim do boletim.
 ```
@@ -233,7 +233,7 @@ programa {
 
 Com `Bia`, `6.5`, `8.0`, `9.5`:
 
-```text
+```saida
 Nome: Bia
 Notas (uma por linha): 6.5
 8.0
@@ -244,7 +244,7 @@ Situação: APROVADO
 
 Com `Caio`, `5.0`, `6.0`, `7.0`:
 
-```text
+```saida
 Nome: Caio
 Notas (uma por linha): 5.0
 6.0
@@ -483,7 +483,7 @@ Dica: depois do primeiro `se`, o valor de `x` pode ter mudado.
 
 ### Fixação
 
-**1.** Com `a = 4`, `b = 7` e `c = 4`, diga se cada expressão vale `verdadeiro` ou `falso`:
+**Exercício 6.1** Com `a = 4`, `b = 7` e `c = 4`, diga se cada expressão vale `verdadeiro` ou `falso`:
 
 a) `a < b`
 b) `a == c`
@@ -494,7 +494,7 @@ f) `a + c > b`
 g) `b % 2 == 1`
 h) `a * 2 == b + 1`
 
-**2.** Traduza cada frase para uma expressão relacional:
+**Exercício 6.2** Traduza cada frase para uma expressão relacional:
 
 a) a idade é pelo menos 16
 b) a nota é menor que 5
@@ -503,7 +503,7 @@ d) a turma é `"1A"`
 e) o total passou de 100
 f) o número é par
 
-**3.** Para o programa abaixo, diga o que aparece na tela para cada entrada:
+**Exercício 6.3** Para o programa abaixo, diga o que aparece na tela para cada entrada:
 
 a) `12`
 b) `18`
@@ -523,25 +523,25 @@ programa {
 }
 ```
 
-**4.** Explique a diferença entre `nota = 10` e `nota == 10`. Em que situação cada um é usado?
+**Exercício 6.4** Explique a diferença entre `nota = 10` e `nota == 10`. Em que situação cada um é usado?
 
 ### Aplicação
 
-**5.** Faça um programa que leia um número inteiro e diga se ele é par ou ímpar.
+**Exercício 6.5** Faça um programa que leia um número inteiro e diga se ele é par ou ímpar.
 
-**6.** Faça um programa que leia a idade de uma pessoa e diga se ela pode ou não pode tirar a carteira de motorista (idade mínima: 18 anos).
+**Exercício 6.6** Faça um programa que leia a idade de uma pessoa e diga se ela pode ou não pode tirar a carteira de motorista (idade mínima: 18 anos).
 
-**7.** A cantina dá 10% de desconto em compras acima de R$ 30.00. Faça um programa que leia o valor da compra e mostre o valor a pagar.
+**Exercício 6.7** A cantina dá 10% de desconto em compras acima de R$ 30.00. Faça um programa que leia o valor da compra e mostre o valor a pagar.
 
-**8.** Faça um programa que leia a quantidade de faltas de um aluno e o total de aulas do bimestre, e diga se ele está com frequência suficiente (pelo menos 75% de presença) ou insuficiente.
+**Exercício 6.8** Faça um programa que leia a quantidade de faltas de um aluno e o total de aulas do bimestre, e diga se ele está com frequência suficiente (pelo menos 75% de presença) ou insuficiente.
 
-**9.** Faça um programa que leia a senha digitada pelo usuário e mostre `Acesso liberado` se ela for igual a `"ifpi2026"`, ou `Senha incorreta`, caso contrário.
+**Exercício 6.9** Faça um programa que leia a senha digitada pelo usuário e mostre `Acesso liberado` se ela for igual a `"ifpi2026"`, ou `Senha incorreta`, caso contrário.
 
 ### Desafio
 
-**10.** Faça um programa que leia três números inteiros e mostre o maior deles. Use só `se ... senao` simples (sem colocar um `se` dentro de outro). Dica: use a técnica do Exemplo 6.3 duas vezes, com uma variável `maior`.
+**Exercício 6.10** Faça um programa que leia três números inteiros e mostre o maior deles. Use só `se ... senao` simples (sem colocar um `se` dentro de outro). Dica: use a técnica do Exemplo 6.3 duas vezes, com uma variável `maior`.
 
-**11.** O programa do Caio deve mostrar `Recuperação` ou `Aprovado` e, em seguida, `Boletim emitido` para todos. A Bia olhou a indentação e disse: "`Boletim emitido` só aparece para quem foi aprovado". Faça o teste de mesa com média 8.0 e depois com média 5.0 (trocando o valor na primeira linha), diga quem tem razão e reescreva o programa com chaves.
+**Exercício 6.11** O programa do Caio deve mostrar `Recuperação` ou `Aprovado` e, em seguida, `Boletim emitido` para todos. A Bia olhou a indentação e disse: "`Boletim emitido` só aparece para quem foi aprovado". Faça o teste de mesa com média 8.0 e depois com média 5.0 (trocando o valor na primeira linha), diga quem tem razão e reescreva o programa com chaves.
 
 ```portugol
 programa {
@@ -556,9 +556,9 @@ programa {
 }
 ```
 
-**12.** Melhore o programa de troco da cantina (exercício 8 do capítulo 5): se o dinheiro entregue for menor que o total, mostre `Dinheiro insuficiente. Faltam R$ X`; caso contrário, mostre o troco.
+**Exercício 6.12** Melhore o programa de troco da cantina (Exercício 5.8): se o dinheiro entregue for menor que o total, mostre `Dinheiro insuficiente. Faltam R$ X`; caso contrário, mostre o troco.
 
-**13.** Uma forma de arredondar uma divisão inteira para cima sem usar decisões é somar 7 antes de dividir por 8: `(alunos + 7) / 8`. Reescreva o cálculo do número de pizzas do exercício 6 do capítulo 4 sem esse truque, usando `/`, `%` e um `se`. Faça o teste de mesa com 30 e com 32 alunos.
+**Exercício 6.13** Uma forma de arredondar uma divisão inteira para cima sem usar decisões é somar 7 antes de dividir por 8: `(alunos + 7) / 8`. Reescreva o cálculo do número de pizzas do Exercício 4.6 sem esse truque, usando `/`, `%` e um `se`. Faça o teste de mesa com 30 e com 32 alunos.
 
 ---
 

@@ -11,21 +11,21 @@
 
 É o triângulo de asteriscos "de cabeça para baixo". Para um N qualquer, o total é N + (N − 1) + ... + 1 = N × (N + 1) / 2, a fórmula de Gauss do capítulo 9.
 
-**1.**
+**Exercício 11.1**
 
 a) `para (inteiro i = 1; i <= 100; i++)`
 b) `para (inteiro i = 100; i >= 1; i--)`
 c) `para (inteiro i = 0; i <= 30; i += 3)`
 d) `para (inteiro i = 1; i <= 256; i = i * 2)`
 
-**2.**
+**Exercício 11.2**
 
 a) 20
 b) 11
 c) 5 (10, 8, 6, 4, 2)
 d) 0
 
-**3.**
+**Exercício 11.3**
 
 ```portugol
 programa {
@@ -39,12 +39,12 @@ programa {
 
 Saída: `20 15 10 5 0`.
 
-**4.**
+**Exercício 11.4**
 
 a) 6 vezes
 b) 6 × 8 = 48 vezes
 
-**5.**
+**Exercício 11.5**
 
 ```portugol
 programa {
@@ -62,7 +62,7 @@ programa {
 
 Saída: `Soma dos ímpares: 2500`. Comentário: com passo 2 a partir de 1, o laço só visita ímpares, e nem é preciso testar `% 2`.
 
-**6.**
+**Exercício 11.6**
 
 ```portugol
 programa {
@@ -81,7 +81,7 @@ programa {
 }
 ```
 
-**7.**
+**Exercício 11.7**
 
 ```portugol
 programa {
@@ -102,7 +102,7 @@ programa {
 
 Comentário: o laço começa em 2 porque multiplicar por 1 não muda nada. Para N = 0 e N = 1, o laço não executa, e o resultado é 1, que é o correto (0! = 1 por definição). Cuidado: o tipo `inteiro` só guarda até 2147483647, e 13! já passa disso. O resultado sai errado, sem nenhum aviso.
 
-**8.**
+**Exercício 11.8**
 
 ```portugol
 programa {
@@ -136,7 +136,7 @@ programa {
 
 Comentário: digitar tudo duas vezes é tedioso e arriscado (e se o usuário errar na segunda vez?). O problema é que, com uma variável `nota` só, cada valor novo apaga o anterior. Guardar todos os valores para usá-los depois é exatamente o que os vetores fazem.
 
-**9.**
+**Exercício 11.9**
 
 ```portugol
 programa {
@@ -166,7 +166,7 @@ programa {
 
 Comentário: uma forma mais curta do Exemplo 11.4: o `dia == 1 ou ...` faz a primeira temperatura entrar nos dois. Graças ao curto-circuito (capítulo 7), na primeira volta a comparação nem é feita.
 
-**10.**
+**Exercício 11.10**
 
 ```portugol
 programa {
@@ -185,7 +185,7 @@ programa {
 }
 ```
 
-**11.**
+**Exercício 11.11**
 
 ```portugol
 programa {
@@ -200,7 +200,7 @@ programa {
 }
 ```
 
-**12.**
+**Exercício 11.12**
 
 ```portugol
 programa {
@@ -240,7 +240,7 @@ programa {
 
 Comentário: o `soma = 0.0` fica dentro do laço de fora, mas antes do de dentro: cada aluno começa sua soma do zero. É o erro comum 2 do capítulo 9 ao contrário: aqui, zerar dentro do laço de fora é exatamente o que se quer.
 
-**13.**
+**Exercício 11.13**
 
 ```portugol
 programa {

@@ -31,7 +31,7 @@ programa {
 
 O programa rodou sem nenhum erro. A saída:
 
-```text
+```saida
 Média da Bia: 18.0
 ```
 
@@ -81,7 +81,7 @@ programa {
 }
 ```
 
-```text
+```saida
 Cada pessoa come 3 fatias.
 Sobra(m) 1 fatia(s).
 ```
@@ -174,7 +174,7 @@ programa {
 }
 ```
 
-```text
+```saida
 Sem parênteses: 18.0
 Com parênteses: 8.0
 ```
@@ -241,7 +241,7 @@ programa {
 }
 ```
 
-```text
+```saida
 Gols da Bia: 2
 Pontos do time: 6
 ```
@@ -268,7 +268,7 @@ programa {
 }
 ```
 
-```text
+```saida
 Beatriz Souza
 ```
 
@@ -290,7 +290,7 @@ programa {
 }
 ```
 
-```text
+```saida
 Turma 1A: 35 alunos
 ```
 
@@ -333,7 +333,7 @@ programa {
 }
 ```
 
-```text
+```saida
 3725 segundos = 1h 2min 5s
 ```
 
@@ -483,7 +483,7 @@ Pergunta extra: o que muda em `r3` se a linha for `r3 = (a + b) / 2.0`?
 
 ### Fixação
 
-**1.** Calcule o valor de cada expressão, considerando que todos os números sem ponto são `inteiro`:
+**Exercício 4.1** Calcule o valor de cada expressão, considerando que todos os números sem ponto são `inteiro`:
 
 a) `17 / 5`
 b) `17 % 5`
@@ -494,7 +494,7 @@ f) `100 % 10`
 g) `9 / 2 * 2`
 h) `9 * 2 / 2`
 
-**2.** Calcule, mostrando a ordem das operações:
+**Exercício 4.2** Calcule, mostrando a ordem das operações:
 
 a) `3 + 4 * 2`
 b) `(3 + 4) * 2`
@@ -503,7 +503,7 @@ d) `20 / (4 / 2)`
 e) `10 - 2 - 3`
 f) `10 - (2 - 3)`
 
-**3.** Reescreva cada linha usando um atalho (`++`, `--`, `+=`, `-=`, `*=`, `/=`):
+**Exercício 4.3** Reescreva cada linha usando um atalho (`++`, `--`, `+=`, `-=`, `*=`, `/=`):
 
 a) `pontos = pontos + 10`
 b) `vidas = vidas - 1`
@@ -511,7 +511,7 @@ c) `saldo = saldo - 25`
 d) `nivel = nivel + 1`
 e) `bonus = bonus * 3`
 
-**4.** Diga o que é mostrado em cada `escreva`:
+**Exercício 4.4** Diga o que é mostrado em cada `escreva`:
 
 a) `escreva("2" + "2")`
 b) `escreva(2 + 2)`
@@ -520,21 +520,21 @@ d) `escreva("Soma: " + (2 + 2))`
 
 ### Aplicação
 
-**5.** Faça um programa que calcule e mostre a média ponderada da Bia, com nota1 = 6.0 (peso 2) e nota2 = 9.0 (peso 3). A fórmula é `(nota1 * 2 + nota2 * 3) / 5`. Confira: o resultado deve ser 7.8.
+**Exercício 4.5** Faça um programa que calcule e mostre a média ponderada da Bia, com nota1 = 6.0 (peso 2) e nota2 = 9.0 (peso 3). A fórmula é `(nota1 * 2 + nota2 * 3) / 5`. Confira: o resultado deve ser 7.8.
 
-**6.** Uma pizza tem 8 fatias. Faça um programa que, para 30 alunos, mostre quantas pizzas inteiras são necessárias para que cada aluno coma 1 fatia e quantas fatias vão sobrar. (Dica: pense primeiro em quantas pizzas completas os 30 alunos consomem e quantas fatias ficam faltando.)
+**Exercício 4.6** Uma pizza tem 8 fatias. Faça um programa que, para 30 alunos, mostre quantas pizzas inteiras são necessárias para que cada aluno coma 1 fatia e quantas fatias vão sobrar. (Dica: pense primeiro em quantas pizzas completas os 30 alunos consomem e quantas fatias ficam faltando.)
 
-**7.** Faça um programa que calcule o preço final de um tênis de R$ 250.00 com 15% de desconto, mostrando o valor do desconto e o preço final.
+**Exercício 4.7** Faça um programa que calcule o preço final de um tênis de R$ 250.00 com 15% de desconto, mostrando o valor do desconto e o preço final.
 
-**8.** Faça um programa que guarde um número de três dígitos (por exemplo, 472) e mostre cada dígito separado: `Centena: 4`, `Dezena: 7`, `Unidade: 2`. Use apenas `/` e `%`.
+**Exercício 4.8** Faça um programa que guarde um número de três dígitos (por exemplo, 472) e mostre cada dígito separado: `Centena: 4`, `Dezena: 7`, `Unidade: 2`. Use apenas `/` e `%`.
 
-**9.** Faça um programa que monte, numa variável `cadeia`, a frase `Bia tirou 8 na prova de Lógica` a partir das variáveis `nome = "Bia"`, `nota = 8` e `disciplina = "Lógica"`, usando concatenação com `+`. Depois, mostre a variável.
+**Exercício 4.9** Faça um programa que monte, numa variável `cadeia`, a frase `Bia tirou 8 na prova de Lógica` a partir das variáveis `nome = "Bia"`, `nota = 8` e `disciplina = "Lógica"`, usando concatenação com `+`. Depois, mostre a variável.
 
 ### Desafio
 
-**10.** Converta 1000 dias em anos, semanas e dias, considerando que todo ano tem 365 dias. Faça o teste de mesa e confira com a "conta de volta".
+**Exercício 4.10** Converta 1000 dias em anos, semanas e dias, considerando que todo ano tem 365 dias. Faça o teste de mesa e confira com a "conta de volta".
 
-**11.** O Caio fez um programa para converter graus Celsius em Fahrenheit e testou com 25 °C. Esperava 77, mas o programa mostrou 57. Encontre o erro, explique-o usando a precedência e corrija.
+**Exercício 4.11** O Caio fez um programa para converter graus Celsius em Fahrenheit e testou com 25 °C. Esperava 77, mas o programa mostrou 57. Encontre o erro, explique-o usando a precedência e corrija.
 
 ```portugol
 programa {
@@ -549,7 +549,7 @@ programa {
 
 > **Dica:** faça a conta à mão primeiro: 25 °C deveria dar quanto? Depois, faça o teste de mesa da expressão, uma operação por passo.
 
-**12.** Sem executar, descubra o valor final de `x`:
+**Exercício 4.12** Sem executar, descubra o valor final de `x`:
 
 ```portugol
 programa {
@@ -563,7 +563,7 @@ programa {
 }
 ```
 
-**13.** O número de um ônibus escolar tem 4 dígitos. Faça um programa que calcule a soma dos dígitos de um número de 4 dígitos (por exemplo, 2026 → 2 + 0 + 2 + 6 = 10), usando só `/`, `%` e variáveis.
+**Exercício 4.13** O número de um ônibus escolar tem 4 dígitos. Faça um programa que calcule a soma dos dígitos de um número de 4 dígitos (por exemplo, 2026 → 2 + 0 + 2 + 6 = 10), usando só `/`, `%` e variáveis.
 
 ---
 

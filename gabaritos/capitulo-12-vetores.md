@@ -11,7 +11,7 @@
 
 O laço vai só até a metade porque cada volta troca dois elementos, um do começo e um do fim. Se fosse até o fim, a segunda metade das trocas "desfaria" a primeira, e o vetor voltaria ao original. O elemento do meio (o 3) fica onde está. As três linhas com `aux` são a troca com variável auxiliar do capítulo 3.
 
-**1.**
+**Exercício 12.1**
 
 a) 4
 b) 42
@@ -19,13 +19,13 @@ c) 31
 d) `v[4]` = 23
 e) não existe: erro de execução (índices de 0 a 5)
 
-**2.**
+**Exercício 12.2**
 
 a) `real medias[35]`
 b) `cadeia meses[12] = {"janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho", "agosto", "setembro", "outubro", "novembro", "dezembro"}`
 c) `real temperaturas[7]`
 
-**3.** Saída: `1 2 4 8 16`. Cada posição é o dobro da anterior.
+**Exercício 12.3** Saída: `1 2 4 8 16`. Cada posição é o dobro da anterior.
 
 | i | v[i - 1] | v[i] = v[i - 1] * 2 |
 | --- | --- | --- |
@@ -34,9 +34,9 @@ c) `real temperaturas[7]`
 | 3 | 4 | 8 |
 | 4 | 8 | 16 |
 
-**4.** `contagem[11]` tem índices de 0 a 10, então `i <= 10` visita exatamente todos. `notas[10]` tem índices de 0 a 9; com `i <= 10`, a última volta tentaria `notas[10]`, que não existe. Para esse vetor, o certo é `i < 10`.
+**Exercício 12.4** `contagem[11]` tem índices de 0 a 10, então `i <= 10` visita exatamente todos. `notas[10]` tem índices de 0 a 9; com `i <= 10`, a última volta tentaria `notas[10]`, que não existe. Para esse vetor, o certo é `i < 10`.
 
-**5.**
+**Exercício 12.5**
 
 ```portugol
 programa {
@@ -71,7 +71,7 @@ programa {
 
 Comentário: repare na diferença entre "números pares" (`v[i] % 2 == 0`, olha o valor) e "índices pares" (`i += 2`, olha a posição).
 
-**6.**
+**Exercício 12.6**
 
 ```portugol
 programa {
@@ -100,7 +100,7 @@ programa {
 
 Comentário: a soma pode ser feita no mesmo laço da leitura. O que não pode é a comparação com a média, que só existe depois de ler tudo.
 
-**7.**
+**Exercício 12.7**
 
 ```portugol
 programa {
@@ -134,7 +134,7 @@ programa {
 }
 ```
 
-**8.**
+**Exercício 12.8**
 
 ```portugol
 programa {
@@ -162,7 +162,7 @@ programa {
 }
 ```
 
-**9.**
+**Exercício 12.9**
 
 ```portugol
 programa {
@@ -184,7 +184,7 @@ programa {
 
 Comentário: o vetor não muda; só a ordem em que é percorrido. O laço começa no último índice (`N - 1`) e desce até 0.
 
-**10.**
+**Exercício 12.10**
 
 ```portugol
 programa {
@@ -219,7 +219,7 @@ programa {
 
 Comentário: cada número é contado só na sua primeira aparição. O laço de dentro olha só as posições anteriores a `i` (`j < i`). Laços aninhados (capítulo 11) com vetores são muito comuns.
 
-**11.**
+**Exercício 12.11**
 
 ```portugol
 programa {
@@ -251,7 +251,7 @@ programa {
 
 Comentário: o vetor tem 7 posições para que o índice seja a própria face (1 a 6); a posição 0 fica sem uso. É um desperdício pequeno que deixa o código mais simples. A alternativa seria `faces[6]` com `faces[resultado - 1]++`.
 
-**12.**
+**Exercício 12.12**
 
 ```portugol
 programa {
@@ -277,7 +277,7 @@ programa {
 }
 ```
 
-**13.**
+**Exercício 12.13**
 
 ```portugol
 programa {

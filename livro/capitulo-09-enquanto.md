@@ -86,7 +86,7 @@ programa {
 }
 ```
 
-```text
+```saida
 5... 4... 3... 2... 1... Fogo!
 ```
 
@@ -145,7 +145,7 @@ programa {
 
 Com as notas `8.0`, `6.5`, `9.0`, `7.0` e `5.5`:
 
-```text
+```saida
 Nota do aluno 1: 8.0
 Nota do aluno 2: 6.5
 Nota do aluno 3: 9.0
@@ -211,7 +211,7 @@ programa {
 
 Com as médias `8.0`, `6.0`, `7.0` e depois `-1`:
 
-```text
+```saida
 Média do aluno (-1 para encerrar): 8.0
 Média do aluno (-1 para encerrar): 6.0
 Média do aluno (-1 para encerrar): 7.0
@@ -276,7 +276,7 @@ programa {
 
 Com as velocidades `45`, `72`, `58`, `110`, `61` e `0`:
 
-```text
+```saida
 Carros: 5
 Multados: 3
 Atenção: houve infração gravíssima!
@@ -499,14 +499,14 @@ programa {
 
 ### Fixação
 
-**1.** Quantas vezes o bloco de cada laço é executado? Considere que o bloco tem só `i++` (ou `i--`, no item d).
+**Exercício 9.1** Quantas vezes o bloco de cada laço é executado? Considere que o bloco tem só `i++` (ou `i--`, no item d).
 
 a) `i = 0` e `enquanto (i < 10)`
 b) `i = 1` e `enquanto (i <= 10)`
 c) `i = 10` e `enquanto (i < 10)`
 d) `i = 10` e `enquanto (i > 0)`, com `i--`
 
-**2.** Diga se cada variável é contador, acumulador ou flag:
+**Exercício 9.2** Diga se cada variável é contador, acumulador ou flag:
 
 a) `totalPago = totalPago + preco`
 b) `aprovados++`
@@ -514,7 +514,7 @@ c) `encontrou = verdadeiro`
 d) `pontos = pontos + 3`
 e) `voltas = voltas + 1`
 
-**3.** Faça o teste de mesa e diga a saída:
+**Exercício 9.3** Faça o teste de mesa e diga a saída:
 
 ```portugol
 programa {
@@ -529,7 +529,7 @@ programa {
 }
 ```
 
-**4.** O programa abaixo deveria mostrar os números de 1 a 5, mas nunca termina. Encontre o erro sem executar.
+**Exercício 9.4** O programa abaixo deveria mostrar os números de 1 a 5, mas nunca termina. Encontre o erro sem executar.
 
 ```portugol infinito
 programa {
@@ -545,25 +545,25 @@ programa {
 
 ### Aplicação
 
-**5.** Faça um programa que mostre a tabuada de um número lido do teclado, de 1 a 10, no formato `7 x 3 = 21`.
+**Exercício 9.5** Faça um programa que mostre a tabuada de um número lido do teclado, de 1 a 10, no formato `7 x 3 = 21`.
 
-**6.** Faça um programa que leia números inteiros até o usuário digitar `0` e mostre quantos eram pares e quantos eram ímpares (o 0 não conta).
+**Exercício 9.6** Faça um programa que leia números inteiros até o usuário digitar `0` e mostre quantos eram pares e quantos eram ímpares (o 0 não conta).
 
-**7.** A cantina quer fechar o caixa do dia. Faça um programa que leia o valor de cada venda (sentinela: `0`) e mostre o total vendido, o número de vendas e o valor médio por venda.
+**Exercício 9.7** A cantina quer fechar o caixa do dia. Faça um programa que leia o valor de cada venda (sentinela: `0`) e mostre o total vendido, o número de vendas e o valor médio por venda.
 
-**8.** Faça um programa que leia as médias dos alunos (sentinela: `-1`) e mostre quantos foram aprovados (média ≥ 7), quantos ficaram em recuperação (≥ 5 e < 7) e quantos foram reprovados.
+**Exercício 9.8** Faça um programa que leia as médias dos alunos (sentinela: `-1`) e mostre quantos foram aprovados (média ≥ 7), quantos ficaram em recuperação (≥ 5 e < 7) e quantos foram reprovados.
 
-**9.** Faça um programa que leia um número inteiro positivo N e mostre a soma de todos os números de 1 a N. Para N = 100, o resultado é 5050.
+**Exercício 9.9** Faça um programa que leia um número inteiro positivo N e mostre a soma de todos os números de 1 a N. Para N = 100, o resultado é 5050.
 
 ### Desafio
 
-**10.** Faça um programa que leia as notas de uma prova (sentinela: `-1`) e mostre a maior nota digitada. Dica: guarde a primeira nota como "maior até agora" e compare as seguintes com ela, como no exercício 10 do capítulo 6.
+**Exercício 9.10** Faça um programa que leia as notas de uma prova (sentinela: `-1`) e mostre a maior nota digitada. Dica: guarde a primeira nota como "maior até agora" e compare as seguintes com ela, como no Exercício 6.10.
 
-**11.** Uma aplicação rende 1% ao mês. Faça um programa que leia o valor inicial e o valor desejado e mostre quantos meses são necessários para atingir o valor desejado. Para R$ 1000.00 e R$ 1100.00, a resposta é 10 meses.
+**Exercício 9.11** Uma aplicação rende 1% ao mês. Faça um programa que leia o valor inicial e o valor desejado e mostre quantos meses são necessários para atingir o valor desejado. Para R$ 1000.00 e R$ 1100.00, a resposta é 10 meses.
 
-**12.** A professora quer saber se a turma inteira passou. Faça um programa que leia as médias (sentinela: `-1`) e, no final, mostre `Todos aprovados` ou `Há alunos abaixo da média`. Use uma flag. Depois, explique por que não dá para sair do laço assim que aparecer a primeira média baixa sem mudar a condição.
+**Exercício 9.12** A professora quer saber se a turma inteira passou. Faça um programa que leia as médias (sentinela: `-1`) e, no final, mostre `Todos aprovados` ou `Há alunos abaixo da média`. Use uma flag. Depois, explique por que não dá para sair do laço assim que aparecer a primeira média baixa sem mudar a condição.
 
-**13.** Faça um programa que leia um número inteiro positivo e mostre seus dígitos de trás para frente, um por linha. Para 3071, a saída é 1, 7, 0, 3. Dica: `n % 10` é o último dígito, e `n / 10` remove o último dígito (capítulo 4).
+**Exercício 9.13** Faça um programa que leia um número inteiro positivo e mostre seus dígitos de trás para frente, um por linha. Para 3071, a saída é 1, 7, 0, 3. Dica: `n % 10` é o último dígito, e `n / 10` remove o último dígito (capítulo 4).
 
 ---
 

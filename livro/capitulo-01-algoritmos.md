@@ -281,7 +281,7 @@ programa {
 
 Ao executar, o Portugol Studio mostra no console:
 
-```text
+```saida
 A média da Bia é 8.0
 ```
 
@@ -432,7 +432,7 @@ Num fluxograma com decisão, vale testar um valor para cada caminho. Vamos execu
 
 Cada execução passou por cinco dos seis símbolos: o paralelogramo do outro caminho ficou de fora.
 
-> **Dica:** além de um valor para cada caminho, teste o valor de fronteira, aquele que fica exatamente no limite da pergunta. Aqui, é a média 7.0. Ela deve dar "Aprovada", porque a pergunta é `media >= 7` (maior ou igual). O exercício 4 pede esse teste.
+> **Dica:** além de um valor para cada caminho, teste o valor de fronteira, aquele que fica exatamente no limite da pergunta. Aqui, é a média 7.0. Ela deve dar "Aprovada", porque a pergunta é `media >= 7` (maior ou igual). O Exercício 1.4 pede esse teste.
 
 ### Teste 3 – O algoritmo do Caio
 
@@ -518,20 +518,20 @@ Anote a sua resposta antes de continuar. Depois faça o teste de mesa e confira.
 
 ### Fixação
 
-**1.** Quais das situações abaixo descrevem um algoritmo? Justifique cada resposta usando as características da seção 1.1.
+**Exercício 1.1** Quais das situações abaixo descrevem um algoritmo? Justifique cada resposta usando as características da seção 1.1.
 
 a) Uma receita de miojo com o tempo de cozimento.
 b) "Seja feliz."
 c) As instruções de montagem de um guarda-roupa.
 d) "Conte todos os números naturais."
 
-**2.** Para cada problema, identifique a entrada, o processamento e a saída:
+**Exercício 1.2** Para cada problema, identifique a entrada, o processamento e a saída:
 
 a) Calcular o troco de uma compra na cantina.
 b) Converter uma temperatura de graus Celsius para Fahrenheit.
 c) Descobrir quantos gols um time fez no campeonato, sabendo os gols de cada jogo.
 
-**3.** Ligue cada símbolo do fluxograma à sua função:
+**Exercício 1.3** Ligue cada símbolo do fluxograma à sua função:
 
 | Símbolo | Função |
 | --- | --- |
@@ -540,9 +540,9 @@ c) Descobrir quantos gols um time fez no campeonato, sabendo os gols de cada jog
 | c) Retângulo | ( ) Início ou fim |
 | d) Losango | ( ) Receber ou mostrar um dado |
 
-**4.** Faça o teste de mesa do fluxograma do Exemplo 4 com média 7.0. Por qual seta o dedo sai do losango? O que aparece na tela? Explique por que esse valor é importante de testar.
+**Exercício 1.4** Faça o teste de mesa do fluxograma do Exemplo 4 com média 7.0. Por qual seta o dedo sai do losango? O que aparece na tela? Explique por que esse valor é importante de testar.
 
-**5.** Para cada frase, diga se ela descreve a compilação (C) ou a interpretação (I):
+**Exercício 1.5** Para cada frase, diga se ela descreve a compilação (C) ou a interpretação (I):
 
 a) Gera um arquivo executável, que depois roda sem o tradutor.
 b) Traduz e executa uma instrução por vez.
@@ -550,23 +550,23 @@ c) Se a última linha tiver um erro de escrita, as primeiras linhas chegam a ser
 d) Toda vez que o programa roda, o tradutor precisa estar presente.
 e) Se houver um erro de escrita em qualquer linha, nada é executado.
 
-**6.** Explique, com suas palavras, por que o Portugol é chamado de pseudolinguagem. Depois, cite uma vantagem de aprender com ele e uma coisa que ele não oferece e que Python ou JavaScript oferecem.
+**Exercício 1.6** Explique, com suas palavras, por que o Portugol é chamado de pseudolinguagem. Depois, cite uma vantagem de aprender com ele e uma coisa que ele não oferece e que Python ou JavaScript oferecem.
 
 ### Aplicação
 
-**7.** Escreva, em descrição narrativa, um algoritmo para comprar um salgado na cantina, desde chegar na fila até sair com o salgado. Use pelo menos 6 passos e suponha que você tem dinheiro suficiente.
+**Exercício 1.7** Escreva, em descrição narrativa, um algoritmo para comprar um salgado na cantina, desde chegar na fila até sair com o salgado. Use pelo menos 6 passos e suponha que você tem dinheiro suficiente.
 
-**8.** Aplique as quatro etapas do pensamento computacional (decomposição, padrões, abstração e algoritmo) ao problema: "organizar a escalação de um time de futsal para o interclasse". Responda em uma tabela como a da seção 1.2.
+**Exercício 1.8** Aplique as quatro etapas do pensamento computacional (decomposição, padrões, abstração e algoritmo) ao problema: "organizar a escalação de um time de futsal para o interclasse". Responda em uma tabela como a da seção 1.2.
 
-**9.** Escreva em pseudocódigo um algoritmo que recebe o preço de um lanche e a quantia que o cliente entregou, calcula o troco e o mostra. Depois faça o teste de mesa com preço 7.50 e quantia entregue 10.00.
+**Exercício 1.9** Escreva em pseudocódigo um algoritmo que recebe o preço de um lanche e a quantia que o cliente entregou, calcula o troco e o mostra. Depois faça o teste de mesa com preço 7.50 e quantia entregue 10.00.
 
-**10.** Desenhe o fluxograma do algoritmo do exercício 9. Você pode desenhar no caderno, usar uma ferramenta on-line de fluxogramas ou escrever no formato Mermaid usado neste capítulo.
+**Exercício 1.10** Desenhe o fluxograma do algoritmo do Exercício 1.9. Você pode desenhar no caderno, usar uma ferramenta on-line de fluxogramas ou escrever no formato Mermaid usado neste capítulo.
 
-**11.** No interclasse de futsal, cada vitória vale 3 pontos, cada empate vale 1 ponto e cada derrota vale 0 ponto. Escreva em pseudocódigo um algoritmo que recebe as vitórias, os empates e as derrotas da turma 1A e mostra o total de pontos. Faça o teste de mesa com 5 vitórias, 2 empates e 1 derrota.
+**Exercício 1.11** No interclasse de futsal, cada vitória vale 3 pontos, cada empate vale 1 ponto e cada derrota vale 0 ponto. Escreva em pseudocódigo um algoritmo que recebe as vitórias, os empates e as derrotas da turma 1A e mostra o total de pontos. Faça o teste de mesa com 5 vitórias, 2 empates e 1 derrota.
 
 ### Desafio
 
-**12.** O pseudocódigo abaixo deveria calcular a média de duas provas e mostrar o resultado, mas tem dois erros. Encontre-os usando um teste de mesa com as notas 6.0 e 8.0, e reescreva o algoritmo corrigido.
+**Exercício 1.12** O pseudocódigo abaixo deveria calcular a média de duas provas e mostrar o resultado, mas tem dois erros. Encontre-os usando um teste de mesa com as notas 6.0 e 8.0, e reescreva o algoritmo corrigido.
 
 ```text
 algoritmo MediaDuasProvas
@@ -577,11 +577,11 @@ inicio
 fim
 ```
 
-**13.** Um jogo de celular dá uma estrela para cada fase concluída e um bônus de 10 estrelas quando o jogador termina as 3 fases de um mundo. Escreva um algoritmo em pseudocódigo que recebe quantas fases o jogador concluiu em um mundo (de 0 a 3) e mostra o total de estrelas. Desenhe também o fluxograma. (Dica: você vai precisar de um losango.)
+**Exercício 1.13** Um jogo de celular dá uma estrela para cada fase concluída e um bônus de 10 estrelas quando o jogador termina as 3 fases de um mundo. Escreva um algoritmo em pseudocódigo que recebe quantas fases o jogador concluiu em um mundo (de 0 a 3) e mostra o total de estrelas. Desenhe também o fluxograma. (Dica: você vai precisar de um losango.)
 
-**14.** O Caio diz que "algoritmo e programa são a mesma coisa". Escreva um parágrafo de 4 a 6 linhas concordando ou discordando dele, usando os termos algoritmo, linguagem de programação, sintaxe e semântica.
+**Exercício 1.14** O Caio diz que "algoritmo e programa são a mesma coisa". Escreva um parágrafo de 4 a 6 linhas concordando ou discordando dele, usando os termos algoritmo, linguagem de programação, sintaxe e semântica.
 
-**15.** A professora Helena decidiu que a segunda prova vale mais: a nota final usa peso 2 para a primeira prova e peso 3 para a segunda, ou seja, (2 × P1 + 3 × P2) dividido por 5. Escreva o pseudocódigo e o fluxograma desse cálculo e faça o teste de mesa com P1 = 5.0 e P2 = 10.0. Depois responda: o que aconteceria se você esquecesse os parênteses?
+**Exercício 1.15** A professora Helena decidiu que a segunda prova vale mais: a nota final usa peso 2 para a primeira prova e peso 3 para a segunda, ou seja, (2 × P1 + 3 × P2) dividido por 5. Escreva o pseudocódigo e o fluxograma desse cálculo e faça o teste de mesa com P1 = 5.0 e P2 = 10.0. Depois responda: o que aconteceria se você esquecesse os parênteses?
 
 ---
 

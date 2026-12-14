@@ -18,7 +18,7 @@ No capítulo 1, a turma 1A aprendeu a escrever o algoritmo da média no papel. H
 
 > — A partir de agora, o algoritmo de vocês vai virar programa de verdade. E o primeiro pedido é simples: quero que o computador mostre na tela o cabeçalho do boletim da turma, assim:
 
-```text
+```saida
 ==============================
    BOLETIM ESCOLAR - TURMA 1A
 ==============================
@@ -145,7 +145,7 @@ programa {
 
 Ao clicar em Executar, o console mostra:
 
-```text
+```saida
 Olá, mundo!
 ```
 
@@ -181,7 +181,7 @@ programa {
 
 O que você espera ver? Três linhas? Execute e veja:
 
-```text
+```saida
 Turma 1ALógica de ProgramaçãoProfessora Helena
 ```
 
@@ -214,7 +214,7 @@ programa {
 }
 ```
 
-```text
+```saida
 Turma 1A
 Lógica de Programação
 Professora Helena
@@ -258,9 +258,7 @@ programa {
 }
 ```
 
-Saída:
-
-```text
+```saida
 ==============================
    BOLETIM ESCOLAR - TURMA 1A
 ==============================
@@ -310,7 +308,7 @@ programa {
 }
 ```
 
-```text
+```saida
 Esta linha aparece.
 Esta também aparece.
 ```
@@ -493,7 +491,7 @@ Depois, faça o teste de mesa e, se puder, execute no Portugol Studio para confe
 
 ### Fixação
 
-**1.** Complete as lacunas da estrutura de um programa no Portugol Studio:
+**Exercício 2.1** Complete as lacunas da estrutura de um programa no Portugol Studio:
 
 ```text
 ________ {
@@ -503,16 +501,16 @@ ________ {
 ___
 ```
 
-**2.** Explique, com suas palavras, o que fazem os códigos `\n` e `\t`. Dê um exemplo de uso de cada um.
+**Exercício 2.2** Explique, com suas palavras, o que fazem os códigos `\n` e `\t`. Dê um exemplo de uso de cada um.
 
-**3.** Quais destas linhas aparecem no console e quais são comentários? Justifique.
+**Exercício 2.3** Quais destas linhas aparecem no console e quais são comentários? Justifique.
 
 a) `escreva("Bom dia!\n")`
 b) `// escreva("Boa tarde!\n")`
 c) `/* escreva("Boa noite!\n") */`
 d) `escreva("// isso não é comentário\n")`
 
-**4.** Para cada linha, diga se está correta ou errada. Se estiver errada, corrija.
+**Exercício 2.4** Para cada linha, diga se está correta ou errada. Se estiver errada, corrija.
 
 a) `escreva("Olá, turma!")`
 b) `Escreva("Olá, turma!")`
@@ -522,18 +520,18 @@ e) `escreva("Olá, turma!\n")`
 
 ### Aplicação
 
-**5.** Faça um programa que mostre, em três linhas: seu nome, sua turma e o nome da sua escola.
+**Exercício 2.5** Faça um programa que mostre, em três linhas: seu nome, sua turma e o nome da sua escola.
 
-**6.** A cantina da escola quer um cardápio no console. Faça um programa que mostre a saída abaixo, usando `\t` para alinhar os preços:
+**Exercício 2.6** A cantina da escola quer um cardápio no console. Faça um programa que mostre a saída abaixo, usando `\t` para alinhar os preços:
 
-```text
+```saida
 CARDÁPIO DA CANTINA
 Coxinha         R$ 5,00
 Suco            R$ 4,00
 Pão de queijo   R$ 3,50
 ```
 
-**7.** Reescreva o programa abaixo usando um único comando `escreva`, sem mudar o que aparece na tela.
+**Exercício 2.7** Reescreva o programa abaixo usando um único comando `escreva`, sem mudar o que aparece na tela.
 
 ```portugol
 programa {
@@ -545,15 +543,15 @@ programa {
 }
 ```
 
-**8.** Pegue o programa do exercício 5 e acrescente: um comentário de várias linhas no topo, dizendo o que o programa faz e quem escreveu; e um comentário de uma linha antes de cada `escreva`, explicando a informação mostrada.
+**Exercício 2.8** Pegue o programa do Exercício 2.5 e acrescente: um comentário de várias linhas no topo, dizendo o que o programa faz e quem escreveu; e um comentário de uma linha antes de cada `escreva`, explicando a informação mostrada.
 
-**9.** Faça um programa que mostre o horário das aulas de segunda-feira da sua turma, com o horário de cada aula numa coluna e o nome da disciplina em outra.
+**Exercício 2.9** Faça um programa que mostre o horário das aulas de segunda-feira da sua turma, com o horário de cada aula numa coluna e o nome da disciplina em outra.
 
 ### Desafio
 
-**10.** Faça um programa que mostre uma carteirinha de estudante com moldura, exatamente assim:
+**Exercício 2.10** Faça um programa que mostre uma carteirinha de estudante com moldura, exatamente assim:
 
-```text
+```saida
 +--------------------------+
 | CARTEIRINHA ESTUDANTIL   |
 | Nome:  Bia               |
@@ -561,7 +559,7 @@ programa {
 +--------------------------+
 ```
 
-**11.** O programa do Caio abaixo tem três erros de sintaxe. Encontre os três, explique cada um e escreva o programa corrigido.
+**Exercício 2.11** O programa do Caio abaixo tem três erros de sintaxe. Encontre os três, explique cada um e escreva o programa corrigido.
 
 ```portugol erro
 programa {
@@ -573,7 +571,7 @@ programa {
 }
 ```
 
-**12.** Sem executar, faça o teste de mesa do programa abaixo e escreva a saída exata. Quantas linhas aparecem no console, contando as linhas em branco?
+**Exercício 2.12** Sem executar, faça o teste de mesa do programa abaixo e escreva a saída exata. Quantas linhas aparecem no console, contando as linhas em branco?
 
 ```portugol
 programa {
@@ -586,7 +584,7 @@ programa {
 }
 ```
 
-**13.** Desenhe uma casa com caracteres no console, usando só `escreva` e `\n`. A casa precisa ter telhado, paredes e uma porta.
+**Exercício 2.13** Desenhe uma casa com caracteres no console, usando só `escreva` e `\n`. A casa precisa ter telhado, paredes e uma porta.
 
 > **Dica:** para o telhado você vai querer a barra invertida `\`. Como ela começa os códigos especiais, para mostrar uma barra invertida na tela é preciso escrever duas dentro das aspas: `escreva("\\")` mostra `\`. Se a barra invertida for o último caractere da linha, coloque o `\n` como outro item: `escreva("/\\", "\n")`.
 

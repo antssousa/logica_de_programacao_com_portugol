@@ -19,7 +19,7 @@ E
 
 O detalhe que engana: no passo 2, o `\n` vem antes do `B`. Como o cursor já estava no começo da linha 2, esse `\n` deixa a linha 2 em branco. E como `"\nB"` não termina com `\n`, o `C` aparece colado no `B`.
 
-**1.**
+**Exercício 2.1**
 
 ```portugol
 programa {
@@ -31,16 +31,16 @@ programa {
 
 As lacunas são `programa`, `funcao`, `inicio` e a chave `}` que fecha o programa.
 
-**2.** `\n` leva o cursor para o começo da linha de baixo, por exemplo `escreva("Linha 1\nLinha 2")`. `\t` leva o cursor até a próxima coluna de tabulação e serve para alinhar valores, por exemplo `escreva("Nome:\tBia")`. Nenhum dos dois aparece na tela como texto.
+**Exercício 2.2** `\n` leva o cursor para o começo da linha de baixo, por exemplo `escreva("Linha 1\nLinha 2")`. `\t` leva o cursor até a próxima coluna de tabulação e serve para alinhar valores, por exemplo `escreva("Nome:\tBia")`. Nenhum dos dois aparece na tela como texto.
 
-**3.**
+**Exercício 2.3**
 
 a) Aparece: `Bom dia!`.
 b) Não aparece: começa com `//`, é comentário.
 c) Não aparece: está entre `/*` e `*/`.
 d) Aparece, e mostra `// isso não é comentário`: o `//` está dentro das aspas, então faz parte da cadeia. Dentro de uma cadeia, `//` e `/*` são só texto.
 
-**4.**
+**Exercício 2.4**
 
 a) Correta.
 b) Errada: `Escreva` com maiúscula; corrigindo, `escreva("Olá, turma!")`.
@@ -48,7 +48,7 @@ c) Errada: falta fechar as aspas antes do parêntese; corrigindo, `escreva("Olá
 d) Errada: faltam as aspas; corrigindo, `escreva("Olá, turma!")`.
 e) Correta, e ainda pula de linha no fim.
 
-**5.** Resposta possível:
+**Exercício 2.5** Resposta possível:
 
 ```portugol
 programa {
@@ -62,7 +62,7 @@ programa {
 
 Comentário: sem os `\n`, as três informações sairiam grudadas numa linha só.
 
-**6.**
+**Exercício 2.6**
 
 ```portugol
 programa {
@@ -77,7 +77,7 @@ programa {
 
 Comentário: `Coxinha` e `Suco` são curtos, e um `\t` só os levaria para uma coluna antes da de `Pão de queijo`. Por isso eles usam dois `\t`. Se no seu console a tabulação tiver outro tamanho, ajuste a quantidade de `\t` até alinhar. Repare também que o preço é escrito com vírgula: dentro das aspas é só texto, e não um número.
 
-**7.**
+**Exercício 2.7**
 
 ```portugol
 programa {
@@ -87,7 +87,7 @@ programa {
 }
 ```
 
-**8.** Resposta possível:
+**Exercício 2.8** Resposta possível:
 
 ```portugol
 programa {
@@ -106,7 +106,7 @@ programa {
 }
 ```
 
-**9.** Resposta possível:
+**Exercício 2.9** Resposta possível:
 
 ```portugol
 programa {
@@ -123,7 +123,7 @@ programa {
 
 Comentário: os horários têm todos o mesmo tamanho (5 caracteres), então um único `\t` alinha a segunda coluna.
 
-**10.**
+**Exercício 2.10**
 
 ```portugol
 programa {
@@ -139,7 +139,7 @@ programa {
 
 Comentário: aqui não se usa `\t`, porque ele poderia desalinhar a borda da direita. Todas as linhas têm 28 caracteres; conte para conferir.
 
-**11.** Os três erros:
+**Exercício 2.11** Os três erros:
 
 | Linha | Erro | Correção |
 | --- | --- | --- |
@@ -161,7 +161,7 @@ programa {
 
 Comentário: o Portugol Studio provavelmente vai mostrar só um destes erros de cada vez. Corrija, execute e repita.
 
-**12.** Aparecem 5 linhas, sendo duas em branco:
+**Exercício 2.12** Aparecem 5 linhas, sendo duas em branco:
 
 ```text
 
@@ -179,7 +179,7 @@ Helena
 
 As linhas são: 1 (em branco), 2 (`Bia` e `Caio`), 3 (em branco), 4 (`Helena`) e a linha 5, vazia, onde o cursor parou.
 
-**13.** Resposta possível:
+**Exercício 2.13** Resposta possível:
 
 ```portugol
 programa {

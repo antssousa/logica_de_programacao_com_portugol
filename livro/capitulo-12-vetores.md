@@ -14,7 +14,7 @@ Ao final deste capítulo, você será capaz de:
 
 ## Situação-problema: quem ficou acima da média?
 
-No capítulo 11, o exercício 8 pedia para mostrar quantos alunos tiraram nota acima da média da turma. A solução obrigava o usuário a digitar as notas duas vezes: uma para calcular a média, outra para comparar. A professora Helena reclamou:
+No capítulo 11, o Exercício 12.8 pedia para mostrar quantos alunos tiraram nota acima da média da turma. A solução obrigava o usuário a digitar as notas duas vezes: uma para calcular a média, outra para comparar. A professora Helena reclamou:
 
 > — Digitar 35 notas duas vezes? E se eu errar uma na segunda rodada? Eu quero digitar uma vez só e ver a lista dos alunos acima da média, com o nome de cada um.
 
@@ -73,7 +73,7 @@ programa {
 }
 ```
 
-```text
+```saida
 Primeira nota: 8.5
 Última nota: 7.0
 Soma das duas primeiras: 14.5
@@ -152,7 +152,7 @@ programa {
 
 Com `8.5`, `6.0`, `9.5` e `7.0`:
 
-```text
+```saida
 Nota do aluno 1: 8.5
 Nota do aluno 2: 6.0
 Nota do aluno 3: 9.5
@@ -215,7 +215,7 @@ programa {
 
 Com `8.0`, `5.0`, `9.0`, `6.0` e `7.0`:
 
-```text
+```saida
 Nota do aluno 1: 8.0
 Nota do aluno 2: 5.0
 Nota do aluno 3: 9.0
@@ -365,7 +365,7 @@ programa {
 
 Com `7`, `10`, `7`, `5`, `7`, `10`, `-1`:
 
-```text
+```saida
 Notas inteiras de 0 a 10 (-1 para encerrar):
 7
 10
@@ -501,7 +501,7 @@ programa {
 
 ### Fixação
 
-**1.** Considere `inteiro v[6] = {4, 8, 15, 16, 23, 42}`. Diga o valor de:
+**Exercício 12.1** Considere `inteiro v[6] = {4, 8, 15, 16, 23, 42}`. Diga o valor de:
 
 a) `v[0]`
 b) `v[5]`
@@ -509,13 +509,13 @@ c) `v[2] + v[3]`
 d) `v[v[0]]`
 e) `v[6]`
 
-**2.** Escreva a declaração de:
+**Exercício 12.2** Escreva a declaração de:
 
 a) um vetor para as 35 médias da turma
 b) um vetor com os nomes dos 12 meses, já preenchido até "março" (complete a lista)
 c) um vetor de 7 posições para a temperatura de cada dia da semana
 
-**3.** Faça o teste de mesa e mostre o vetor no final:
+**Exercício 12.3** Faça o teste de mesa e mostre o vetor no final:
 
 ```portugol
 programa {
@@ -532,39 +532,39 @@ programa {
 }
 ```
 
-**4.** Explique por que `para (inteiro i = 0; i <= 10; i++)` está certo para o vetor `contagem[11]` do Exemplo 12.6, mas `para (inteiro i = 0; i <= 10; i++)` estaria errado para um vetor `notas[10]`.
+**Exercício 12.4** Explique por que `para (inteiro i = 0; i <= 10; i++)` está certo para o vetor `contagem[11]` do Exemplo 12.6, mas `para (inteiro i = 0; i <= 10; i++)` estaria errado para um vetor `notas[10]`.
 
 ### Aplicação
 
-**5.** Faça um programa que leia 8 números inteiros, guarde-os num vetor e mostre:
+**Exercício 12.5** Faça um programa que leia 8 números inteiros, guarde-os num vetor e mostre:
 
 a) a soma;
 b) quantos são pares;
 c) os números de índice par (posições 0, 2, 4, 6).
 
-**6.** Faça um programa que leia as 7 temperaturas da semana num vetor e mostre os dias (1 a 7) em que a temperatura ficou abaixo da média da semana.
+**Exercício 12.6** Faça um programa que leia as 7 temperaturas da semana num vetor e mostre os dias (1 a 7) em que a temperatura ficou abaixo da média da semana.
 
-**7.** Faça um programa que leia 6 nomes num vetor e, depois, leia um nome para procurar. Mostre `Encontrado na posição X` ou `Não encontrado`.
+**Exercício 12.7** Faça um programa que leia 6 nomes num vetor e, depois, leia um nome para procurar. Mostre `Encontrado na posição X` ou `Não encontrado`.
 
-**8.** Faça um programa que leia o nome e a média de 5 alunos (vetores paralelos) e mostre o nome e a situação de cada um: `Aprovado` (≥ 7) ou `Recuperação`.
+**Exercício 12.8** Faça um programa que leia o nome e a média de 5 alunos (vetores paralelos) e mostre o nome e a situação de cada um: `Aprovado` (≥ 7) ou `Recuperação`.
 
-**9.** Faça um programa que leia 10 números e mostre-os na ordem inversa à digitada.
+**Exercício 12.9** Faça um programa que leia 10 números e mostre-os na ordem inversa à digitada.
 
 ### Desafio
 
-**10.** Faça um programa que leia 10 números e conte quantos números diferentes foram digitados. Para `3 5 3 3 8 5 1 8 8 3`, a resposta é 4.
+**Exercício 12.10** Faça um programa que leia 10 números e conte quantos números diferentes foram digitados. Para `3 5 3 3 8 5 1 8 8 3`, a resposta é 4.
 
-**11.** Um dado foi lançado 20 vezes. Faça um programa que leia os 20 resultados (de 1 a 6) e mostre um gráfico de barras com `*`, uma linha por face:
+**Exercício 12.11** Um dado foi lançado 20 vezes. Faça um programa que leia os 20 resultados (de 1 a 6) e mostre um gráfico de barras com `*`, uma linha por face:
 
-```text
+```saida
 1: ***
 2: *****
 ...
 ```
 
-**12.** Faça um programa que leia dois vetores de 5 inteiros, `a` e `b`, e crie um terceiro, `c`, em que `c[i] = a[i] + b[i]`. Mostre os três.
+**Exercício 12.12** Faça um programa que leia dois vetores de 5 inteiros, `a` e `b`, e crie um terceiro, `c`, em que `c[i] = a[i] + b[i]`. Mostre os três.
 
-**13.** Faça um programa que leia 8 notas e as mostre em ordem crescente. Use a seguinte ideia (chamada ordenação por seleção): para cada posição `i`, de 0 a 6, procure a menor nota entre as posições `i` e 7 e troque-a com a nota da posição `i`. Compare com o exercício 12 do capítulo 7, que ordenava só três números com seis `senao se`.
+**Exercício 12.13** Faça um programa que leia 8 notas e as mostre em ordem crescente. Use a seguinte ideia (chamada ordenação por seleção): para cada posição `i`, de 0 a 6, procure a menor nota entre as posições `i` e 7 e troque-a com a nota da posição `i`. Compare com o Exercício 7.12, que ordenava só três números com seis `senao se`.
 
 ---
 

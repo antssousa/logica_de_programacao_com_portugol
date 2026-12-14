@@ -9,20 +9,20 @@
 
 Na execução 2, o `caso 4` não tem `pare`, e o programa desce até o `caso contrario`, mesmo o valor sendo 4. Lembre: o `caso contrario` não "testa" nada; ele é só mais um ponto de entrada, e quem já está dentro passa por ele.
 
-**1.**
+**Exercício 8.1**
 
 a) Faz o programa sair do `escolha`, sem executar os casos de baixo.
 b) Quando o valor examinado não é igual a nenhum dos casos (ou quando o programa "vaza" de um caso sem `pare` até ele).
 c) `inteiro` e `caracter`.
 
-**2.**
+**Exercício 8.2**
 
 a) `escolha`: um valor comparado por igualdade com 12 números.
 b) `se ... senao se`: são faixas de valores.
 c) `escolha`: um `caracter` comparado com valores fixos.
 d) `se`: há duas variáveis e comparações com `>=`.
 
-**3.**
+**Exercício 8.3**
 
 ```portugol
 programa {
@@ -43,9 +43,9 @@ programa {
 }
 ```
 
-**4.** Com `lugar = 2`: `Medalha de prata` e `Medalha de bronze`. Com `lugar = 0`: `Certificado de participação`.
+**Exercício 8.4** Com `lugar = 2`: `Medalha de prata` e `Medalha de bronze`. Com `lugar = 0`: `Certificado de participação`.
 
-**5.**
+**Exercício 8.5**
 
 ```portugol
 programa {
@@ -101,7 +101,7 @@ programa {
 
 Comentário: é longo, mas cada linha é óbvia. Quando você aprender vetores (capítulo 12), dá para guardar os 12 nomes numa lista e trocar tudo isso por uma linha.
 
-**6.**
+**Exercício 8.6**
 
 ```portugol
 programa {
@@ -138,7 +138,7 @@ programa {
 }
 ```
 
-**7.**
+**Exercício 8.7**
 
 ```portugol
 programa {
@@ -168,7 +168,7 @@ programa {
 }
 ```
 
-**8.**
+**Exercício 8.8**
 
 ```portugol
 programa {
@@ -209,7 +209,7 @@ programa {
 }
 ```
 
-**9.**
+**Exercício 8.9**
 
 ```portugol
 programa {
@@ -248,7 +248,7 @@ programa {
 
 Comentário: funciona porque as notas são inteiras e poucas. Com notas reais (7.5), seria impossível listar todos os valores, e o `se ... senao se` do capítulo 7 volta a ser a ferramenta certa.
 
-**10.**
+**Exercício 8.10**
 
 ```portugol
 programa {
@@ -292,9 +292,9 @@ programa {
 
 Comentário: `faces = 0` antes do `escolha` funciona como um aviso: se continuar 0, o dado era desconhecido, e o programa não pede o resultado.
 
-**11.** No desempate, as perguntas comparam duas variáveis entre si (`P1 > P2`, `S1 > S2`) e usam `>`: não há um único valor sendo comparado por igualdade com constantes. Já no Problema 1 deste capítulo, há um único valor (o operador) comparado com quatro caracteres fixos, que é exatamente o que o `escolha` faz.
+**Exercício 8.11** No desempate, as perguntas comparam duas variáveis entre si (`P1 > P2`, `S1 > S2`) e usam `>`: não há um único valor sendo comparado por igualdade com constantes. Já no Problema 1 deste capítulo, há um único valor (o operador) comparado com quatro caracteres fixos, que é exatamente o que o `escolha` faz.
 
-**12.** A ideia: entrar no caso do mês e "vazar" até o fim, escrevendo um `*` em cada caso pelo caminho. O programa do Caio só tem os casos de 10 a 12. Faltam os casos de 1 a 9, e o `caso 12` precisa também escrever o seu `*` (em dezembro, falta 1 mês: o próprio dezembro).
+**Exercício 8.12** A ideia: entrar no caso do mês e "vazar" até o fim, escrevendo um `*` em cada caso pelo caminho. O programa do Caio só tem os casos de 10 a 12. Faltam os casos de 1 a 9, e o `caso 12` precisa também escrever o seu `*` (em dezembro, falta 1 mês: o próprio dezembro).
 
 ```portugol
 programa {
@@ -346,7 +346,7 @@ programa {
 
 Comentário: aqui o vazamento é intencional, e o efeito é contar "do mês até dezembro". É um truque curioso, mas difícil de ler; com a repetição (capítulo 9), o mesmo resultado sai em três linhas.
 
-**13.**
+**Exercício 8.13**
 
 ```portugol
 programa {

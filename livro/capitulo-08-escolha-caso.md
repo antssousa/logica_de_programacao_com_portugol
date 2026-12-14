@@ -20,7 +20,7 @@ O Sistema de Notas da Turma 1A já faz bastante coisa: lê as notas, calcula a m
 
 A Bia rabiscou a tela no caderno:
 
-```text
+```saida
 === SISTEMA DE NOTAS - TURMA 1A ===
 1 - Lançar notas
 2 - Ver situação
@@ -164,7 +164,7 @@ programa {
 
 Com a opção `3`:
 
-```text
+```saida
 === SISTEMA DE NOTAS - TURMA 1A ===
 1 - Lançar notas
 2 - Ver situação
@@ -176,7 +176,7 @@ A média mínima é 7.0
 
 Com a opção `7`:
 
-```text
+```saida
 ...
 Opção: 7
 Opção inválida.
@@ -452,20 +452,20 @@ programa {
 
 ### Fixação
 
-**1.** Responda com suas palavras:
+**Exercício 8.1** Responda com suas palavras:
 
 a) Para que serve o `pare`?
 b) Quando o `caso contrario` é executado?
 c) Com quais tipos de variável o `escolha` funciona no Portugol Studio?
 
-**2.** Para cada situação, diga se é melhor usar `escolha` ou `se ... senao se`, e por quê:
+**Exercício 8.2** Para cada situação, diga se é melhor usar `escolha` ou `se ... senao se`, e por quê:
 
 a) mostrar o nome do mês a partir do número (1 a 12)
 b) classificar a temperatura em frio, agradável ou quente
 c) mostrar o preço do lanche a partir do código `'X'`, `'Y'` ou `'Z'`
 d) dizer se o aluno está aprovado com média e frequência
 
-**3.** Reescreva com `escolha`:
+**Exercício 8.3** Reescreva com `escolha`:
 
 ```portugol
 programa {
@@ -483,27 +483,27 @@ programa {
 }
 ```
 
-**4.** No programa de medalhas do Teste 1 (com os `pare` faltando), o que aparece para `lugar = 2`? E para `lugar = 0`?
+**Exercício 8.4** No programa de medalhas do Teste 1 (com os `pare` faltando), o que aparece para `lugar = 2`? E para `lugar = 0`?
 
 ### Aplicação
 
-**5.** Faça um programa que leia um número de 1 a 12 e mostre o nome do mês correspondente, ou `Mês inválido`.
+**Exercício 8.5** Faça um programa que leia um número de 1 a 12 e mostre o nome do mês correspondente, ou `Mês inválido`.
 
-**6.** O refeitório serve um prato diferente a cada dia útil: 2 = arroz com feijão e frango, 3 = macarronada, 4 = feijoada, 5 = peixe, 6 = sopa. Faça um programa que leia o número do dia e mostre o prato. Para 1 (domingo) e 7 (sábado), mostre `Refeitório fechado`, usando casos empilhados.
+**Exercício 8.6** O refeitório serve um prato diferente a cada dia útil: 2 = arroz com feijão e frango, 3 = macarronada, 4 = feijoada, 5 = peixe, 6 = sopa. Faça um programa que leia o número do dia e mostre o prato. Para 1 (domingo) e 7 (sábado), mostre `Refeitório fechado`, usando casos empilhados.
 
-**7.** Faça um programa que leia o turno de um aluno (`M`, `T` ou `N`, maiúscula ou minúscula) e mostre o horário de entrada: manhã 7:00, tarde 13:00, noite 18:30.
+**Exercício 8.7** Faça um programa que leia o turno de um aluno (`M`, `T` ou `N`, maiúscula ou minúscula) e mostre o horário de entrada: manhã 7:00, tarde 13:00, noite 18:30.
 
-**8.** Faça um programa com o menu: 1 – área do quadrado, 2 – área do retângulo, 3 – área do triângulo. Depois da opção, leia as medidas necessárias para aquela figura e mostre a área.
+**Exercício 8.8** Faça um programa com o menu: 1 – área do quadrado, 2 – área do retângulo, 3 – área do triângulo. Depois da opção, leia as medidas necessárias para aquela figura e mostre a área.
 
-**9.** Faça um programa que leia a nota de 0 a 10 inteira de um aluno e mostre o conceito com `escolha`: 10 e 9 = `A`; 8 e 7 = `B`; 6 e 5 = `C`; de 0 a 4 = `D`; outro valor = `Nota inválida`.
+**Exercício 8.9** Faça um programa que leia a nota de 0 a 10 inteira de um aluno e mostre o conceito com `escolha`: 10 e 9 = `A`; 8 e 7 = `B`; 6 e 5 = `C`; de 0 a 4 = `D`; outro valor = `Nota inválida`.
 
 ### Desafio
 
-**10.** A Bia quer um "dado de RPG": o usuário digita uma letra (`a`, `b`, `c` ou `d`) e o programa mostra o número de faces correspondente (4, 6, 8 ou 20). Em seguida, o usuário digita o resultado que tirou, e o programa diz se o valor é possível naquele dado (entre 1 e o número de faces). Use `escolha` para descobrir as faces e `se` para a validação.
+**Exercício 8.10** A Bia quer um "dado de RPG": o usuário digita uma letra (`a`, `b`, `c` ou `d`) e o programa mostra o número de faces correspondente (4, 6, 8 ou 20). Em seguida, o usuário digita o resultado que tirou, e o programa diz se o valor é possível naquele dado (entre 1 e o número de faces). Use `escolha` para descobrir as faces e `se` para a validação.
 
-**11.** Explique por que o `escolha` não é uma boa escolha para o Problema 3 do capítulo 7 (desempate do campeonato), mas é ótima para o Problema 1 deste capítulo (calculadora de bolso).
+**Exercício 8.11** Explique por que o `escolha` não é uma boa escolha para o Problema 3 do capítulo 7 (desempate do campeonato), mas é ótima para o Problema 1 deste capítulo (calculadora de bolso).
 
-**12.** O Caio quis aproveitar o "vazamento" do `escolha` de propósito. Ele quer um programa que, dado o número do mês (1 a 12), mostre quantos meses faltam para acabar o ano, escrevendo um `*` para cada um. Complete e corrija o programa abaixo, explique por que o vazamento ajuda aqui e mostre o teste de mesa para o mês 10.
+**Exercício 8.12** O Caio quis aproveitar o "vazamento" do `escolha` de propósito. Ele quer um programa que, dado o número do mês (1 a 12), mostre quantos meses faltam para acabar o ano, escrevendo um `*` para cada um. Complete e corrija o programa abaixo, explique por que o vazamento ajuda aqui e mostre o teste de mesa para o mês 10.
 
 ```portugol
 programa {
@@ -522,7 +522,7 @@ programa {
 }
 ```
 
-**13.** Faça um programa de "pedra, papel e tesoura" para dois jogadores: cada um digita uma letra (`R` = pedra, `P` = papel, `T` = tesoura) e o programa diz quem venceu ou se empatou. Use `escolha` para a jogada do primeiro jogador e `se` dentro de cada caso para a do segundo.
+**Exercício 8.13** Faça um programa de "pedra, papel e tesoura" para dois jogadores: cada um digita uma letra (`R` = pedra, `P` = papel, `T` = tesoura) e o programa diz quem venceu ou se empatou. Use `escolha` para a jogada do primeiro jogador e `se` dentro de cada caso para a do segundo.
 
 ---
 

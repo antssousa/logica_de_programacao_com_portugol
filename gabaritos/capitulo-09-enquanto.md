@@ -12,14 +12,14 @@
 
 O programa calcula o fatorial de 4: 4 × 3 × 2 × 1 = 24. Repare que o `resultado` começa em 1, e não em 0: num acumulador de produtos, o valor neutro é 1 (multiplicar por 0 estragaria tudo).
 
-**1.**
+**Exercício 9.1**
 
 a) 10
 b) 10
 c) 0 (a condição já começa falsa)
 d) 10
 
-**2.**
+**Exercício 9.2**
 
 a) acumulador
 b) contador
@@ -27,7 +27,7 @@ c) flag
 d) acumulador (soma de 3 em 3, mas o valor somado poderia variar)
 e) contador
 
-**3.**
+**Exercício 9.3**
 
 | Volta | x (início) | x < 50? | Saída | x (fim) |
 | --- | --- | --- | --- | --- |
@@ -39,9 +39,9 @@ e) contador
 
 Saída: `1 3 9 27`.
 
-**4.** A atualização está no sentido errado: `i = i - 1` faz `i` valer 0, -1, -2, ... e ele nunca passa de 5. A saída é 1, 0, -1, -2, ... sem fim. O correto é `i = i + 1` (ou `i++`).
+**Exercício 9.4** A atualização está no sentido errado: `i = i - 1` faz `i` valer 0, -1, -2, ... e ele nunca passa de 5. A saída é 1, 0, -1, -2, ... sem fim. O correto é `i = i + 1` (ou `i++`).
 
-**5.**
+**Exercício 9.5**
 
 ```portugol
 programa {
@@ -60,7 +60,7 @@ programa {
 }
 ```
 
-**6.**
+**Exercício 9.6**
 
 ```portugol
 programa {
@@ -86,7 +86,7 @@ programa {
 }
 ```
 
-**7.**
+**Exercício 9.7**
 
 ```portugol
 programa {
@@ -115,7 +115,7 @@ programa {
 }
 ```
 
-**8.**
+**Exercício 9.8**
 
 ```portugol
 programa {
@@ -148,7 +148,7 @@ programa {
 
 Comentário: aqui o capítulo 7 (`senao se`) aparece dentro do laço. Três contadores condicionais, um para cada faixa.
 
-**9.**
+**Exercício 9.9**
 
 ```portugol
 programa {
@@ -171,7 +171,7 @@ programa {
 
 > **Curiosidade:** conta a história que o matemático Carl Friedrich Gauss, aos 9 anos, resolveu essa soma de cabeça: 1 + 100 = 101, 2 + 99 = 101... são 50 pares de 101, e 50 × 101 = 5050. A fórmula `N * (N + 1) / 2` dá o resultado sem laço nenhum.
 
-**10.**
+**Exercício 9.10**
 
 ```portugol
 programa {
@@ -207,7 +207,7 @@ programa {
 
 Comentário: `maior` começa com a primeira nota, e não com 0. Se começasse com 0, funcionaria para notas, mas não para valores que podem ser negativos (temperaturas, por exemplo).
 
-**11.**
+**Exercício 9.11**
 
 ```portugol
 programa {
@@ -233,7 +233,7 @@ programa {
 
 Comentário: aqui não se sabe de antemão quantas voltas serão: é exatamente o tipo de problema em que o `enquanto` brilha.
 
-**12.**
+**Exercício 9.12**
 
 ```portugol
 programa {
@@ -262,7 +262,7 @@ programa {
 
 Comentário: a flag começa verdadeira ("até prova em contrário, todos passaram") e vira falsa na primeira média baixa. A condição do laço só olha o sentinela; para parar mais cedo, seria preciso mudá-la para `media != -1 e todosAprovados`. Mas aí a professora ficaria com médias não digitadas "sobrando", o que, neste programa, não é o que ela quer.
 
-**13.**
+**Exercício 9.13**
 
 ```portugol
 programa {

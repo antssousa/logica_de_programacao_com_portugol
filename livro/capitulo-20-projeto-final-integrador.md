@@ -87,9 +87,7 @@ programa {
 }
 ```
 
-Saída:
-
-```text
+```saida
 Ana | 8.0 | Aprovado
 Bia | 9.5 | Aprovado
 Caio | 5.0 | Recuperação
@@ -278,7 +276,7 @@ A página foi construída em quatro etapas. Ao fim de cada uma, a turma abria a 
 
 Depois de lançar os quatro alunos da seção 20.2, o boletim mostra:
 
-```text
+```saida
 Ana | 8.0 | Aprovado
 Bia | 9.5 | Aprovado
 Caio | 5.0 | Recuperação
@@ -287,7 +285,7 @@ Davi | 8.7 | Reprovado por falta
 
 E o resumo:
 
-```text
+```saida
 Alunos: 4
 Média da turma: 7.8
 Aprovados: 2
@@ -308,7 +306,7 @@ As mesmas saídas do Portugol: a tradução não mudou a lógica.
 | Etapa 1 | `media` e `situacao` são cópias diretas das funções em Portugol, sem tipos. |
 | Etapa 2 | Três arrays paralelos: a posição `i` de cada um fala do mesmo aluno, como os vetores do capítulo 12. |
 | `boletim()` | Monta o texto inteiro com um acumulador de texto e o devolve; quem decide onde mostrar é `atualizar`. |
-| `contar(s)` | Conta quantas vezes a situação `s` aparece: é o exercício 7 do capítulo 18. |
+| `contar(s)` | Conta quantas vezes a situação `s` aparece: é o Exercício 18.7. |
 | `resumo()` | Soma e "maior" num só laço. `melhor` guarda o índice da maior média, para depois pegar o nome. Com `>` estrito, no empate fica o primeiro lançado. |
 | `lerNumero(id, minimo, maximo)` | Lê, confere vazio e faixa, e devolve o número ou `NaN` para "inválido". Evita repetir a mesma validação quatro vezes. |
 | `Number.isNaN(n1)` | A forma certa de testar `NaN`. `n1 === NaN` é sempre `false`, porque `NaN` não é igual nem a si mesmo. |
@@ -419,40 +417,40 @@ O resumo calcula a média da turma como a média das médias dos alunos. A profe
 
 ### Fixação
 
-**1.** Classifique cada frase como requisito conferível ou não:
+**Exercício 20.1** Classifique cada frase como requisito conferível ou não:
 
 a) "O sistema deve ser bonito."
 b) "O sistema deve recusar frequência negativa."
 c) "O boletim deve mostrar a média com uma casa decimal."
 d) "O sistema deve ser rápido."
 
-**2.** Para a regra "média a partir de 7 é Aprovado", quais valores de média você escolheria para testar o limite?
+**Exercício 20.2** Para a regra "média a partir de 7 é Aprovado", quais valores de média você escolheria para testar o limite?
 
-**3.** No Teste 1, o que aconteceria no passo 4 se o `push` de `nomes` estivesse antes das validações?
+**Exercício 20.3** No Teste 1, o que aconteceria no passo 4 se o `push` de `nomes` estivesse antes das validações?
 
-**4.** Por que `boletim()` e `resumo()` devolvem texto em vez de escrever direto na página?
+**Exercício 20.4** Por que `boletim()` e `resumo()` devolvem texto em vez de escrever direto na página?
 
 ### Aplicação
 
-**5.** Acrescente ao sistema o requisito R8: "Depois de um lançamento válido, os cinco campos ficam vazios e o cursor volta ao nome."
+**Exercício 20.5** Acrescente ao sistema o requisito R8: "Depois de um lançamento válido, os cinco campos ficam vazios e o cursor volta ao nome."
 
-**6.** Acrescente um botão Desfazer que remove o último aluno lançado. Pesquise o método `pop()` dos arrays.
+**Exercício 20.6** Acrescente um botão Desfazer que remove o último aluno lançado. Pesquise o método `pop()` dos arrays.
 
-**7.** Faça o resumo mostrar também a menor média e o nome de quem a teve.
+**Exercício 20.7** Faça o resumo mostrar também a menor média e o nome de quem a teve.
 
-**8.** Escreva, em JavaScript para o console, o teste automático das funções `media` e `situacao`: um programa que chama as funções com os casos T1 e T5 a T7 e mostra `OK` ou `FALHOU` para cada um.
+**Exercício 20.8** Escreva, em JavaScript para o console, o teste automático das funções `media` e `situacao`: um programa que chama as funções com os casos T1 e T5 a T7 e mostra `OK` ou `FALHOU` para cada um.
 
-**9.** O R2 aceita nota 7.25. Escreva o requisito e a validação para aceitar apenas notas com no máximo uma casa decimal (dica: `x * 10` precisa ser inteiro; `Number.isInteger`).
+**Exercício 20.9** O R2 aceita nota 7.25. Escreva o requisito e a validação para aceitar apenas notas com no máximo uma casa decimal (dica: `x * 10` precisa ser inteiro; `Number.isInteger`).
 
 ### Desafio
 
-**10.** Troque os três arrays paralelos por um array de objetos (melhoria 1). Pesquise "objetos JavaScript" no MDN.
+**Exercício 20.10** Troque os três arrays paralelos por um array de objetos (melhoria 1). Pesquise "objetos JavaScript" no MDN.
 
-**11.** Faça os dados sobreviverem ao recarregar a página com `localStorage` (melhoria 2). Pesquise `localStorage.setItem`, `getItem` e `JSON.stringify`.
+**Exercício 20.11** Faça os dados sobreviverem ao recarregar a página com `localStorage` (melhoria 2). Pesquise `localStorage.setItem`, `getItem` e `JSON.stringify`.
 
-**12.** Acrescente ao sistema um botão Ordenar por média, usando a função do Problema 3.
+**Exercício 20.12** Acrescente ao sistema um botão Ordenar por média, usando a função do Problema 3.
 
-**13.** Escreva o seu próprio projeto integrador: escolha um sistema pequeno da sua escola (biblioteca, cantina, campeonato), escreva de 5 a 7 requisitos, o plano de testes e construa-o em etapas.
+**Exercício 20.13** Escreva o seu próprio projeto integrador: escolha um sistema pequeno da sua escola (biblioteca, cantina, campeonato), escreva de 5 a 7 requisitos, o plano de testes e construa-o em etapas.
 
 ---
 

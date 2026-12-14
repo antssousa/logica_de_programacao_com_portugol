@@ -57,7 +57,7 @@ programa {
 }
 ```
 
-```text
+```saida
 Média original: 6.625
 Média no boletim: 6.6
 ```
@@ -180,7 +180,7 @@ programa {
 
 Com os nomes `maria clara`, `CAIO` e `Bia`, e a busca por `Maria Clara`:
 
-```text
+```saida
 Nome 1: maria clara
 Nome 2: CAIO
 Nome 3: Bia
@@ -255,7 +255,7 @@ Com `ana beatriz souza`, a saída é `Iniciais: ABS`.
 
 **Exemplo 14.5 – Jogo de adivinhação com número sorteado**
 
-O jogo do exercício 7 do capítulo 10 tinha o número secreto fixo, 42. Depois da primeira partida, todo mundo já sabia a resposta.
+O jogo do Exercício 10.7 tinha o número secreto fixo, 42. Depois da primeira partida, todo mundo já sabia a resposta.
 
 ```portugol
 programa {
@@ -446,7 +446,7 @@ programa {
 
 ### Fixação
 
-**1.** Diga o resultado de cada chamada (considere `mat`, `tx` e `tp` incluídos):
+**Exercício 14.1** Diga o resultado de cada chamada (considere `mat`, `tx` e `tp` incluídos):
 
 a) `mat.potencia(3.0, 2.0)`
 b) `mat.raiz(27.0, 3.0)`
@@ -456,33 +456,33 @@ e) `tx.obter_caracter("Helena", 2)`
 f) `tx.extrair_subtexto("Sistema de Notas", 11, 16)`
 g) `tp.cadeia_para_inteiro("12", 10) * 2`
 
-**2.** Escreva a linha de `inclua` para usar a biblioteca `Texto` com o apelido `t`. Como fica a chamada de `caixa_alta` com esse apelido?
+**Exercício 14.2** Escreva a linha de `inclua` para usar a biblioteca `Texto` com o apelido `t`. Como fica a chamada de `caixa_alta` com esse apelido?
 
-**3.** Por que este trecho não muda nada? `tx.caixa_alta(turma)`. Como corrigir?
+**Exercício 14.3** Por que este trecho não muda nada? `tx.caixa_alta(turma)`. Como corrigir?
 
-**4.** Quantas voltas dá o laço `para (inteiro i = 0; i < tx.numero_caracteres("1A"); i++)`? Quais caracteres ele visita?
+**Exercício 14.4** Quantas voltas dá o laço `para (inteiro i = 0; i < tx.numero_caracteres("1A"); i++)`? Quais caracteres ele visita?
 
 ### Aplicação
 
-**5.** Faça um programa que leia o raio de um círculo e mostre a área (π × r²), arredondada para 2 casas.
+**Exercício 14.5** Faça um programa que leia o raio de um círculo e mostre a área (π × r²), arredondada para 2 casas.
 
-**6.** Faça um programa que leia as três notas de um aluno e mostre a média arredondada para 1 casa decimal.
+**Exercício 14.6** Faça um programa que leia as três notas de um aluno e mostre a média arredondada para 1 casa decimal.
 
-**7.** Faça um programa que leia uma palavra e a mostre soletrada, uma letra por linha, e depois mostre quantas letras ela tem.
+**Exercício 14.7** Faça um programa que leia uma palavra e a mostre soletrada, uma letra por linha, e depois mostre quantas letras ela tem.
 
-**8.** Faça um programa que simule o lançamento de dois dados 10 vezes e mostre, para cada lançamento, os dois valores e a soma.
+**Exercício 14.8** Faça um programa que simule o lançamento de dois dados 10 vezes e mostre, para cada lançamento, os dois valores e a soma.
 
-**9.** Faça um programa que leia um nome completo e mostre só o primeiro nome. Dica: encontre a posição do primeiro espaço com `tx.posicao_texto(" ", nome, 0)` e use `tx.extrair_subtexto`.
+**Exercício 14.9** Faça um programa que leia um nome completo e mostre só o primeiro nome. Dica: encontre a posição do primeiro espaço com `tx.posicao_texto(" ", nome, 0)` e use `tx.extrair_subtexto`.
 
 ### Desafio
 
-**10.** Faça um programa que leia uma frase e a mostre invertida: `Bom dia` vira `aid moB`.
+**Exercício 14.10** Faça um programa que leia uma frase e a mostre invertida: `Bom dia` vira `aid moB`.
 
-**11.** Faça um programa que leia uma frase e conte quantas palavras ela tem (palavras separadas por um ou mais espaços).
+**Exercício 14.11** Faça um programa que leia uma frase e conte quantas palavras ela tem (palavras separadas por um ou mais espaços).
 
-**12.** A senha do Wi-Fi da escola precisa ter pelo menos 8 caracteres, pelo menos um dígito e pelo menos uma letra maiúscula. Faça um programa que leia uma senha e diga se ela é forte ou o que está faltando. Dica: para saber se um caractere é maiúsculo, compare com `'A'` e `'Z'`, como no Exemplo 14.6.
+**Exercício 14.12** A senha do Wi-Fi da escola precisa ter pelo menos 8 caracteres, pelo menos um dígito e pelo menos uma letra maiúscula. Faça um programa que leia uma senha e diga se ela é forte ou o que está faltando. Dica: para saber se um caractere é maiúsculo, compare com `'A'` e `'Z'`, como no Exemplo 14.6.
 
-**13.** Faça um "sorteador de duplas": leia 6 nomes num vetor e, usando `u.sorteia`, embaralhe o vetor (para cada posição i, sorteie uma posição j de 0 a 5 e troque os dois). Depois, mostre as 3 duplas formadas por posições consecutivas.
+**Exercício 14.13** Faça um "sorteador de duplas": leia 6 nomes num vetor e, usando `u.sorteia`, embaralhe o vetor (para cada posição i, sorteie uma posição j de 0 a 5 e troque os dois). Depois, mostre as 3 duplas formadas por posições consecutivas.
 
 ---
 

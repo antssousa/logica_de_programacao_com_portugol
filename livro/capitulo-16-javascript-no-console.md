@@ -92,7 +92,7 @@ let nota = 8.5;
 console.log(nota);
 ```
 
-```text
+```saida
 8.5
 ```
 
@@ -116,7 +116,7 @@ console.log(nome, nota, aprovada)
 console.log(typeof nome, typeof nota, typeof aprovada)
 ```
 
-```text
+```saida
 Bia 8.5 true
 string number boolean
 ```
@@ -190,7 +190,7 @@ console.log("Soma:", nota1 + nota2)
 
 Com `7` e `8`, a saída é:
 
-```text
+```saida
 Soma: 78
 ```
 
@@ -263,7 +263,7 @@ console.log("Média mínima para aprovação:", MEDIA_MINIMA)
 
 Com `Bia`, `6.5`, `8.0` e `9.5`:
 
-```text
+```saida
 ----- BOLETIM -----
 Aluno: Bia
 Notas: 6.5 | 8 | 9.5
@@ -378,7 +378,7 @@ console.log(a * 2 + b)
 
 ### Fixação
 
-**1.** Traduza para JavaScript:
+**Exercício 16.1** Traduza para JavaScript:
 
 a) `inteiro idade = 15`
 b) `const real PI = 3.14`
@@ -386,7 +386,7 @@ c) `logico pagou = falso`
 d) `escreva("Idade: ", idade, "\n")`
 e) `leia(idade)` (com mensagem `Idade:`)
 
-**2.** Diga o resultado e o tipo (`number`, `string` ou `boolean`):
+**Exercício 16.2** Diga o resultado e o tipo (`number`, `string` ou `boolean`):
 
 a) `7 / 2`
 b) `Math.floor(7 / 2)`
@@ -397,13 +397,13 @@ f) `parseInt("3.5") + 1`
 g) `Number("três")`
 h) `10 > 9`
 
-**3.** O que está errado em cada linha?
+**Exercício 16.3** O que está errado em cada linha?
 
 a) `let nota = prompt("Nota:") + 1`
 b) `const total = 0; total = total + 5`
 c) `console.log("Média: ", media, "\n")`
 
-**4.** Diga o que o programa abaixo mostra:
+**Exercício 16.4** Diga o que o programa abaixo mostra:
 
 ```javascript
 let x = 5
@@ -416,25 +416,25 @@ console.log(x, typeof x)
 
 ### Aplicação
 
-**5.** Traduza para JavaScript, já corrigido, o conversor de Celsius para Fahrenheit do exercício 11 do capítulo 4, agora lendo a temperatura do teclado: ler a temperatura em Celsius e mostrar em Fahrenheit (`F = C * 9 / 5 + 32`).
+**Exercício 16.5** Traduza para JavaScript, já corrigido, o conversor de Celsius para Fahrenheit do Exercício 4.11, agora lendo a temperatura do teclado: ler a temperatura em Celsius e mostrar em Fahrenheit (`F = C * 9 / 5 + 32`).
 
-**6.** Faça um programa em JavaScript que leia o preço de um lanche e a quantidade comprada e mostre o total a pagar.
+**Exercício 16.6** Faça um programa em JavaScript que leia o preço de um lanche e a quantidade comprada e mostre o total a pagar.
 
-**7.** Faça um programa em JavaScript que leia uma quantidade de segundos e mostre quantas horas, minutos e segundos ela representa (o problema dos capítulos 4 e 5). Use `Math.floor` e `%`.
+**Exercício 16.7** Faça um programa em JavaScript que leia uma quantidade de segundos e mostre quantas horas, minutos e segundos ela representa (o problema dos capítulos 4 e 5). Use `Math.floor` e `%`.
 
-**8.** Faça um programa que leia o nome e o ano de nascimento de uma pessoa e mostre `Bia, você faz 16 anos em 2026` (considere o ano atual numa constante).
+**Exercício 16.8** Faça um programa que leia o nome e o ano de nascimento de uma pessoa e mostre `Bia, você faz 16 anos em 2026` (considere o ano atual numa constante).
 
-**9.** Faça um programa que leia três notas e mostre a média com uma casa decimal, usando `toFixed(1)`.
+**Exercício 16.9** Faça um programa que leia três notas e mostre a média com uma casa decimal, usando `toFixed(1)`.
 
 ### Desafio
 
-**10.** Faça o teste de mesa de `parseInt("08")`, `Number("")`, `Number(" 7 ")` e `Number(null)` no console do navegador e explique os resultados. Por que `Number(prompt(...))` dá 0 quando o usuário clica em OK sem digitar nada?
+**Exercício 16.10** Faça o teste de mesa de `parseInt("08")`, `Number("")`, `Number(" 7 ")` e `Number(null)` no console do navegador e explique os resultados. Por que `Number(prompt(...))` dá 0 quando o usuário clica em OK sem digitar nada?
 
-**11.** Traduza para JavaScript o programa da troca de valores com variável auxiliar (capítulo 3). Depois, pesquise e teste a troca "sem auxiliar" do JavaScript: `[a, b] = [b, a]`.
+**Exercício 16.11** Traduza para JavaScript o programa da troca de valores com variável auxiliar (capítulo 3). Depois, pesquise e teste a troca "sem auxiliar" do JavaScript: `[a, b] = [b, a]`.
 
-**12.** O Caio escreveu `const media = Number(prompt("N1:")) + Number(prompt("N2:")) / 2`. Faça o teste de mesa com 6 e 8 e explique o erro (dica: capítulo 4).
+**Exercício 16.12** O Caio escreveu `const media = Number(prompt("N1:")) + Number(prompt("N2:")) / 2`. Faça o teste de mesa com 6 e 8 e explique o erro (dica: capítulo 4).
 
-**13.** Monte uma tabela com cinco programas que você escreveu nos capítulos 2 a 5 e, para cada um, liste as linhas que mudam e as que ficam iguais na tradução para JavaScript. Qual parte de um programa muda mais: entrada, processamento ou saída?
+**Exercício 16.13** Monte uma tabela com cinco programas que você escreveu nos capítulos 2 a 5 e, para cada um, liste as linhas que mudam e as que ficam iguais na tradução para JavaScript. Qual parte de um programa muda mais: entrada, processamento ou saída?
 
 ---
 

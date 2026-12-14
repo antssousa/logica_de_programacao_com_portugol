@@ -96,7 +96,8 @@ def main():
     ap.add_argument("--largura", type=int, default=64)
     a = ap.parse_args()
     arqs = [Path(x) for x in a.arquivos] or sorted(
-        list((RAIZ / "livro").glob("capitulo-*.md"))
+        [RAIZ / "livro" / "apresentacao.md"]
+        + list((RAIZ / "livro").glob("capitulo-*.md"))
         + list((RAIZ / "livro").glob("apendice-*.md"))
         + list((RAIZ / "publicacao" / "textos").glob("*.md"))
     )

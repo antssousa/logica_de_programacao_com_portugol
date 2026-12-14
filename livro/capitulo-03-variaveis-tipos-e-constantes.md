@@ -272,7 +272,7 @@ programa {
 }
 ```
 
-```text
+```saida
 Para ser aprovado, é preciso média 7.0
 O bimestre tem 3 provas
 ```
@@ -304,7 +304,7 @@ programa {
 }
 ```
 
-```text
+```saida
 Beatriz
 nome
 ```
@@ -341,9 +341,7 @@ programa {
 }
 ```
 
-Saída:
-
-```text
+```saida
 ===== FICHA DA ALUNA =====
 Nome:       Beatriz Souza
 Turma:      1A (turno M)
@@ -387,7 +385,7 @@ programa {
 }
 ```
 
-```text
+```saida
 Quem nasceu em 2011 faz 15 anos em 2026.
 ```
 
@@ -441,7 +439,7 @@ idade = "quinze"
 print(type(idade))
 ```
 
-```text
+```saida
 <class 'int'>
 <class 'str'>
 ```
@@ -462,7 +460,7 @@ print("5" + 1)
 
 A execução para, e a mensagem de erro termina assim:
 
-```text
+```saida
 TypeError: can only concatenate str (not "int") to str
 ```
 
@@ -473,7 +471,7 @@ console.log("5" + 1)
 console.log("5" - 1)
 ```
 
-```text
+```saida
 51
 4
 ```
@@ -659,7 +657,7 @@ Duas perguntas para guiar: no comando `z = x`, quanto vale `x`, 1 ou 2? E o `esc
 
 ### Fixação
 
-**1.** Para cada dado, escolha o tipo mais adequado (`inteiro`, `real`, `caracter`, `cadeia` ou `logico`) e justifique:
+**Exercício 3.1** Para cada dado, escolha o tipo mais adequado (`inteiro`, `real`, `caracter`, `cadeia` ou `logico`) e justifique:
 
 a) quantidade de alunos da turma
 b) preço de um salgado
@@ -670,7 +668,7 @@ f) tamanho de uma camiseta (P, M ou G)
 g) temperatura da cidade
 h) CEP
 
-**2.** Quais destes nomes de variável são válidos no Portugol Studio? Para os inválidos, explique o problema e sugira um nome válido.
+**Exercício 3.2** Quais destes nomes de variável são válidos no Portugol Studio? Para os inválidos, explique o problema e sugira um nome válido.
 
 a) `notaFinal`
 b) `2nota`
@@ -681,7 +679,7 @@ f) `real`
 g) `totalDeGols`
 h) `preço-lanche`
 
-**3.** Encontre o erro em cada declaração e corrija:
+**Exercício 3.3** Encontre o erro em cada declaração e corrija:
 
 a) `inteiro idade = 15.0`
 b) `cadeia turma = 1A`
@@ -689,25 +687,25 @@ c) `real altura = 1,72`
 d) `caracter conceito = "B"`
 e) `logico aprovado = "falso"`
 
-**4.** Explique a diferença entre `escreva(turma)` e `escreva("turma")`. O que cada um mostra se `turma` guarda `"1A"`?
+**Exercício 3.4** Explique a diferença entre `escreva(turma)` e `escreva("turma")`. O que cada um mostra se `turma` guarda `"1A"`?
 
 ### Aplicação
 
-**5.** Faça um programa que declare variáveis para o seu nome, sua idade, sua altura e a resposta para "gosta de jogos?", atribua valores a elas e mostre tudo numa ficha, uma informação por linha.
+**Exercício 3.5** Faça um programa que declare variáveis para o seu nome, sua idade, sua altura e a resposta para "gosta de jogos?", atribua valores a elas e mostre tudo numa ficha, uma informação por linha.
 
-**6.** A cantina quer um programa com as informações de um produto. Declare variáveis para o nome (`"Coxinha"`), o preço (`5.50`), o código do produto (`17`) e se ele está disponível (`verdadeiro`), e mostre:
+**Exercício 3.6** A cantina quer um programa com as informações de um produto. Declare variáveis para o nome (`"Coxinha"`), o preço (`5.50`), o código do produto (`17`) e se ele está disponível (`verdadeiro`), e mostre:
 
-```text
+```saida
 Produto: Coxinha (código 17)
 Preço: R$ 5.5
 Disponível: verdadeiro
 ```
 
-**7.** Faça um programa com duas constantes, `NOME_ESCOLA` e `ANO_LETIVO`, e mostre a frase `Bem-vindo à <nome da escola>! Ano letivo de <ano>.` usando as constantes.
+**Exercício 3.7** Faça um programa com duas constantes, `NOME_ESCOLA` e `ANO_LETIVO`, e mostre a frase `Bem-vindo à <nome da escola>! Ano letivo de <ano>.` usando as constantes.
 
-**8.** Adapte o Exemplo 3.2 para mostrar também quantos anos faltam para você completar 18 anos. Use uma terceira variável, `faltam`, e uma subtração.
+**Exercício 3.8** Adapte o Exemplo 3.2 para mostrar também quantos anos faltam para você completar 18 anos. Use uma terceira variável, `faltam`, e uma subtração.
 
-**9.** Faça o teste de mesa do programa abaixo e escreva a saída.
+**Exercício 3.9** Faça o teste de mesa do programa abaixo e escreva a saída.
 
 ```portugol
 programa {
@@ -723,11 +721,11 @@ programa {
 
 ### Desafio
 
-**10.** O Caio diz que constantes não servem para nada, porque "é só escrever o número direto no código". Escreva um pequeno programa que mostre a média para aprovação em três frases diferentes e use-o para explicar ao Caio duas vantagens de usar `const`.
+**Exercício 3.10** O Caio diz que constantes não servem para nada, porque "é só escrever o número direto no código". Escreva um pequeno programa que mostre a média para aprovação em três frases diferentes e use-o para explicar ao Caio duas vantagens de usar `const`.
 
-**11.** Três amigos, Ana, Bia e Caio, estão numa fila, guardados nas variáveis `primeiro`, `segundo` e `terceiro`. Escreva um programa que inverta a fila (o primeiro vira o terceiro e vice-versa; o segundo fica onde está) usando uma variável auxiliar. Faça o teste de mesa.
+**Exercício 3.11** Três amigos, Ana, Bia e Caio, estão numa fila, guardados nas variáveis `primeiro`, `segundo` e `terceiro`. Escreva um programa que inverta a fila (o primeiro vira o terceiro e vice-versa; o segundo fica onde está) usando uma variável auxiliar. Faça o teste de mesa.
 
-**12.** É possível trocar os valores de duas variáveis inteiras sem usar auxiliar, só com somas e subtrações. Faça o teste de mesa com `a = 5` e `b = 3` e diga se a troca funciona:
+**Exercício 3.12** É possível trocar os valores de duas variáveis inteiras sem usar auxiliar, só com somas e subtrações. Faça o teste de mesa com `a = 5` e `b = 3` e diga se a troca funciona:
 
 ```text
 a = a + b
@@ -735,7 +733,7 @@ b = a - b
 a = a - b
 ```
 
-**13.** O programa abaixo deveria mostrar `Bia tem 15 anos e média 8.0`, mas tem quatro erros. Encontre-os e corrija.
+**Exercício 3.13** O programa abaixo deveria mostrar `Bia tem 15 anos e média 8.0`, mas tem quatro erros. Encontre-os e corrija.
 
 ```portugol erro
 programa {
@@ -748,7 +746,7 @@ programa {
 }
 ```
 
-**14.** O programa abaixo funciona, mas os nomes não ajudam ninguém a entendê-lo. Reescreva-o seguindo o padrão de nomenclatura do livro (camelCase para variáveis, maiúsculas com `_` para constantes), sem mudar o que ele mostra na tela. Depois, explique cada troca de nome.
+**Exercício 3.14** O programa abaixo funciona, mas os nomes não ajudam ninguém a entendê-lo. Reescreva-o seguindo o padrão de nomenclatura do livro (camelCase para variáveis, maiúsculas com `_` para constantes), sem mudar o que ele mostra na tela. Depois, explique cada troca de nome.
 
 ```portugol
 programa {
@@ -764,7 +762,7 @@ programa {
 }
 ```
 
-**15.** Sem executar, diga o que acontece em cada caso, em Python e em JavaScript. Depois, use as respostas para explicar a diferença entre tipagem forte e fraca.
+**Exercício 3.15** Sem executar, diga o que acontece em cada caso, em Python e em JavaScript. Depois, use as respostas para explicar a diferença entre tipagem forte e fraca.
 
 a) `"10" + 5`
 b) `"10" - 5`

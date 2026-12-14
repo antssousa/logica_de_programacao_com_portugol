@@ -11,7 +11,7 @@
 
 A linha 4 é a mais traiçoeira: a multiplicação converte para número, mas o `+` seguinte encontra um texto e volta a concatenar. A regra prática: converta logo na leitura e não dependa das conversões automáticas.
 
-**1.**
+**Exercício 16.1**
 
 a) `let idade = 15`
 b) `const PI = 3.14`
@@ -19,7 +19,7 @@ c) `let pagou = false`
 d) `console.log("Idade:", idade)`
 e) `idade = Number(prompt("Idade:"))`
 
-**2.**
+**Exercício 16.2**
 
 a) 3.5, number
 b) 3, number
@@ -30,15 +30,15 @@ f) 4, number
 g) `NaN`, number (sim, `NaN` é do tipo `number`!)
 h) `true`, boolean
 
-**3.**
+**Exercício 16.3**
 
 a) Falta `Number`: com `7`, o resultado é `"71"`. Correção: `Number(prompt("Nota:")) + 1`.
 b) Uma `const` não pode mudar: use `let total = 0`.
 c) O `console.log` já põe um espaço entre os valores (sairia `Média:  7`, com dois espaços) e já quebra a linha. Correção: `console.log("Média:", media)`.
 
-**4.** `number`, depois `55 string` (o número 5 foi concatenado com o texto `"5"`), depois `11 number` (`"55"` vira 55, e 55 / 5 = 11).
+**Exercício 16.4** `number`, depois `55 string` (o número 5 foi concatenado com o texto `"5"`), depois `11 number` (`"55"` vira 55, e 55 / 5 = 11).
 
-**5.**
+**Exercício 16.5**
 
 ```javascript
 const celsius = Number(prompt("Temperatura em °C:"))
@@ -48,7 +48,7 @@ console.log(celsius, "°C =", fahrenheit, "°F")
 
 Com 28, a saída é `28 °C = 82.4 °F`.
 
-**6.**
+**Exercício 16.6**
 
 ```javascript
 const preco = Number(prompt("Preço do lanche:"))
@@ -56,7 +56,7 @@ const quantidade = Number(prompt("Quantidade:"))
 console.log("Total: R$", preco * quantidade)
 ```
 
-**7.**
+**Exercício 16.7**
 
 ```javascript
 const total = Number(prompt("Segundos:"))
@@ -68,7 +68,7 @@ console.log(horas, "h", minutos, "min", segundos, "s")
 
 Com 3725, a saída é `1 h 2 min 5 s`. Comentário: em Portugol, `total / 3600` com inteiros já dava 1. Aqui, sem o `Math.floor`, daria 1.0347222222222223.
 
-**8.**
+**Exercício 16.8**
 
 ```javascript
 const ANO_ATUAL = 2026
@@ -79,7 +79,7 @@ console.log(nome + ", você faz " + (ANO_ATUAL - nascimento) + " anos em " + ANO
 
 Com `Bia` e `2010`, a saída é `Bia, você faz 16 anos em 2026`. Comentário: os parênteses em `(ANO_ATUAL - nascimento)` são essenciais. Sem eles, o `+` concatenaria primeiro, e a subtração receberia um texto.
 
-**9.**
+**Exercício 16.9**
 
 ```javascript
 const n1 = Number(prompt("Nota 1:"))
@@ -91,9 +91,9 @@ console.log("Média:", media.toFixed(1))
 
 Com 7, 8 e 8, a saída é `Média: 7.7`.
 
-**10.** `parseInt("08")` dá 8 (o zero à esquerda é ignorado). `Number("")` dá 0: o texto vazio vira zero. `Number(" 7 ")` dá 7: espaços nas pontas são ignorados. `Number(null)` dá 0. Por isso, se o usuário clicar em OK sem digitar (texto vazio) ou em Cancelar (`null`), `Number(prompt(...))` dá 0, e o programa segue como se ele tivesse digitado 0. Para detectar isso, é preciso testar o texto antes de converter, com as decisões do capítulo 17.
+**Exercício 16.10** `parseInt("08")` dá 8 (o zero à esquerda é ignorado). `Number("")` dá 0: o texto vazio vira zero. `Number(" 7 ")` dá 7: espaços nas pontas são ignorados. `Number(null)` dá 0. Por isso, se o usuário clicar em OK sem digitar (texto vazio) ou em Cancelar (`null`), `Number(prompt(...))` dá 0, e o programa segue como se ele tivesse digitado 0. Para detectar isso, é preciso testar o texto antes de converter, com as decisões do capítulo 17.
 
-**11.**
+**Exercício 16.11**
 
 ```javascript
 let a = 5
@@ -108,9 +108,9 @@ console.log(a, b)
 
 A saída é `9 5` e depois `5 9` (a segunda troca desfaz a primeira).
 
-**12.** Com 6 e 8, o resultado é 6 + 8 / 2 = 6 + 4 = 10, porque a divisão tem prioridade sobre a soma (capítulo 4), em JavaScript também. Correção: `(Number(prompt("N1:")) + Number(prompt("N2:"))) / 2`, que dá 7.
+**Exercício 16.12** Com 6 e 8, o resultado é 6 + 8 / 2 = 6 + 4 = 10, porque a divisão tem prioridade sobre a soma (capítulo 4), em JavaScript também. Correção: `(Number(prompt("N1:")) + Number(prompt("N2:"))) / 2`, que dá 7.
 
-**13.** Resposta pessoal. Em geral, o processamento quase não muda (as contas são escritas do mesmo jeito); a entrada muda mais (`leia` vira `Number(prompt(...))`); a saída muda na forma (`escreva` vira `console.log`), mas não na ideia.
+**Exercício 16.13** Resposta pessoal. Em geral, o processamento quase não muda (as contas são escritas do mesmo jeito); a entrada muda mais (`leia` vira `Number(prompt(...))`); a saída muda na forma (`escreva` vira `console.log`), mas não na ideia.
 
 ### Treino olímpico
 

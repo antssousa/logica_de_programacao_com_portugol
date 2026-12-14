@@ -68,7 +68,7 @@ programa {
 }
 ```
 
-```text
+```saida
 ==============================
   SISTEMA DE NOTAS - TURMA 1A
 ==============================
@@ -118,7 +118,7 @@ programa {
 }
 ```
 
-```text
+```saida
 **********
 Boletim
 --------------------
@@ -192,7 +192,7 @@ programa {
 
 Com `8.0`, `11`, `9.0` e `7.0`:
 
-```text
+```saida
 Nota 1 (0 a 10): 8.0
 Nota 2 (0 a 10): 11
 Nota 2 (0 a 10): 9.0
@@ -276,7 +276,7 @@ programa {
 }
 ```
 
-```text
+```saida
 Nota 1: 8.0
 Nota 2: 6.5
 Nota 3: 9.0
@@ -331,7 +331,7 @@ programa {
 }
 ```
 
-```text
+```saida
 Dentro de comerPorValor: 7
 Depois de comerPorValor: 10 biscoitos
 Dentro de comerPorReferencia: 7
@@ -512,7 +512,7 @@ A função "troca" dois números, mas, de volta na `inicio`, nada mudou.
 
 **9. Passar um valor fixo ou uma posição de vetor para um parâmetro por referência.**
 `trocar(5, 2)` ou `trocar(v[0], v[1])` com `trocar(inteiro &a, inteiro &b)`. O Portugol Studio só aceita variáveis simples nesses parâmetros.
-**Como corrigir:** passe variáveis; para trocar posições de um vetor, passe o vetor e os índices (exercício 11).
+**Como corrigir:** passe variáveis; para trocar posições de um vetor, passe o vetor e os índices (Exercício 15.11).
 
 **10. Abusar de variáveis globais.**
 Todas as variáveis globais, nenhuma passagem de parâmetro: as funções ficam amarradas umas às outras e difíceis de testar.
@@ -548,20 +548,20 @@ programa {
 
 ### Fixação
 
-**1.** Para cada função, diga o tipo de retorno, os parâmetros e se ela altera alguma variável de quem chama:
+**Exercício 15.1** Para cada função, diga o tipo de retorno, os parâmetros e se ela altera alguma variável de quem chama:
 
 a) `funcao real area(real base, real altura)`
 b) `funcao mostrarMenu()`
 c) `funcao dobrar(inteiro &n)`
 d) `funcao logico ehPar(inteiro n)`
 
-**2.** O que está errado em cada trecho?
+**Exercício 15.2** O que está errado em cada trecho?
 
 a) `funcao inteiro quadrado(inteiro n) { escreva(n * n) }`
 b) chamar `area(5.0)` para a função do item 1a
 c) `funcao real metade(real n) { retorne n / 2 escreva("ok") }`
 
-**3.** Diga o que é mostrado:
+**Exercício 15.3** Diga o que é mostrado:
 
 ```portugol
 programa {
@@ -579,29 +579,29 @@ programa {
 }
 ```
 
-**4.** No Exemplo 15.6, o que seria mostrado se a `inicio` chamasse `comerPorReferencia(pote)` duas vezes seguidas, com `pote = 10` antes?
+**Exercício 15.4** No Exemplo 15.6, o que seria mostrado se a `inicio` chamasse `comerPorReferencia(pote)` duas vezes seguidas, com `pote = 10` antes?
 
 ### Aplicação
 
-**5.** Escreva uma função `real celsiusParaFahrenheit(real c)` e um programa que mostre a tabela de conversão de 0 a 40 °C, de 5 em 5.
+**Exercício 15.5** Escreva uma função `real celsiusParaFahrenheit(real c)` e um programa que mostre a tabela de conversão de 0 a 40 °C, de 5 em 5.
 
-**6.** Escreva uma função `logico ehPrimo(inteiro n)` (use o Problema 1 do capítulo 11) e um programa que mostre os primos de 1 a 50.
+**Exercício 15.6** Escreva uma função `logico ehPrimo(inteiro n)` (use o Problema 1 do capítulo 11) e um programa que mostre os primos de 1 a 50.
 
-**7.** Escreva uma função `inteiro contarVogais(cadeia frase)` (use o Problema 3 do capítulo 14) e um programa que leia três frases e diga qual tem mais vogais.
+**Exercício 15.7** Escreva uma função `inteiro contarVogais(cadeia frase)` (use o Problema 3 do capítulo 14) e um programa que leia três frases e diga qual tem mais vogais.
 
-**8.** Escreva uma função `inteiro lerInteiroEntre(inteiro minimo, inteiro maximo)` que pede um número e repete até ele estar entre minimo e maximo. Use-a para ler o dia (1 a 31), o mês (1 a 12) e o ano (1900 a 2100) de uma data.
+**Exercício 15.8** Escreva uma função `inteiro lerInteiroEntre(inteiro minimo, inteiro maximo)` que pede um número e repete até ele estar entre minimo e maximo. Use-a para ler o dia (1 a 31), o mês (1 a 12) e o ano (1900 a 2100) de uma data.
 
-**9.** Escreva uma função `funcao lerDuasNotas(real &n1, real &n2)` que lê duas notas e as devolve por referência, e uma função `real media(real a, real b)`. Use as duas num programa.
+**Exercício 15.9** Escreva uma função `funcao lerDuasNotas(real &n1, real &n2)` que lê duas notas e as devolve por referência, e uma função `real media(real a, real b)`. Use as duas num programa.
 
 ### Desafio
 
-**10.** Escreva a função `real desvioDaMedia(real v[], inteiro tamanho)` que devolve a média das distâncias de cada nota até a média da turma (use `mat.valor_absoluto`). Reaproveite `mediaDoVetor` do Exemplo 15.7.
+**Exercício 15.10** Escreva a função `real desvioDaMedia(real v[], inteiro tamanho)` que devolve a média das distâncias de cada nota até a média da turma (use `mat.valor_absoluto`). Reaproveite `mediaDoVetor` do Exemplo 15.7.
 
-**11.** Escreva a função `ordenarVetor(inteiro v[], inteiro tamanho)` com a ordenação por seleção do exercício 13 do capítulo 12, e uma função `trocarPosicoes(inteiro v[], inteiro i, inteiro j)` chamada por ela, que troca os valores das posições `i` e `j` do vetor. Teste com um vetor de 8 posições.
+**Exercício 15.11** Escreva a função `ordenarVetor(inteiro v[], inteiro tamanho)` com a ordenação por seleção do Exercício 12.13, e uma função `trocarPosicoes(inteiro v[], inteiro i, inteiro j)` chamada por ela, que troca os valores das posições `i` e `j` do vetor. Teste com um vetor de 8 posições.
 
-**12.** Reescreva o menu do Exemplo 10.3 (capítulo 10) com funções: `inteiro mostrarMenuELerOpcao()`, `real lerNotaValida()` e `mostrarMedia(real soma, inteiro quantidade)`. A `inicio` deve ter no máximo 20 linhas.
+**Exercício 15.12** Reescreva o menu do Exemplo 10.3 (capítulo 10) com funções: `inteiro mostrarMenuELerOpcao()`, `real lerNotaValida()` e `mostrarMedia(real soma, inteiro quantidade)`. A `inicio` deve ter no máximo 20 linhas.
 
-**13.** Escreva a função `inteiro mdc(inteiro a, inteiro b)` do Problema 1 e, usando-a, a função `inteiro mmc(inteiro a, inteiro b)`, sabendo que mmc(a, b) = a × b / mdc(a, b). Mostre o mmc de 12 e 18.
+**Exercício 15.13** Escreva a função `inteiro mdc(inteiro a, inteiro b)` do Problema 1 e, usando-a, a função `inteiro mmc(inteiro a, inteiro b)`, sabendo que mmc(a, b) = a × b / mdc(a, b). Mostre o mmc de 12 e 18.
 
 ---
 

@@ -199,7 +199,7 @@ programa {
 
 Agora não há mais escada: é uma única cadeia de quatro caminhos. O `senao se (media >= 5 e media < 7)` lê-se em voz alta como "a média está entre 5 (inclusive) e 7 (exclusive)?".
 
-> **Curiosidade:** nesta cadeia, o `e media < 7` é redundante: quem chega a esse `senao se` já tem média menor que 7. Deixamos a condição completa aqui porque ela deixa a faixa explícita para quem lê. No exercício 10, você vai decidir quando vale a pena simplificar.
+> **Curiosidade:** nesta cadeia, o `e media < 7` é redundante: quem chega a esse `senao se` já tem média menor que 7. Deixamos a condição completa aqui porque ela deixa a faixa explícita para quem lê. No Exercício 7.10, você vai decidir quando vale a pena simplificar.
 
 Os três exemplos (7.1 a 7.3) mostram que o mesmo problema tem várias soluções corretas. A melhor é a que outra pessoa consegue ler e conferir mais depressa.
 
@@ -464,7 +464,7 @@ Encontre um aluno (valores de `media`, `faltas` e `indicado`) para o qual as dua
 
 ### Fixação
 
-**1.** Com `a = 3`, `b = 8` e `c = 3`, diga se cada expressão vale `verdadeiro` ou `falso`:
+**Exercício 7.1** Com `a = 3`, `b = 8` e `c = 3`, diga se cada expressão vale `verdadeiro` ou `falso`:
 
 a) `a == c e b > a`
 b) `a > b ou c > b`
@@ -475,7 +475,7 @@ f) `nao (a > b) e b != c`
 g) `verdadeiro ou falso e falso`
 h) `(verdadeiro ou falso) e falso`
 
-**2.** Escreva a condição em Portugol:
+**Exercício 7.2** Escreva a condição em Portugol:
 
 a) a nota está entre 0 e 10, inclusive os extremos
 b) o turno é manhã (`'M'`) ou tarde (`'T'`)
@@ -483,7 +483,7 @@ c) a idade não está entre 13 e 17
 d) o número é par e positivo
 e) o ano termina em 0 ou em 5
 
-**3.** Complete a tabela-verdade de `A ou nao B`:
+**Exercício 7.3** Complete a tabela-verdade de `A ou nao B`:
 
 | A | B | nao B | A ou nao B |
 | --- | --- | --- | --- |
@@ -492,7 +492,7 @@ e) o ano termina em 0 ou em 5
 | F | V | | |
 | F | F | | |
 
-**4.** O programa abaixo classifica a temperatura. Diga o que ele mostra para:
+**Exercício 7.4** O programa abaixo classifica a temperatura. Diga o que ele mostra para:
 
 a) `35`
 b) `25`
@@ -517,25 +517,25 @@ programa {
 
 ### Aplicação
 
-**5.** Faça um programa que leia a idade de uma pessoa e mostre a categoria da natação: `Infantil` (até 10 anos), `Juvenil` (11 a 15), `Júnior` (16 a 17) e `Adulto` (18 ou mais).
+**Exercício 7.5** Faça um programa que leia a idade de uma pessoa e mostre a categoria da natação: `Infantil` (até 10 anos), `Juvenil` (11 a 15), `Júnior` (16 a 17) e `Adulto` (18 ou mais).
 
-**6.** Faça um programa que leia um número inteiro e diga se ele é `positivo`, `negativo` ou `zero`.
+**Exercício 7.6** Faça um programa que leia um número inteiro e diga se ele é `positivo`, `negativo` ou `zero`.
 
-**7.** A cantina tem uma promoção: quem compra 3 ou mais coxinhas e um suco ganha um bombom. Faça um programa que leia a quantidade de coxinhas e se comprou suco (`S`/`N`) e diga se o cliente ganha o bombom.
+**Exercício 7.7** A cantina tem uma promoção: quem compra 3 ou mais coxinhas e um suco ganha um bombom. Faça um programa que leia a quantidade de coxinhas e se comprou suco (`S`/`N`) e diga se o cliente ganha o bombom.
 
-**8.** Faça um programa que leia uma nota e mostre o conceito: `A` (9 a 10), `B` (7 a menos de 9), `C` (5 a menos de 7), `D` (0 a menos de 5). Se a nota for menor que 0 ou maior que 10, mostre `Nota inválida`.
+**Exercício 7.8** Faça um programa que leia uma nota e mostre o conceito: `A` (9 a 10), `B` (7 a menos de 9), `C` (5 a menos de 7), `D` (0 a menos de 5). Se a nota for menor que 0 ou maior que 10, mostre `Nota inválida`.
 
-**9.** Faça um programa que leia uma letra minúscula e diga se ela é `vogal` ou `consoante`.
+**Exercício 7.9** Faça um programa que leia uma letra minúscula e diga se ela é `vogal` ou `consoante`.
 
 ### Desafio
 
-**10.** Reescreva o Exemplo 7.2 (versão aninhada) de forma que nenhum `se` fique dentro de outro e nenhuma condição use `e`. Dica: aproveite o fato de que o `senao se` só é testado quando as condições anteriores deram falso.
+**Exercício 7.10** Reescreva o Exemplo 7.2 (versão aninhada) de forma que nenhum `se` fique dentro de outro e nenhuma condição use `e`. Dica: aproveite o fato de que o `senao se` só é testado quando as condições anteriores deram falso.
 
-**11.** O Caio escreveu a regra "quem tem menos de 12 anos ou mais de 60 não paga ônibus" assim: `se (idade < 12 e idade > 60)`. Faça o teste de mesa com as idades 8, 30 e 70. O que acontece? Corrija.
+**Exercício 7.11** O Caio escreveu a regra "quem tem menos de 12 anos ou mais de 60 não paga ônibus" assim: `se (idade < 12 e idade > 60)`. Faça o teste de mesa com as idades 8, 30 e 70. O que acontece? Corrija.
 
-**12.** Faça um programa que leia três números inteiros diferentes e os mostre em ordem crescente. Use `senao se` e condições com `e`. (São seis ordens possíveis.)
+**Exercício 7.12** Faça um programa que leia três números inteiros diferentes e os mostre em ordem crescente. Use `senao se` e condições com `e`. (São seis ordens possíveis.)
 
-**13.** Usando a lei de De Morgan, reescreva cada condição sem o `nao`:
+**Exercício 7.13** Usando a lei de De Morgan, reescreva cada condição sem o `nao`:
 
 a) `nao (idade >= 18 e possuiCarteira == 'S')`
 b) `nao (turno == 'M' ou turno == 'T')`

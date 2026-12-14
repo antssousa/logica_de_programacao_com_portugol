@@ -9,7 +9,7 @@
 
 A Versão 1 corresponde à regra: quem foi indicado pela professora participa, qualquer que seja a média. Na Versão 2, a indicação só vale para quem já tem média 8, o que não é o que a regra diz. Os parênteses mudaram o significado.
 
-**1.**
+**Exercício 7.1**
 
 a) V
 b) F
@@ -20,7 +20,7 @@ f) V (`nao F` = V; `8 != 3` = V)
 g) V (`e` primeiro)
 h) F
 
-**2.**
+**Exercício 7.2**
 
 a) `nota >= 0 e nota <= 10`
 b) `turno == 'M' ou turno == 'T'`
@@ -28,7 +28,7 @@ c) `idade < 13 ou idade > 17` (ou `nao (idade >= 13 e idade <= 17)`)
 d) `numero % 2 == 0 e numero > 0`
 e) `ano % 10 == 0 ou ano % 10 == 5` (ou simplesmente `ano % 5 == 0`)
 
-**3.**
+**Exercício 7.3**
 
 | A | B | nao B | A ou nao B |
 | --- | --- | --- | --- |
@@ -37,14 +37,14 @@ e) `ano % 10 == 0 ou ano % 10 == 5` (ou simplesmente `ano % 5 == 0`)
 | F | V | F | F |
 | F | F | V | V |
 
-**4.**
+**Exercício 7.4**
 
 a) `Quente`
 b) `Agradável`
 c) `Frio`
 d) `Agradável` (30 > 30 é falso; 30 >= 20 é verdadeiro)
 
-**5.**
+**Exercício 7.5**
 
 ```portugol
 programa {
@@ -69,7 +69,7 @@ programa {
 
 Comentário: como a cadeia vai da menor faixa para a maior, cada condição só precisa do limite de cima. Quem chega ao `senao se (idade <= 15)` já tem mais de 10 anos.
 
-**6.**
+**Exercício 7.6**
 
 ```portugol
 programa {
@@ -89,7 +89,7 @@ programa {
 }
 ```
 
-**7.**
+**Exercício 7.7**
 
 ```portugol
 programa {
@@ -111,7 +111,7 @@ programa {
 }
 ```
 
-**8.**
+**Exercício 7.8**
 
 ```portugol
 programa {
@@ -138,7 +138,7 @@ programa {
 
 Comentário: a validação vem primeiro. Se ela viesse por último, uma nota 15 pararia em `nota >= 9` e ganharia conceito A.
 
-**9.**
+**Exercício 7.9**
 
 ```portugol
 programa {
@@ -157,7 +157,7 @@ programa {
 }
 ```
 
-**10.**
+**Exercício 7.10**
 
 ```portugol
 programa {
@@ -185,7 +185,7 @@ programa {
 
 Comentário: é o Exemplo 7.3 sem o `e media < 7`, que era redundante. Quando a cadeia está em ordem, cada `senao se` "herda" as respostas negativas das perguntas anteriores. A versão com a faixa completa é mais explícita; esta é mais enxuta. As duas estão certas.
 
-**11.**
+**Exercício 7.11**
 
 | Passo | idade | idade < 12 | idade > 60 | `e` | `ou` |
 | --- | --- | --- | --- | --- | --- |
@@ -195,7 +195,7 @@ Comentário: é o Exemplo 7.3 sem o `e media < 7`, que era redundante. Quando a 
 
 Com `e`, a condição é impossível: nenhuma idade é menor que 12 e maior que 60 ao mesmo tempo, e todo mundo paga ônibus. O correto é `se (idade < 12 ou idade > 60)`, que dá a resposta certa nas três linhas.
 
-**12.**
+**Exercício 7.12**
 
 ```portugol
 programa {
@@ -225,7 +225,7 @@ programa {
 
 Comentário: com 3 números, são 6 ordens. Com 10 números, seriam mais de 3 milhões. Ordenar com `se` não escala: quando chegarem os vetores e a repetição (capítulos 11 e 12), você vai ver jeitos de ordenar que funcionam para qualquer quantidade.
 
-**13.**
+**Exercício 7.13**
 
 a) `idade < 18 ou possuiCarteira != 'S'`
 b) `turno != 'M' e turno != 'T'`

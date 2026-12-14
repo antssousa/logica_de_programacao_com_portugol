@@ -9,7 +9,7 @@
 
 A pegadinha está na execução 1: quem respondeu "grande" usou o valor antigo de `x`. O segundo `se` testa o valor atual, que já foi alterado pelo primeiro. E `5 > 5` é falso.
 
-**1.**
+**Exercício 6.1**
 
 a) `verdadeiro`
 b) `verdadeiro`
@@ -20,7 +20,7 @@ f) `verdadeiro` (8 > 7)
 g) `verdadeiro` (7 % 2 = 1)
 h) `verdadeiro` (8 == 8)
 
-**2.**
+**Exercício 6.2**
 
 a) `idade >= 16`
 b) `nota < 5`
@@ -29,15 +29,15 @@ d) `turma == "1A"`
 e) `total > 100`
 f) `numero % 2 == 0`
 
-**3.**
+**Exercício 6.3**
 
 a) `Menor de idade`
 b) `Maior de idade` (fronteira: 18 >= 18 é verdadeiro)
 c) `Menor de idade`
 
-**4.** `nota = 10` é uma atribuição: guarda 10 na variável `nota`, e é usada como comando. `nota == 10` é uma comparação: pergunta se `nota` vale 10 e resulta em `verdadeiro` ou `falso`; é usada em condições de `se`.
+**Exercício 6.4** `nota = 10` é uma atribuição: guarda 10 na variável `nota`, e é usada como comando. `nota == 10` é uma comparação: pergunta se `nota` vale 10 e resulta em `verdadeiro` ou `falso`; é usada em condições de `se`.
 
-**5.**
+**Exercício 6.5**
 
 ```portugol
 programa {
@@ -58,7 +58,7 @@ programa {
 
 Comentário: na condição, o `%` é calculado primeiro (prioridade dos aritméticos) e o `==` depois.
 
-**6.**
+**Exercício 6.6**
 
 ```portugol
 programa {
@@ -78,7 +78,7 @@ programa {
 }
 ```
 
-**7.**
+**Exercício 6.7**
 
 ```portugol
 programa {
@@ -100,7 +100,7 @@ programa {
 
 Comentário: aqui basta um `se` simples. O valor a pagar começa igual à compra e só muda se houver desconto. "Acima de 30" significa `> 30`: uma compra de exatamente R$ 30.00 não tem desconto. Com 40.00, o valor a pagar é 36.0.
 
-**8.**
+**Exercício 6.8**
 
 ```portugol
 programa {
@@ -127,7 +127,7 @@ programa {
 
 Comentário: o `100.0` faz a conta ser real (capítulo 4). Com 10 faltas em 40 aulas, a presença é 75.0%, exatamente a fronteira: frequência suficiente.
 
-**9.**
+**Exercício 6.9**
 
 ```portugol
 programa {
@@ -146,7 +146,7 @@ programa {
 }
 ```
 
-**10.**
+**Exercício 6.10**
 
 ```portugol
 programa {
@@ -178,7 +178,7 @@ programa {
 
 Comentário: a ideia de "supor que o primeiro é o maior e corrigir se aparecer um maior" vai ser muito usada com repetição e vetores, quando houver 30 ou 300 números em vez de 3.
 
-**11.** A Bia se enganou, e quem a enganou foi a indentação. Sem chaves, o `senao` controla só o primeiro comando depois dele; o `escreva("Boletim emitido\n")` está fora do `senao` e executa sempre:
+**Exercício 6.11** A Bia se enganou, e quem a enganou foi a indentação. Sem chaves, o `senao` controla só o primeiro comando depois dele; o `escreva("Boletim emitido\n")` está fora do `senao` e executa sempre:
 
 | Média | `media < 7`? | Comandos executados | Saída |
 | --- | --- | --- | --- |
@@ -203,7 +203,7 @@ programa {
 
 Moral: o teste de mesa evita duas conclusões apressadas, a de que o programa está errado e a de que ele está bom. Ele funciona, mas está escrito de um jeito que convida ao erro.
 
-**12.**
+**Exercício 6.12**
 
 ```portugol
 programa {
@@ -228,7 +228,7 @@ programa {
 }
 ```
 
-**13.**
+**Exercício 6.13**
 
 ```portugol
 programa {

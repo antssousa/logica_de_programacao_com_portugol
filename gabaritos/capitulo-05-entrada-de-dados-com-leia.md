@@ -1,6 +1,6 @@
 # Gabarito comentado – Capítulo 5 – Entrada de dados com leia
 
-**Para pensar.** Com `3` e `5`, a saída é `5 3`: o programa troca os valores digitados, sem usar variável auxiliar. É a troca com somas e subtrações do exercício 12 do capítulo 3.
+**Para pensar.** Com `3` e `5`, a saída é `5 3`: o programa troca os valores digitados, sem usar variável auxiliar. É a troca com somas e subtrações do Exercício 3.12.
 
 | Passo | Comando | Entrada digitada | x | y | Saída |
 | --- | --- | --- | --- | --- | --- |
@@ -13,14 +13,14 @@
 
 Com `10` e `10`, a saída é `10 10`: os valores são trocados, mas, como são iguais, nada parece mudar. É um bom caso de borda para testar qualquer troca.
 
-**1.** Respostas possíveis:
+**Exercício 5.1** Respostas possíveis:
 
 a) `inteiro idade`, `escreva("Sua idade: ")`, `leia(idade)`
 b) `real preco`, `escreva("Preço do produto (ex.: 5.50): ")`, `leia(preco)`
 c) `cadeia cidade`, `escreva("Cidade: ")`, `leia(cidade)`
 d) `caracter tamanho`, `escreva("Tamanho (P, M ou G): ")`, `leia(tamanho)`
 
-**2.** A ordem correta é: pergunta, leitura, cálculo, resultado. Com as declarações:
+**Exercício 5.2** A ordem correta é: pergunta, leitura, cálculo, resultado. Com as declarações:
 
 ```portugol
 programa {
@@ -34,9 +34,9 @@ programa {
 }
 ```
 
-**3.** O programa é corrigido por um juiz automático que compara toda a saída com a resposta esperada. A mensagem "Digite um número" seria considerada parte da saída, e a resposta não bateria, mesmo com o cálculo certo.
+**Exercício 5.3** O programa é corrigido por um juiz automático que compara toda a saída com a resposta esperada. A mensagem "Digite um número" seria considerada parte da saída, e a resposta não bateria, mesmo com o cálculo certo.
 
-**4.**
+**Exercício 5.4**
 
 a) Funciona.
 b) Não funciona: `4.2` tem parte decimal.
@@ -45,7 +45,7 @@ d) Funciona: a variável guarda o texto `42`, com o qual não dá para fazer con
 e) Não funciona como esperado: `caracter` guarda um único caractere.
 f) Funciona.
 
-**5.**
+**Exercício 5.5**
 
 ```portugol
 programa {
@@ -62,7 +62,7 @@ programa {
 }
 ```
 
-**6.**
+**Exercício 5.6**
 
 ```portugol
 programa {
@@ -83,7 +83,7 @@ programa {
 
 Comentário: ler o ano atual, em vez de deixá-lo fixo no código, faz o programa continuar certo no ano que vem.
 
-**7.**
+**Exercício 5.7**
 
 ```portugol
 programa {
@@ -104,7 +104,7 @@ programa {
 
 Com 28: `28 + 273.15 = 301.15` e `1.8 × 28 + 32 = 50.4 + 32 = 82.4`. Comentário: em contas com reais, o computador às vezes mostra algo como `82.39999999999999` no lugar de `82.4`. Não é erro do seu programa: é a forma como o computador guarda números com vírgula. Arredondar a saída fica para o capítulo 14.
 
-**8.**
+**Exercício 5.8**
 
 ```portugol
 programa {
@@ -129,7 +129,7 @@ programa {
 
 Com 2 coxinhas e R$ 20.00: total `11.0` e troco `9.0`. Comentário: se o cliente entregar menos que o total, o troco sai negativo. Avisar "dinheiro insuficiente" exige uma decisão, assunto do capítulo 6.
 
-**9.**
+**Exercício 5.9**
 
 ```portugol
 programa {
@@ -150,7 +150,7 @@ programa {
 
 Com 2: `576 / 2.0 = 288.0`. Comentário: o `* 1.0` transforma o divisor em real, para que a divisão tenha parte decimal quando o resultado não for exato (com 5 pedreiros, por exemplo, são 115.2 horas). É a mesma ideia do `soma / 3.0` do capítulo 4.
 
-**10.**
+**Exercício 5.10**
 
 ```portugol
 programa {
@@ -172,7 +172,7 @@ programa {
 
 O que mudou: o valor de `total` agora vem do `leia`, e não de uma atribuição fixa. Todo o processamento ficou igual. É por isso que resolver primeiro com valores fixos (capítulos 3 e 4) é uma boa estratégia: depois, só a entrada muda.
 
-**11.**
+**Exercício 5.11**
 
 ```portugol
 programa {
@@ -202,7 +202,7 @@ programa {
 
 No passo 3, os parênteses fazem `8 * 22 = 176` primeiro; depois, `1760.0 / 176 = 10.0` (real, porque `salario` é real). Os `escreva` das perguntas foram omitidos da tabela.
 
-**12.** Os três problemas:
+**Exercício 5.12** Os três problemas:
 
 1. `leia("b")` não roda: o `leia` precisa de uma variável, e `"b"` é um texto. Correção: `leia(b)`.
 2. `soma = a + b` está antes das leituras: soma gavetas que ainda não receberam valor. O Portugol Studio não executa e avisa que as variáveis `a` e `b` não foram inicializadas. Correção: mover a linha para depois dos `leia`.
@@ -227,7 +227,7 @@ programa {
 }
 ```
 
-**13.**
+**Exercício 5.13**
 
 ```portugol
 programa {
