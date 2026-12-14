@@ -4,7 +4,7 @@
 
 **Lógica de Programação com Portugol: do algoritmo à página web**
 
-© 2027 Antonio. Todos os direitos reservados. <!-- TROCAR nome e ano -->
+© 2027 Antonio Sousa. Todos os direitos reservados. <!-- TROCAR o ano, se mudar -->
 
 Nenhuma parte deste livro pode ser reproduzida ou transmitida por qualquer meio sem autorização por escrito do autor, exceto trechos curtos em resenhas e citações com indicação da fonte. Os códigos-fonte dos exemplos podem ser usados livremente em sala de aula.
 
