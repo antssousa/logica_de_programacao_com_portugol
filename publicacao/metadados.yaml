@@ -3,10 +3,10 @@
 # Troque os campos marcados com TROCAR antes de gerar a versão final.
 title: "Lógica de Programação com Portugol"
 subtitle: "do algoritmo à página web"
-author: "Antonio"            # TROCAR pelo nome completo que vai na capa
+author: "Antonio Sousa"
 lang: pt-BR
 date: "2027"                 # TROCAR pelo ano de publicação
-rights: "© 2027 Antonio. Todos os direitos reservados."   # TROCAR
+rights: "© 2027 Antonio Sousa. Todos os direitos reservados."   # TROCAR o ano, se mudar
 publisher: "Publicação independente"
 description: >
   Livro de introdução à lógica de programação com Portugol Studio, com
