@@ -81,8 +81,10 @@ def gaveta(f, x, y, w, nome, tipo, valor, aberta=True, h=56):
     if aberta:
         f.poly([(x + 10, y - 40), (x + w - 10, y - 40), (x + w, y), (x, y)], fill=CINZA_CLARO)
         if valor is not None:
-            f.rect(x + w / 2 - 45, y - 34, 90, 26, fill=BRANCO, rx=3)
-            f.text(x + w / 2, y - 16, valor, size=14, mono=True)
+            largo = len(valor) > 9
+            lb = w - 34 if largo else 90
+            f.rect(x + w / 2 - lb / 2, y - 34, lb, 26, fill=BRANCO, rx=3)
+            f.text(x + w / 2, y - 16, valor, size=11 if largo else 14, mono=not largo, italic=largo)
     f.rect(x, y, w, h, fill=BRANCO, sw=2)
     f.rect(x + w / 2 - 50, y + 8, 100, 24, fill=BRANCO, sw=1.2)
     f.text(x + w / 2, y + 25, nome, size=14, mono=True, bold=True)
@@ -108,7 +110,7 @@ def atribuicao():
         x = 12 + i * 178
         f.badge(x + 10, 18, i + 1)
         f.text(x + 28, 23, cmd, size=14, mono=True, anchor="start")
-        gaveta(f, x, 100, 140, "nota1", "real", val if val else "sem valor")
+        gaveta(f, x, 100, 140, "nota1", "real", val if val else "não inicializada")
         if velho:
             # o valor antigo vai para o lixo
             f.path(f"M{x+120},{70} C{x+165},{60} {x+175},{95} {x+172},{120}", arrow=True, dash=True)
@@ -116,7 +118,7 @@ def atribuicao():
             f.line(x + 146, 124, x + 204, 124, sw=2.5)
             f.text(x + 175, 152, velho, size=13, mono=True)
             f.line(x + 160, 147, x + 190, 147, sw=1.8)
-    f.text(292, 186, "a gaveta guarda só o último valor; o anterior é descartado", size=12, italic=True)
+    f.text(292, 186, "a variável guarda só o último valor; o novo substitui o anterior", size=12, italic=True)
     return f
 
 
