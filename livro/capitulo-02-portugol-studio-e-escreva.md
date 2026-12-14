@@ -206,12 +206,12 @@ Saiu tudo grudado numa linha só. O `escreva` mostra o texto e deixa o cursor pa
 
 Dentro das aspas, algumas combinações que começam com a barra invertida `\` são sequências de escape reconhecidas pela linguagem. A sequência não aparece na tela como está escrita: o `escreva` a troca pelo caractere que ela representa.
 
-| Sequência | Nome | O que faz | Exemplo |
-| --- | --- | --- | --- |
-| `\n` | Quebra de linha (*new line*) | Leva o cursor para o começo da linha de baixo, como a tecla Enter. | `escreva("A\nB")` |
-| `\t` | Tabulação (*tab*) | Leva o cursor até a próxima parada de tabulação, como a tecla Tab. | `escreva("Nome:\tBia")` |
-| `\\` | Barra invertida | Mostra uma barra invertida `\`. | `escreva("\\")` |
-| `\"` | Aspas duplas | Mostra aspas dentro da cadeia, sem fechá-la. | `escreva("Ela disse: \"Oi\"")` |
+| Sequência | O que faz | Exemplo |
+| --- | --- | --- |
+| `\n` | Quebra de linha (*new line*): leva o cursor para o começo da linha de baixo, como a tecla Enter. | `escreva("A\nB")` |
+| `\t` | Tabulação (*tab*): leva o cursor até a próxima parada de tabulação, como a tecla Tab. | `escreva("Nome:\tBia")` |
+| `\\` | Mostra uma barra invertida `\`. | `escreva("\\")` |
+| `\"` | Mostra aspas dentro da cadeia, sem fechá-la. | `escreva("Ela disse: \"Oi\"")` |
 
 O último exemplo mostra `Ela disse: "Oi"`. Sem a barra, a segunda aspa fecharia a cadeia antes da hora.
 
@@ -354,7 +354,7 @@ Esta linha aparece.
 Esta também aparece.
 ```
 
-> **Dica:** comente o porquê, não o óbvio. `// mostra o texto` em cima de um `escreva` não ajuda ninguém. `// três espaços para centralizar na moldura` ajuda.
+> **Dica:** comente o porquê, não o óbvio. `// mostra o texto` em cima de um `escreva` não ajuda ninguém. `// dois espaços para centralizar na moldura` ajuda.
 
 ---
 
