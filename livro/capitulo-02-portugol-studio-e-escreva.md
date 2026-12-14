@@ -617,12 +617,12 @@ Para comemorar o título, a turma quer imprimir um troféu feito só com caracte
 
 - **Tarefa:** escrever um programa que mostre o troféu abaixo.
 - **Entrada:** não há.
-- **Saída:** exatamente as 7 linhas do exemplo, cada uma terminada com quebra de linha. Os espaços do começo de cada linha fazem parte da saída; não pode haver espaço no fim das linhas.
+- **Saída:** exatamente as 9 linhas do exemplo, cada uma terminada com quebra de linha. Os espaços do começo de cada linha fazem parte da saída; não pode haver espaço no fim das linhas.
 - **Restrições:** use apenas o comando `escreva`, com no máximo 3 comandos no programa.
 
 | Exemplo | Entrada | Saída |
 | --- | --- | --- |
-| 1 | (nenhuma) | ` [=======]`<br>`  \|     \|`<br>`  \| 1A  \|`<br>`  \|_____\|`<br>`    \| \|`<br>`   _\|_\|_`<br>`  [_____]` |
+| 1 | (nenhuma) | `.-[========]-.`<br>`( \|        \| )`<br>` '\|   1A   \|'`<br>`   \|      \|`<br>`    '.__.'`<br>`      \|\|`<br>`     _\|\|_`<br>`    [____]`<br>`  [________]` |
 
 > **Dica:** com no máximo 3 comandos, cada `escreva` precisa mostrar mais de uma linha. Coloque vários `\n` na mesma cadeia.
 

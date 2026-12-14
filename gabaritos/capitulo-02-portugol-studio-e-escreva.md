@@ -242,20 +242,20 @@ Comentário: a coluna "Caracteres na linha" é a conferência que um juiz autom�
 ```portugol
 programa {
 	funcao inicio() {
-		// taça
-		escreva(" [=======]\n  |     |\n  | 1A  |\n  |_____|\n")
-		// haste
-		escreva("    | |\n")
-		// base
-		escreva("   _|_|_\n  [_____]\n")
+		// borda e alças da taça
+		escreva(".-[========]-.\n( |        | )\n '|   1A   |'\n")
+		// fundo da taça e haste
+		escreva("   |      |\n    '.__.'\n      ||\n")
+		// pé e base
+		escreva("     _||_\n    [____]\n  [________]\n")
 	}
 }
 ```
 
 | Passo | Comando | Linhas acrescentadas ao console | Cursor |
 | --- | --- | --- | --- |
-| 1 | `escreva(" [=======]\n  \|     \|\n ...")` | ` [=======]`<br>`  \|     \|`<br>`  \| 1A  \|`<br>`  \|_____\|` | Linha 5, início |
-| 2 | `escreva("    \| \|\n")` | `    \| \|` | Linha 6, início |
-| 3 | `escreva("   _\|_\|_\n  [_____]\n")` | `   _\|_\|_`<br>`  [_____]` | Linha 8, início |
+| 1 | `escreva(".-[========]-.\n( \|        \| )\n '\|   1A   \|'\n")` | `.-[========]-.`<br>`( \|        \| )`<br>` '\|   1A   \|'` | Linha 4, início |
+| 2 | `escreva("   \|      \|\n    '.__.'\n      \|\|\n")` | `   \|      \|`<br>`    '.__.'`<br>`      \|\|` | Linha 7, início |
+| 3 | `escreva("     _\|\|_\n    [____]\n  [________]\n")` | `     _\|\|_`<br>`    [____]`<br>`  [________]` | Linha 10, início |
 
-Comentário: o primeiro `escreva` mostra quatro linhas, porque a cadeia tem quatro `\n`. Os comentários `// taça`, `// haste` e `// base` não contam como comandos. Daria até para fazer com um único `escreva`, mas separar em partes deixa o código mais fácil de conferir.
+Comentário: cada `escreva` mostra três linhas, porque cada cadeia tem três `\n`. Os comentários não contam como comandos. O desenho é simétrico: cada linha tem os mesmos espaços à esquerda e à direita do centro, e o `1A` ocupa as duas colunas do meio. Daria até para fazer com um único `escreva`, mas separar em partes deixa o código mais fácil de conferir.

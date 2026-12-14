@@ -31,6 +31,16 @@ const lista = [
   ...fs.readdirSync(path.join(pub, 'textos')).filter(f => f.startsWith('99-')).map(f => path.join(pub, 'textos', f)),
 ];
 
+// O Pandoc apaga os espaços do começo de um `código`. Numa tabela, isso
+// entorta as saídas desenhadas linha a linha (`<br>`), como o troféu do
+// cap. 2. Esses espaços viram espaços não separáveis, que o Pandoc mantém.
+function espacosIniciais(l) {
+  if (!l.startsWith('|')) return l;
+  return l.split('`')
+    .map((p, i) => (i % 2 ? p.replace(/^ +/, s => ' '.repeat(s.length)) : p))
+    .join('`');
+}
+
 const diagramas = [];
 let saida = '';
 for (const arq of lista) {
@@ -57,7 +67,7 @@ for (const arq of lista) {
       }
       dentro = null; continue;
     }
-    (dentro ? buf : out).push(l);
+    (dentro ? buf : out).push(dentro ? l : espacosIniciais(l));
   }
   saida += out.join('\n') + '\n\n';
 }
