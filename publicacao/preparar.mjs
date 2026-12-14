@@ -7,6 +7,8 @@
 //   ignoram tab-size) e tira as marcas internas "erro", "infinito", "nao".
 // - Blocos ```saida (o que o programa mostra no console) saem com a classe
 //   "saida", que o CSS desenha diferente do código, com o rótulo "Saída".
+// - Blocos marcados "numerado" (```portugol erro numerado) saem com o número de
+//   cada linha à esquerda, para o texto poder citar "linha 3".
 // Uso: node publicacao/preparar.mjs   (na raiz do repositório)
 import fs from 'node:fs';
 import path from 'node:path';
@@ -49,12 +51,12 @@ let saida = '';
 for (const arq of lista) {
   const nome = path.basename(arq, '.md');
   const linhas = fs.readFileSync(arq, 'utf8').split('\n');
-  let dentro = null, buf = [], n = 0;
+  let dentro = null, buf = [], n = 0, numerado = false;
   const out = [];
   for (const l of linhas) {
     const m = l.match(/^```\s*([\w-]*)(.*)$/);
     if (!dentro && m && l.startsWith('```')) {
-      dentro = m[1] || 'text'; buf = []; continue;
+      dentro = m[1] || 'text'; buf = []; numerado = /\bnumerado\b/.test(m[2]); continue;
     }
     if (dentro && l.startsWith('```')) {
       if (dentro === 'mermaid') {
@@ -65,7 +67,8 @@ for (const arq of lista) {
       } else {
         const cls = dentro === 'text' ? '' : dentro;
         out.push('```' + cls);
-        out.push(...buf.map(b => b.replace(/\t/g, '    ')));
+        const w = String(buf.length).length;
+        out.push(...buf.map((b, i) => (numerado ? String(i + 1).padStart(w) + ' │ ' : '') + b.replace(/\t/g, '    ')));
         out.push('```');
       }
       dentro = null; continue;

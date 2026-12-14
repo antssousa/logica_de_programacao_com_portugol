@@ -75,7 +75,7 @@ programa {
 }
 ```
 
-Comentário: `Coxinha` e `Suco` são curtos, e um `\t` só os levaria para uma coluna antes da de `Pão de queijo`. Por isso eles usam dois `\t`. Se no seu console a tabulação tiver outro tamanho, ajuste a quantidade de `\t` até alinhar. Repare também que o preço é escrito com vírgula: dentro das aspas é só texto, e não um número.
+Comentário: com paradas a cada 8 colunas, `Coxinha` (7 caracteres) e `Suco` (4) param na coluna 8 com um `\t`, enquanto `Pão de queijo` (13) vai para a 16. Por isso os nomes curtos usam dois `\t`: o primeiro leva à coluna 8, o segundo à 16. No Webstudio, com tabulação de 2, a mesma solução sai desalinhada; lá, aceite a versão com espaços (`"Coxinha         R$ 5,00\n"`). Repare também que o preço é escrito com vírgula: dentro das aspas é só texto, e não um número.
 
 **Exercício 2.7**
 
@@ -87,24 +87,38 @@ programa {
 }
 ```
 
-**Exercício 2.8** Resposta possível:
+**Exercício 2.8** Resposta possível, para uma turma 1B com o professor Marcos:
 
 ```portugol
 programa {
 	/*
-	 * Mostra os dados de identificação de um aluno.
-	 * Autora: Bia, turma 1A
+	 * Cabeçalho do boletim da turma 1B.
+	 * Autor: Caio
 	 */
 	funcao inicio() {
-		// nome completo do aluno
-		escreva("Beatriz Souza\n")
-		// turma
-		escreva("Turma 1A\n")
-		// escola
-		escreva("Escola Técnica Estadual\n")
+		escreva("==============================\n")
+		// dois espaços de cada lado: 26 caracteres de título numa moldura de 30
+		escreva("  BOLETIM ESCOLAR - TURMA 1B\n")
+		escreva("==============================\n")
+		escreva("Disciplina:\tLógica de Programação\n")
+		escreva("Professor:\tMarcos\n")
+		escreva("Bimestre:\t1º\n")
 	}
 }
 ```
+
+Saída prevista no item d (no console do Portugol Studio, com paradas a cada 8 colunas):
+
+```text
+==============================
+  BOLETIM ESCOLAR - TURMA 1B
+==============================
+Disciplina:     Lógica de Programação
+Professor:      Marcos
+Bimestre:       1º
+```
+
+Comentário: o comentário de uma linha explica uma decisão (por que dois espaços), e não repete o que o `escreva` faz. `Professor:` tem 10 caracteres e continua entre as colunas 8 e 16, então um `\t` ainda alinha os valores. No item e, se a aspa apagada for a de fechamento do título, o Portugol Studio 2.7.5 aponta a linha dessa cadeia, com a mensagem "A expressão não foi iniciada corretamente. Insira o caracter '(' para corrigir o problema." De novo, a linha ajuda mais do que a sugestão. Outros programas podem trazer outra descrição para o mesmo erro, como a da seção 2.7. Se o nome da turma tiver outro tamanho (por exemplo, `TURMA 2ADM`), recalcule: sobram 30 menos o tamanho do título, divididos pelos dois lados.
 
 **Exercício 2.9** Resposta possível:
 
@@ -139,13 +153,13 @@ programa {
 
 Comentário: aqui não se usa `\t`, porque ele poderia desalinhar a borda da direita. Todas as linhas têm 28 caracteres; conte para conferir.
 
-**Exercício 2.11** Os três erros:
+**Exercício 2.11** Os três problemas:
 
-| Linha | Erro | Correção |
+| Linha | Problema | Correção |
 | --- | --- | --- |
-| 3 | `início` com acento | `funcao inicio()` |
-| 6 | Parêntese dentro das aspas: a cadeia não fecha | `escreva("1A 3 x 2 1B\n")` |
-| 7 | `Escreva` com maiúscula | `escreva("Fim de jogo\n")` |
+| 2 | `início` com acento | `funcao inicio()` |
+| 4 | Parêntese dentro das aspas: a cadeia não fecha | `escreva("1A 3 x 2 1B\n")` |
+| 5 | `Escreva` com maiúscula | `escreva("Fim de jogo\n")` |
 
 Programa corrigido:
 
@@ -159,9 +173,9 @@ programa {
 }
 ```
 
-Comentário: o Portugol Studio provavelmente vai mostrar só um destes erros de cada vez. Corrija, execute e repita.
+Comentário: os dois primeiros são erros de sintaxe. O terceiro não é: a linha está bem escrita, mas chama uma função que não existe. No Portugol Studio 2.7.5, a primeira execução mostra só as mensagens da linha 2 (A expressão ''í'' não era esperada neste local... e A expressão 'cio' não era esperada...): o nome foi lido até o `í`. Corrigida a linha 2, a mensagem passa para a linha 4 (A expressão não foi iniciada corretamente...). Corrigida a 4, aparece a mensagem da linha 5: A função "Escreva" não foi declarada no programa. Por isso o enunciado fala em problemas, e não em erros de sintaxe.
 
-**Exercício 2.12** Aparecem 5 linhas, sendo duas em branco:
+**Exercício 2.12** O programa produz 4 quebras de linha, e o cursor termina no começo da linha 5. A saída é:
 
 ```text
 
@@ -207,7 +221,7 @@ Saída:
   +-+--+-+
 ```
 
-Comentário: para mostrar uma barra invertida, escreve-se duas dentro das aspas (`\\`). Repare que a quebra de linha foi para um item separado do `escreva` (`"     /\\", "\n"`). Há um motivo: no Portugol Studio, uma `\\` encostada num `\n` dentro da mesma cadeia (`"/\\\n"`) é mal interpretada, e o console mostra os caracteres `\n` em vez de pular de linha. Separar os dois itens com vírgula resolve. Confira o desenho com um teste de mesa, linha por linha.
+Comentário: para mostrar uma barra invertida, escreve-se duas dentro das aspas (`\\`). Repare que a quebra de linha foi para um item separado do `escreva` (`"     /\\", "\n"`). Há um motivo, visto na seção 2.5: no Portugol Studio, uma `\\` encostada num `\n` dentro da mesma cadeia (`"/\\\n"`) é mal interpretada, e o console mostra os caracteres `\n` em vez de pular de linha. Separar os dois itens com vírgula resolve. Confira o desenho com um teste de mesa, linha por linha.
 
 ### Treino olímpico
 
