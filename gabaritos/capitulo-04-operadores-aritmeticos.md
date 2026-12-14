@@ -19,7 +19,7 @@
 
 `r1` e `r3` são `real`, mas as contas foram feitas só com inteiros, então a parte decimal se perdeu antes de chegar à variável. E `2 % 7 = 2`: quando o dividendo é menor que o divisor, o quociente é 0 e o resto é o próprio dividendo. Com `r3 = (a + b) / 2.0`, a divisão passa a ser real, e `r3` vale `4.5`.
 
-**1.**
+**Exercício 4.1**
 
 a) `3`
 b) `2`
@@ -30,7 +30,7 @@ f) `0`
 g) `8` (primeiro `9 / 2 = 4`, depois `4 * 2 = 8`)
 h) `9` (primeiro `9 * 2 = 18`, depois `18 / 2 = 9`). Os itens g e h mostram que, com divisão inteira, a ordem das operações muda o resultado.
 
-**2.**
+**Exercício 4.2**
 
 a) `4 * 2 = 8`; `3 + 8 = 11`.
 b) `3 + 4 = 7`; `7 * 2 = 14`.
@@ -39,7 +39,7 @@ d) `4 / 2 = 2`; `20 / 2 = 10`.
 e) `10 - 2 = 8`; `8 - 3 = 5`.
 f) `2 - 3 = -1`; `10 - (-1) = 11`.
 
-**3.**
+**Exercício 4.3**
 
 a) `pontos += 10`
 b) `vidas--` (ou `vidas -= 1`)
@@ -47,14 +47,14 @@ c) `saldo -= 25`
 d) `nivel++`
 e) `bonus *= 3`
 
-**4.**
+**Exercício 4.4**
 
 a) `22`: são textos, e o `+` junta.
 b) `4`: são números, e o `+` soma.
 c) `2 + 2`: está entre aspas, é só texto.
 d) `Soma: 4`: os parênteses fazem a soma primeiro, e depois o 4 é juntado ao texto.
 
-**5.**
+**Exercício 4.5**
 
 ```portugol
 programa {
@@ -71,7 +71,7 @@ programa {
 
 Conta: `(12.0 + 27.0) / 5 = 39.0 / 5 = 7.8`. Os parênteses são indispensáveis: sem eles, só `nota2 * 3` seria dividido por 5. As multiplicações não precisam de parênteses, porque já têm prioridade sobre a soma.
 
-**6.**
+**Exercício 4.6**
 
 ```portugol
 programa {
@@ -92,7 +92,7 @@ programa {
 
 Saída: `Pizzas: 4` e `Fatias que sobram: 2`. Comentário: `30 / 8 = 3` pizzas completas não bastam (faltariam 6 fatias). Somar `FATIAS_POR_PIZZA - 1` antes de dividir é um truque clássico para arredondar a divisão inteira para cima sem usar decisões: `(30 + 7) / 8 = 37 / 8 = 4`. Se fossem 32 alunos, `(32 + 7) / 8 = 4` também, sem pizza a mais. Uma solução com decisão ("se sobrar alguém, mais uma pizza") também é correta, e você vai saber escrevê-la no capítulo 6.
 
-**7.**
+**Exercício 4.7**
 
 ```portugol
 programa {
@@ -112,7 +112,7 @@ programa {
 
 Saída: `Desconto: R$ 37.5` e `Preço final: R$ 212.5`.
 
-**8.**
+**Exercício 4.8**
 
 ```portugol
 programa {
@@ -133,7 +133,7 @@ programa {
 
 Comentário: `472 / 10 = 47` e `47 % 10 = 7`. Como `/` e `%` têm a mesma prioridade, `numero / 10 % 10` é feito da esquerda para a direita, exatamente nessa ordem.
 
-**9.**
+**Exercício 4.9**
 
 ```portugol
 programa {
@@ -150,7 +150,7 @@ programa {
 }
 ```
 
-**10.**
+**Exercício 4.10**
 
 ```portugol
 programa {
@@ -178,7 +178,7 @@ programa {
 
 Saída: `2 anos, 38 semanas e 4 dias`. Conta de volta: 2 × 365 + 38 × 7 + 4 = 730 + 266 + 4 = 1000.
 
-**11.** A conta certa é `25 × 9 / 5 + 32 = 45 + 32 = 77`. O programa do Caio fez:
+**Exercício 4.11** A conta certa é `25 × 9 / 5 + 32 = 45 + 32 = 77`. O programa do Caio fez:
 
 | Passo | Operação feita | Expressão depois do passo |
 | --- | --- | --- |
@@ -202,7 +202,7 @@ programa {
 
 Ela mostra `77.0`, e com 26 °C mostraria `78.8`.
 
-**12.** `x` termina valendo 5.
+**Exercício 4.12** `x` termina valendo 5.
 
 | Passo | Comando | Conta feita | x |
 | --- | --- | --- | --- |
@@ -213,7 +213,7 @@ Ela mostra `77.0`, e com 26 °C mostraria `78.8`.
 
 No passo 2, `x += x * 2` significa `x = x + (x * 2)`: o lado direito inteiro é calculado antes.
 
-**13.**
+**Exercício 4.13**
 
 ```portugol
 programa {

@@ -11,7 +11,7 @@
 
 É o padrão do acumulador (capítulo 9), aplicado a texto: o novo valor é o valor antigo mais um pedaço. Para cada cálculo ficar numa linha, uma forma simples é usar um elemento `<ul>` e acrescentar `<li>`, assunto que você encontra no MDN ao pesquisar `createElement`.
 
-**1.**
+**Exercício 19.1**
 
 a) HTML
 b) CSS
@@ -19,13 +19,13 @@ c) JavaScript
 d) HTML
 e) CSS
 
-**2.**
+**Exercício 19.2**
 
 a) `"17"` (texto)
 b) `18`
 c) `"171"`
 
-**3.** Falta o `#` em `"saida"`; uma `div` usa `textContent`, não `value`; `mostrar()` com parênteses no `addEventListener`. Correção:
+**Exercício 19.3** Falta o `#` em `"saida"`; uma `div` usa `textContent`, não `value`; `mostrar()` com parênteses no `addEventListener`. Correção:
 
 ```javascript nao-executar
 const saida = document.querySelector("#saida")
@@ -35,7 +35,7 @@ function mostrar() {
 document.querySelector("#botao").addEventListener("click", mostrar)
 ```
 
-**4.**
+**Exercício 19.4**
 
 ```html nao-executar
 <style>
@@ -49,7 +49,7 @@ document.querySelector("#botao").addEventListener("click", mostrar)
 </style>
 ```
 
-**5.**
+**Exercício 19.5**
 
 ```html
 <body>
@@ -75,9 +75,9 @@ document.querySelector("#botao").addEventListener("click", mostrar)
 
 Com `Bia`, a `div` mostra `Olá, Bia!`. Comentário: sem `type`, o `input` aceita qualquer texto.
 
-**6.** A solução abaixo já inclui o exercício 7. Sem a parte da situação e das cores, ela é a resposta do 6.
+**Exercício 19.6** A solução abaixo já inclui o Exercício 19.7. Sem a parte da situação e das cores, ela é a resposta do 6.
 
-**7.**
+**Exercício 19.7**
 
 ```html
 <body>
@@ -116,7 +116,7 @@ Com `Bia`, a `div` mostra `Olá, Bia!`. Comentário: sem `type`, o `input` aceit
 
 Com 8, 6.5 e 9, a `div` mostra `Média 7.8: Aprovado`, em verde. Comentário: o `toFixed(1)` usa ponto decimal, como o `escreva` do Portugol. A cor da recuperação é definida também, para que um aprovado seguido de uma recuperação não continue verde.
 
-**8.**
+**Exercício 19.8**
 
 ```html
 <body>
@@ -146,9 +146,9 @@ Com 8, 6.5 e 9, a `div` mostra `Média 7.8: Aprovado`, em verde. Comentário: o 
 
 Com 100 e Para Fahrenheit, a `div` mostra `100 °C = 212 °F`. Comentário: os parênteses em volta das contas são obrigatórios: sem eles, o `+` juntaria textos antes de fazer a soma.
 
-**9.** É o Problema 2 com outro formato de saída: troque a linha que escreve o placar por `placar.textContent = "A " + golsA + " x " + golsB + " B"`.
+**Exercício 19.9** É o Problema 2 com outro formato de saída: troque a linha que escreve o placar por `placar.textContent = "A " + golsA + " x " + golsB + " B"`.
 
-**10.**
+**Exercício 19.10**
 
 ```html
 <body>
@@ -179,7 +179,7 @@ Com 100 e Para Fahrenheit, a `div` mostra `100 °C = 212 °F`. Comentário: os p
 
 Comentário: o sorteio fica fora da função, para acontecer uma vez só; dentro, cada clique sortearia outro número. Compare com o capítulo 17: não há `do...while`, porque quem repete agora é o usuário, clicando.
 
-**11.**
+**Exercício 19.11**
 
 ```html
 <body>
@@ -205,7 +205,7 @@ Comentário: o sorteio fica fora da função, para acontecer uma vez só; dentro
 
 Com `pão` e depois `leite`, a `div` mostra `2 item(ns): pão, leite`.
 
-**12.**
+**Exercício 19.12**
 
 ```html
 <body>
@@ -226,7 +226,7 @@ Com `pão` e depois `leite`, a `div` mostra `2 item(ns): pão, leite`.
 
 Digitando `2` e depois `1` (o campo fica com `21`), a `div` mostra `Dobro: 4` e depois `Dobro: 42`. Comentário: o evento é do campo, não de um botão.
 
-**13.** Acrescente ao fim da função `calcular`, depois de mostrar o resultado:
+**Exercício 19.13** Acrescente ao fim da função `calcular`, depois de mostrar o resultado:
 
 ```javascript nao-executar
 campoAlunos.value = ""

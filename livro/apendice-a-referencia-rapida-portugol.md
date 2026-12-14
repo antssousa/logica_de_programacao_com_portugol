@@ -89,9 +89,7 @@ programa {
 }
 ```
 
-Saída:
-
-```text
+```saida
 3 1 3.5
 14 20
 verdadeiro
@@ -233,9 +231,7 @@ programa {
 }
 ```
 
-Saída:
-
-```text
+```saida
 Soma: 31.2
 1 2 3 
 4 5 6 
@@ -277,9 +273,7 @@ programa {
 }
 ```
 
-Saída:
-
-```text
+```saida
 7.5
 == Turma 1A ==
 9
@@ -313,9 +307,7 @@ programa {
 }
 ```
 
-Saída:
-
-```text
+```saida
 6.6 1024.0
 MARIA CLARA 3
 43

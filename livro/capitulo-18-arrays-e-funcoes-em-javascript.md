@@ -77,7 +77,7 @@ console.log("Acima da média:", acima)
 
 Com as entradas `8`, `5`, `9`, `6` e `-1`:
 
-```text
+```saida
 Notas: 8 5 9 6
 Média: 7
 Acima da média: 2
@@ -116,9 +116,7 @@ for (let i = 0; i < m.length; i++) {
 }
 ```
 
-Saída:
-
-```text
+```saida
 1
 3 linhas e 3 colunas
 2 7 6
@@ -146,9 +144,7 @@ console.log(m[0].join(" "))
 console.log(m[1].join(" "))
 ```
 
-Saída:
-
-```text
+```saida
 9 0 0
 9 0 0
 ```
@@ -211,9 +207,7 @@ console.log("Média:", arredondar1(m))
 console.log("Situação:", situacao(m))
 ```
 
-Saída:
-
-```text
+```saida
 Média: 7.8
 Situação: Aprovado
 ```
@@ -361,22 +355,22 @@ console.log(x)
 
 ### Fixação
 
-**1.** Traduza para JavaScript:
+**Exercício 18.1** Traduza para JavaScript:
 
 a) `inteiro v[5] = {3, 1, 4, 1, 5}`
 b) `escreva(v[2])`
 c) o laço que mostra todos os elementos de `v`, um por linha.
 
-**2.** Diga o valor de cada expressão, com `const v = [10, 20, 30]`:
+**Exercício 18.2** Diga o valor de cada expressão, com `const v = [10, 20, 30]`:
 
 a) `v.length`
 b) `v[3]`
 c) `v[v.length - 1]`
 d) `v.join("-")`
 
-**3.** Reescreva como função de seta: `function quadrado(n) { return n * n }`.
+**Exercício 18.3** Reescreva como função de seta: `function quadrado(n) { return n * n }`.
 
-**4.** Qual é a saída?
+**Exercício 18.4** Qual é a saída?
 
 ```javascript
 function f(v) {
@@ -390,25 +384,25 @@ console.log(f(lista), f(lista), lista.join(" "))
 
 ### Aplicação
 
-**5.** Leia nomes até o usuário digitar `fim` e mostre quantos nomes foram digitados e, depois, todos os nomes em ordem inversa.
+**Exercício 18.5** Leia nomes até o usuário digitar `fim` e mostre quantos nomes foram digitados e, depois, todos os nomes em ordem inversa.
 
-**6.** Escreva a função `maior(v)`, que devolve o maior elemento de um array de números, e teste-a com `[7, 2, 9, 4]`.
+**Exercício 18.6** Escreva a função `maior(v)`, que devolve o maior elemento de um array de números, e teste-a com `[7, 2, 9, 4]`.
 
-**7.** Escreva a função `contar(v, x)`, que devolve quantas vezes `x` aparece em `v`.
+**Exercício 18.7** Escreva a função `contar(v, x)`, que devolve quantas vezes `x` aparece em `v`.
 
-**8.** Crie a matriz 3 × 3 de notas (3 alunos, 3 provas) já preenchida e mostre a média de cada aluno, com uma função `mediaLinha(m, i)`.
+**Exercício 18.8** Crie a matriz 3 × 3 de notas (3 alunos, 3 provas) já preenchida e mostre a média de cada aluno, com uma função `mediaLinha(m, i)`.
 
-**9.** Escreva a função `ordenarTres(a, b, c)`, que devolve um array com os três números em ordem crescente, usando a ideia de `ordenarPar`. Teste com 9, 2 e 5.
+**Exercício 18.9** Escreva a função `ordenarTres(a, b, c)`, que devolve um array com os três números em ordem crescente, usando a ideia de `ordenarPar`. Teste com 9, 2 e 5.
 
 ### Desafio
 
-**10.** Traduza para JavaScript o problema *Lista invertida* do capítulo 12.
+**Exercício 18.10** Traduza para JavaScript o problema *Lista invertida* do capítulo 12.
 
-**11.** Traduza para JavaScript o problema *Quadrado mágico* do capítulo 13.
+**Exercício 18.11** Traduza para JavaScript o problema *Quadrado mágico* do capítulo 13.
 
-**12.** Escreva a função `ehPrimo(n)` e use-a para resolver em JavaScript o problema *Primos gêmeos* do capítulo 15.
+**Exercício 18.12** Escreva a função `ehPrimo(n)` e use-a para resolver em JavaScript o problema *Primos gêmeos* do capítulo 15.
 
-**13.** O Caio escreveu a função abaixo para zerar um array, mas o array continua igual. Explique por quê e corrija.
+**Exercício 18.13** O Caio escreveu a função abaixo para zerar um array, mas o array continua igual. Explique por quê e corrija.
 
 ```javascript
 function zerarTudo(v) {

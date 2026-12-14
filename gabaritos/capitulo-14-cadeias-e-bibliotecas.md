@@ -12,7 +12,7 @@
 
 Sem a linha do `caixa_baixa`, `Arara` daria 2, porque `'A'` é diferente de `'a'`.
 
-**1.**
+**Exercício 14.1**
 
 a) 9.0
 b) 3.0
@@ -22,13 +22,13 @@ e) `'l'` (H=0, e=1, l=2)
 f) `"Notas"`
 g) 24
 
-**2.** `inclua biblioteca Texto --> t`, e a chamada fica `t.caixa_alta(turma)`.
+**Exercício 14.2** `inclua biblioteca Texto --> t`, e a chamada fica `t.caixa_alta(turma)`.
 
-**3.** A função devolve a cadeia em maiúsculas, mas o resultado não é guardado em lugar nenhum: o programa roda, sem erro e sem efeito. Correção: `turma = tx.caixa_alta(turma)`.
+**Exercício 14.3** A função devolve a cadeia em maiúsculas, mas o resultado não é guardado em lugar nenhum: o programa roda, sem erro e sem efeito. Correção: `turma = tx.caixa_alta(turma)`.
 
-**4.** 2 voltas: `i = 0` visita `'1'` e `i = 1` visita `'A'`.
+**Exercício 14.4** 2 voltas: `i = 0` visita `'1'` e `i = 1` visita `'A'`.
 
-**5.**
+**Exercício 14.5**
 
 ```portugol
 programa {
@@ -49,7 +49,7 @@ programa {
 
 Com raio 3, a saída é `Área: 28.27`.
 
-**6.**
+**Exercício 14.6**
 
 ```portugol
 programa {
@@ -70,7 +70,7 @@ programa {
 
 Com 7.0, 8.0 e 8.0 (média 7.666...), a saída é `Média: 7.7`.
 
-**7.**
+**Exercício 14.7**
 
 ```portugol
 programa {
@@ -89,7 +89,7 @@ programa {
 }
 ```
 
-**8.**
+**Exercício 14.8**
 
 ```portugol
 programa {
@@ -107,7 +107,7 @@ programa {
 }
 ```
 
-**9.**
+**Exercício 14.9**
 
 ```portugol
 programa {
@@ -132,7 +132,7 @@ programa {
 
 Comentário: o `extrair_subtexto` vai da posição inicial até antes da final, então `(nome, 0, espaco)` pega exatamente o primeiro nome, sem o espaço. O `se` trata o caso de um nome sem sobrenome, em que `posicao_texto` devolve −1.
 
-**10.**
+**Exercício 14.10**
 
 ```portugol
 programa {
@@ -153,7 +153,7 @@ programa {
 }
 ```
 
-**11.**
+**Exercício 14.11**
 
 ```portugol
 programa {
@@ -183,7 +183,7 @@ programa {
 
 Comentário: é o Exemplo 14.4 com um contador no lugar da cadeia de iniciais. Cada palavra começa com um não-espaço depois de um espaço, então vários espaços seguidos não atrapalham.
 
-**12.**
+**Exercício 14.12**
 
 ```portugol
 programa {
@@ -225,7 +225,7 @@ programa {
 }
 ```
 
-**13.**
+**Exercício 14.13**
 
 ```portugol
 programa {

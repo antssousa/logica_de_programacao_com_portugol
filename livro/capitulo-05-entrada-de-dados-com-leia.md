@@ -65,7 +65,7 @@ programa {
 
 Ao executar, o console fica vazio, com o cursor piscando. O programa está parado no `leia`, esperando. Se o usuário digitar `32` e apertar Enter:
 
-```text
+```saida
 32
 Hoje vieram 32 alunos.
 ```
@@ -121,7 +121,7 @@ programa {
 
 Uma execução possível (as quatro primeiras linhas foram digitadas pelo usuário):
 
-```text
+```saida
 Beatriz Souza
 15
 1.62
@@ -165,7 +165,7 @@ programa {
 }
 ```
 
-```text
+```saida
 Qual é o seu nome? Bia
 Quantos anos você tem? 15
 Olá, Bia! Você tem 15 anos.
@@ -221,7 +221,7 @@ programa {
 
 Uma execução, com as notas da Bia:
 
-```text
+```saida
 Nome do aluno: Bia
 1ª nota: 6.5
 2ª nota: 8.0
@@ -409,14 +409,14 @@ E se o usuário digitar `10` e `10`? Que "superpoder" este programa tem?
 
 ### Fixação
 
-**1.** Para cada dado, escreva a declaração da variável e o par `escreva` + `leia` adequado:
+**Exercício 5.1** Para cada dado, escreva a declaração da variável e o par `escreva` + `leia` adequado:
 
 a) a idade do usuário
 b) o preço de um produto
 c) o nome da cidade
 d) o tamanho da camiseta (P, M ou G)
 
-**2.** O programa abaixo tem a ordem dos comandos embaralhada. Reorganize-o para que funcione corretamente.
+**Exercício 5.2** O programa abaixo tem a ordem dos comandos embaralhada. Reorganize-o para que funcione corretamente.
 
 ```text
 escreva("Dobro: ", dobro, "\n")
@@ -425,9 +425,9 @@ dobro = numero * 2
 escreva("Digite um número: ")
 ```
 
-**3.** Explique, com suas palavras, por que um programa para olimpíada não deve ter mensagens como "Digite um número".
+**Exercício 5.3** Explique, com suas palavras, por que um programa para olimpíada não deve ter mensagens como "Digite um número".
 
-**4.** Para cada par (tipo da variável, valor digitado), diga se a leitura funciona:
+**Exercício 5.4** Para cada par (tipo da variável, valor digitado), diga se a leitura funciona:
 
 a) `inteiro`, `42`
 b) `inteiro`, `4.2`
@@ -438,23 +438,23 @@ f) `logico`, `verdadeiro`
 
 ### Aplicação
 
-**5.** Faça um programa que leia o primeiro nome e o sobrenome do usuário e mostre o sobrenome, uma vírgula e o primeiro nome. Exemplo: entradas `José` e `Silva`, saída `Silva, José`.
+**Exercício 5.5** Faça um programa que leia o primeiro nome e o sobrenome do usuário e mostre o sobrenome, uma vírgula e o primeiro nome. Exemplo: entradas `José` e `Silva`, saída `Silva, José`.
 
-**6.** Faça um programa que leia o ano de nascimento do usuário e o ano atual e mostre quantos anos ele completa no ano atual.
+**Exercício 5.6** Faça um programa que leia o ano de nascimento do usuário e o ano atual e mostre quantos anos ele completa no ano atual.
 
-**7.** Faça um programa que leia uma temperatura em graus Celsius e mostre a temperatura em Kelvin (K = C + 273.15) e em Fahrenheit (F = 1.8 × C + 32). Teste com 28 °C: o resultado deve ser 301.15 K e 82.4 °F.
+**Exercício 5.7** Faça um programa que leia uma temperatura em graus Celsius e mostre a temperatura em Kelvin (K = C + 273.15) e em Fahrenheit (F = 1.8 × C + 32). Teste com 28 °C: o resultado deve ser 301.15 K e 82.4 °F.
 
-**8.** A cantina vende coxinhas a R$ 5.50. Faça um programa que leia quantas coxinhas o cliente quer e quanto dinheiro ele entregou, e mostre o valor total e o troco.
+**Exercício 5.8** A cantina vende coxinhas a R$ 5.50. Faça um programa que leia quantas coxinhas o cliente quer e quanto dinheiro ele entregou, e mostre o valor total e o troco.
 
-**9.** Oito pedreiros levam 72 horas para construir um muro. Faça um programa que leia quantos pedreiros estão disponíveis e mostre quantas horas eles vão levar, supondo que todos trabalham no mesmo ritmo. (Dica: 8 pedreiros × 72 horas = 576 "horas de trabalho" no total.) Teste com 2 pedreiros: devem ser 288 horas.
+**Exercício 5.9** Oito pedreiros levam 72 horas para construir um muro. Faça um programa que leia quantos pedreiros estão disponíveis e mostre quantas horas eles vão levar, supondo que todos trabalham no mesmo ritmo. (Dica: 8 pedreiros × 72 horas = 576 "horas de trabalho" no total.) Teste com 2 pedreiros: devem ser 288 horas.
 
 ### Desafio
 
-**10.** Faça um programa que leia uma quantia em segundos e mostre quantas horas, minutos e segundos ela representa, no formato `h:m:s`. Reaproveite a solução do problema *Relógio da escola* do capítulo 4. O que mudou em relação àquela versão?
+**Exercício 5.10** Faça um programa que leia uma quantia em segundos e mostre quantas horas, minutos e segundos ela representa, no formato `h:m:s`. Reaproveite a solução do problema *Relógio da escola* do capítulo 4. O que mudou em relação àquela versão?
 
-**11.** Faça um programa que leia o salário mensal de uma pessoa e quantas horas ela trabalha por dia, e mostre quanto ela ganha por hora, considerando um mês de 22 dias úteis. Faça o teste de mesa com salário 1760.00 e 8 horas por dia.
+**Exercício 5.11** Faça um programa que leia o salário mensal de uma pessoa e quantas horas ela trabalha por dia, e mostre quanto ela ganha por hora, considerando um mês de 22 dias úteis. Faça o teste de mesa com salário 1760.00 e 8 horas por dia.
 
-**12.** O programa abaixo deveria ler dois números inteiros e mostrar a soma e a média deles, mas tem três problemas: dois impedem o programa de rodar e um faz a média sair errada. Encontre e corrija.
+**Exercício 5.12** O programa abaixo deveria ler dois números inteiros e mostrar a soma e a média deles, mas tem três problemas: dois impedem o programa de rodar e um faz a média sair errada. Encontre e corrija.
 
 ```portugol erro
 programa {
@@ -472,7 +472,7 @@ programa {
 }
 ```
 
-**13.** Transforme o programa do exercício 8 em uma versão para olimpíada: a entrada tem dois valores, um por linha (a quantidade de coxinhas, inteiro, e o dinheiro entregue, real), e a saída é uma única linha com o troco.
+**Exercício 5.13** Transforme o programa do Exercício 5.8 em uma versão para olimpíada: a entrada tem dois valores, um por linha (a quantidade de coxinhas, inteiro, e o dinheiro entregue, real), e a saída é uma única linha com o troco.
 
 ---
 

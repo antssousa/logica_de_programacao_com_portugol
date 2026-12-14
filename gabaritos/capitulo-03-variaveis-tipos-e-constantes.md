@@ -12,7 +12,7 @@
 
 No passo 4, `x` já vale 2 (recebeu o valor de `y` no passo 2), então `z` recebe 2, e não 1. O valor 1 se perdeu no passo 2. E como o `escreva` não coloca espaço entre os itens, os três números saem grudados.
 
-**1.**
+**Exercício 3.1**
 
 a) `inteiro`: não existe meio aluno.
 b) `real`: preço tem centavos.
@@ -23,7 +23,7 @@ f) `caracter`: um único caractere.
 g) `real`: pode ser 27.5 graus, ou negativa.
 h) `cadeia`: não se faz conta com CEP, e ele tem hífen e pode começar com zero.
 
-**2.**
+**Exercício 3.2**
 
 a) `notaFinal`: válido.
 b) inválido, começa com número; use `nota2`.
@@ -34,7 +34,7 @@ f) inválido, `real` é palavra da linguagem; use `valorReal`.
 g) `totalDeGols`: válido.
 h) inválido, tem `ç` e hífen; use `precoLanche`.
 
-**3.**
+**Exercício 3.3**
 
 a) `15.0` é um valor real: o Portugol Studio mostra um aviso de que o valor será truncado. Aqui o resultado até seria 15, mas o certo é escrever o valor no tipo da variável: `inteiro idade = 15`.
 b) faltam aspas: `cadeia turma = "1A"`.
@@ -42,9 +42,9 @@ c) vírgula decimal: `real altura = 1.72`.
 d) aspas duplas: `caracter conceito = 'B'`.
 e) com aspas vira texto: `logico aprovado = falso`.
 
-**4.** `escreva(turma)` mostra o conteúdo da variável: `1A`. `escreva("turma")` mostra o texto `turma`, porque está entre aspas.
+**Exercício 3.4** `escreva(turma)` mostra o conteúdo da variável: `1A`. `escreva("turma")` mostra o texto `turma`, porque está entre aspas.
 
-**5.** Resposta possível:
+**Exercício 3.5** Resposta possível:
 
 ```portugol
 programa {
@@ -62,7 +62,7 @@ programa {
 }
 ```
 
-**6.**
+**Exercício 3.6**
 
 ```portugol
 programa {
@@ -81,7 +81,7 @@ programa {
 
 Comentário: o preço aparece como `5.5`, e não `5.50`, porque o zero no fim não muda o valor do número. Mostrar sempre duas casas decimais é possível com a biblioteca `Matematica`, que você vai conhecer no capítulo 14.
 
-**7.**
+**Exercício 3.7**
 
 ```portugol
 programa {
@@ -94,7 +94,7 @@ programa {
 }
 ```
 
-**8.**
+**Exercício 3.8**
 
 ```portugol
 programa {
@@ -115,7 +115,7 @@ programa {
 
 Saída com os valores acima: `Você faz 15 anos em 2026.` e `Faltam 3 anos para você completar 18.` Comentário: o programa não trata quem já tem 18 anos ou mais (a conta daria zero ou negativo). Isso exige uma decisão, assunto do capítulo 6.
 
-**9.** Saída: `Bia marcou 5 gols`.
+**Exercício 3.9** Saída: `Bia marcou 5 gols`.
 
 | Passo | Comando | jogador | gols | Saída na tela |
 | --- | --- | --- | --- | --- |
@@ -125,7 +125,7 @@ Saída com os valores acima: `Você faz 15 anos em 2026.` e `Faltam 3 anos para 
 | 4 | `gols = gols + 3` | Bia | 5 | |
 | 5 | `escreva(...)` | Bia | 5 | `Bia marcou 5 gols` |
 
-**10.** Resposta possível:
+**Exercício 3.10** Resposta possível:
 
 ```portugol
 programa {
@@ -141,7 +141,7 @@ programa {
 
 Vantagens: (1) se a escola mudar a média para 6.0, basta trocar uma linha, em vez de procurar o `7.0` em três lugares (e correr o risco de esquecer um); (2) o nome `MEDIA_MINIMA` explica o que o número significa, o que um `7.0` solto não faz. Uma terceira: o Portugol Studio impede que o valor seja alterado por engano.
 
-**11.**
+**Exercício 3.11**
 
 ```portugol
 programa {
@@ -166,7 +166,7 @@ programa {
 | 4 | `terceiro = aux` | Caio | Bia | Ana | Ana | |
 | 5 | `escreva(...)` | Caio | Bia | Ana | Ana | `Caio Bia Ana` |
 
-**12.** Funciona.
+**Exercício 3.12** Funciona.
 
 | Passo | Comando | a | b |
 | --- | --- | --- | --- |
@@ -177,7 +177,7 @@ programa {
 
 No fim, `a = 3` e `b = 5`: trocados. O truque é que, no passo 1, `a` guarda a soma dos dois, e a partir da soma dá para recuperar cada um. É o mesmo truque do "Para pensar" do capítulo 1. Na prática, a troca com auxiliar é mais usada: é mais fácil de ler e funciona com qualquer tipo, inclusive `cadeia`.
 
-**13.** Os quatro erros: (1) `Bia` sem aspas; (2) `"15"` com aspas numa variável `inteiro`; (3) `média` com acento e `8,0` com vírgula (o nome depois é usado sem acento, como `media`, o que também não bate com a declaração); (4) faltam os espaços dentro das aspas do `escreva`, e a saída ficaria `Biatem15anos e média8.0`. Programa corrigido:
+**Exercício 3.13** Os quatro erros: (1) `Bia` sem aspas; (2) `"15"` com aspas numa variável `inteiro`; (3) `média` com acento e `8,0` com vírgula (o nome depois é usado sem acento, como `media`, o que também não bate com a declaração); (4) faltam os espaços dentro das aspas do `escreva`, e a saída ficaria `Biatem15anos e média8.0`. Programa corrigido:
 
 ```portugol
 programa {
@@ -190,7 +190,7 @@ programa {
 }
 ```
 
-**14.** Resposta possível:
+**Exercício 3.14** Resposta possível:
 
 ```portugol
 programa {
@@ -218,7 +218,7 @@ Saída, igual à do original: `Coxinha: restam 15 unidades (mínimo 10)`.
 
 Outros nomes servem, desde que digam o que guardam e sigam o mesmo padrão.
 
-**15.**
+**Exercício 3.15**
 
 | Caso | Python | JavaScript |
 | --- | --- | --- |

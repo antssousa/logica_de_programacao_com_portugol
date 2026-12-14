@@ -214,7 +214,7 @@ do {
 
 Com as entradas `1`, `8`, `1`, `75`, `6`, `2`, `0`:
 
-```text
+```saida
 Nota lançada. Total: 1 nota(s).
 Nota lançada. Total: 2 nota(s).
 Média da turma: 7
@@ -351,14 +351,14 @@ if (Number(x)) {
 
 ### Fixação
 
-**1.** Traduza para JavaScript:
+**Exercício 17.1** Traduza para JavaScript:
 
 a) `se (idade >= 18 e possuiCarteira == 'S')`
 b) `enquanto (nao achou)`
 c) `para (inteiro i = 10; i >= 0; i -= 2)`
 d) `faca { leia(n) } enquanto (n < 0)`
 
-**2.** Diga `true` ou `false`:
+**Exercício 17.2** Diga `true` ou `false`:
 
 a) `5 === 5`
 b) `"5" === 5`
@@ -367,35 +367,35 @@ d) `5 !== "5"`
 e) `true && false || true`
 f) `!(3 > 2)`
 
-**3.** Quantas vezes cada laço executa o bloco?
+**Exercício 17.3** Quantas vezes cada laço executa o bloco?
 
 a) `for (let i = 0; i < 4; i++)`
 b) `let k = 10; while (k < 5) { k++ }`
 c) `let k = 10; do { k++ } while (k < 5)`
 
-**4.** Traduza para JavaScript o `escolha` de turnos do exercício 7 do capítulo 8 (`M`, `T`, `N`, maiúsculas ou minúsculas). Dica: com texto, não é preciso `Number`.
+**Exercício 17.4** Traduza para JavaScript o `escolha` de turnos do Exercício 8.7 (`M`, `T`, `N`, maiúsculas ou minúsculas). Dica: com texto, não é preciso `Number`.
 
 ### Aplicação
 
-**5.** Faça em JavaScript o programa da cantina do capítulo 6: 10% de desconto em compras acima de R$ 30.
+**Exercício 17.5** Faça em JavaScript o programa da cantina do capítulo 6: 10% de desconto em compras acima de R$ 30.
 
-**6.** Faça em JavaScript a classificação de temperatura do capítulo 7 (`Quente` acima de 30, `Agradável` de 20 a 30, `Frio` abaixo de 20).
+**Exercício 17.6** Faça em JavaScript a classificação de temperatura do capítulo 7 (`Quente` acima de 30, `Agradável` de 20 a 30, `Frio` abaixo de 20).
 
-**7.** Faça em JavaScript a média da turma com sentinela `-1` (Exemplo 9.3).
+**Exercício 17.7** Faça em JavaScript a média da turma com sentinela `-1` (Exemplo 9.3).
 
-**8.** Faça em JavaScript a tabuada de um número lido, com `for`.
+**Exercício 17.8** Faça em JavaScript a tabuada de um número lido, com `for`.
 
-**9.** Faça em JavaScript o jogo de adivinhação com número sorteado (Exemplo 14.5). Para sortear de 1 a 100: `Math.floor(Math.random() * 100) + 1`.
+**Exercício 17.9** Faça em JavaScript o jogo de adivinhação com número sorteado (Exemplo 14.5). Para sortear de 1 a 100: `Math.floor(Math.random() * 100) + 1`.
 
 ### Desafio
 
-**10.** Traduza para JavaScript o problema *Triângulo* do capítulo 7.
+**Exercício 17.10** Traduza para JavaScript o problema *Triângulo* do capítulo 7.
 
-**11.** Traduza para JavaScript o *Tabuleiro de xadrez* do capítulo 11. Como o `console.log` sempre quebra a linha, monte cada linha numa variável de texto (`linha = linha + "#"`) e mostre-a no fim do laço de dentro.
+**Exercício 17.11** Traduza para JavaScript o *Tabuleiro de xadrez* do capítulo 11. Como o `console.log` sempre quebra a linha, monte cada linha numa variável de texto (`linha = linha + "#"`) e mostre-a no fim do laço de dentro.
 
-**12.** O Caio escreveu `if (nota = 10) { console.log("Nota máxima!") }` e o programa diz "Nota máxima!" para qualquer nota. No Portugol, isso era erro de compilação. Explique o que acontece em JavaScript.
+**Exercício 17.12** O Caio escreveu `if (nota = 10) { console.log("Nota máxima!") }` e o programa diz "Nota máxima!" para qualquer nota. No Portugol, isso era erro de compilação. Explique o que acontece em JavaScript.
 
-**13.** Escreva em JavaScript a validação de resposta S/N do capítulo 10, aceitando maiúsculas e minúsculas. Use `resposta.toUpperCase()`, que é o `tx.caixa_alta` do JavaScript.
+**Exercício 17.13** Escreva em JavaScript a validação de resposta S/N do capítulo 10, aceitando maiúsculas e minúsculas. Use `resposta.toUpperCase()`, que é o `tx.caixa_alta` do JavaScript.
 
 ---
 

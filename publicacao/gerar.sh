@@ -14,14 +14,18 @@ cd build
 # PDF: Pandoc gera HTML, o Chromium imprime em 16 x 23 cm.
 pandoc ../textos/00-*.md -t html -o creditos.html
 pandoc livro.md --include-before-body=creditos.html ../metadados.yaml -s -o miolo.html \
-  --toc --toc-depth=1 --embed-resources --resource-path=.:.. \
+  --toc --toc-depth=2 --embed-resources --resource-path=.:.. \
   --css=../estilos/comum.css --css=../estilos/impresso.css \
   --highlight-style=monochrome --template=../estilos/miolo.html \
   --lua-filter=../estilos/barra-em-tabela.lua
+# Cabeçalho corrente, sumário só com as seções numeradas, rótulos presos.
+python3 ../paginas.py miolo.html
 node ../gerar_pdf.mjs miolo.html miolo-16x23.pdf
 # Capítulos começando em página ímpar: segunda passada com páginas em branco.
 python3 ../abrir_na_direita.py miolo.html miolo-16x23.pdf
 node ../gerar_pdf.mjs miolo.html miolo-16x23.pdf
+# Página de abertura de capítulo sem cabeçalho corrente.
+python3 ../tirar_cabecalho.py miolo-16x23.pdf
 
 # Versão de gráfica: tons de cinza (miolo P&B) e fontes embutidas.
 gs -q -dNOPAUSE -dBATCH -dSAFER -sDEVICE=pdfwrite -dCompatibilityLevel=1.4 \

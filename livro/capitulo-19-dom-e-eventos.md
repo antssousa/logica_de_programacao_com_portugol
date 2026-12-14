@@ -339,7 +339,7 @@ Nos exercícios, escreva a página completa: HTML, `<script>` e, se quiser, CSS.
 
 ### Fixação
 
-**1.** Para cada item, diga se é HTML, CSS ou JavaScript:
+**Exercício 19.1** Para cada item, diga se é HTML, CSS ou JavaScript:
 
 a) `<button id="ok">OK</button>`
 b) `color: red;`
@@ -347,13 +347,13 @@ c) `document.querySelector("#ok")`
 d) `<div id="saida"></div>`
 e) `#saida { font-weight: bold }`
 
-**2.** Qual é o valor de `x` em cada caso, se o campo `#idade` contém o texto `17`?
+**Exercício 19.2** Qual é o valor de `x` em cada caso, se o campo `#idade` contém o texto `17`?
 
 a) `const x = document.querySelector("#idade").value`
 b) `const x = Number(document.querySelector("#idade").value) + 1`
 c) `const x = document.querySelector("#idade").value + 1`
 
-**3.** Encontre os três erros:
+**Exercício 19.3** Encontre os três erros:
 
 ```javascript nao-executar
 const saida = document.querySelector("saida")
@@ -363,29 +363,29 @@ function mostrar() {
 document.querySelector("#botao").addEventListener("click", mostrar())
 ```
 
-**4.** Escreva o CSS que deixa todos os botões com fundo azul (`blue`), letra branca e a `div` de `id="saida"` com letra tamanho `1.5em`.
+**Exercício 19.4** Escreva o CSS que deixa todos os botões com fundo azul (`blue`), letra branca e a `div` de `id="saida"` com letra tamanho `1.5em`.
 
 ### Aplicação
 
-**5.** Faça uma página com um campo de nome e um botão Cumprimentar, que mostra `Olá, <nome>!` numa `div`. Com o campo vazio, mostre `Digite seu nome.`
+**Exercício 19.5** Faça uma página com um campo de nome e um botão Cumprimentar, que mostra `Olá, <nome>!` numa `div`. Com o campo vazio, mostre `Digite seu nome.`
 
-**6.** Faça a página da média: três campos de nota e um botão; a `div` mostra a média com uma casa decimal (use `toFixed(1)`, que devolve o número como texto com uma casa).
+**Exercício 19.6** Faça a página da média: três campos de nota e um botão; a `div` mostra a média com uma casa decimal (use `toFixed(1)`, que devolve o número como texto com uma casa).
 
-**7.** Acrescente ao exercício 6 a situação do aluno (Aprovado, Recuperação, Reprovado) e deixe o texto verde para aprovado e vermelho para reprovado, com `style.color`.
+**Exercício 19.7** Acrescente ao Exercício 19.6 a situação do aluno (Aprovado, Recuperação, Reprovado) e deixe o texto verde para aprovado e vermelho para reprovado, com `style.color`.
 
-**8.** Faça um conversor de temperatura com um campo e dois botões: "Para Fahrenheit" e "Para Celsius". Cada botão tem a sua função.
+**Exercício 19.8** Faça um conversor de temperatura com um campo e dois botões: "Para Fahrenheit" e "Para Celsius". Cada botão tem a sua função.
 
-**9.** Faça o placar de um jogo do recreio: dois botões "+1 Time A" e "+1 Time B" e uma `div` com o placar no formato `A 2 x 1 B`.
+**Exercício 19.9** Faça o placar de um jogo do recreio: dois botões "+1 Time A" e "+1 Time B" e uma `div` com o placar no formato `A 2 x 1 B`.
 
 ### Desafio
 
-**10.** Faça a página do jogo de adivinhação: o número é sorteado quando a página carrega; a cada clique em Chutar, a `div` mostra "Mais alto", "Mais baixo" ou "Acertou em N tentativas!".
+**Exercício 19.10** Faça a página do jogo de adivinhação: o número é sorteado quando a página carrega; a cada clique em Chutar, a `div` mostra "Mais alto", "Mais baixo" ou "Acertou em N tentativas!".
 
-**11.** Faça uma página de lista de compras: um campo e um botão Adicionar que guarda o item num array e mostra, numa `div`, todos os itens separados por vírgula e a quantidade.
+**Exercício 19.11** Faça uma página de lista de compras: um campo e um botão Adicionar que guarda o item num array e mostra, numa `div`, todos os itens separados por vírgula e a quantidade.
 
-**12.** Em vez de um botão, use o evento `"input"` do campo, que acontece a cada tecla: faça uma página que mostra o dobro do número enquanto o usuário digita.
+**Exercício 19.12** Em vez de um botão, use o evento `"input"` do campo, que acontece a cada tecla: faça uma página que mostra o dobro do número enquanto o usuário digita.
 
-**13.** A coordenação quer que, depois do cálculo do ônibus, o campo de alunos fique vazio e pronto para o próximo cálculo. Pesquise o que fazem `campo.value = ""` e `campo.focus()` e acrescente isso ao Exemplo 19.1.
+**Exercício 19.13** A coordenação quer que, depois do cálculo do ônibus, o campo de alunos fique vazio e pronto para o próximo cálculo. Pesquise o que fazem `campo.value = ""` e `campo.focus()` e acrescente isso ao Exemplo 19.1.
 
 ---
 

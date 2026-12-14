@@ -19,7 +19,7 @@
 
 Repare que `t` tem as dimensões trocadas (3 × 2 em vez de 2 × 3).
 
-**1.**
+**Exercício 13.1**
 
 a) 1
 b) 8
@@ -27,18 +27,18 @@ c) 6
 d) 14
 e) não existe: erro de execução
 
-**2.**
+**Exercício 13.2**
 
 a) 4, 5, 6
 b) 3, 6, 9
 c) 1, 5, 9
 d) 3, 5, 7
 
-**3.** 7 × 24 = 168 elementos. Por exemplo: cada linha é um dia da semana e cada coluna, uma hora do dia; `temperaturas[2][14]` seria a temperatura da quarta-feira (se a linha 0 for segunda) às 14h.
+**Exercício 13.3** 7 × 24 = 168 elementos. Por exemplo: cada linha é um dia da semana e cada coluna, uma hora do dia; `temperaturas[2][14]` seria a temperatura da quarta-feira (se a linha 0 for segunda) às 14h.
 
-**4.** `caracter letras[2][3] = {{'a', 'b', 'c'}, {'d', 'e', 'f'}}`
+**Exercício 13.4** `caracter letras[2][3] = {{'a', 'b', 'c'}, {'d', 'e', 'f'}}`
 
-**5.**
+**Exercício 13.5**
 
 ```portugol
 programa {
@@ -72,7 +72,7 @@ programa {
 
 Comentário: o `maior` começa com o primeiro elemento, `m[0][0]`, a mesma técnica do capítulo 11.
 
-**6.**
+**Exercício 13.6**
 
 ```portugol
 programa {
@@ -100,7 +100,7 @@ programa {
 }
 ```
 
-**7.**
+**Exercício 13.7**
 
 ```portugol
 programa {
@@ -135,7 +135,7 @@ programa {
 }
 ```
 
-**8.**
+**Exercício 13.8**
 
 ```portugol
 programa {
@@ -158,7 +158,7 @@ programa {
 }
 ```
 
-**9.**
+**Exercício 13.9**
 
 ```portugol
 programa {
@@ -188,7 +188,7 @@ programa {
 }
 ```
 
-**10.**
+**Exercício 13.10**
 
 ```portugol
 programa {
@@ -223,7 +223,7 @@ programa {
 
 Comentário: o laço de dentro começa em `i + 1`: basta comparar os elementos acima da diagonal com os de baixo. A diagonal não precisa ser comparada consigo mesma, e cada par só precisa ser comparado uma vez.
 
-**11.**
+**Exercício 13.11**
 
 ```portugol
 programa {
@@ -266,7 +266,7 @@ programa {
 
 Comentário: o usuário numera de 1 a 4 e de 1 a 6; a matriz, de 0 a 3 e de 0 a 5. O `- 1` faz a tradução, e a validação garante que o índice existe.
 
-**12.**
+**Exercício 13.12**
 
 ```portugol
 programa {
@@ -316,7 +316,7 @@ programa {
 
 Comentário: no mesmo laço, `t[i][j]` percorre a linha `i` e `t[j][i]` percorre a coluna `i`. As diagonais, só três casas cada, são testadas diretamente.
 
-**13.**
+**Exercício 13.13**
 
 ```portugol
 programa {
@@ -469,4 +469,4 @@ Teste de mesa com o exemplo 1 (alvo = 2 + 7 + 6 = 15):
 | 3 | 2 | 15 | 6 + 1 + 8 = 15 | F | V |
 | 4 | diagonais | 2 + 5 + 8 = 15 | 6 + 5 + 4 = 15 | F | V |
 
-Saída: `S`. Comentário: a técnica do exercício 12 aparece de novo: no mesmo laço, `m[i][j]` soma a linha `i` e `m[j][i]` soma a coluna `i`. Usar a primeira linha como "alvo" evita ter que adivinhar qual deveria ser a soma.
+Saída: `S`. Comentário: a técnica do Exercício 13.12 aparece de novo: no mesmo laço, `m[i][j]` soma a linha `i` e `m[j][i]` soma a coluna `i`. Usar a primeira linha como "alvo" evita ter que adivinhar qual deveria ser a soma.

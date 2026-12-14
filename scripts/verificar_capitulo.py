@@ -18,7 +18,8 @@ O que é conferido (modelo de 11 itens do sumário):
   * de 3 a 5 objetivos de aprendizagem;
   * pelo menos 2 tabelas de teste de mesa (coluna 'Passo');
   * pelo menos 12 exercícios, nos três níveis (fixação, aplicação, desafio),
-    todos com resposta no arquivo de gabarito;
+    rotulados **Exercício C.N** (C = número do capítulo) e todos com resposta
+    no arquivo de gabarito, com o mesmo rótulo;
   * 2 ou 3 problemas no Treino olímpico, cada um com tarefa, entrada, saída,
     restrições e tabela de exemplos, e com solução e teste de mesa no gabarito;
   * os blocos de código do arquivo de gabarito, com as mesmas regras;
@@ -173,13 +174,19 @@ def verificar(caminho, caminho_gabarito=None):
     for nivel in NIVEIS:
         if not re.search(rf"^### {nivel}", exercicios, re.M):
             erros.append(f"falta o nível de exercícios '{nivel}'")
-    numeros = [int(n) for n in re.findall(r"^\*\*(\d+)\.\*\*", exercicios, re.M)]
+    cap = re.match(r"# Capítulo (\d+) ", texto)
+    cap = cap.group(1) if cap else r"\d+"
+    rotulos = re.findall(r"^\*\*Exercício (\d+)\.(\d+)\*\*", exercicios, re.M)
+    for c, n in rotulos:
+        if c != cap:
+            erros.append(f"Exercício {c}.{n} com número de outro capítulo (este é o {cap})")
+    numeros = [int(n) for _, n in rotulos]
     if len(numeros) < MIN_EXERCICIOS:
         erros.append(f"são {len(numeros)} exercícios (mínimo {MIN_EXERCICIOS})")
     if numeros != list(range(1, len(numeros) + 1)):
         erros.append(f"numeração dos exercícios fora de sequência: {numeros}")
 
-    sem_resposta = [n for n in numeros if not re.search(rf"^\*\*{n}\.\*\*", gabarito, re.M)]
+    sem_resposta = [n for n in numeros if not re.search(rf"^\*\*Exercício {cap}\.{n}\*\*", gabarito, re.M)]
     if sem_resposta:
         erros.append(f"exercícios sem resposta no gabarito: {sem_resposta}")
 

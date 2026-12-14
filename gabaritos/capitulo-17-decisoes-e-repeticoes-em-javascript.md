@@ -11,14 +11,14 @@
 
 As linhas A e B juntas mostram o problema do `==`: o mesmo `x` é "verdadeiro" no `if (x)` e "igual a false" no `x == false`. Em JavaScript, valores usados como condição são convertidos: `0`, `""`, `null`, `undefined` e `NaN` contam como falso; todo o resto, como verdadeiro.
 
-**1.**
+**Exercício 17.1**
 
 a) `if (idade >= 18 && possuiCarteira === "S")`
 b) `while (!achou)`
 c) `for (let i = 10; i >= 0; i -= 2)`
 d) `do { n = Number(prompt()) } while (n < 0)`
 
-**2.**
+**Exercício 17.2**
 
 a) true
 b) false
@@ -27,13 +27,13 @@ d) true
 e) true (`&&` antes de `||`, como no Portugol)
 f) false
 
-**3.**
+**Exercício 17.3**
 
 a) 4
 b) 0
 c) 1
 
-**4.**
+**Exercício 17.4**
 
 ```javascript
 const turno = prompt("Turno (M/T/N):")
@@ -58,7 +58,7 @@ switch (turno) {
 
 Com `t`, a saída é `Entrada às 13:00`. Comentário: em JavaScript não existe tipo `caracter`; uma letra é uma `string` de tamanho 1, escrita com aspas simples ou duplas.
 
-**5.**
+**Exercício 17.5**
 
 ```javascript
 const compra = Number(prompt("Valor da compra:"))
@@ -73,7 +73,7 @@ console.log("Valor a pagar: R$", aPagar)
 
 Com 40, a saída é `Valor a pagar: R$ 36`.
 
-**6.**
+**Exercício 17.6**
 
 ```javascript
 const t = Number(prompt("Temperatura:"))
@@ -87,7 +87,7 @@ if (t > 30) {
 }
 ```
 
-**7.**
+**Exercício 17.7**
 
 ```javascript
 const FIM = -1
@@ -111,7 +111,7 @@ if (quantidade > 0) {
 
 Com 8, 6, 7 e -1, a saída é `Alunos: 3` e `Média da turma: 7`. Comentário: o padrão "ler antes, processar e ler no fim" do capítulo 9 é exatamente o mesmo.
 
-**8.**
+**Exercício 17.8**
 
 ```javascript
 const numero = Number(prompt("Tabuada do:"))
@@ -121,7 +121,7 @@ for (let i = 1; i <= 10; i++) {
 }
 ```
 
-**9.**
+**Exercício 17.9**
 
 ```javascript
 const secreto = Math.floor(Math.random() * 100) + 1
@@ -143,7 +143,7 @@ console.log("Acertou em", tentativas, "tentativa(s)!")
 
 Comentário: `Math.random()` sorteia um real de 0 (inclusive) a 1 (exclusive); multiplicado por 100 e arredondado para baixo, dá de 0 a 99; somando 1, de 1 a 100. É o `u.sorteia(1, 100)` do capítulo 14.
 
-**10.**
+**Exercício 17.10**
 
 ```javascript
 const A = Number(prompt())
@@ -163,7 +163,7 @@ if (A >= B + C || B >= A + C || C >= A + B) {
 
 Com 5, 5 e 8, a saída é `isosceles`.
 
-**11.**
+**Exercício 17.11**
 
 ```javascript
 const N = Number(prompt())
@@ -183,9 +183,9 @@ for (let i = 0; i < N; i++) {
 
 Com 3, a saída é `#.#`, `.#.` e `#.#`. Comentário: a variável `linha` é declarada dentro do laço de fora, então começa vazia a cada linha, como o `soma = 0.0` do capítulo 11.
 
-**12.** Em JavaScript, `nota = 10` dentro do `if` é uma atribuição: guarda 10 em `nota` e o valor da expressão é 10, que conta como verdadeiro. Então o `if` sempre entra, e ainda estraga a nota original. O Portugol Studio recusava `se (x = 5)`; o JavaScript aceita em silêncio. Correção: `if (nota === 10)`.
+**Exercício 17.12** Em JavaScript, `nota = 10` dentro do `if` é uma atribuição: guarda 10 em `nota` e o valor da expressão é 10, que conta como verdadeiro. Então o `if` sempre entra, e ainda estraga a nota original. O Portugol Studio recusava `se (x = 5)`; o JavaScript aceita em silêncio. Correção: `if (nota === 10)`.
 
-**13.**
+**Exercício 17.13**
 
 ```javascript
 let resposta

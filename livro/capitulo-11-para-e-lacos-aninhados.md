@@ -58,7 +58,7 @@ programa {
 }
 ```
 
-```text
+```saida
 1 2 3 4 5
 ```
 
@@ -136,7 +136,7 @@ Com `7`, a saída vai de `7 x 1 = 7` até `7 x 10 = 70`.
 | `para (inteiro i = 1; i <= 10; i++)` | `i` vai de 1 a 10: é o multiplicador. |
 | `escreva(numero, " x ", i, " = ", numero * i, "\n")` | Usa a variável de controle dentro do bloco, tanto para mostrar quanto para calcular. |
 
-Compare com o exercício 5 do capítulo 9: a mesma tabuada com `enquanto` precisava de três linhas a mais e de uma variável declarada fora.
+Compare com o Exercício 9.5: a mesma tabuada com `enquanto` precisava de três linhas a mais e de uma variável declarada fora.
 
 **Exemplo 11.3 – Contagem regressiva com passo**
 
@@ -151,7 +151,7 @@ programa {
 }
 ```
 
-```text
+```saida
 Faltam 30 segundos
 Faltam 20 segundos
 Faltam 10 segundos
@@ -163,7 +163,7 @@ Fim da prova!
 
 ## 11.3 Maior e menor valor de uma série
 
-Para encontrar o maior valor, a ideia é a mesma do exercício 10 do capítulo 6 e do exercício 10 do capítulo 9: guardar o "maior até agora" e compará-lo com cada valor novo.
+Para encontrar o maior valor, a ideia é a mesma do Exercício 6.10 e do Exercício 9.10: guardar o "maior até agora" e compará-lo com cada valor novo.
 
 O cuidado é com o valor inicial. A técnica mais segura é usar o primeiro valor lido como maior e menor ao mesmo tempo.
 
@@ -207,7 +207,7 @@ programa {
 
 Com `6.5`, `9.0`, `4.5` e `8.0`:
 
-```text
+```saida
 Média do aluno 1: 6.5
 Média do aluno 2: 9.0
 Média do aluno 3: 4.5
@@ -253,7 +253,7 @@ programa {
 }
 ```
 
-```text
+```saida
 Tabuada do 1: 1 2 3 4 5
 Tabuada do 2: 2 4 6 8 10
 Tabuada do 3: 3 6 9 12 15
@@ -291,7 +291,7 @@ programa {
 }
 ```
 
-```text
+```saida
 ******
 ******
 ******
@@ -332,7 +332,7 @@ programa {
 }
 ```
 
-```text
+```saida
 *
 **
 ***
@@ -462,21 +462,21 @@ programa {
 
 ### Fixação
 
-**1.** Escreva o cabeçalho do `para` que faz `i` assumir os valores:
+**Exercício 11.1** Escreva o cabeçalho do `para` que faz `i` assumir os valores:
 
 a) 1, 2, 3, ..., 100
 b) 100, 99, ..., 1
 c) 0, 3, 6, ..., 30
 d) 1, 2, 4, 8, ..., 256 (dica: a atualização pode ser `i = i * 2`)
 
-**2.** Quantas voltas dá cada laço?
+**Exercício 11.2** Quantas voltas dá cada laço?
 
 a) `para (inteiro i = 0; i < 20; i++)`
 b) `para (inteiro i = 5; i <= 15; i++)`
 c) `para (inteiro i = 10; i > 0; i -= 2)`
 d) `para (inteiro i = 1; i < 1; i++)`
 
-**3.** Reescreva com `para`:
+**Exercício 11.3** Reescreva com `para`:
 
 ```portugol
 programa {
@@ -490,28 +490,28 @@ programa {
 }
 ```
 
-**4.** Em dois laços aninhados, o de fora dá 6 voltas e o de dentro dá 8 voltas a cada volta do de fora. Quantas vezes executa um comando que está:
+**Exercício 11.4** Em dois laços aninhados, o de fora dá 6 voltas e o de dentro dá 8 voltas a cada volta do de fora. Quantas vezes executa um comando que está:
 
 a) só no laço de fora?
 b) dentro do laço de dentro?
 
 ### Aplicação
 
-**5.** Faça um programa que mostre a soma dos números ímpares de 1 a 99.
+**Exercício 11.5** Faça um programa que mostre a soma dos números ímpares de 1 a 99.
 
-**6.** Faça um programa que leia um número N e mostre todos os seus divisores. Para 12: `1 2 3 4 6 12`.
+**Exercício 11.6** Faça um programa que leia um número N e mostre todos os seus divisores. Para 12: `1 2 3 4 6 12`.
 
-**7.** Faça um programa que leia N e calcule o fatorial de N com `para` (compare com o "Para pensar" do capítulo 9).
+**Exercício 11.7** Faça um programa que leia N e calcule o fatorial de N com `para` (compare com o "Para pensar" do capítulo 9).
 
-**8.** Faça um programa que leia as notas de 5 alunos e mostre quantos tiraram nota acima da média da turma. Atenção: para isso, é preciso saber a média antes de comparar. Por enquanto, leia as notas duas vezes (no capítulo 12, os vetores vão resolver isso de um jeito bem melhor).
+**Exercício 11.8** Faça um programa que leia as notas de 5 alunos e mostre quantos tiraram nota acima da média da turma. Atenção: para isso, é preciso saber a média antes de comparar. Por enquanto, leia as notas duas vezes (no capítulo 12, os vetores vão resolver isso de um jeito bem melhor).
 
-**9.** Faça um programa que leia a temperatura de cada dia da semana (7 dias) e mostre a maior, a menor e a diferença entre elas (amplitude térmica).
+**Exercício 11.9** Faça um programa que leia a temperatura de cada dia da semana (7 dias) e mostre a maior, a menor e a diferença entre elas (amplitude térmica).
 
 ### Desafio
 
-**10.** Faça um programa que leia N e desenhe um triângulo de números:
+**Exercício 11.10** Faça um programa que leia N e desenhe um triângulo de números:
 
-```text
+```saida
 1
 1 2
 1 2 3
@@ -520,11 +520,11 @@ b) dentro do laço de dentro?
 
 (para N = 4).
 
-**11.** Faça um programa que mostre a tabuada completa de 1 a 10 em formato de tabela, com 10 linhas e 10 colunas, separando os números por tabulação (`\t`, capítulo 2).
+**Exercício 11.11** Faça um programa que mostre a tabuada completa de 1 a 10 em formato de tabela, com 10 linhas e 10 colunas, separando os números por tabulação (`\t`, capítulo 2).
 
-**12.** Faça um programa que leia a quantidade de alunos e, para cada aluno, a quantidade de notas e as notas. Para cada aluno, mostre a média. No fim, mostre qual número de aluno teve a maior média.
+**Exercício 11.12** Faça um programa que leia a quantidade de alunos e, para cada aluno, a quantidade de notas e as notas. Para cada aluno, mostre a média. No fim, mostre qual número de aluno teve a maior média.
 
-**13.** O Caio quer mostrar todas as combinações de lanche da cantina: 3 salgados (numerados de 1 a 3) com 4 sucos (1 a 4). Escreva o programa com laços aninhados, mostrando `salgado X + suco Y` em cada linha. Quantas linhas aparecem? E se a cantina tivesse 3 salgados, 4 sucos e 2 sobremesas?
+**Exercício 11.13** O Caio quer mostrar todas as combinações de lanche da cantina: 3 salgados (numerados de 1 a 3) com 4 sucos (1 a 4). Escreva o programa com laços aninhados, mostrando `salgado X + suco Y` em cada linha. Quantas linhas aparecem? E se a cantina tivesse 3 salgados, 4 sucos e 2 sobremesas?
 
 ---
 

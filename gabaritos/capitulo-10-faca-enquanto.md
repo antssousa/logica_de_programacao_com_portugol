@@ -10,29 +10,29 @@
 
 O truque só funciona porque somar o sentinela 0 é inofensivo. Se o sentinela fosse -1, ou se o programa contasse os valores, o `faca-enquanto` processaria o sentinela, e o resultado estaria errado. Por isso, com sentinela, o `enquanto` com leitura antes do laço continua sendo o padrão mais seguro.
 
-**1.**
+**Exercício 10.1**
 
 a) 4 vezes (x vale 1, 2, 3, 4 no início de cada volta)
 b) 1 vez
 c) 0 vezes
 
-**2.**
+**Exercício 10.2**
 
 a) `mes < 1 ou mes > 12`
 b) `turno != 'M' e turno != 'T' e turno != 'N'`
 c) `pizzas < 1 ou pizzas > 20`
 d) `senha < 1000 ou senha > 9999`
 
-**3.**
+**Exercício 10.3**
 
 a) `faca-enquanto`: o menu aparece pelo menos uma vez.
 b) `enquanto`: o cliente pode não ter comprado nada.
 c) `faca-enquanto`: a idade precisa ser pedida pelo menos uma vez.
 d) `enquanto`: o sentinela pode ser o primeiro valor, e não pode ser processado.
 
-**4.** O `;` depois de `enquanto (...)`. No Portugol Studio, ele é erro de sintaxe.
+**Exercício 10.4** O `;` depois de `enquanto (...)`. No Portugol Studio, ele é erro de sintaxe.
 
-**5.**
+**Exercício 10.5**
 
 ```portugol
 programa {
@@ -49,7 +49,7 @@ programa {
 }
 ```
 
-**6.**
+**Exercício 10.6**
 
 ```portugol
 programa {
@@ -86,7 +86,7 @@ programa {
 }
 ```
 
-**7.**
+**Exercício 10.7**
 
 ```portugol
 programa {
@@ -114,7 +114,7 @@ programa {
 
 Com os palpites `50`, `25`, `42`: `Mais baixo`, `Mais alto` e `Acertou em 3 tentativa(s)!`.
 
-**8.**
+**Exercício 10.8**
 
 ```portugol
 programa {
@@ -145,7 +145,7 @@ programa {
 
 Comentário: os dois tipos de laço trabalham juntos: um `enquanto` por contagem (os alunos) e um `faca-enquanto` de validação (cada nota). Como `alunos` é pelo menos 1, a divisão é segura.
 
-**9.**
+**Exercício 10.9**
 
 ```portugol
 programa {
@@ -169,7 +169,7 @@ programa {
 }
 ```
 
-**10.**
+**Exercício 10.10**
 
 ```portugol
 programa {
@@ -196,7 +196,7 @@ programa {
 
 Comentário: a flag começando em `falso` garante a primeira volta, que é exatamente o que o `faca-enquanto` faz sozinho. Compare os dois e decida qual você acha mais claro. Repare também no `nota = 0.0` antes do laço: sem ele, o Portugol Studio recusa o programa com "a variável nota pode não ter sido inicializada". Ele não consegue saber que a flag garante pelo menos uma volta do `enquanto`, então exige um valor inicial. Com o `faca-enquanto`, essa linha não é necessária.
 
-**11.** Há dois problemas. O primeiro: não há `leia(r)` dentro do laço, então `r` nunca muda. O segundo, mais sutil, é a condição:
+**Exercício 10.11** Há dois problemas. O primeiro: não há `leia(r)` dentro do laço, então `r` nunca muda. O segundo, mais sutil, é a condição:
 
 | Passo | r | r != 'S' | r != 'N' | `ou` | `e` |
 | --- | --- | --- | --- | --- | --- |
@@ -219,7 +219,7 @@ programa {
 }
 ```
 
-**12.**
+**Exercício 10.12**
 
 ```portugol
 programa {
@@ -275,7 +275,7 @@ programa {
 
 Comentário: para desfazer a última venda, é preciso guardar o valor dela (`ultima`). Depois de desfazer, `ultima` volta a 0, para que a mesma venda não seja desfeita duas vezes. Desfazer várias vendas seguidas exigiria guardar todas, o que só fica fácil com vetores (capítulo 12).
 
-**13.**
+**Exercício 10.13**
 
 ```portugol
 programa {

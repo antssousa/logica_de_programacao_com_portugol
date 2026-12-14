@@ -12,24 +12,24 @@
 
 Três variáveis diferentes se chamam `x`, uma em cada função. O `x = x + 1` dentro de `f` muda a cópia de `f`, não o `x` da `inicio`, que continua 3.
 
-**1.**
+**Exercício 15.1**
 
 a) retorna `real`; parâmetros `base` e `altura` por valor; não altera nada.
 b) sem retorno; sem parâmetros; não altera variáveis de quem chama (só mostra).
 c) sem retorno; `n` por referência; altera a variável passada.
 d) retorna `logico`; `n` por valor; não altera nada.
 
-**2.**
+**Exercício 15.2**
 
 a) A função diz que retorna `inteiro`, mas não tem `retorne`: o Portugol Studio recusa. Correção: `retorne n * n`.
 b) Falta um argumento: `area` espera dois.
 c) O `escreva` vem depois do `retorne` e nunca executaria: trecho inalcançável, erro.
 
-**3.** `8`. A variável `total` é global; cada chamada de `somar` a altera.
+**Exercício 15.3** `8`. A variável `total` é global; cada chamada de `somar` a altera.
 
-**4.** `Dentro de comerPorReferencia: 7`, depois `Dentro de comerPorReferencia: 4` e, no fim, o pote com `4 biscoitos`. Cada chamada come 3 biscoitos do mesmo pote.
+**Exercício 15.4** `Dentro de comerPorReferencia: 7`, depois `Dentro de comerPorReferencia: 4` e, no fim, o pote com `4 biscoitos`. Cada chamada come 3 biscoitos do mesmo pote.
 
-**5.**
+**Exercício 15.5**
 
 ```portugol
 programa {
@@ -47,7 +47,7 @@ programa {
 
 Comentário: o `c` do `para` é `inteiro`, e o parâmetro é `real`: o Portugol Studio converte na chamada (com aviso). A primeira linha é `0 °C = 32.0 °F`; a última, `40 °C = 104.0 °F`.
 
-**6.**
+**Exercício 15.6**
 
 ```portugol
 programa {
@@ -76,7 +76,7 @@ programa {
 
 Comentário: o `retorne` dentro do laço encerra a função assim que um divisor é encontrado: não há por que continuar procurando. Se o laço terminar sem encontrar nenhum, chega-se ao `retorne verdadeiro`.
 
-**7.**
+**Exercício 15.7**
 
 ```portugol
 programa {
@@ -116,7 +116,7 @@ programa {
 }
 ```
 
-**8.**
+**Exercício 15.8**
 
 ```portugol
 programa {
@@ -141,7 +141,7 @@ programa {
 }
 ```
 
-**9.**
+**Exercício 15.9**
 
 ```portugol
 programa {
@@ -168,7 +168,7 @@ programa {
 
 Comentário: uma função só pode `retorne` um valor. Para "devolver" dois, usam-se parâmetros por referência. As variáveis `a` e `b` são inicializadas com 0.0 porque o Portugol Studio não sabe que `lerDuasNotas` vai preenchê-las.
 
-**10.**
+**Exercício 15.10**
 
 ```portugol
 programa {
@@ -200,7 +200,7 @@ programa {
 
 Com as notas 6, 8, 10 e 4 (média 7), as distâncias são 1, 1, 3 e 3, e o desvio médio é `2.0`. Comentário: uma função chamando outra função que você escreveu. É assim que programas grandes são construídos: funções pequenas, combinadas.
 
-**11.**
+**Exercício 15.11**
 
 ```portugol
 programa {
@@ -238,7 +238,7 @@ programa {
 
 Saída: `1 2 3 5 6 7 8 9`. Comentário: por que não usar a função `trocar(inteiro &a, inteiro &b)` do Problema 3, chamando `trocar(v[i], v[posMenor])`? Porque o Portugol Studio não aceita uma posição de vetor num parâmetro por referência: ele responde "Não é possível passar uma expressão constante para o parâmetro". A saída é passar o vetor inteiro (que já vai por referência) e os dois índices.
 
-**12.**
+**Exercício 15.12**
 
 ```portugol
 programa {
@@ -297,7 +297,7 @@ programa {
 
 Comentário: compare com o Exemplo 10.3. O comportamento é o mesmo, mas a `inicio` agora cabe na tela e se lê como um índice do programa.
 
-**13.**
+**Exercício 15.13**
 
 ```portugol
 programa {

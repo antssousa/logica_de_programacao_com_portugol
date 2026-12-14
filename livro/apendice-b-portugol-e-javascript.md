@@ -191,9 +191,7 @@ const v = [8, 9, 5, 8]
 console.log(v[10], v[10] + 1)
 ```
 
-Saída:
-
-```text
+```saida
 78 15
 3.5 3
 true false

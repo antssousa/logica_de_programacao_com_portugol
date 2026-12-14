@@ -9,6 +9,18 @@
 @page :right { margin-left: 23mm; margin-right: 20mm;
   @bottom-right { content: counter(page); font: 9pt sans-serif; margin-bottom: 8mm; } }
 @page :first { @bottom-right { content: none; } }
+/* Cabeçalho corrente: título do livro nas páginas pares, título do capítulo
+   nas ímpares. O texto vem de paginas.py (uma página nomeada por capítulo);
+   aqui só a aparência. */
+@page :left  { @top-left  { font: italic 8pt "DejaVu Sans", sans-serif; color: #333;
+  vertical-align: bottom; padding-bottom: 6mm; } }
+@page :right { @top-right { font: italic 8pt "DejaVu Sans", sans-serif; color: #333;
+  vertical-align: bottom; padding-bottom: 6mm; } }
+/* Folha de rosto, créditos e sumário ficam fora das páginas nomeadas dos
+   capítulos e por isso não têm cabeçalho. */
+/* Páginas em branco (abrir_na_direita.py): sem cabeçalho e sem número. */
+@page branca { @top-left { content: none; } @top-right { content: none; }
+  @bottom-left { content: none; } @bottom-right { content: none; } }
 html { font-size: 10.5pt; }
 body { font-family: "DejaVu Serif", "Liberation Serif", serif; text-align: justify; }
 h1, h2, h3, h4 { font-family: "DejaVu Sans", "Liberation Sans", sans-serif; text-align: left;
@@ -40,12 +52,33 @@ figure img.meia { max-width: 65%; }
 .titulo-livro .subtitle { font-family: "DejaVu Sans", "Liberation Sans", sans-serif; font-size: 14pt; margin-top: 0.4em; }
 .titulo-livro .author { font-size: 12pt; margin-top: 40mm; }
 nav#TOC { break-before: page; page-break-before: always; page-break-after: always; break-after: page; }
-nav#TOC li { display: flex; justify-content: space-between; gap: 1em; margin: 0.15em 0; }
+/* Sumário: capítulos em negrito e seções numeradas recuadas. Alinhado à
+   esquerda e sem hifenização: justificado, os títulos longos quebravam com
+   buracos entre as palavras ("Capítulo 10   –   A   estrutura"). */
+nav#TOC { text-align: left; hyphens: manual; -webkit-hyphens: manual; }
+nav#TOC ul { list-style: none; padding-left: 0; margin: 0; }
+nav#TOC li { margin: 0; }
+nav#TOC > ul > li { margin-top: 0.55em; }
+nav#TOC > ul > li > a, nav#TOC > ul > li > .pag {
+  font-family: "DejaVu Sans", "Liberation Sans", sans-serif; font-weight: bold; font-size: 9.5pt; }
+nav#TOC li ul { padding-left: 1.6em; font-size: 9.5pt; }
+nav#TOC li ul li { margin: 0.1em 0; }
+/* Título à esquerda e número de página à direita, na última linha do título. */
+nav#TOC li { display: grid; grid-template-columns: 1fr auto; column-gap: 1.2em; align-items: end; }
+nav#TOC li > ul { grid-column: 1 / -1; }
 nav#TOC .pag { white-space: nowrap; }
-nav#TOC ul { list-style: none; padding-left: 1em; }
+/* Saída do programa: caixa branca com borda fina e o rótulo "Saída", para não
+   se confundir com o código (fundo cinza e barra à esquerda). */
+pre.saida { background: #fff; border: 0.6pt solid #555; padding: 0.3em 0.6em 0.4em; }
+pre.saida::before { content: "Saída"; display: block; font: bold 7pt "DejaVu Sans", sans-serif;
+  letter-spacing: 0.06em; text-transform: uppercase; color: #333; margin-bottom: 0.25em; }
+/* Rótulo terminado em dois-pontos ("Explicação linha a linha:") não fica
+   sozinho no pé da página: vai junto com a tabela ou o código (paginas.py). */
+.junto { break-inside: avoid; page-break-inside: avoid; }
+p.liga { break-after: avoid; page-break-after: avoid; }
 /* Página em branco inserida por abrir_na_direita.py para que cada capítulo
    comece numa página ímpar (lado direito do livro aberto). */
-.pagina-branca { break-before: page; page-break-before: always; height: 1px; }
+.pagina-branca { page: branca; break-before: page; page-break-before: always; height: 1px; }
 /* Créditos no verso da folha de rosto: texto pequeno, no pé da página. */
 #creditos { font-size: 8.5pt; }
 #creditos h1 { font-size: 11pt; margin-top: 90mm; }

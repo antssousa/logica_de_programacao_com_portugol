@@ -44,12 +44,12 @@ CAPITULO_MINIMO = (
     "## Erros comuns\n\nTexto.\n\n"
     "## Para pensar\n\nTexto.\n\n"
     "## Exercícios sugeridos\n\n"
-    "### Fixação\n\n" + "".join(f"**{i}.** e\n" for i in range(1, 5)) +
-    "\n### Aplicação\n\n" + "".join(f"**{i}.** e\n" for i in range(5, 9)) +
-    "\n### Desafio\n\n" + "".join(f"**{i}.** e\n" for i in range(9, 13)) +
+    "### Fixação\n\n" + "".join(f"**Exercício 9.{i}** e\n" for i in range(1, 5)) +
+    "\n### Aplicação\n\n" + "".join(f"**Exercício 9.{i}** e\n" for i in range(5, 9)) +
+    "\n### Desafio\n\n" + "".join(f"**Exercício 9.{i}** e\n" for i in range(9, 13)) +
     "\n## Treino olímpico\n\n" + PROBLEMA.format(n=1) + PROBLEMA.format(n=2) +
     "## Resumo do capítulo\n\n- Texto.\n\n"
-    "## Gabarito comentado\n\n" + "".join(f"**{i}.** r\n" for i in range(1, 13)) +
+    "## Gabarito comentado\n\n" + "".join(f"**Exercício 9.{i}** r\n" for i in range(1, 13)) +
     "\n" + SOLUCAO.format(n=1) + SOLUCAO.format(n=2)
 )
 
@@ -128,15 +128,19 @@ class TestModeloDeCapitulo(unittest.TestCase):
         self.assertTrue(any("fora da ordem" in e for e in verificar_texto(texto)))
 
     def test_poucos_exercicios(self):
-        texto = CAPITULO_MINIMO.replace("**12.** e\n", "")
+        texto = CAPITULO_MINIMO.replace("**Exercício 9.12** e\n", "")
         self.assertIn("são 11 exercícios (mínimo 12)", verificar_texto(texto))
 
     def test_falta_nivel_desafio(self):
         texto = CAPITULO_MINIMO.replace("### Desafio", "### Extra")
         self.assertIn("falta o nível de exercícios 'Desafio'", verificar_texto(texto))
 
+    def test_exercicio_com_numero_de_outro_capitulo(self):
+        texto = CAPITULO_MINIMO.replace("**Exercício 9.3** e\n", "**Exercício 8.3** e\n", 1)
+        self.assertIn("Exercício 8.3 com número de outro capítulo (este é o 9)", verificar_texto(texto))
+
     def test_exercicio_sem_gabarito(self):
-        texto = CAPITULO_MINIMO.replace("**12.** r\n", "")
+        texto = CAPITULO_MINIMO.replace("**Exercício 9.12** r\n", "")
         self.assertIn("exercícios sem resposta no gabarito: [12]", verificar_texto(texto))
 
     def test_falta_secao_olimpiada(self):

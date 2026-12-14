@@ -1,10 +1,12 @@
 // Junta os capítulos num único Markdown pronto para o Pandoc.
-// - Ordem: livro/capitulo-*, livro/apendice-*, textos/99-*. Os créditos
+// - Ordem: livro/apresentacao.md, livro/capitulo-*, livro/apendice-*, textos/99-*. Os créditos
 //   (textos/00-*) entram pelo gerar.sh, logo depois da folha de rosto.
 //   (livro/00-sumario.md é o plano do livro e fica de fora.)
 // - Troca cada bloco ```mermaid por uma imagem PNG gerada no Chromium.
 // - Troca tabulação por 4 espaços dentro de blocos de código (os leitores de eBook
 //   ignoram tab-size) e tira as marcas internas "erro", "infinito", "nao".
+// - Blocos ```saida (o que o programa mostra no console) saem com a classe
+//   "saida", que o CSS desenha diferente do código, com o rótulo "Saída".
 // Uso: node publicacao/preparar.mjs   (na raiz do repositório)
 import fs from 'node:fs';
 import path from 'node:path';
@@ -26,6 +28,7 @@ if (fs.existsSync(figLivro)) {
 
 const livro = path.join(raiz, 'livro');
 const lista = [
+  path.join(livro, 'apresentacao.md'),
   ...fs.readdirSync(livro).filter(f => /^capitulo-\d+.*\.md$/.test(f)).sort().map(f => path.join(livro, f)),
   ...fs.readdirSync(livro).filter(f => /^apendice-.*\.md$/.test(f)).sort().map(f => path.join(livro, f)),
   ...fs.readdirSync(path.join(pub, 'textos')).filter(f => f.startsWith('99-')).map(f => path.join(pub, 'textos', f)),
