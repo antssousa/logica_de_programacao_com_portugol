@@ -4,7 +4,7 @@
 //   (livro/00-sumario.md é o plano do livro e fica de fora.)
 // - Troca cada bloco ```mermaid por uma imagem PNG gerada no Chromium.
 // - Troca tabulação por 4 espaços dentro de blocos de código (os leitores de eBook
-//   ignoram tab-size) e tira as marcas internas "erro", "infinito", "nao".
+//   ignoram tab-size) e tira as marcas internas "erro", "infinito", "nao", "trecho".
 // - Blocos ```saida (o que o programa mostra no console) saem com a classe
 //   "saida", que o CSS desenha diferente do código, com o rótulo "Saída".
 // Uso: node publicacao/preparar.mjs   (na raiz do repositório)
