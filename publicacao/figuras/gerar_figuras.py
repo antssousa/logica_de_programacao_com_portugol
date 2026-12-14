@@ -26,28 +26,30 @@ def figura(nome):
 # ---------------------------------------------------------------- capítulo 1
 @figura("cap01-simbolos-fluxograma")
 def simbolos():
-    f = Fig(585, 160)
-    cy = 55
+    # Largura menor que as outras figuras: na mesma largura impressa (117 mm),
+    # o texto sai maior (fonte 12 aqui ≈ 8 pt no livro).
+    f = Fig(480, 150, mm=117 / 480)
+    cy = 46
     # Terminal
-    f.rect(10, cy - 22, 100, 44, rx=22)
-    f.text(60, cy + 5, "Início")
+    f.rect(12, cy - 20, 68, 40, rx=20)
+    f.text(46, cy + 5, "Início", size=13)
     # Entrada/Saída
-    f.poly([(140, cy + 22), (155, cy - 22), (245, cy - 22), (230, cy + 22)])
-    f.text(192, cy + 5, "Ler nota")
+    f.poly([(108, cy + 20), (122, cy - 20), (192, cy - 20), (178, cy + 20)])
+    f.text(150, cy + 5, "Ler nota", size=13)
     # Processamento
-    f.rect(270, cy - 22, 100, 44)
-    f.text(320, cy + 5, "soma ← a + b", size=13)
+    f.rect(218, cy - 20, 88, 40)
+    f.text(262, cy + 5, "x ← a + b", size=13)
     # Decisão
-    f.poly([(445, cy - 30), (495, cy), (445, cy + 30), (395, cy)])
-    f.text(445, cy + 5, "media ≥ 7?", size=12)
+    f.poly([(370, cy - 28), (410, cy), (370, cy + 28), (330, cy)])
+    f.text(370, cy + 5, "x ≥ 7?", size=13)
     # Seta
-    f.arrow(520, cy, 575, cy, sw=2)
-    nomes = [(60, "Terminal", ["início e fim"]), (192, "Entrada/Saída", ["ler ou mostrar"]),
-             (320, "Processamento", ["conta ou", "atribuição"]), (445, "Decisão", ["pergunta de", "sim ou não"]),
-             (547, "Fluxo", ["próximo", "passo"])]
+    f.arrow(428, cy, 472, cy, sw=2)
+    nomes = [(46, "Terminal", ["início e fim"]), (150, "Entrada/Saída", ["ler ou mostrar"]),
+             (262, "Processamento", ["conta ou", "atribuição"]), (370, "Decisão", ["pergunta de", "sim ou não"]),
+             (450, "Fluxo", ["próximo", "passo"])]
     for x, n, d in nomes:
-        f.text(x, 112, n, size=13, bold=True)
-        f.lines(x, 131, d, size=12, gap=15)
+        f.text(x, 100, n, size=12, bold=True)
+        f.lines(x, 118, d, size=11.5, gap=14)
     return f
 
 

@@ -65,17 +65,18 @@ nav = re.sub(r'(<a href="#[^"]+"[^>]*>.*?</a>)', r'\1<span class="pag">000</span
 nav = re.sub(r'<a href="#[^"]+"[^>]*>(\s*\d+\.\d+\s)', lambda m: m.group(0).replace("<a ", '<a class="secao" ', 1), nav)
 cabeca = cabeca[:nav_ini] + nav
 
-# 3. Rótulo com dois-pontos preso ao que vem depois.
+# 3. Rótulo com dois-pontos, ou legenda inteira em negrito ("Exemplo 5 – ..."),
+# preso ao que vem depois.
 # O Chromium não respeita break-after: avoid antes de uma tabela; então o
 # rótulo e o bloco seguinte vão juntos num <div class="junto">, que não se
 # divide entre páginas (se couber numa página).
 SEGUINTE = (r'<table\b.*?</table>|<div class="sourceCode".*?</pre>\s*</div>'
-            r'|<pre\b.*?</pre>|<figure\b.*?</figure>'
+            r'|<pre\b.*?</pre>|<figure\b.*?</figure>|<p><img\b[^>]*></p>'
             # listas e citações curtas, sem outra lista ou citação dentro
             r'|<ul>(?:(?!<ul|</ul>).){0,1500}</ul>|<ol\b[^>]*>(?:(?!<ol|</ol>).){0,1500}</ol>'
             r'|<blockquote>(?:(?!<blockquote|</blockquote>).){0,1500}</blockquote>')
 corpo, n_liga = re.subn(
-    r'<p>((?:(?!</p>).){0,200}:(?:</strong>|</em>)?)</p>(\s*)(' + SEGUINTE + ')',
+    r'<p>((?:(?!</p>).){0,200}:(?:</strong>|</em>)?|<strong>(?:(?!</p>|</strong>).){1,200}</strong>)</p>(\s*)(' + SEGUINTE + ')',
     r'<div class="junto"><p class="liga">\1</p>\2\3</div>', corpo, flags=re.S)
 
 open(caminho, "w", encoding="utf-8").write(cabeca + corpo + "</body>" + fim)
